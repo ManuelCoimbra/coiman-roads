@@ -1,0 +1,40 @@
+# Data Standards and Research Rules
+
+**Status: Initial policy proposal.**
+
+## Source traceability
+For each imported or manually added dataset, record where applicable: source name and publisher, original URL or identifier, licence and usage conditions, geographic coverage, publication or capture date, import date, transformations and known limitations.
+
+Public accessibility does not imply permission to reuse.
+
+## Permitted source use
+Prefer authoritative open datasets, official technical documents, properly licensed imagery, direct measurements and contributions with clear rights. Check whether a source permits the intended use, modification, redistribution and derivative datasets.
+
+Do not trace, digitise or derive CMR road geometry from third-party map imagery unless the applicable terms explicitly permit it. Do not use Google Maps or Street View imagery to construct CMR geometry or derived map datasets.
+
+OpenStreetMap may be useful, but its ODbL obligations must be respected. Do not mix datasets with incompatible licences without a documented review.
+
+## Geometry and factual accuracy
+- Never invent missing road geometry.
+- Do not infer exact dimensions from an image without a suitable measurement source.
+- Do not assume visually adjacent roads are connected.
+- Record direction, elevation and connectivity where relevant.
+- Preserve conflicting source claims until resolved.
+- Record uncertainty rather than hiding it.
+
+## Verification statuses
+Use the statuses defined in the project concept. Status describes evidence quality, not visual completeness. A detailed reconstruction is not automatically verified.
+
+## Signage and visual reconstructions
+Distinguish:
+- **Documented** — supported by surviving photographs, official plans or direct evidence.
+- **Reconstructed** — recreated from technical documents, standards or incomplete records.
+- **Hypothetical** — plausible design created where direct documentation is unavailable.
+
+Historical or hypothetical signage must not be presented as an officially installed sign.
+
+## What If? isolation
+What If? records must use a separate status or data layer. They must not be included in operational road graphs, routing calculations or live navigation instructions.
+
+## Review
+Complex junctions, bridges, tunnels, lane arrangements and signage require human review before being marked verified. Preserve enough history to understand what changed, why it changed and which evidence supports the correction.
