@@ -11,54 +11,70 @@
 
 ## Phase 1 — CMR Wiki foundation
 - Design information architecture and article types.
-- Define relationships between roads, junctions and infrastructure.
-- Establish citation and source-recording conventions.
+- Define place, administrative boundary, settlement, road, station, stop, operator and route entities.
+- Establish citation, population-statistics and source-recording conventions.
 - Build a small, reviewed Portugal pilot.
 
 ## Phase 2 — Portugal coverage
-- Expand documentation across mainland Portugal.
-- Extend coverage to the Azores and Madeira, including Porto Santo.
+- Cover mainland Portugal, the Azores and Madeira, including Porto Santo.
+- Document all municipalities and parishes, plus cities, towns, villages and settlements.
+- Add boundary maps, population and area statistics with dates and sources.
+- Expand road, station, stop and public transport records.
+- Document closed, abandoned and superseded infrastructure.
 - Track missing, disputed and outdated information.
 
-## Phase 3 — Signage and infrastructure references
+## Phase 3 — Public transport data research
+- Build an operator-by-operator source and capability matrix.
+- Verify official schedules, GTFS, GTFS Realtime, NeTEx, SIRI and APIs where available.
+- Research CP and Fertagus live-information capabilities and permitted integration methods.
+- Define freshness, fallback, delay and punctuality rules.
+- Obtain owner approval before automated extraction or production integration.
+
+## Phase 4 — Signage and infrastructure references
 - Catalogue road-sign types and examples.
 - Record applicable Portuguese standards and source documents.
 - Develop supervised workflows for junction panels, signs and road markings.
 - Keep approved, provisional, corrected and rejected examples separate.
 
-## Phase 4 — CMR What If?
+## Phase 5 — CMR What If?
 - Define historical and proposal data structures.
 - Research cancelled, delayed, modified and unbuilt infrastructure.
 - Label documented, reconstructed and hypothetical material.
 - Ensure What If? data cannot enter operational routing.
 
-## Phase 5 — CMR Those Old Times- Define historical periods, article types and event records.
+## Phase 6 — CMR Those Old Times- Define historical periods, article types and event records.
 - Research dated road corridors, Roman routes, medieval networks and later infrastructure.
 - Document the Portuguese Kingdom, overseas connections, Republic, dictatorship, Carnation Revolution, Expo 98 and contemporary changes.
 - Design the historical map, draggable timeline and manual date selector.
 - Keep historical geometry, uncertainty and source provenance explicit.
 - Treat Spain and other countries as separately scoped expansions.
 
-## Phase 6 — CMR Maps planning and authorisation
+## Phase 7 — CMR Maps planning and authorisation
 - Assess geographic datasets and licences.
 - Define accuracy and validation requirements.
 - Review the existing Portugal map and its suitability.
 - Obtain explicit project-owner approval before implementation.
 
-## Phase 7 — Detailed mapping
+## Phase 8 — Detailed mapping
 - Develop road geometry and connectivity.
 - Add junctions, ramps, bridges, tunnels and elevation.
 - Add lane-level information where reliable sources support it.
 - Add geolocated signage and road markings.
 - Validate geometry against permitted authoritative sources.
 
-## Phase 8 — CMR Navigation
+## Phase 9 — CMR Navigation
 - Evaluate routing engines and data requirements.
 - Define minimum data-quality thresholds for routable roads.
 - Investigate reliable traffic and parking data sources.
 - Develop routing only after adequate geographical coverage exists.
 
-## Phase 9 — International expansion
+## Phase 10 — Spain expansion
+- Start after the first Portugal update, subject to project-owner approval.
+- Research Spanish administrative divisions, settlements, road classifications, signage and transport operators.
+- Establish official data sources, language and licence policies.
+- Preserve cross-border continuity without assuming Portuguese rules apply in Spain.
+
+## Phase 11 — Further international expansion
 - Evaluate additional countries individually.
 - Add country-specific road classifications, authorities, signage and regulations.
 - Preserve common data structures while supporting national differences.
