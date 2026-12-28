@@ -182,3 +182,70 @@ Other countries follow the same process with country-specific terminology and la
 ## 10. Approval gates
 
 The project owner must approve the first pilot areas and operators, source hierarchy, punctuality categories and thresholds, boundary and statistical datasets, automated access to operator websites/APIs, and any transition from research to map or navigation implementation.
+
+
+## 11. Station platforms, line assignments and passenger wayfinding
+
+Stations and major interchanges require a much more detailed model than a single station point. CMR must help passengers identify the correct platform, boarding area, entrance, exit, transfer route and destination inside the station.
+
+### Line and platform assignment
+
+For each station, model the physical platforms and boarding areas separately from the lines and services that use them. Record, where verified:
+- Platform identifier and the exact platform designation displayed by the operator.
+- Platform side, track, direction and boarding area.
+- Lines, routes, branches and service patterns that call at the platform.
+- Direction of travel and destination names shown to passengers.
+- Operator, service identifiers and applicable time periods.
+- Exceptions by time of day, weekday, weekend, public holiday, disruption or engineering work.
+- Whether the assignment is permanent, typical, timetable-dependent or dynamically changed.
+- Source, validity period, last verification and confidence.
+
+Do not assume that one line always uses one platform. A platform may serve several lines or routes, and a line may use different platforms depending on direction, time or operational conditions. Preserve these relationships as time-dependent assignments rather than hard-coding one platform per line.
+
+For rail, metro, tram and other systems with distinct platforms or boarding areas, platform-level assignments are expected wherever reliable data exists. Ordinary single-position bus stops do not need an artificial platform model. Where a bus station or interchange has multiple numbered bays, separate boarding positions, or complex route assignments, model each bay and its served routes.
+
+Show the passenger the platform currently assigned to the specific trip, not merely the usual platform for the line. If the operator has not published an assignment, show it as unavailable or unconfirmed. A historical or typical assignment must never be presented as a confirmed live assignment.
+
+### Station maps and indoor/outdoor connectivity
+
+Major stations and interchanges should have detailed, orientation-aware maps. Depending on the site and available evidence, map:
+- Entrances and exits, including street names and nearby landmarks.
+- Ticket offices, ticket machines, gates, validators and ticket-control boundaries.
+- Platforms, tracks, platform access points and boarding zones.
+- Stairs, escalators, lifts, ramps, corridors, underpasses, bridges and concourses.
+- Interchange routes between lines, platforms, operators and modes.
+- Bus terminals, numbered bays, taxi ranks, ride-hailing pick-up areas, cycle parking and car parks.
+- Toilets, accessible toilets, waiting areas, information desks, shops, food services and other passenger facilities.
+- Accessible routes, step-free paths, lift locations and known access restrictions.
+- Exits to streets, public spaces, neighbouring buildings and pedestrian crossings.
+
+Represent floors, underground levels, mezzanines and elevated concourses explicitly. A station map must preserve vertical relationships and the actual path a passenger must walk. Do not connect two platforms with a straight-line shortcut through walls, tracks or restricted areas.
+
+Station maps should support a route from a passenger's current or selected location to a specific platform, line, exit, bus bay or nearby destination. Give turn-by-turn indoor guidance where the geometry and access permissions support it. Otherwise provide a clear map route and identify uncertain or unmapped sections.
+
+### Transfer guidance
+
+For a transfer, calculate or estimate:
+- Walking distance and expected walking time along valid paths.
+- Vertical changes, stairs, escalators and lifts.
+- Accessibility constraints and step-free alternatives.
+- Ticket gates, re-entry requirements and operator boundaries where known.
+- Expected platform-to-platform transfer time.
+- Whether the connection is feasible against the next service's departure time.
+- Current closures, lift outages, crowding or disruption when reliable information exists.
+
+Keep minimum interchange time published by an operator separate from CMR's estimated walking time. Do not guarantee a connection based only on straight-line distance. If accessibility data or station geometry is incomplete, disclose that limitation and avoid claiming a route is step-free.
+
+### Live platform changes and passenger information
+
+Where official live data provides platform changes, connect the update to the exact trip, station, platform and validity time. Preserve the originally scheduled platform and the latest confirmed platform as separate values with timestamps and sources. Notify affected passengers only when the change is sufficiently reliable and relevant. If the platform is unknown, do not infer it from the previous train or usual line assignment.
+
+### Station article and map links
+
+Each station record should link to its Wiki article, operator, lines, routes, platforms, entrances, facilities and detailed station map when available. Each platform and boarding bay should link back to its station and the services that use it. Popular, major, historic or complex stations should receive full Wiki articles and dedicated wayfinding coverage.
+
+## 12. Public transport and street-level map integration
+
+The shared map must include public transport access infrastructure and the surrounding pedestrian network. This includes bus stops, station entrances, pedestrian crossings, traffic signals, railway tracks and level crossings, footways, cycle paths, taxi ranks, parking areas and access roads. Bus stops are individually mapped; a distinct bay/platform assignment is required when a bus station or stop location has multiple boarding positions or complex route allocation.
+
+Station access and transfers must use the same verified pedestrian, road and public transport entities as CMR Maps. Do not create isolated station diagrams whose entrances, exits and paths disagree with the surrounding geographic map. See docs/MAP_SPECIFICATION.md for the full street-level feature inventory and geometry requirements.
