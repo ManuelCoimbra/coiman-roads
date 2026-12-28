@@ -10,9 +10,13 @@ Este repositório público documenta o conceito e os planos em evolução. Não 
 - **CMR Wiki** — enciclopédia de estradas e infraestruturas rodoviárias.
 - **CMR Maps** — representação geográfica detalhada das redes rodoviárias e infraestruturas associadas.
 - **CMR Navigation** — sistema de navegação orientado para condutores, baseado em dados rodoviários suficientemente verificados.
-- **CMR What If?** — área separada para infraestruturas propostas, canceladas, adiadas, modificadas ou nunca construídas.- **CMR Those Old Times** — enciclopédia histórica e mapa temporal para explorar a evolução das estradas e dos corredores de transporte ao longo dos séculos.
+- **CMR What If?** — área separada para infraestruturas propostas, canceladas, adiadas, modificadas ou nunca construídas.
+- **CMR Those Old Times** — enciclopédia histórica e mapa temporal para explorar a evolução das estradas e dos corredores de transporte ao longo dos séculos.
 
-## CMR Those Old Times\nExplora a história rodoviária desde os percursos pré-históricos e a Hispânia romana, passando por Al-Andalus, o Reino de Portugal e os territórios ultramarinos, a República, a ditadura, a Revolução dos Cravos, a Expo 98 e a atualidade. Inclui artigos históricos, estados datados da rede, um mapa com linha temporal arrastável, seleção manual de datas e acontecimentos relevantes.\n\n## Âmbito geográfico inicial
+## CMR Those Old Times
+Explora a história rodoviária desde os percursos pré-históricos e a Hispânia romana, passando por Al-Andalus, o Reino de Portugal e os territórios ultramarinos, a República, a ditadura, a Revolução dos Cravos, a Expo 98 e a atualidade. Inclui artigos históricos, estados datados da rede, um mapa com linha temporal arrastável, seleção manual de datas e acontecimentos relevantes.
+
+## Âmbito geográfico inicial
 A primeira versão planeada será dedicada exclusivamente a Portugal Continental, aos Açores e à Madeira, incluindo Porto Santo. A expansão internacional poderá ser considerada mais tarde.
 
 ## Princípios fundamentais
@@ -34,7 +38,8 @@ A primeira versão planeada será dedicada exclusivamente a Portugal Continental
 - [CMR Maps](docs/MAP_SPECIFICATION.md)
 - [Sinalização rodoviária](docs/ROAD_SIGNAGE_SPECIFICATION.md)
 - [Estacionamento](docs/PARKING_SPECIFICATION.md)
-- [CMR What If?](docs/WHAT_IF_SPECIFICATION.md)\n- [CMR Those Old Times](docs/THOSE_OLD_TIMES_SPECIFICATION.md)
+- [CMR What If?](docs/WHAT_IF_SPECIFICATION.md)
+- [CMR Those Old Times](docs/THOSE_OLD_TIMES_SPECIFICATION.md)
 - [Integração do Flags Revamp](docs/FLAGS_INTEGRATION.md)
 
 ### Investigação e contribuição
