@@ -1,0 +1,50 @@
+# Coiman Roads — Project Concept
+
+**Status: Concept stage. This document describes a proposal, not an implemented product.**
+
+## Vision
+Coiman Roads (CMR) is a proposed platform for documenting, mapping and navigating road infrastructure. Its long-term objective is to connect an infrastructure encyclopaedia, a detailed map and a navigation system through one shared, authoritative and traceable road database.
+
+Priorities are factual accuracy, source traceability, geographic consistency and clear separation between real and hypothetical infrastructure.
+
+## Product areas
+
+### CMR Wiki
+An encyclopaedia for roads and road infrastructure, potentially covering road classifications, junctions, exits, bridges, tunnels, service areas, authorities, concessionaires, history, signage, regulations and references.
+
+### CMR Maps
+A detailed geographical representation of road infrastructure. Long-term possibilities include separate carriageways, ramps, lane-level information, junction layouts, bridges, tunnels, elevation, geolocated signs and road markings.
+
+**Implementation gate:** Do not implement or port the detailed map until the project owner explicitly authorises that work and approves the source map and data strategy.
+
+### CMR Navigation
+A driver-oriented navigation system that may eventually use verified CMR road data. Potential capabilities include turn-by-turn routing, lane guidance, junction previews, signage guidance, traffic information and parking discovery.
+
+Navigation is a later-stage objective. A detailed map alone is insufficient. Routing, traffic, coverage, data freshness and operational reliability must also be addressed.
+
+### CMR What If?
+A dedicated experience for infrastructure that was proposed, cancelled, delayed, modified or never built. Entries may include the original proposal, location, timeline, documented design, status, reconstructions, sources, confidence and unresolved questions.
+
+**Critical separation rule:** What If? infrastructure must be visually and structurally separated from existing infrastructure. It must never enter operational road graphs or active navigation.
+
+## Initial geographical scope
+The first planned release focuses on mainland Portugal, all nine islands of the Azores, and Madeira including Porto Santo. The project should support later international expansion without requiring a rebrand or fundamental data-model redesign.
+
+## Shared data model
+The product areas should share stable identifiers and relationships. Articles should link to geographical representations; junctions should link to locations and connected road segments; navigation may consume verified segments when they meet defined quality thresholds. What If? proposals may reference real roads, but unbuilt segments must remain outside the operational network.
+
+The database schema and technology stack have not been selected.
+
+## Data quality
+Important records should support source, source licence, publication or capture date, last verification date, confidence status, validation history, reviewer status and known limitations.
+
+Initial statuses:
+- **Verified** — supported by authoritative data or reliable direct measurement and reviewed.
+- **Provisional** — supported by sources but requiring confirmation.
+- **Unverified** — incomplete, inferred or inadequately supported.
+- **Disputed** — credible sources disagree.
+- **Historical** — describes a past state with an appropriate date or period.
+- **Hypothetical** — belongs to a proposal or reconstruction, not operational infrastructure.
+
+## Project status
+This is a public planning repository. It does not announce that the products are implemented or available. Plans, features, technical choices and release targets may change after research and review.
