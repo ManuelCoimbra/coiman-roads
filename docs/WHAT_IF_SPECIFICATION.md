@@ -18,6 +18,80 @@ Label these classes clearly in articles, maps and visual material.
 ## Signage and visualisations
 Fictional signs may be reconstructed for cancelled or proposed projects only when their basis is explained. Label them as documented, reconstructed or hypothetical. Never present them as officially installed signs without evidence.
 
+## Dedicated What If? map
+
+CMR What If? should have its own dedicated map experience. It should be a distinct product interface with its own controls, layers, legends, filters and project-focused navigation.
+
+The What If? map should use the shared CMR geographical foundation and reference the same real-world locations and stable infrastructure identifiers as CMR Maps. It must not create a disconnected duplicate of the base geography. Proposed and historical features must remain separately stored and typed so they cannot be mistaken for operational infrastructure.
+
+### Map content
+
+The map may display:
+- Proposed roads, motorways and junctions.
+- Cancelled or abandoned projects.
+- Delayed projects.
+- Original and revised alignments.
+- Historical proposals and never-built infrastructure.
+- Proposed or unbuilt bridges, tunnels, interchanges and other structures.
+- Existing roads and landmarks as geographic context.
+
+### Status and evidence presentation
+
+Every mapped project or feature must display its status and evidence class. Suggested project statuses include:
+- **Proposed:** publicly proposed, without evidence of formal approval.
+- **Under study:** subject to feasibility, planning or environmental assessment.
+- **Approved:** formally approved but not yet operational.
+- **Under construction:** construction has started.
+- **Delayed:** a documented delay affects the project.
+- **Modified:** the proposal or approved design has changed.
+- **Cancelled:** the project has been formally cancelled or abandoned, with evidence.
+- **Never built:** a historical proposal for which no construction took place.
+
+These statuses describe project history, not evidence quality. Evidence classes remain separate: documented, reconstructed or hypothetical. Do not infer a status from a news headline or an undated map.
+
+A project may move between statuses over time. Preserve its status history and the dates and sources supporting each change. If the current status is uncertain, mark it as uncertain rather than choosing a definitive status.
+
+### Map controls and exploration
+
+The dedicated map should support:
+- Filtering by status, project type, period, region and evidence class.
+- Showing or hiding individual project layers.
+- Selecting a project to open its What If? record.
+- Navigating from a project record to its location on the map.
+- Showing the existing operational network as a clearly distinguished context layer.
+- Comparing the original proposal with later revisions and the current built result, where reliable data exists.
+- Displaying project timelines and source references.
+- Distinguishing approximate alignments from precisely documented geometry.
+
+Use clear, consistent visual conventions for proposed, cancelled, historical, reconstructed and hypothetical features. The legend must explain those conventions. Do not rely on colour alone to communicate status.
+
+### Comparison modes
+
+Where the source material supports it, provide comparison views such as:
+- Current operational infrastructure.
+- Original proposal.
+- Revised proposal or approved design.
+- Final constructed result.
+
+Users should be able to switch between versions or overlay them. Each version must retain its own date, status, evidence class and sources. Do not fabricate missing historical geometry to make a comparison look complete.
+
+### Relationship with CMR Maps and Navigation
+
+- **CMR Maps** remains the map experience for existing and operational infrastructure.
+- **CMR What If?** provides the dedicated experience for proposed, cancelled, delayed, modified and never-built infrastructure.
+- Both experiences share the geographical foundation, base map context and stable references to real-world entities.
+- What If? features must not appear as operational roads in CMR Maps by default. If a future cross-product overlay is approved, it must be explicitly labelled and disabled by default.
+- What If? data must never be supplied to active routing or navigation as traversable infrastructure.
+- An approved project is still not an operational road. Only verified, completed and operational infrastructure may enter the active road network through the normal data validation process.
+
+### Data and safety constraints
+
+Store What If? geometries and project states separately from the operational road graph. Enforce this separation in the data model, APIs, map layers, exports and routing interfaces, not only through visual styling.
+
+Every geometry must record its source, date, confidence, precision and whether it is exact, approximate, reconstructed or hypothetical. Where a proposal has multiple possible alignments, preserve the alternatives rather than merging them into one apparently certain route.
+
+The dedicated What If? map is a product requirement. It does not authorise implementation of CMR Maps, migration of an existing map, or development of navigation. Those activities remain subject to their own approval gates and roadmap.
+
 ## Research workflow
 Use official project documents, planning applications, environmental assessments, procurement records, historical maps, authority publications and reputable reporting. Preserve conflicting sources. Ask the project owner for additional material when research is insufficient.
 
