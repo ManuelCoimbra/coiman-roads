@@ -5,6 +5,12 @@
 ## Product model
 CMR consists of five product areas: CMR Wiki, CMR Maps, CMR Navigation, CMR What If? and CMR Those Old Times. They should share a common geographical foundation and stable entity identifiers while retaining distinct purposes.
 
+## CMR Wiki scope
+CMR Wiki covers roads and infrastructure, plus regions, municipalities, parishes, cities, towns, villages, settlements, boundaries, population, area, history, public transport operators, networks, stations and stops. Closed, abandoned and superseded infrastructure must remain documented as historical records.
+
+## Public transport and navigation data
+Separate scheduled timetables, real-time predictions, observed operations and service alerts. Prioritise current official operator and authority sources. Display source and update timestamps. Never infer that a service is on time from missing or stale data. Verify each operator's actual feed coverage and do not assume CP or Fertagus exposes a public real-time API.
+
 ## CMR Those Old Times
 CMR Those Old Times is a dedicated historical road-infrastructure experience. It combines historical Wiki articles, a map with a draggable timeline and manual date selection, and curated historical events. It must distinguish documented facts, reconstructions and uncertain interpretations. Historical road states must never be silently presented as current infrastructure or used for active navigation. Its initial research focus is Portugal, with carefully scoped historical coverage of territories connected to Portuguese history. Spain and other countries may be considered as separate geographic expansions.
 
