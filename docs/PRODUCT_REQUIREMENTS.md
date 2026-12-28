@@ -3,7 +3,10 @@
 **Status: Concept-stage requirements, not proof of implementation.**
 
 ## Product model
-CMR consists of CMR Wiki, CMR Maps, CMR Navigation and CMR What If?. They should share a common road database and stable entity identifiers while retaining distinct purposes.
+CMR consists of five product areas: CMR Wiki, CMR Maps, CMR Navigation, CMR What If? and CMR Those Old Times. They should share a common geographical foundation and stable entity identifiers while retaining distinct purposes. They should share a common road database and stable entity identifiers while retaining distinct purposes.
+
+## CMR Those Old Times
+CMR Those Old Times is a dedicated historical road-infrastructure experience. It combines historical Wiki articles, a map with a draggable timeline and manual date selection, and curated historical events. It must distinguish documented facts, reconstructions and uncertain interpretations. Historical road states must never be silently presented as current infrastructure or used for active navigation. Its initial research focus is Portugal, with carefully scoped historical coverage of territories connected to Portuguese history. Spain and other countries may be considered as separate geographic expansions.
 
 ## Delivery order
 1. Establish the project foundation and CMR Wiki.
