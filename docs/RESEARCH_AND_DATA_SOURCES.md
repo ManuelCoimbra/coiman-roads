@@ -14,6 +14,12 @@ Investigate Infraestruturas de Portugal road-network datasets and infrastructure
 
 These are research leads, not blanket approval to import every dataset. Confirm current coverage, version, licence, attribution and permitted derivative uses before adoption.
 
+## Administrative, settlement and statistical sources
+Investigate official DGT, INE, CAOP, regional and municipal sources for administrative boundaries, settlement names, population, area and historical boundary changes. Record the statistical unit and reference year for every population figure. Keep settlement footprints distinct from administrative polygons.
+
+## Public transport sources
+Investigate official operator and authority feeds first, including CP, Fertagus, TML/Carris Metropolitana, Carris, Metropolitano de Lisboa, Metro do Porto, STCP, UNIR, Transtejo Soflusa and regional or island operators. Check the Portuguese National Access Point (NAP), STePP, official GTFS Schedule feeds, GTFS Realtime, NeTEx, SIRI, APIs and operator live-information pages. Verify current URLs, coverage, update cadence, licence, service validity and permitted use. A published timetable does not prove real-time availability.
+
 ## Dataset assessment
 For each source record publisher and title, URL or identifier, geographic and temporal coverage, coordinate reference system, scale/resolution, update frequency, publication date, licence, attribution, redistribution and derivative-work permissions, known gaps, accuracy, intended CMR use and approval status.
 
