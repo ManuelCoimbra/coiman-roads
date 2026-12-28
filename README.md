@@ -48,6 +48,7 @@ Public documentation should support English and European Portuguese (PT-PT). Tec
 - [Parking](docs/PARKING_SPECIFICATION.md)
 - [CMR What If?](docs/WHAT_IF_SPECIFICATION.md)
 - [CMR Those Old Times](docs/THOSE_OLD_TIMES_SPECIFICATION.md)
+- [Places, settlements and public transport](docs/PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md)
 - [Flags Revamp integration](docs/FLAGS_INTEGRATION.md)
 
 ### Research and contribution
