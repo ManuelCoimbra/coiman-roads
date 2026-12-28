@@ -14,6 +14,9 @@ Do not trace, digitise or derive CMR road geometry from third-party map imagery 
 
 OpenStreetMap may be useful, but its ODbL obligations must be respected. Do not mix datasets with incompatible licences without a documented review.
 
+## Temporal and operational data
+Every timetable, prediction, vehicle observation and service alert must carry its source and relevant timestamps. Keep scheduled times separate from predictions and observed events. Apply feed-freshness checks and suppress stale live status. Population values require a reference year and a defined statistical unit. Administrative boundaries require a source version and effective date. Closed or abandoned infrastructure must have a dated operational status.
+
 ## Geometry and factual accuracy
 - Never invent missing road geometry.
 - Do not infer exact dimensions from an image without a suitable measurement source.
