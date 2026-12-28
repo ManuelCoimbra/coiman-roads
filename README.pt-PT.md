@@ -45,6 +45,7 @@ A primeira versão planeada será dedicada exclusivamente a Portugal Continental
 - [Estacionamento](docs/PARKING_SPECIFICATION.md)
 - [CMR What If?](docs/WHAT_IF_SPECIFICATION.md)
 - [CMR Those Old Times](docs/THOSE_OLD_TIMES_SPECIFICATION.md)
+- [Lugares, localidades e transportes públicos](docs/PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md)
 - [Integração do Flags Revamp](docs/FLAGS_INTEGRATION.md)
 
 ### Investigação e contribuição
