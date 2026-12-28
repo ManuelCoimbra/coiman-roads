@@ -21,6 +21,11 @@ CMR Wiki will document Portugal's regions, municipalities, parishes, cities, tow
 
 Public transport data must distinguish published timetables, live predictions, observed operations and service alerts. Official operator sources take priority, with visible source and update times. Stale or missing live data must never be presented as an on-time service.
 
+## Live disruption intelligence
+CMR Navigation is planned to monitor current and planned road and public transport disruptions using authorised official sources, operator feeds, permitted news sources and voluntary user reports. AI may correlate evidence, identify affected routes and explain alternatives, while keeping confirmed information separate from unverified reports and estimates. Every alert must show its source, confidence and last update.
+
+Users may optionally save recurring journeys and receive relevant disruption warnings the day before travel. This feature must be disabled by default and require explicit consent. Automatic journey detection requires separate consent, privacy review and user controls to inspect, pause and delete journey profiles. Continuous location tracking is not enabled by default.
+
 ## Initial geographical scope
 The first planned release focuses exclusively on Portugal: mainland Portugal, all nine islands of the Azores, and Madeira including Porto Santo. Spain is the next planned country after the first Portugal update. Other international expansion will follow separate country research and approval.
 
@@ -48,7 +53,7 @@ Public documentation should support English and European Portuguese (PT-PT). Tec
 - [Parking](docs/PARKING_SPECIFICATION.md)
 - [CMR What If?](docs/WHAT_IF_SPECIFICATION.md)
 - [CMR Those Old Times](docs/THOSE_OLD_TIMES_SPECIFICATION.md)
-- [Places, settlements and public transport](docs/PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md)
+- [Places, settlements and public transport](docs/PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md)\n- [Live disruption intelligence](docs/LIVE_DISRUPTION_INTELLIGENCE_SPECIFICATION.md)
 - [Flags Revamp integration](docs/FLAGS_INTEGRATION.md)
 
 ### Research and contribution
