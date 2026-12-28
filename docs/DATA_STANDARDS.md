@@ -49,3 +49,14 @@ What If? records must use a separate status or data layer. They must not be incl
 
 ## Review
 Complex junctions, bridges, tunnels, lane arrangements and signage require human review before being marked verified. Preserve enough history to understand what changed, why it changed and which evidence supports the correction.
+
+
+## Street-level and station feature data
+
+Street furniture, road markings, crossings, traffic signals, railway tracks, level crossings, bus stops, platforms, station interiors and parking facilities must use geometry appropriate to the physical feature. Preserve points, lines, polygons, levels and network connections where relevant. Record positional accuracy, orientation, direction, elevation, applicable road or track, access restrictions, operational status, effective dates, source licence, verification date and confidence.
+
+Do not classify an ordinary camera as a red-light enforcement camera without reliable evidence. Do not infer signal timing, platform assignment, access permissions, parking availability or step-free access from appearance alone. Keep typical platform usage separate from the live assignment for a particular trip. Keep scheduled, live and observed values distinct.
+
+For station interiors and complex sites, preserve floor/level identifiers and valid pedestrian connectivity. Do not connect paths through walls, tracks, restricted areas or inaccessible vertical transitions. Mark unmapped areas and uncertain links explicitly. A missing feature must not be interpreted as proof that the area has been fully surveyed or that the feature does not exist.
+
+Signal timing and crossing-delay estimates must identify their source and method, use ranges where precision is limited, and carry a freshness and confidence value. Never represent a modelled estimate as a live signal state. All enforcement-related mapping must comply with applicable law and must not facilitate evasion.
