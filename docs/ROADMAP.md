@@ -62,6 +62,14 @@
 - Add geolocated signage and road markings.
 - Validate geometry against permitted authoritative sources.
 
+## Phase 8B — Journey cost and vehicle intelligence research
+- Research official toll tariffs and vehicle classes, DGEG fuel prices, Mobi.E charging tariffs, operator fares, municipal/private parking tariffs and licensed taxi/TVDE pricing.
+- Define total journey cost calculations and fare-product comparison.
+- Define vehicle profiles and a defensible, calibrated vehicle-specific consumption model.
+- Research legal speed-limit, fixed-camera and average-speed enforcement data and country-specific restrictions.
+- Design user alerts and Waze-style reports with corroboration, moderation and expiry.
+- Complete privacy review before learning segment-level speed or efficiency profiles.
+
 ## Phase 9 — Live disruption intelligence research
 - Build a source matrix for road authorities, concessionaires, emergency services, transport operators, news publishers and user reports.
 - Verify official alert feeds, APIs, website notices, GTFS Realtime, NeTEx, SIRI and permitted news feeds.
