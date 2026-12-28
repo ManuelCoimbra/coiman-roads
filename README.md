@@ -1,0 +1,38 @@
+# Coiman Roads (CMR)
+
+**Project status: Concept stage. No production service is currently available.**
+
+Coiman Roads is a proposed road-infrastructure project within the Coiman ecosystem. Its long-term vision is to connect an infrastructure encyclopaedia, detailed mapping and driver-oriented navigation through a shared, traceable road database.
+
+This public repository documents the concept and evolving plans. It is not a finished product, live map or navigation service. No release dates are promised.
+
+## Product areas
+- **CMR Wiki** — an encyclopaedia of roads and road infrastructure.
+- **CMR Maps** — detailed geographical representation of road networks and related infrastructure.
+- **CMR Navigation** — driver-oriented navigation based on sufficiently verified road data.
+- **CMR What If?** — a separate area for proposed, cancelled, delayed, modified or otherwise unbuilt infrastructure.
+
+## Initial geographical scope
+The first planned release focuses exclusively on Portugal: mainland Portugal, all nine islands of the Azores, and Madeira including Porto Santo. International expansion may be considered later.
+
+## Core principles
+- Plans remain provisional until approved.
+- Factual datasets must have traceable sources and licence information.
+- Never invent missing road geometry, signs, dimensions or infrastructure details.
+- Hypothetical infrastructure must be separate from operational infrastructure.
+- **CMR What If? data must never be used for active navigation.**
+- Public accessibility does not automatically grant reuse rights. Check each source's licence and terms.
+
+## Languages
+Public documentation should support English and European Portuguese (PT-PT). Technical specifications and AI coding-assistant instructions should be written in English.
+
+## Repository guide
+- [Project concept](docs/PROJECT_CONCEPT.md)
+- [Provisional roadmap](docs/ROADMAP.md)
+- [Data standards](docs/DATA_STANDARDS.md)
+- [Contributing](CONTRIBUTING.md)
+- [Claude Code instructions](CLAUDE.md)
+- [Portuguese README](README.pt-PT.md)
+
+## Licensing
+No software or data licence has been selected yet. Until a licence is explicitly added, do not assume repository contents are licensed for reuse. Third-party datasets retain their own licences and conditions.
