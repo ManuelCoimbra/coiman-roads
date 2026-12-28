@@ -108,6 +108,27 @@ For future stops, show predictions. For past stops, show actual time only when s
 
 Passenger displays should show scheduled and predicted times separately, delay/early difference, cancellation or disruption, platform/stop bay only when sourced, operator, source type and last update. Never imply precision beyond the feed's actual update rate.
 
+## 6. Service alerts and live disruption intelligence
+
+Public transport records must connect to a wider CMR live disruption system. Track strikes, minimum-service plans, cancellations, delays, signalling and infrastructure failures, diversions, replacement services, station/stop closures, engineering works and timetable changes. Link each alert to the affected operator, line, route, trip, station, stop and service date wherever possible.
+
+Keep these information types distinct:
+- Published timetable for the relevant service date.
+- Real-time prediction from an operator or authorised feed.
+- Observed arrival/departure or vehicle movement.
+- Official operator/authority service alert.
+- News report.
+- User-submitted report.
+- AI-generated assessment based on cited evidence.
+
+An alert must include source, publication time, retrieval time, event time where known, last verification, validity period, affected services, confidence and status. A single user report can produce a provisional, clearly labelled warning, but must not be presented as confirmed. Corroborate reports, detect duplicates, preserve conflicting evidence and recheck incidents before marking them resolved.
+
+AI may extract and correlate incidents from authorised sources, identify affected services and explain likely journey impact. It must not invent a delay, cancellation, cause, reopening time or affected route. Do not scrape operator websites or news content without permission. Use official feeds, APIs, open data or licensed sources.
+
+Navigation must use current service alerts and sufficiently fresh predictions when checking transfer feasibility. If live information is stale or unavailable, state that clearly and fall back to the published timetable without implying that the service is on time.
+
+See docs/LIVE_DISRUPTION_INTELLIGENCE_SPECIFICATION.md for source hierarchy, user reports, incident lifecycle, route impact, recurring journeys, privacy and consent requirements.
+
 ## 6. Portugal operator research matrix
 
 Research each operator individually. Initial candidates include CP, Fertagus, Carris Metropolitana/TML, Carris, Metropolitano de Lisboa, Metro do Porto, STCP, UNIR, Transtejo Soflusa, Transportes Colectivos do Barreiro, Metro Transportes do Sul, regional and island operators in the Azores and Madeira, and other municipal, intermunicipal and private operators.
