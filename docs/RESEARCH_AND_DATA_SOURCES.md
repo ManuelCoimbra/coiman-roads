@@ -20,6 +20,16 @@ Investigate official DGT, INE, CAOP, regional and municipal sources for administ
 ## Public transport sources
 Investigate official operator and authority feeds first, including CP, Fertagus, TML/Carris Metropolitana, Carris, Metropolitano de Lisboa, Metro do Porto, STCP, UNIR, Transtejo Soflusa and regional or island operators. Check the Portuguese National Access Point (NAP), STePP, official GTFS Schedule feeds, GTFS Realtime, NeTEx, SIRI, APIs and operator live-information pages. Verify current URLs, coverage, update cadence, licence, service validity and permitted use. A published timetable does not prove real-time availability.
 
+## Live road and public transport disruption sources
+
+Research official operational sources for current and planned incidents, not only static infrastructure data. Initial Portugal leads include Infraestruturas de Portugal traffic-control and road-alert services, motorway concessionaires, GNR, PSP, ANEPC, municipal authorities, CP service warnings and real-time information, Fertagus notices and authorised live-information services, TML/Carris Metropolitana open data and alerts, Carris, Metropolitano de Lisboa, Metro do Porto, STCP, Transtejo Soflusa and other regional operators.
+
+Evaluate official GTFS Realtime, NeTEx, SIRI, APIs, RSS/Atom feeds, open-data portals and National Access Point datasets. Check the actual availability of Trip Updates, Vehicle Positions and Service Alerts separately. Static timetables do not establish live status. Research relevant news sources only where feeds, licences or terms permit automated monitoring and retention.
+
+For every source, record authority, coverage, format, licence, permitted collection and reuse, publication and retrieval timestamps, update cadence, freshness limits, known gaps, reliability and last verification date. Prefer official current information. Preserve conflicting evidence and never silently promote an AI inference or single unverified user report to a confirmed incident.
+
+User reports are a supplementary source. Define consent, moderation, provenance, corroboration, abuse prevention and retention before accepting them at scale. Personal recurring-journey alerts require a separate privacy and security assessment.
+ 
 ## Dataset assessment
 For each source record publisher and title, URL or identifier, geographic and temporal coverage, coordinate reference system, scale/resolution, update frequency, publication date, licence, attribution, redistribution and derivative-work permissions, known gaps, accuracy, intended CMR use and approval status.
 
