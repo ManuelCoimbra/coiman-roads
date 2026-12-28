@@ -26,6 +26,11 @@ CMR Navigation is planned to monitor current and planned road and public transpo
 
 Users may optionally save recurring journeys and receive relevant disruption warnings the day before travel. This feature must be disabled by default and require explicit consent. Automatic journey detection requires separate consent, privacy review and user controls to inspect, pause and delete journey profiles. Continuous location tracking is not enabled by default.
 
+## Journey costs, vehicles and alerts
+CMR Navigation is planned to compare the full cost of journeys, including tolls, fuel, electric charging, public transport fares, parking and taxi/TVDE costs. Optional vehicle profiles will support model- and engine-specific consumption estimates. Users may compare car, public transport, walking, running, cycling and other modes.
+
+A configurable alert system will cover speed limits, average-speed enforcement, road hazards, closures, public transport disruptions and user reports. Optional learned driving profiles require explicit consent and privacy review. Speed guidance must promote compliance with the legal limit and never advise evading enforcement.
+
 ## Initial geographical scope
 The first planned release focuses exclusively on Portugal: mainland Portugal, all nine islands of the Azores, and Madeira including Porto Santo. Spain is the next planned country after the first Portugal update. Other international expansion will follow separate country research and approval.
 
