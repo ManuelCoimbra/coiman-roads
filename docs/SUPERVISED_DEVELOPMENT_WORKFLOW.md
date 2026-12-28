@@ -1,0 +1,28 @@
+# Supervised Development Workflow
+
+**Status: Required method for reference-sensitive work.**
+
+## Purpose
+Use an iterative owner-reviewed process where visual or geographic accuracy matters, especially signage, chevrons, junction layouts and 3D infrastructure.
+
+## Workflow
+1. Identify one bounded task and its acceptance criteria.
+2. Gather permitted sources and record dates and licences.
+3. Separate confirmed facts, assumptions and unknowns.
+4. Produce a small first implementation or visual example.
+5. Present sources, assumptions and unresolved issues to the project owner.
+6. Apply corrections without discarding review history.
+7. Ask for explicit approval before treating the result as an authoritative reference.
+8. Store approved examples and provenance in the relevant reference directory.
+
+## Reference states
+- **Approved:** may guide future work.
+- **Needs correction:** retain to understand mistakes, but do not use as an authoritative target.
+- **Rejected:** do not reproduce.
+- **Provisional:** not yet reviewed.
+
+## Feedback records
+Preserve the original example, feedback, changes, final status, reviewer and date. Do not treat repeated exposure to feedback as model training. Claude Code can use repository documentation and approved examples as project context, but this does not permanently train or modify the underlying model.
+
+## Special controls
+Chevrons require closer review. Complex junctions, bridge decks, tunnel connections and lane transitions require geographic and source validation. Do not use What If? examples as operational infrastructure references. Never claim owner approval unless it was explicitly given.
