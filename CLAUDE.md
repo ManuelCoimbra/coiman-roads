@@ -10,6 +10,7 @@ Before planning or changing project files, read the relevant documents:
 - docs/ROADMAP.md for provisional sequencing.
 - docs/DATA_STANDARDS.md and docs/RESEARCH_AND_DATA_SOURCES.md before handling datasets.
 - docs/PORTUGAL_COVERAGE_PLAN.md for initial geographic scope.
+- docs/PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md before place, boundary, settlement, station, stop, timetable or public transport work.
 - docs/ROAD_SIGNAGE_SPECIFICATION.md and docs/SUPERVISED_DEVELOPMENT_WORKFLOW.md before signage or visual-reference work.
 - docs/MAP_SPECIFICATION.md before any map-related planning.
 - docs/PARKING_SPECIFICATION.md before parking-related work.
@@ -40,10 +41,16 @@ All five product areas should ultimately share a common, traceable road database
 ## Critical implementation gates
 - CMR Wiki is the first product development priority.
 - Do not implement or port CMR Maps until the project owner explicitly authorises it and approves the source map and data strategy.
-- Do not build active navigation before road data, coverage and routing requirements have been reviewed.
+- Do not build active navigation before road, pedestrian and public transport data, coverage and routing requirements have been reviewed.
 - Do not turn provisional roadmap items into committed release dates.
 - Do not select or add a software or data licence without project-owner approval.
 - Prefer small, linked documentation files over one large monolithic document.
+
+## Public transport accuracy
+Follow docs/PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md. Keep scheduled times, real-time predictions, observed operations and service alerts distinct. Use current official operator or authority sources where possible. Record source and update timestamps. Never infer on-time status from missing or stale data. Never claim an operator has a public real-time API until it has been verified. Do not scrape operator websites or bypass access controls or terms. Obtain an authorised feed, API, licence or permission before automated extraction where required.
+
+## Place and historical integrity
+Keep administrative boundaries, settlement footprints and statistical areas distinct. Population requires a reference year and source. Preserve historical boundary versions. Closed and abandoned infrastructure must not appear as operational.
 
 ## CMR Those Old Times historical integrity
 Follow docs/THOSE_OLD_TIMES_SPECIFICATION.md. Keep historical states dated and separate from the current road network. Distinguish documented evidence, reconstruction and uncertainty. Never infer that a historical route is a currently operational road. Do not use historical geometry for active routing. Treat overseas territories and Spain as separate research/geographic scopes, not automatic extensions of the initial Portugal release.
