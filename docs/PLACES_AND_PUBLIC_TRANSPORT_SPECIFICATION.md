@@ -1,0 +1,163 @@
+# Places, Settlements and Public Transport Specification
+
+**Status: Concept-stage requirements. This document does not authorise map or navigation implementation.**
+
+## 1. Scope
+
+CMR Wiki must document the geography and public transport of Portugal, not only its roads. Initial coverage includes mainland Portugal, all nine Azores islands, Madeira and Porto Santo. Spain is the next planned country after the first Portugal update. Other countries require separate research and approval.
+
+## 2. Administrative geography and settlements
+
+Cover regions, statistical regions, districts, autonomous regions, municipalities (concelhos), parishes (freguesias), cities (cidades), towns (vilas), villages (aldeias), localities, neighbourhoods and other useful named settlements.
+
+Keep legal administrative units, statistical regions and settlement footprints distinct. A city is not automatically equivalent to its parish or municipality. Settlements can cross administrative boundaries.
+
+Each place article should include, where available:
+- Official name, aliases, historical names and entity type.
+- Administrative hierarchy and stable official identifiers.
+- Map, boundary or settlement footprint, representative point and neighbouring places.
+- Area in km², source and boundary version.
+- Population, census/reference year, source and statistical definition.
+- Population density only when the population and area use compatible geographic units.
+- History, boundary changes, notable places and infrastructure.
+- Roads, railways, stations, stops, routes and other public transport.
+- Sources, licences, verification status and last reviewed date.
+
+Never present municipal population as city population or use municipal area as the area of a settlement. Preserve historical boundary versions and explain changes in names, hierarchy and legal status.
+
+## 3. Maps and boundaries
+
+Use official boundary datasets where available. Record publisher, version, effective date, coordinate reference system, licence, scale and accuracy. Support current and historical boundaries, parent/child relationships, neighbouring-area queries and boundary changes such as mergers or splits. Keep settlement footprints separate from administrative polygons.
+
+## 4. Public transport as a first-class Wiki subject
+
+Document rail, suburban rail, metro, light rail, trams, buses, coaches, ferries, river services, funiculars, cable cars and other passenger services where present.
+
+Create linked records for:
+- Operators and transport authorities.
+- Networks, lines, routes, trips and service calendars.
+- Stations, stops, platforms, entrances, terminals and interchanges.
+- Timetables, fares, accessibility, service alerts and data feeds.
+
+Every station and stop should have a structured record and map location. Give it a full Wiki article when it is popular, a major interchange, historically significant, architecturally notable, unusually designed or operationally complex.
+
+Record official names and identifiers, operator, coordinates, entrances/platforms, served routes, directions, timetable links, accessibility, facilities, interchanges, history, operational status and sources. Do not merge nearby or opposite-direction stops just because their names are similar.
+
+Operator articles should cover service area, network, history, official passenger information, accessibility, fares where verified, data feeds and known limitations.
+
+## 5. Timetable and real-time information
+
+Keep four data types separate:
+1. **Scheduled service:** published timetable for a specific service date.
+2. **Real-time prediction:** current estimated arrival/departure from an operator or authorised feed.
+3. **Observed operation:** timestamped actual arrival, departure or passage.
+4. **Service alert:** cancellation, disruption, diversion, closure or other notice.
+
+Never display a scheduled time as live. Never display an estimate as an observed event. Every passenger-facing status must show its source and last update time.
+
+### Source hierarchy
+
+Prioritise:
+1. Current official operator or competent transport authority source.
+2. Official operator feeds and APIs, such as GTFS, GTFS Realtime, NeTEx or SIRI.
+3. Official National Access Point or authority datasets, after checking publication and validity dates.
+4. Authorised aggregators with known provenance and update behaviour.
+5. Community reports as supplementary evidence only.
+
+A third-party journey planner must not override a newer official operator update. If official sources conflict, record the conflict and timestamps. Do not silently choose a convenient result.
+
+For CP and Fertagus, link to official journey-planning and live-information pages where available. Do not assume an interactive website can be scraped. Obtain an authorised feed, API, licence or permission before automated extraction where required.
+
+### Standards and timetable validation
+
+Prefer GTFS Schedule for routes, stops, trips, calendars and stop times. Use GTFS Realtime for Trip Updates, Vehicle Positions and Service Alerts where supplied. Evaluate NeTEx and SIRI where operators publish them.
+
+Validate feed publisher, version, licence, service dates, timezone, identifiers, calendar exceptions, stop references and geometry. Evaluate schedules against the requested service date, including weekdays, weekends, public holidays, exceptional calendars and overnight services. Respect GTFS service times beyond 24:00 and the Europe/Lisbon timezone, including daylight-saving transitions.
+
+A static GTFS feed provides scheduled data. It does not prove that live vehicle positions or delay predictions are available.
+
+### Freshness and failure handling
+
+Store separately:
+- Scheduled time.
+- Predicted time and prediction timestamp.
+- Actual observed time and observation timestamp.
+- Feed publication timestamp.
+- Retrieval timestamp.
+- Vehicle timestamp, where supplied.
+- Source, identifier, feed age and validation state.
+
+Follow current GTFS Realtime best practices. Baseline guidance recommends feed refresh at least every 30 seconds; Trip Updates and Vehicle Positions should generally be no older than 90 seconds, and Service Alerts no older than 10 minutes. These are recommended feed freshness targets, not a promise that every Portuguese operator supplies data at those intervals.
+
+When a feed is stale, malformed, contradictory or unavailable, stop presenting it as live. Fall back to the last valid scheduled timetable, show that live data is unavailable or stale, and display the last successful update. Never extrapolate a delay indefinitely or interpret missing data as on time.
+
+### Early, on-time and late status
+
+Use the operator's published punctuality definition and tolerance when available. Do not assume an alert threshold is the same as an official punctuality definition. CP, for example, documents different delay-alert thresholds for urban and long-distance services.
+
+For a predicted or observed stop event:
+- **Early:** earlier than schedule beyond the operator's stated tolerance.
+- **On time:** within the operator's stated tolerance.
+- **Late:** later than schedule beyond that tolerance.
+- **Cancelled:** cancellation confirmed by an authoritative update.
+- **Unknown:** no sufficiently fresh and reliable operational information.
+
+If the operator publishes no tolerance, do not claim the service is officially on time. Show a numerical difference such as "2 min earlier than scheduled" or "6 min later than scheduled". If CMR introduces a category, label it as a CMR estimate and document its threshold.
+
+For future stops, show predictions. For past stops, show actual time only when supplied or reliably observed. A vehicle position alone does not prove that it served a stop.
+
+Passenger displays should show scheduled and predicted times separately, delay/early difference, cancellation or disruption, platform/stop bay only when sourced, operator, source type and last update. Never imply precision beyond the feed's actual update rate.
+
+## 6. Portugal operator research matrix
+
+Research each operator individually. Initial candidates include CP, Fertagus, Carris Metropolitana/TML, Carris, Metropolitano de Lisboa, Metro do Porto, STCP, UNIR, Transtejo Soflusa, Transportes Colectivos do Barreiro, Metro Transportes do Sul, regional and island operators in the Azores and Madeira, and other municipal, intermunicipal and private operators.
+
+For each, record whether CMR can access:
+- Official scheduled timetable.
+- Static GTFS, NeTEx or equivalent.
+- GTFS Realtime Trip Updates.
+- Vehicle Positions.
+- Service Alerts.
+- SIRI or another real-time API.
+- Official live website/app information only.
+- No reliable current source.
+
+Also record current URLs, licence, permitted use, geographic and route coverage, update cadence, last verified date, known gaps and contact/permission status. Do not claim real-time availability without verifying the actual current feed.
+
+Research leads already identified:
+- CP has an official real-time information service on its website and app, including service status, delay alerts and platform information.
+- Carris Metropolitana publishes GTFS and an open API with network, planned schedules, service alerts and equipment data. Its public coverage page lists Service Alerts and Vehicle Positions, but does not list Trip Updates as available in that snapshot.
+- Metropolitano de Lisboa publishes GTFS and an API for waiting times, stations and line status.
+- The Portuguese NAP describes STePP as a source of public transport stops and routes, with planned timetable availability evolving.
+- A public TML coverage page lists scheduled GTFS for CP and several operators, while showing real-time availability as TBD for many.
+- Fertagus publishes an official timetable and journey-planning page. A public real-time API has not yet been verified.
+
+These findings are research snapshots, not permanent guarantees. Recheck sources before integration.
+
+## 7. Closed, abandoned and superseded places
+
+Preserve records for former roads, abandoned facilities, closed stations/stops, disused bridges/tunnels, demolished structures, former settlements and replaced infrastructure.
+
+Examples for research include the ex-IP5 and abandoned service stations near Guarda. Verify the exact segment/facility, historical name, location, dates, ownership and current condition before creating factual records.
+
+Use distinct states: operational, temporarily closed, permanently closed, abandoned, demolished, converted, replaced and historical. Record effective dates and sources. An abandoned facility must never appear as an available service or open business in navigation.
+
+Do not assume every former IP5 segment has the same current classification. Link historical road identity to current successor roads where evidence supports it.
+
+## 8. CMR Maps and Navigation integration
+
+Use stable IDs for places, boundaries, stations, stops, operators, routes and infrastructure. Wiki articles and map features should link to each other when mapping is authorised.
+
+Future multimodal navigation may combine verified pedestrian access, current schedules, fresh operator predictions and alerts, transfer times, accessibility constraints, and road/pedestrian connectivity. It must expose source freshness and uncertainty. It must not route passengers to closed or abandoned facilities as operational destinations.
+
+## 9. Spain and future countries
+
+Portugal is the first-release scope. Spain is the next planned country after the first Portugal update, subject to a separate research and approval gate.
+
+Before Spanish coverage begins, research its administrative hierarchy, municipalities and settlement categories, official boundaries, population/area statistics, road classifications, authorities, signage rules, transport operators, timetable and real-time feeds, languages, historical geography and licences.
+
+Other countries follow the same process with country-specific terminology and law. Do not force Portuguese administrative or transport categories onto another country.
+
+## 10. Approval gates
+
+The project owner must approve the first pilot areas and operators, source hierarchy, punctuality categories and thresholds, boundary and statistical datasets, automated access to operator websites/APIs, and any transition from research to map or navigation implementation.
