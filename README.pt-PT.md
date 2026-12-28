@@ -26,6 +26,11 @@ O CMR Navigation deverá acompanhar perturbações atuais e planeadas nas estrad
 
 Os utilizadores poderão guardar percursos habituais e receber avisos sobre perturbações relevantes no dia anterior à viagem. Esta funcionalidade deverá estar desativada por defeito e exigir consentimento explícito. A deteção automática de percursos exige consentimento separado, avaliação de privacidade e controlos para consultar, suspender e eliminar os dados guardados. A localização contínua não estará ativa por defeito.
 
+## Custos de viagem, veículos e alertas
+O CMR Navigation deverá comparar o custo total das viagens, incluindo portagens, combustível, carregamento elétrico, tarifas de transportes públicos, estacionamento e custos de táxi/TVDE. Os perfis opcionais de veículos permitirão estimativas de consumo adaptadas ao modelo e à motorização. Será possível comparar automóvel, transportes públicos, deslocações a pé, corrida, bicicleta e outros modos.
+
+Um sistema configurável de alertas abrangerá limites de velocidade, controlo de velocidade média, perigos rodoviários, cortes, perturbações nos transportes públicos e participações dos utilizadores. Os perfis de condução aprendidos serão opcionais e exigirão consentimento explícito e avaliação de privacidade. Os avisos de velocidade devem promover o cumprimento contínuo dos limites legais e nunca ensinar a contornar a fiscalização.
+
 ## Âmbito geográfico inicial
 A primeira versão planeada será dedicada exclusivamente a Portugal Continental, aos Açores e à Madeira, incluindo Porto Santo. Espanha será o próximo país previsto, após a primeira atualização de Portugal. A expansão para outros países exigirá investigação e aprovação próprias.
 
