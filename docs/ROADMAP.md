@@ -62,6 +62,22 @@
 - Add geolocated signage and road markings.
 - Validate geometry against permitted authoritative sources.
 
+## Phase 9 — Live disruption intelligence research
+- Build a source matrix for road authorities, concessionaires, emergency services, transport operators, news publishers and user reports.
+- Verify official alert feeds, APIs, website notices, GTFS Realtime, NeTEx, SIRI and permitted news feeds.
+- Define incident records, source provenance, confidence, severity, freshness and lifecycle rules.
+- Design user-report moderation, duplicate detection and corroboration.
+- Define road and public transport disruption impact on route feasibility.
+- Complete privacy and security assessment for optional saved journeys and recurring-route alerts.
+- Obtain explicit approval before automated collection, background location processing or production integration.
+
+## Phase 10 — CMR Navigation
+- Evaluate routing engines and data requirements.
+- Define minimum data-quality thresholds for routable roads.
+- Integrate live disruption intelligence only after source, licence, privacy and operational reviews.
+- Define multimodal alternatives and transfer-feasibility rules.
+- Develop routing only after adequate geographical coverage and reliable operational data exist.
+
 ## Phase 9 — CMR Navigation
 - Evaluate routing engines and data requirements.
 - Define minimum data-quality thresholds for routable roads.
