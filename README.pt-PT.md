@@ -21,6 +21,11 @@ O CMR Wiki documentará as regiões, municípios, freguesias, cidades, vilas, al
 
 Os dados de transportes públicos devem distinguir horários publicados, previsões em tempo real, circulação observada e avisos de serviço. As fontes oficiais dos operadores têm prioridade e devem apresentar a origem e a hora da última atualização. Dados em tempo real desatualizados ou em falta nunca podem ser apresentados como prova de pontualidade.
 
+## Inteligência de perturbações em tempo real
+O CMR Navigation deverá acompanhar perturbações atuais e planeadas nas estradas e nos transportes públicos, recorrendo a fontes oficiais autorizadas, dados dos operadores, notícias cuja utilização seja permitida e participações voluntárias dos utilizadores. A IA poderá cruzar informação, identificar percursos afetados e apresentar alternativas, mantendo os factos confirmados separados dos relatos por confirmar e das estimativas. Cada aviso deverá indicar a fonte, o grau de confiança e a hora da última atualização.
+
+Os utilizadores poderão guardar percursos habituais e receber avisos sobre perturbações relevantes no dia anterior à viagem. Esta funcionalidade deverá estar desativada por defeito e exigir consentimento explícito. A deteção automática de percursos exige consentimento separado, avaliação de privacidade e controlos para consultar, suspender e eliminar os dados guardados. A localização contínua não estará ativa por defeito.
+
 ## Âmbito geográfico inicial
 A primeira versão planeada será dedicada exclusivamente a Portugal Continental, aos Açores e à Madeira, incluindo Porto Santo. Espanha será o próximo país previsto, após a primeira atualização de Portugal. A expansão para outros países exigirá investigação e aprovação próprias.
 
@@ -45,7 +50,7 @@ A primeira versão planeada será dedicada exclusivamente a Portugal Continental
 - [Estacionamento](docs/PARKING_SPECIFICATION.md)
 - [CMR What If?](docs/WHAT_IF_SPECIFICATION.md)
 - [CMR Those Old Times](docs/THOSE_OLD_TIMES_SPECIFICATION.md)
-- [Lugares, localidades e transportes públicos](docs/PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md)
+- [Lugares, localidades e transportes públicos](docs/PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md)\n- [Inteligência de perturbações em tempo real](docs/LIVE_DISRUPTION_INTELLIGENCE_SPECIFICATION.md)
 - [Integração do Flags Revamp](docs/FLAGS_INTEGRATION.md)
 
 ### Investigação e contribuição
