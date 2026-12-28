@@ -60,3 +60,14 @@ The first planned release is limited to mainland Portugal, all nine Azores islan
 - Source, licence, dates, verification state and change history must be traceable.
 
 The project owner retains final authority over scope, branding, architecture, licensing, reference designs and implementation gates. Claude may investigate and recommend, but must not silently turn proposals into approved decisions.
+
+
+## Detailed station wayfinding and street-level mapping
+
+CMR Maps must represent important infrastructure at street level, including pedestrian crossings, traffic signals, confirmed red-light enforcement equipment, railway level crossings, railway tracks, road markings, footways, cycleways, bus stops, station access, parking areas, parking entrances and relevant nearby destinations. Model object geometry, level, direction, connectivity, operational state, evidence and positional accuracy. Distinguish at-grade crossings from grade-separated infrastructure and never infer network connectivity from a two-dimensional geometry intersection.
+
+CMR Navigation must guide passengers to the correct station entrance, platform, line, boarding bay, exit and interchange path. Store time-dependent relationships between specific trips, lines, routes and platforms. A line may use different platforms by direction, timetable or operational conditions. Use the exact platform assignment for the passenger's trip when an authoritative current source provides it. Mark unknown or unconfirmed assignments clearly. Do not impose platform complexity on ordinary single-position bus stops, but model separate bays at bus stations and multi-bay interchanges.
+
+Major and complex stations should have detailed indoor/outdoor maps with levels, platforms, tracks, entrances, exits, concourses, corridors, stairs, escalators, lifts, ticket gates, facilities and connections to bus bays, taxi ranks, parking and nearby streets. Transfer guidance must use valid pedestrian paths, account for vertical movement and accessibility, and estimate transfer time from route geometry rather than straight-line distance. Live platform changes, lift outages and access closures must retain source and timestamps.
+
+Traffic signal waiting times may be estimated only from reliable timing plans, authorised live data or documented observations. Show estimates as ranges with confidence and freshness. Never invent a fixed signal cycle or a live countdown. See docs/MAP_SPECIFICATION.md and docs/PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md for detailed requirements.
