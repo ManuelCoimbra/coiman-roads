@@ -2,7 +2,7 @@
 
 **Project status: Concept stage. No production service is currently available.**
 
-Coiman Roads is a proposed road-infrastructure project within the Coiman ecosystem. Its long-term vision is to connect an infrastructure encyclopaedia, detailed mapping and driver-oriented navigation through a shared, traceable road database.
+Coiman Roads is a proposed road-infrastructure project within the Coiman ecosystem. Its long-term vision is to connect an infrastructure encyclopaedia, detailed mapping driver-oriented navigation and historical exploration through a shared, traceable geographical foundation.
 
 This public repository documents the concept and evolving plans. It is not a finished product, live map or navigation service. No release dates are promised.
 
@@ -10,9 +10,9 @@ This public repository documents the concept and evolving plans. It is not a fin
 - **CMR Wiki** — an encyclopaedia of roads and road infrastructure.
 - **CMR Maps** — detailed geographical representation of road networks and related infrastructure.
 - **CMR Navigation** — driver-oriented navigation based on sufficiently verified road data.
-- **CMR What If?** — a separate area for proposed, cancelled, delayed, modified or otherwise unbuilt infrastructure.
+- **CMR What If?** — a separate area for proposed, cancelled, delayed, modified or otherwise unbuilt infrastructure.\n- **CMR Those Old Times** — historical road encyclopaedia and time-aware map for exploring how roads and transport corridors changed across centuries.
 
-## Initial geographical scope
+## CMR Those Old Times\nExplore road history from prehistoric routes and Roman Hispania through Al-Andalus, the Portuguese Kingdom and overseas territories, the Republic, the dictatorship, the Carnation Revolution, Expo 98 and the present. Historical coverage will use dated articles, mapped road states, a draggable timeline, manual date selection and curated historical events.\n\n## Initial geographical scope
 The first planned release focuses exclusively on Portugal: mainland Portugal, all nine islands of the Azores, and Madeira including Porto Santo. International expansion may be considered later.
 
 ## Core principles
@@ -37,7 +37,7 @@ Public documentation should support English and European Portuguese (PT-PT). Tec
 - [CMR Maps](docs/MAP_SPECIFICATION.md)
 - [Road signage](docs/ROAD_SIGNAGE_SPECIFICATION.md)
 - [Parking](docs/PARKING_SPECIFICATION.md)
-- [CMR What If?](docs/WHAT_IF_SPECIFICATION.md)
+- [CMR What If?](docs/WHAT_IF_SPECIFICATION.md)\n- [CMR Those Old Times](docs/THOSE_OLD_TIMES_SPECIFICATION.md)
 - [Flags Revamp integration](docs/FLAGS_INTEGRATION.md)
 
 ### Research and contribution
