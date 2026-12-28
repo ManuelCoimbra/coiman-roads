@@ -29,7 +29,7 @@ Short name: **CMR**
 Primary mark: **CM | R**  
 Brand palette: use the existing Coiman blue and navy palette. Obtain exact colour values from approved Coiman brand assets when implementation begins. Do not guess them.
 
-Product areas: CMR Wiki, CMR Maps, CMR Navigation, CMR What If? and CMR Those Old Times. Keep all four identities visually related to the main Coiman Roads identity.
+Product areas: CMR Wiki, CMR Maps, CMR Navigation, CMR What If? and CMR Those Old Times. Keep all five identities visually related to the main Coiman Roads identity.
 
 ## Initial geographical scope
 The first planned release covers mainland Portugal, all nine islands of the Azores, Madeira and Porto Santo. Plan administrative coverage for municipalities and parishes. Do not expand the first-release scope without explicit project-owner approval.
@@ -45,7 +45,10 @@ All five product areas should ultimately share a common, traceable road database
 - Do not select or add a software or data licence without project-owner approval.
 - Prefer small, linked documentation files over one large monolithic document.
 
-## CMR Those Old Times historical integrity\nFollow docs/THOSE_OLD_TIMES_SPECIFICATION.md. Keep historical states dated and separate from the current road network. Distinguish documented evidence, reconstruction and uncertainty. Never infer that a historical route is a currently operational road. Do not use historical geometry for active routing. Treat overseas territories and Spain as separate research/geographic scopes, not automatic extensions of the initial Portugal release.\n\n## CMR What If? separation
+## CMR Those Old Times historical integrity
+Follow docs/THOSE_OLD_TIMES_SPECIFICATION.md. Keep historical states dated and separate from the current road network. Distinguish documented evidence, reconstruction and uncertainty. Never infer that a historical route is a currently operational road. Do not use historical geometry for active routing. Treat overseas territories and Spain as separate research/geographic scopes, not automatic extensions of the initial Portugal release.
+
+## CMR What If? separation
 Keep proposed, cancelled, delayed, modified and unbuilt infrastructure separate from operational infrastructure. Label material as documented, reconstructed or hypothetical. Preserve sources, dates, confidence and unresolved questions. Never include unbuilt road segments in active routing or present hypothetical signs as officially installed.
 
 ## Data integrity and research
