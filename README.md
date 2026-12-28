@@ -26,10 +26,24 @@ The first planned release focuses exclusively on Portugal: mainland Portugal, al
 ## Languages
 Public documentation should support English and European Portuguese (PT-PT). Technical specifications and AI coding-assistant instructions should be written in English.
 
-## Repository guide
+## Documentation
+### Project foundation
 - [Project concept](docs/PROJECT_CONCEPT.md)
+- [Product requirements](docs/PRODUCT_REQUIREMENTS.md)
 - [Provisional roadmap](docs/ROADMAP.md)
+- [Portugal coverage plan](docs/PORTUGAL_COVERAGE_PLAN.md)
+
+### Product specifications
+- [CMR Maps](docs/MAP_SPECIFICATION.md)
+- [Road signage](docs/ROAD_SIGNAGE_SPECIFICATION.md)
+- [Parking](docs/PARKING_SPECIFICATION.md)
+- [CMR What If?](docs/WHAT_IF_SPECIFICATION.md)
+- [Flags Revamp integration](docs/FLAGS_INTEGRATION.md)
+
+### Research and contribution
+- [Research and data sources](docs/RESEARCH_AND_DATA_SOURCES.md)
 - [Data standards](docs/DATA_STANDARDS.md)
+- [Supervised development workflow](docs/SUPERVISED_DEVELOPMENT_WORKFLOW.md)
 - [Contributing](CONTRIBUTING.md)
 - [Claude Code instructions](CLAUDE.md)
 - [Portuguese README](README.pt-PT.md)
