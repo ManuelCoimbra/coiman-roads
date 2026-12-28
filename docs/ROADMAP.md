@@ -32,7 +32,14 @@
 - Label documented, reconstructed and hypothetical material.
 - Ensure What If? data cannot enter operational routing.
 
-## Phase 5 — CMR Those Old Times- Define historical periods, article types and event records.\n- Research dated road corridors, Roman routes, medieval networks and later infrastructure.\n- Document the Portuguese Kingdom, overseas connections, Republic, dictatorship, Carnation Revolution, Expo 98 and contemporary changes.\n- Design the historical map, draggable timeline and manual date selector.\n- Keep historical geometry, uncertainty and source provenance explicit.\n- Treat Spain and other countries as separately scoped expansions.\n\n## Phase 6 — CMR Maps planning and authorisation
+## Phase 5 — CMR Those Old Times- Define historical periods, article types and event records.
+- Research dated road corridors, Roman routes, medieval networks and later infrastructure.
+- Document the Portuguese Kingdom, overseas connections, Republic, dictatorship, Carnation Revolution, Expo 98 and contemporary changes.
+- Design the historical map, draggable timeline and manual date selector.
+- Keep historical geometry, uncertainty and source provenance explicit.
+- Treat Spain and other countries as separately scoped expansions.
+
+## Phase 6 — CMR Maps planning and authorisation
 - Assess geographic datasets and licences.
 - Define accuracy and validation requirements.
 - Review the existing Portugal map and its suitability.
