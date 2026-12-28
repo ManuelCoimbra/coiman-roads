@@ -16,8 +16,13 @@ Este repositório público documenta o conceito e os planos em evolução. Não 
 ## CMR Those Old Times
 Explora a história rodoviária desde os percursos pré-históricos e a Hispânia romana, passando por Al-Andalus, o Reino de Portugal e os territórios ultramarinos, a República, a ditadura, a Revolução dos Cravos, a Expo 98 e a atualidade. Inclui artigos históricos, estados datados da rede, um mapa com linha temporal arrastável, seleção manual de datas e acontecimentos relevantes.
 
+## Lugares e transportes públicos
+O CMR Wiki documentará as regiões, municípios, freguesias, cidades, vilas, aldeias e outras localidades de Portugal, incluindo mapas, limites administrativos, população, área, história e infraestruturas relevantes. Abrangerá também operadores, redes, linhas, carreiras, estações e paragens de transportes públicos. As infraestruturas encerradas, abandonadas ou substituídas serão preservadas como registos históricos.
+
+Os dados de transportes públicos devem distinguir horários publicados, previsões em tempo real, circulação observada e avisos de serviço. As fontes oficiais dos operadores têm prioridade e devem apresentar a origem e a hora da última atualização. Dados em tempo real desatualizados ou em falta nunca podem ser apresentados como prova de pontualidade.
+
 ## Âmbito geográfico inicial
-A primeira versão planeada será dedicada exclusivamente a Portugal Continental, aos Açores e à Madeira, incluindo Porto Santo. A expansão internacional poderá ser considerada mais tarde.
+A primeira versão planeada será dedicada exclusivamente a Portugal Continental, aos Açores e à Madeira, incluindo Porto Santo. Espanha será o próximo país previsto, após a primeira atualização de Portugal. A expansão para outros países exigirá investigação e aprovação próprias.
 
 ## Princípios fundamentais
 - Os planos são provisórios até serem aprovados.
