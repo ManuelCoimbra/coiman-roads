@@ -17,6 +17,14 @@ OpenStreetMap may be useful, but its ODbL obligations must be respected. Do not 
 ## Temporal and operational data
 Every timetable, prediction, vehicle observation and service alert must carry its source and relevant timestamps. Keep scheduled times separate from predictions and observed events. Apply feed-freshness checks and suppress stale live status. Population values require a reference year and a defined statistical unit. Administrative boundaries require a source version and effective date. Closed or abandoned infrastructure must have a dated operational status.
 
+## Live operational incidents
+
+Represent each road or public transport incident as a time-bounded record linked to affected infrastructure, road directions, routes, trips, stops or stations. Store event time separately from source publication time and retrieval time. Preserve original source identifiers and URLs, source type, publisher, confidence, severity, last verification, expected end/review time and full status history.
+
+Keep official confirmation, corroborated reports, single user reports, news references and AI assessments distinguishable. Severity and confidence are separate dimensions. A high-impact but unverified report must remain labelled as unverified. Never infer that a road or service has returned to normal because an alert is old or a feed is missing. Mark stale information explicitly and recheck serious incidents.
+
+Do not scrape or redistribute protected content without permission. User-submitted reports require moderation, abuse controls, provenance and retention limits. AI-generated summaries must link to their evidence and must not add unsupported details.
+
 ## Geometry and factual accuracy
 - Never invent missing road geometry.
 - Do not infer exact dimensions from an image without a suitable measurement source.
