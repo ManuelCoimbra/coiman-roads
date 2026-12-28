@@ -3,7 +3,7 @@
 **Status: Concept-stage requirements, not proof of implementation.**
 
 ## Product model
-CMR consists of five product areas: CMR Wiki, CMR Maps, CMR Navigation, CMR What If? and CMR Those Old Times. They should share a common geographical foundation and stable entity identifiers while retaining distinct purposes. They should share a common road database and stable entity identifiers while retaining distinct purposes.
+CMR consists of five product areas: CMR Wiki, CMR Maps, CMR Navigation, CMR What If? and CMR Those Old Times. They should share a common geographical foundation and stable entity identifiers while retaining distinct purposes.
 
 ## CMR Those Old Times
 CMR Those Old Times is a dedicated historical road-infrastructure experience. It combines historical Wiki articles, a map with a draggable timeline and manual date selection, and curated historical events. It must distinguish documented facts, reconstructions and uncertain interpretations. Historical road states must never be silently presented as current infrastructure or used for active navigation. Its initial research focus is Portugal, with carefully scoped historical coverage of territories connected to Portuguese history. Spain and other countries may be considered as separate geographic expansions.
@@ -13,9 +13,10 @@ CMR Those Old Times is a dedicated historical road-infrastructure experience. It
 2. Build and validate Portuguese road documentation and source records.
 3. Develop supervised signage and infrastructure reference workflows.
 4. Develop CMR What If? research and presentation.
-5. Assess map readiness and obtain explicit owner approval.
-6. Develop detailed mapping only after approval.
-7. Develop navigation only after adequate road coverage, connectivity and data quality exist.
+5. Define and research CMR Those Old Times, including historical sources, chronology and map-state requirements.
+6. Assess map readiness and obtain explicit owner approval.
+7. Develop detailed mapping only after approval.
+8. Develop navigation only after adequate road coverage, connectivity and data quality exist.
 
 This is a proposed sequence, not a schedule.
 
