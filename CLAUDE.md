@@ -13,7 +13,7 @@ Before planning or changing project files, read the relevant documents:
 - docs/ROAD_SIGNAGE_SPECIFICATION.md and docs/SUPERVISED_DEVELOPMENT_WORKFLOW.md before signage or visual-reference work.
 - docs/MAP_SPECIFICATION.md before any map-related planning.
 - docs/PARKING_SPECIFICATION.md before parking-related work.
-- docs/WHAT_IF_SPECIFICATION.md before What If? work.\n- docs/THOSE_OLD_TIMES_SPECIFICATION.md before historical-road work.
+- docs/WHAT_IF_SPECIFICATION.md before What If? work.- docs/THOSE_OLD_TIMES_SPECIFICATION.md before historical-road work.
 - docs/FLAGS_INTEGRATION.md before flag-related work.
 Do not treat a summary in this file as a replacement for the detailed specifications.
 
