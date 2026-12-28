@@ -50,6 +50,16 @@ All five product areas should ultimately share a common, traceable road database
 ## Public transport accuracy
 Follow docs/PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md. Keep scheduled times, real-time predictions, observed operations and service alerts distinct. Use current official operator or authority sources where possible. Record source and update timestamps. Never infer on-time status from missing or stale data. Never claim an operator has a public real-time API until it has been verified. Do not scrape operator websites or bypass access controls or terms. Obtain an authorised feed, API, licence or permission before automated extraction where required.
 
+## Journey costs, vehicle profiles and alerts
+
+Follow docs/JOURNEY_COSTS_VEHICLES_AND_ALERTS_SPECIFICATION.md. Journey comparison must include total costs: tolls, fuel, charging, public transport fares, parking and taxi/TVDE charges. Keep source, effective date, retrieval time, assumptions and estimate confidence visible. Never show unknown costs as zero or stale prices as current.
+
+Vehicle profiles may contain make, model, year and confirmed engine/motor variant. Do not infer an exact variant from incomplete details and do not require a VIN. Vehicle-specific consumption estimates must distinguish official figures, independent measurements, modelled estimates and user calibration. Learned speed/efficiency profiles require separate explicit consent and privacy approval. Never use historical speeding as a target speed.
+
+Support car and public transport first, while designing for walking, running, cycling, taxi/TVDE and other modes. Include a broad alert catalogue and Waze-style user reports with source provenance, corroboration, moderation, expiry and anti-abuse controls. Speed-limit and average-speed warnings must promote legal driving throughout the entire enforcement section. Never advise users to manipulate average-speed measurements or evade enforcement. Camera data must be lawfully sourced, verified, dated and direction-specific. Temporary user reports remain provisional.
+
+Do not implement production price feeds, camera databases, background speed/location learning, voice reporting or user profiling without source/licence review and explicit project-owner approval.
+ 
 ## Live disruption intelligence and personal journeys
 
 Follow docs/LIVE_DISRUPTION_INTELLIGENCE_SPECIFICATION.md. Treat current road and public transport status as a core Navigation requirement. Preserve the difference between official alerts, operator predictions, observed events, news reports, user reports and AI assessments. Every incident needs provenance, event time, publication/retrieval timestamps, freshness, confidence and lifecycle state. AI must not invent incidents, affected services or reopening times. A single unverified user report may support a clearly labelled provisional warning, never an unqualified confirmed closure.
