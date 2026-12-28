@@ -11,6 +11,18 @@ CMR Wiki covers roads and infrastructure, plus regions, municipalities, parishes
 ## Public transport and navigation data
 Separate scheduled timetables, real-time predictions, observed operations and service alerts. Prioritise current official operator and authority sources. Display source and update timestamps. Never infer that a service is on time from missing or stale data. Verify each operator's actual feed coverage and do not assume CP or Fertagus exposes a public real-time API.
 
+## Live disruption intelligence and personal journey alerts
+
+CMR Navigation must account for the current operational state of roads and public transport. A dedicated intelligence system should monitor authorised official sources, operator feeds, relevant news sources and voluntary user reports. AI may classify, correlate, summarise and estimate impact, but must preserve evidence, timestamps and uncertainty. It must never present an unverified claim as confirmed.
+
+Coverage includes road closures, accidents, roadworks, hazards, congestion, strikes, cancellations, delays, signalling failures, diversions, replacement services and planned disruptions. The system should connect incidents to affected road segments, directions, routes, trips, stations and stops, then recalculate feasible alternatives using validated operational data.
+
+Users may submit reports. A single report can trigger a clearly labelled provisional warning when relevant, but must not silently become a confirmed incident or block all routing. Duplicate detection, corroboration, moderation, source attribution and expiry/recheck rules are required.
+
+Optional recurring-journey alerts may warn users the day before a disruption affects a usual route. This requires explicit opt-in, disabled-by-default settings, separate consent for automatic journey detection, user control to review/edit/pause/delete profiles, minimal retention, privacy impact assessment and GDPR review. Prefer local processing. Never collect continuous location history by default or sell/share individual journey histories.
+
+No production integrations, background tracking, news collection or automated extraction are authorised by this requirement. Source permissions, privacy design, confidence rules and operational ownership require project-owner approval. See docs/LIVE_DISRUPTION_INTELLIGENCE_SPECIFICATION.md.
+
 ## CMR Those Old Times
 CMR Those Old Times is a dedicated historical road-infrastructure experience. It combines historical Wiki articles, a map with a draggable timeline and manual date selection, and curated historical events. It must distinguish documented facts, reconstructions and uncertain interpretations. Historical road states must never be silently presented as current infrastructure or used for active navigation. Its initial research focus is Portugal, with carefully scoped historical coverage of territories connected to Portuguese history. Spain and other countries may be considered as separate geographic expansions.
 
