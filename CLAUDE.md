@@ -50,6 +50,16 @@ All five product areas should ultimately share a common, traceable road database
 ## Public transport accuracy
 Follow docs/PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md. Keep scheduled times, real-time predictions, observed operations and service alerts distinct. Use current official operator or authority sources where possible. Record source and update timestamps. Never infer on-time status from missing or stale data. Never claim an operator has a public real-time API until it has been verified. Do not scrape operator websites or bypass access controls or terms. Obtain an authorised feed, API, licence or permission before automated extraction where required.
 
+## Live disruption intelligence and personal journeys
+
+Follow docs/LIVE_DISRUPTION_INTELLIGENCE_SPECIFICATION.md. Treat current road and public transport status as a core Navigation requirement. Preserve the difference between official alerts, operator predictions, observed events, news reports, user reports and AI assessments. Every incident needs provenance, event time, publication/retrieval timestamps, freshness, confidence and lifecycle state. AI must not invent incidents, affected services or reopening times. A single unverified user report may support a clearly labelled provisional warning, never an unqualified confirmed closure.
+
+Do not scrape sites, bypass access controls or collect/reuse news content without permission. Prefer official APIs, authorised feeds, open data and licensed publisher feeds. Never assume a website is safe to scrape or that a published timetable is real-time data.
+
+Recurring journey profiles and day-before disruption warnings must be optional and disabled by default. Automatic journey detection requires separate explicit consent. Do not implement background location collection, continuous location trails or personal route profiling without an approved privacy design, GDPR/privacy impact assessment, retention policy and project-owner approval. Prefer local processing and minimal data retention. Provide user controls to inspect, edit, pause and delete journey profiles. Never sell or expose individual journey histories.
+
+Do not start production integrations, paid API use, news monitoring or background tracking until the project owner approves the sources, permissions, privacy design and operational responsibilities.
+ 
 ## Place and historical integrity
 Keep administrative boundaries, settlement footprints and statistical areas distinct. Population requires a reference year and source. Preserve historical boundary versions. Closed and abandoned infrastructure must not appear as operational.
 
