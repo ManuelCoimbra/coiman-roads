@@ -11,6 +11,16 @@ CMR Wiki covers roads and infrastructure, plus regions, municipalities, parishes
 ## Public transport and navigation data
 Separate scheduled timetables, real-time predictions, observed operations and service alerts. Prioritise current official operator and authority sources. Display source and update timestamps. Never infer that a service is on time from missing or stale data. Verify each operator's actual feed coverage and do not assume CP or Fertagus exposes a public real-time API.
 
+## Journey costs, vehicle profiles and travel alerts
+
+CMR Navigation must compare total journey cost as well as time and reliability. Cost calculations should include tolls, fuel, electric charging, public transport fares, parking, taxi/TVDE fares and other applicable charges. Every cost must show its source, effective date, update time, assumptions and whether it is exact, quoted or estimated.
+
+Users may create vehicle profiles with manufacturer, model, model year, exact engine or motor variant, fuel/energy type and optional measured consumption. Do not infer an exact variant from model/year alone or require a VIN. With separate opt-in, CMR may learn typical speeds and energy/fuel consumption by road segment to improve ETA and cost estimates. Historical speeding must never become a recommended speed. Efficiency advice must remain within legal limits and safe conditions.
+
+Support car, public transport, walking, running, cycling, taxi/TVDE and future modes, with car and public transport as initial priorities. Include route comparisons by total cost, time, transfers and reliability. Build a configurable alert catalogue for speed limits, average-speed enforcement, hazards, closures, temporary cameras where lawful, public transport incidents, price changes and user reports. A Waze-style reporting flow requires corroboration, moderation, provenance and expiry. Never recommend evading speed enforcement or manipulating average-speed measurements.
+
+Personal driving profiles and learned travel patterns require separate consent, privacy review, data minimisation and user controls. See docs/JOURNEY_COSTS_VEHICLES_AND_ALERTS_SPECIFICATION.md. No production integrations or background collection are authorised by this requirement.
+
 ## Live disruption intelligence and personal journey alerts
 
 CMR Navigation must account for the current operational state of roads and public transport. A dedicated intelligence system should monitor authorised official sources, operator feeds, relevant news sources and voluntary user reports. AI may classify, correlate, summarise and estimate impact, but must preserve evidence, timestamps and uncertainty. It must never present an unverified claim as confirmed.
