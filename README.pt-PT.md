@@ -23,16 +23,30 @@ A primeira versão planeada será dedicada exclusivamente a Portugal Continental
 - **Os dados do CMR What If? nunca podem ser utilizados na navegação ativa.**
 - Acesso público não significa autorização de reutilização. É necessário verificar a licença e as condições de cada fonte.
 
-## Idiomas
-A documentação pública deverá suportar inglês e português europeu. As especificações técnicas e instruções para assistentes de programação devem ser escritas em inglês.
-
 ## Documentação
+### Fundação do projeto
 - [Conceito do projeto](docs/PROJECT_CONCEPT.md)
+- [Requisitos dos produtos](docs/PRODUCT_REQUIREMENTS.md)
 - [Roteiro provisório](docs/ROADMAP.md)
+- [Plano de cobertura de Portugal](docs/PORTUGAL_COVERAGE_PLAN.md)
+
+### Especificações dos produtos
+- [CMR Maps](docs/MAP_SPECIFICATION.md)
+- [Sinalização rodoviária](docs/ROAD_SIGNAGE_SPECIFICATION.md)
+- [Estacionamento](docs/PARKING_SPECIFICATION.md)
+- [CMR What If?](docs/WHAT_IF_SPECIFICATION.md)
+- [Integração do Flags Revamp](docs/FLAGS_INTEGRATION.md)
+
+### Investigação e contribuição
+- [Investigação e fontes de dados](docs/RESEARCH_AND_DATA_SOURCES.md)
 - [Normas de dados](docs/DATA_STANDARDS.md)
+- [Fluxo de desenvolvimento supervisionado](docs/SUPERVISED_DEVELOPMENT_WORKFLOW.md)
 - [Contribuir](CONTRIBUTING.md)
 - [Instruções para Claude Code](CLAUDE.md)
 - [README em inglês](README.md)
+
+## Idiomas
+A documentação pública deverá suportar inglês e português europeu. As especificações técnicas e instruções para assistentes de programação devem ser escritas em inglês.
 
 ## Licenciamento
 Ainda não foi escolhida uma licença para o software ou para os dados. Até ser adicionada uma licença de forma explícita, não se deve assumir que os conteúdos podem ser reutilizados. Os conjuntos de dados de terceiros mantêm as respetivas licenças e condições.
