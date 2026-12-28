@@ -20,6 +20,18 @@ Investigate official DGT, INE, CAOP, regional and municipal sources for administ
 ## Public transport sources
 Investigate official operator and authority feeds first, including CP, Fertagus, TML/Carris Metropolitana, Carris, Metropolitano de Lisboa, Metro do Porto, STCP, UNIR, Transtejo Soflusa and regional or island operators. Check the Portuguese National Access Point (NAP), STePP, official GTFS Schedule feeds, GTFS Realtime, NeTEx, SIRI, APIs and operator live-information pages. Verify current URLs, coverage, update cadence, licence, service validity and permitted use. A published timetable does not prove real-time availability.
 
+## Journey cost and vehicle data sources
+
+Initial Portugal research leads:
+- **Fuel:** DGEG fuel-price publications and authorised station-level data. Keep national averages separate from individual station prices and record the publication date.
+- **Electric charging:** Mobi.E explains that the charging total can include the CEME energy tariff, charging-point operator tariff, network access tariff, taxes and service-provider fees. Charging prices can vary by kWh, minute and session. Verify the actual tariff at each charging point and its effective time. See https://www.mobie.pt/utilizadores-de-veiculos-eletricos.
+- **Public transport fares:** use current official operator tariff tables and validity rules. Examples include CARRIS 2026 fares and CP Lisboa urban fare tables. See https://www.carris.pt/en/discover/prices-table-2026/ and https://www.cp.pt/info/documents/d/cp/precos-comboios-urbanos-lisboa-2.
+- **Parking:** investigate municipal datasets such as the regulated on-street parking zones dataset on dados.gov.pt, which includes tariff areas, parking types and charged hours. See https://dados.gov.pt/pt/datasets/parkingzone.
+- **Tolls:** use official concessionaire tariffs/calculators and confirm vehicle class, entry/exit, payment method and effective date.
+- **Taxi/TVDE:** use authorised provider APIs or published tariff structures, where available and permitted. Treat dynamic quotes as time-sensitive estimates.
+
+These are research leads, not a guarantee of API availability or reuse rights. Verify licence, update cadence, geographic coverage and terms before integration.
+
 ## Live road and public transport disruption sources
 
 Research official operational sources for current and planned incidents, not only static infrastructure data. Initial Portugal leads include Infraestruturas de Portugal traffic-control and road-alert services, motorway concessionaires, GNR, PSP, ANEPC, municipal authorities, CP service warnings and real-time information, Fertagus notices and authorised live-information services, TML/Carris Metropolitana open data and alerts, Carris, Metropolitano de Lisboa, Metro do Porto, STCP, Transtejo Soflusa and other regional operators.
