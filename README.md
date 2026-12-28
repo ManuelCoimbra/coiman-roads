@@ -16,8 +16,13 @@ This public repository documents the concept and evolving plans. It is not a fin
 ## CMR Those Old Times
 Explore road history from prehistoric routes and Roman Hispania through Al-Andalus, the Portuguese Kingdom and overseas territories, the Republic, the dictatorship, the Carnation Revolution, Expo 98 and the present. Historical coverage will use dated articles, mapped road states, a draggable timeline, manual date selection and curated historical events.
 
+## Places and public transport
+CMR Wiki will document Portugal's regions, municipalities, parishes, cities, towns, villages and settlements, including mapped boundaries, population, area, history and notable infrastructure. It will also cover public transport operators, networks, routes, stations and stops. Closed, abandoned and superseded infrastructure will remain documented as historical records.
+
+Public transport data must distinguish published timetables, live predictions, observed operations and service alerts. Official operator sources take priority, with visible source and update times. Stale or missing live data must never be presented as an on-time service.
+
 ## Initial geographical scope
-The first planned release focuses exclusively on Portugal: mainland Portugal, all nine islands of the Azores, and Madeira including Porto Santo. International expansion may be considered later.
+The first planned release focuses exclusively on Portugal: mainland Portugal, all nine islands of the Azores, and Madeira including Porto Santo. Spain is the next planned country after the first Portugal update. Other international expansion will follow separate country research and approval.
 
 ## Core principles
 - Plans remain provisional until approved.
