@@ -10,8 +10,19 @@ Plan coverage against current official administrative boundaries and identifiers
 
 Administrative boundaries are not road-network boundaries. Keep administrative entities linked to, but distinct from, roads and infrastructure.
 
+## Administrative and settlement coverage
+Cover every municipality and parish, and document cities, towns, villages and other named settlements. Keep settlement footprints distinct from administrative boundaries. Record population with reference year and source, and area with boundary version and source.
+
 ## Road coverage
 Create a coverage inventory by region and road class. Track documented routes and segments, junctions, exits and roundabouts, bridges, viaducts, tunnels and service areas, signage and lane-level evidence, missing or disputed sections, last verification date and evidence quality.
+
+## Public transport coverage
+Inventory operators and authorities by region and mode. Include rail, metro, light rail, tram, bus, coach, ferry and other passenger services. Create station, stop, platform, route, line, interchange and operator records. Full articles are appropriate for popular, historically important and complex stations; every stop should still have a structured record.
+
+For each operator assess official schedules, GTFS/NeTEx, real-time trip updates, vehicle positions, service alerts, live website/app information, licence, update cadence and gaps. Never assume a static timetable provides live status.
+
+## Historical and abandoned infrastructure
+Preserve closed, abandoned, replaced and demolished infrastructure as dated records. Research examples such as the ex-IP5 and abandoned service areas near Guarda only after verifying exact identities, locations and histories.
 
 ## Priority and completeness
 Prioritisation may consider network importance, connectivity, traffic role, data availability and user value. Do not claim complete Portugal coverage until agreed criteria are met and audited.
