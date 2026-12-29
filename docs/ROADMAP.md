@@ -93,10 +93,16 @@ CMR Wiki and approved data-research work may continue during this phase. Do not 
 - Validate multimodal transfers, vehicle restrictions, costs and route alternatives.
 - Keep uncertain or missing data visible.
 
-## Phase 9 — Advanced mobility systems
+## Phase 9 — Advanced mobility systems and analytical capabilities
 
 - Research the Mobility Digital Twin, Network Change Intelligence, Climate and Network Resilience Atlas and Road Safety Observatory.
 - Assess Field Survey and Evidence Studio, Infrastructure Carbon and Circularity Ledger and Federated Mobility Data Exchange.
+- Evaluate the Mobility Policy Simulator and Mobility Dependency Analysis as extensions of Journey Simulator and Mobility Observatory.
+- Research Public Works Coordination, Infrastructure Project Observatory and Community Planning using authorised public records and consultation sources.
+- Assess Road Design Review and Infrastructure Design Archive with qualified engineering and archival input.
+- Establish Legal Road Rules Intelligence with versioned official sources and jurisdiction-specific legal review.
+- Develop the Mobility Data Quality Observatory as a governance capability of CMR Data Foundation.
+- Research Emergency and Evacuation Planner with competent civil-protection authorities before any operational use.
 - Start with small, measurable pilots and publish assumptions, uncertainty and data limitations.
 - Reuse the shared data foundation and existing product capabilities.
 - Obtain separate approval for partner integrations, operational dashboards and sensitive datasets.
