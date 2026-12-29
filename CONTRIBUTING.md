@@ -6,12 +6,12 @@ Thank you for your interest in Coiman Roads.
 
 ## Before contributing
 - Read the README and project concept.
-- Check the data standards before submitting geographical or infrastructure information.
+- Check the data standards and the Territorial Context and Essential Services specification before submitting geographical, infrastructure, public-service, environmental or other territorial information.
 - Search existing issues and discussions to avoid duplicate work.
 - Keep proposals small enough to review.
 
 ## Evidence and sources
-Factual or geographical claims should include sources. State source dates and licences where available. Do not submit copied map data, imagery or derived geometry unless its terms permit the intended use. Public accessibility alone is not permission.
+Factual or geographical claims should include sources. State source dates, geographic coverage, update cadence and licences where available. Contributions may cover transport, public services, land use, utilities at safe public levels, environment, hazards, economic activity, tourism, culture, recreation and planning. Do not submit sensitive personal, utility, emergency or private-property information. Do not submit copied map data, imagery or derived geometry unless its terms permit the intended use. Public accessibility alone is not permission.
 
 ## Accuracy
 Do not invent missing details. Mark uncertainty clearly. Distinguish current, historical, proposed and hypothetical infrastructure. Do not mark information as verified without adequate evidence and review.
