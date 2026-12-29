@@ -121,11 +121,6 @@ Support one-time links or authenticated invitations with clear permissions, expi
 
 Do not make journey sharing public by default. Do not expose a full journey history or passenger details on shared vehicle displays. Live location sharing requires a separate explicit action, a visible active state and automatic expiry.
 
-### Approval and implementation boundaries
-
-All capabilities in this document remain concept-stage proposals. This document does not authorise production integrations, ticket purchases, payments, reservations, identity verification, background tracking, personal data collection or legal claim submission.
-
-Before implementation, the project owner must approve feature scope, data providers, licences, operator agreements, payment architecture, privacy design, security controls, legal review, accessibility, support responsibilities and operating costs. Research official sources and technical interfaces first. Do not scrape protected services or bypass access controls.
 ## 12. Airport and Port Companion
 
 Extend existing travel booking, mobility hubs, indoor maps, journey disruption intelligence and journey-companion sharing with dedicated airport and port journeys. Cover commercial airports, passenger ports, ferry terminals, cruise terminals and other passenger gateways where reliable data is available.
@@ -319,3 +314,9 @@ These additions reuse existing CMR capabilities:
 - Public Transport Reliability Observatory is a domain-specific analytical view within the Mobility Observatory.
 
 All capabilities remain concept-stage. Data access, partner agreements, safety, privacy, accessibility, legal duties, licences, costs and operating responsibilities require review and project-owner approval before implementation.
+
+### Approval and implementation boundaries
+
+All capabilities in this document remain concept-stage proposals. This document does not authorise production integrations, ticket purchases, payments, reservations, identity verification, background tracking, personal data collection or legal claim submission.
+
+Before implementation, the project owner must approve feature scope, data providers, licences, operator agreements, payment architecture, privacy design, security controls, legal review, accessibility, support responsibilities and operating costs. Research official sources and technical interfaces first. Do not scrape protected services or bypass access controls.
