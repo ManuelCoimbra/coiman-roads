@@ -35,9 +35,9 @@ Um sistema configurável de alertas abrangerá limites de velocidade, controlo d
 A primeira versão planeada será dedicada exclusivamente a Portugal Continental, aos Açores e à Madeira, incluindo Porto Santo. Espanha será o próximo país previsto, após a primeira atualização de Portugal. A expansão para outros países exigirá investigação e aprovação próprias.
 
 ## Princípios fundamentais
-- Os planos são provisórios até serem aprovados.
+- Todos os conceitos atualmente documentados estão aprovados pelo responsável do projeto ao nível do conceito e dos requisitos. Esta aprovação não autoriza implementação, integrações de produção, serviços pagos, recolha de dados em segundo plano ou lançamentos públicos.
 - Os dados factuais devem ter fontes rastreáveis e informação sobre licenças.
-- Não se devem inventar geometrias, sinais, dimensões ou detalhes em falta.
+- Não se devem inventar infraestruturas, serviços, geometrias, acessos, horários ou estados operacionais em falta.
 - As infraestruturas hipotéticas devem estar separadas das infraestruturas operacionais.
 - **Os dados do CMR What If? nunca podem ser utilizados na navegação ativa.**
 - Acesso público não significa autorização de reutilização. É necessário verificar a licença e as condições de cada fonte.
