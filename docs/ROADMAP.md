@@ -69,26 +69,27 @@ Exit criteria:
 - Keep historical and hypothetical infrastructure outside operational routing.
 - Prepare map-independent articles and timelines; map visualisation can be integrated later.
 
-## Phase 5 — Complete and assess the FR map
+## Phase 5 — Establish the independent CMR Maps foundation
 
-- Continue detailed map development in the Flags Revamp project.
-- Complete the agreed FR map scope before starting the CMR map port.
-- Document its geometry, topology, rendering, editing, validation, performance and data dependencies.
-- Review source provenance, licence compatibility, maintainability and portability.
-- Define a CMR-specific porting plan and regression suite.
-- Obtain explicit project-owner approval to begin the port.
+- Confirm the CMR Maps architecture against the selected TypeScript, Kotlin, Swift, Python, SQL and selective Rust stack.
+- Validate MapLibre GL JS for web and desktop, and MapLibre Native for Android and iOS.
+- Establish the PostgreSQL/PostGIS spatial schema and canonical geometry interfaces.
+- Design CMR-owned geographic ingestion, validation, tile generation, styling, publication and offline-package pipelines.
+- Evaluate licensed road-network, administrative-boundary, address, building and place datasets for Portugal.
+- Reuse selected FR source data or processing techniques only after provenance, licence, accuracy and fitness-for-purpose checks.
+- Benchmark rendering, spatial queries, tile delivery, editing, geometry validation and offline storage using representative Portuguese areas.
+- Obtain explicit project-owner approval before production implementation.
 
-CMR Wiki and approved data-research work may continue during this phase. Do not divert FR work into premature CMR map integration.
+## Phase 6 — Build and validate CMR Maps
 
-## Phase 6 — CMR Maps port and integration
-
-- Port the completed FR map into the CMR Maps product under an approved architecture.
-- Adapt it to CMR canonical identifiers, geometry standards, source provenance and temporal model.
-- Preserve the FR project independently; avoid tightly coupling the two repositories.
-- Validate rendering, editing, geometry accuracy, network topology, accessibility, performance and data import.
+- Implement the approved CMR Maps foundation using MapLibre and the CMR Data Foundation.
+- Build the CMR-owned map layers, styles, feature interactions, search integration and editing workflows.
+- Establish the road, pedestrian, cycling and other mode-specific network topology.
+- Validate geometry accuracy, grade separation, connectivity, access restrictions, source provenance and temporal states.
 - Integrate Wiki entity links and map deep links.
 - Add operational, historical and What If? layers with strict separation.
-- Do not treat the port as complete until acceptance tests pass.
+- Validate web, desktop, Android and iOS behaviour, including accessibility, performance and offline operation.
+- Do not treat the map as ready for Navigation until its topology and coverage pass acceptance tests.
 
 ## Phase 7 — Detailed Portugal mapping and data validation
 
