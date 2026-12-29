@@ -15,7 +15,7 @@ An encyclopaedia for transport infrastructure, places and mobility services. It 
 ### CMR Maps
 A detailed geographical representation of connected transport and public infrastructure. It includes road geometry and lane detail, railways and stations, public transport stops, airports and aerodromes, public-facing aviation facilities, ports and ferry terminals, pedestrian and cycling networks, parking, mobility hubs, buildings and access routes. Each mode retains its own geometry, rules, access status and network semantics.
 
-**Implementation gate:** Do not implement or port the detailed map until the project owner explicitly authorises that work and approves the source map and data strategy.
+**Implementation gate:** Do not begin CMR Maps implementation until the project owner explicitly authorises its scope, data sources, licences, architecture and validation plan. CMR Maps uses an independent MapLibre-based implementation. The Flags Revamp renderer will not be ported.
 
 ### CMR Navigation
 A multimodal journey-planning and navigation system that may eventually use verified CMR data. It supports car, public transport, walking, running, cycling, micromobility, taxi/TVDE, ferry and passenger flight connections where reliable data exists. Ground navigation guides users to the correct airport terminal, port, station, entrance or interchange. CMR does not provide pilot navigation or operational flight guidance.
