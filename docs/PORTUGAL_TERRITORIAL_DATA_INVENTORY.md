@@ -1095,3 +1095,68 @@ The approved budget amendment moves the municipalities of Moura and Barrancos in
 - **Official parliamentary proposal 1013C, Article 134-A:** https://app.parlamento.pt/webutils/docs/doc.pdf?Inline=true&fich=Dossier+de+Acompanhamento+Plen%C3%A1rio+-+24-11-2026.pdf&path=vMiDfZKMCzHBmnLlKHWoNQuCmIDwIK2SAIOXbmOPjtrCmLxErDgmUbEjxbL6PiQzeF4kqZFdxoc%2F9GgdfB9aHRMU4EC0VSaVgjUl0bqH%2FqKkmyB8gK637BaR2ofc3mppUOZvaebSGxdZMWW%2BeuNPSLbmTH9p5TQQpSpzbz1f26ZwxA0we3tLIhp%2BnGwlhdpYTE7qUe3MXux9KThLaPbkr8XpGV7VeeCmHHpzay1Q%2BdB4gqoW9h1BJSf52xzZ2AgYQlTqyL%2BxgmoI43ED%2Fh%2FnKzdi8VKVSYeS0lQyPPBOyX6eKZ%2BgaPrttU9fxvxWKnfDyyJ564PkcP9q8XzIxWOLt13Q9e%2BHfPaTBVxlM7HEXDEe0txaR2qHkdig9pm03FD%2FhvevAUIPqsR6tb%2Bu59ZnY6it9TgnCTFNfKIZw9AZBw4wRfFVi8LCIVporSVAVJ9z#page=63
 
 A proposal to exempt light and heavy vehicles on the A19 and IC36, and on the A8 between Marinha Grande Sul and Leiria Sul, from 1 January 2027 was rejected in plenary on 24 November 2026. It is not an active exemption. The existing temporary heavy-vehicle suspension on the A19 São Jorge–Leiria Sul and A8 Leiria Sul–Pousos remains a separate legal regime under Article 204 of Law 73-A/2025. Do not treat the rejected proposal as a planned or approved change.
+
+
+
+## 24. Entertainment, cultural events and audio sources
+
+### 24.1 National Inventory of Festivals, Fairs and Pilgrimages
+
+- Publisher: Direção-Geral da Economia (DGE), with municipal participation.
+- Purpose: national georeferenced discovery of festivals, fairs and pilgrimages, with municipalities maintaining event information through a back office.
+- Source announcement: https://areadocomerciante.dgae.gov.pt/noticias/a-direcao-geral-da-economia-dge-apresenta-aos-municipios-a-nova-plataforma-do-inventario-nacional-de-festas-feiras-e-romarias.aspx
+- Validation required: public data access, export/API availability, resource-level licence, municipal participation, update frequency, historical retention and geographic completeness.
+- Do not infer that the inventory contains every cultural or entertainment event in Portugal.
+
+### 24.2 Lisboa Aberta Cultural Agenda
+
+- Dataset: https://dados.cm-lisboa.pt/dataset/agenda-cultural-de-lisboa
+- Potential content: structured cultural event records for Lisbon.
+- Published format: JSON dataset.
+- Published licence: Creative Commons Attribution, subject to confirmation against the current resource metadata and applicable attribution terms.
+- Reported update pattern: real-time. Verify the actual resource timestamp and delivery behaviour before operational use.
+- Geographic scope: Lisbon dataset, not national coverage.
+
+### 24.3 Lisboa Aberta temporary public-space occupation
+
+- Dataset: https://dados.cm-lisboa.pt/dataset/ocupacoes-temporarias-de-espaco-publico
+- Potential content: licensed temporary use of public space for cultural and sports events, filming, shows, demonstrations and other activities.
+- Format: GeoJSON.
+- Published licence: CC0, subject to current resource metadata.
+- Reported update pattern: weekly.
+- Use: event geography and potential mobility impacts. This is not a complete event agenda and a permit record does not prove that an event is currently taking place.
+
+### 24.4 Viral Agenda API
+
+- Provider: Viral Agenda.
+- API: https://www.viralagenda.com/pt/info/viral-api
+- Potential content: event dates, categories, descriptions, places, organisers, artists and locations.
+- Access, pricing, commercial use, caching, attribution, geographic coverage and redistribution conditions require direct verification with the provider.
+- Do not assume free or unrestricted API access.
+
+### 24.5 vadi.agem
+
+- Provider: vadi.agem.
+- Information: https://vadi.agem.pt/en/sobre
+- Provider claims broad Portuguese event coverage, including 308 cities and mainland, Azores and Madeira, and advertises API access.
+- These are provider claims, not independently established coverage metrics.
+- Verify API access, terms, source provenance, event freshness, geographic completeness and redistribution rights before use.
+
+### 24.6 Official venue, municipality and organiser sources
+
+- Candidate sources: municipal cultural agendas, venue programmes, festival organisers, museums, theatres, cinemas, sports organisers and official tourism bodies.
+- Record each source separately with resource URL, publisher, format, licence, access method, coverage, update frequency, last successful retrieval and known gaps.
+- Do not scrape sites or reuse images, descriptions, audio or event data without confirming the applicable terms.
+
+### 24.7 Music, podcasts, audiobooks and radio provider references
+
+- Apple MusicKit: https://developer.apple.com/musickit/ and https://developer.apple.com/documentation/musickit
+- Spotify Developer Policy: https://developer.spotify.com/policy
+- Spotify playback reference: https://developer.spotify.com/documentation/web-api/reference/start-a-users-playback
+- SPA 2026 Public Performance Minimum Fees: https://www.spautores.pt/wp-content/uploads/2026/01/SPAPublicPerformanceMinimumFees_2026.pdf
+
+These are provider or rights references, not approved data feeds. Review current developer terms, territory, subscription requirements, public-performance permissions, caching, offline and commercial-use conditions before any integration. The Spotify policy page displayed a future effective date of 7 January 2027 during the 29 December 2026 research pass. Recheck the policy after that date; do not treat the future version as already effective.
+
+### 24.8 Shared source requirements
+
+Every event, station, recording, guide or media-provider record must retain source identity, content ownership, licence or provider terms, permitted territories, permitted display and reuse, offline rights, attribution, publication and retrieval times, last verification, update frequency and coverage. Unknown rights or unknown status must remain unknown. Public accessibility does not imply permission to reuse or redistribute.
