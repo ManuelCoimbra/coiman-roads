@@ -8,6 +8,7 @@ Use this file as a routing table. Do not load all documents listed here. Select 
 |---|---|---|
 | Project scope or product boundaries | [Project concept](../../PROJECT_CONCEPT.md) | [Product requirements](../../PRODUCT_REQUIREMENTS.md), [release criteria](../../MVP_AND_RELEASE_ACCEPTANCE_CRITERIA.md) |
 | Strategic planning | [Roadmap](../../ROADMAP.md) | [Milestone index](../../DETAILED_MILESTONE_REGISTER.md), then one period file under planning/milestones/ |
+| AML laptop-first development | [AML Laptop-First Development and Storage Plan](../AML_LAPTOP_FIRST_DEVELOPMENT_AND_STORAGE_PLAN.md) | [Storage capacity specification](../../STORAGE_BUDGET_AND_CAPACITY_PLANNING_SPECIFICATION.md), [Portugal coverage plan](../../PORTUGAL_COVERAGE_PLAN.md), then only the task-specific data and architecture documents |
 | Architecture decision | [Platform architecture](../../PLATFORM_ARCHITECTURE_AND_API_CONTRACTS_SPECIFICATION.md) | [Technology stack](../../TECHNOLOGY_STACK_AND_FRAMEWORKS.md), [data foundation](../../CMR_DATA_FOUNDATION_SPECIFICATION.md) |
 | Data model or ingestion | [Data foundation](../../CMR_DATA_FOUNDATION_SPECIFICATION.md) | [Data standards](../../DATA_STANDARDS.md), [ingestion lifecycle](../../DATA_INGESTION_AND_LIFECYCLE_SPECIFICATION.md) |
 | Wiki content | [Editorial governance](../../WIKI_EDITORIAL_AND_CONTENT_GOVERNANCE_SPECIFICATION.md) | Data standards, accessibility |

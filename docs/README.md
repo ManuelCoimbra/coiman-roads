@@ -6,6 +6,7 @@ This repository uses selective documentation loading. Start here, then open only
 
 ## Claude task routing
 - [Claude Code model and effort workflow](development/CLAUDE_CODE_MODEL_AND_EFFORT_WORKFLOW.md). Use this for selecting Claude models, effort levels, escalation and handovers during supervised development.
+- [AML laptop-first development and storage plan](development/AML_LAPTOP_FIRST_DEVELOPMENT_AND_STORAGE_PLAN.md). Use this for the January–September 2027 laptop-only development constraint, 20 GB starting free-space budget, AML workflow and session instructions.
 - [Task-specific document loading guide](development/task-guides/README.md). Load this only when selecting documents for a task.
 
 ## Project and planning
