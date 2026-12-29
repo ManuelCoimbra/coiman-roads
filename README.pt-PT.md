@@ -71,3 +71,13 @@ A documentação pública deverá suportar inglês e português europeu. As espe
 
 ## Licenciamento
 Ainda não foi escolhida uma licença para o software ou para os dados. Até ser adicionada uma licença de forma explícita, não se deve assumir que os conteúdos podem ser reutilizados. Os conjuntos de dados de terceiros mantêm as respetivas licenças e condições.
+
+
+## Navegação inteligente e semáforos
+O CMR Navigation deverá funcionar em telemóveis, tablets e ecrãs de veículos compatíveis. Distinguirá semáforos comuns de sistemas confirmados que detetam a velocidade e podem provocar a passagem para vermelho, câmaras de fiscalização de passagem no vermelho, radares de velocidade e troços de controlo de velocidade média. Os limites de ativação e os tempos dos semáforos terão de ser sustentados por fontes fiáveis. As estimativas indicarão a sua incerteza e os avisos promoverão uma condução segura e dentro da lei.
+
+As interfaces para Android Auto, Android Automotive OS e Apple CarPlay serão concebidas separadamente e dependerão dos requisitos técnicos e das aprovações de cada plataforma. Antes da distribuição nas lojas, poderão ser disponibilizados APK de teste através do repositório oficial do GitHub. Estão previstos uma aplicação com os cinco produtos, versões individuais e algumas combinações selecionadas. Nas lojas públicas será privilegiada uma única aplicação modular, para reduzir o risco associado a aplicações repetitivas. O iOS não utiliza APK.
+
+O CMR Maps deverá poder ser integrado no CMR Wiki através do mesmo componente cartográfico e dos mesmos dados geográficos, sem manter uma segunda implementação independente.
+
+Consultar a [especificação de navegação, inteligência de semáforos e distribuição](docs/NAVIGATION_EXPERIENCE_AND_DISTRIBUTION_SPECIFICATION.md).
