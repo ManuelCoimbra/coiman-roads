@@ -96,3 +96,6 @@ For each candidate route, calculate the standard toll and the applicable legal b
 Re-evaluate legal rules against their effective dates when planning future journeys. A conditional suspension must carry its statutory termination event and must not remain active after that event without renewed legal confirmation. Keep historical legal versions so saved journey estimates can be reproduced against the rules in force on the original travel date.
 
 See docs/JOURNEY_COSTS_VEHICLES_AND_ALERTS_SPECIFICATION.md, docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md and docs/PORTUGAL_TERRITORIAL_DATA_INVENTORY.md.
+### Scheduled 2027 territorial rule change
+
+The approved OE2027 amendment 2140C schedules a change to the Alentejo toll-exemption boundaries from 1 January 2027: Moura and Barrancos move from the A2 eligibility area to the A6 eligibility area. Activate the changed boundary only after verifying the final published law and effective date. Use the pre-change rule for journeys before that date and retain both legal versions.
