@@ -30,6 +30,7 @@ Provide one navigation point for CMR's specifications and show which documents o
 | Testing and acceptance evidence | TESTING_ACCEPTANCE_AND_QUALITY_ASSURANCE_SPECIFICATION.md |
 | Service operations | OPERATIONS_AND_SERVICE_RELIABILITY_SPECIFICATION.md |
 | Architecture and APIs | PLATFORM_ARCHITECTURE_AND_API_CONTRACTS_SPECIFICATION.md |
+| Languages, frameworks and technology allocation | TECHNOLOGY_STACK_AND_FRAMEWORKS.md |
 | Wiki editorial workflow | WIKI_EDITORIAL_AND_CONTENT_GOVERNANCE_SPECIFICATION.md |
 | CMR user accounts and sync | ACCOUNTS_SYNC_AND_PERSONALISATION_SPECIFICATION.md |
 | Notifications and preferences | NOTIFICATIONS_AND_USER_PREFERENCES_SPECIFICATION.md |
