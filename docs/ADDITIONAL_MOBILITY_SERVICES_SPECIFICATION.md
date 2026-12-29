@@ -452,11 +452,6 @@ These additions reuse existing CMR capabilities:
 
 All capabilities remain concept-stage. Data access, partner agreements, safety, privacy, accessibility, legal duties, licences, costs and operating responsibilities require review and project-owner approval before implementation.
 
-### Approval and implementation boundaries
-
-All capabilities in this document remain concept-stage proposals. This document does not authorise production integrations, ticket purchases, payments, reservations, identity verification, background tracking, personal data collection or legal claim submission.
-
-Before implementation, the project owner must approve feature scope, data providers, licences, operator agreements, payment architecture, privacy design, security controls, legal review, accessibility, support responsibilities and operating costs. Research official sources and technical interfaces first. Do not scrape protected services or bypass access controls.
 ## 37. Mobility Accounts, Credentials, Permits and Vehicle Access
 
 CMR should provide a unified way to understand and manage the external accounts, cards, tags, subscriptions, payment products, permits and authorisations that people use to travel, park, charge vehicles and access restricted areas. This capability extends the Transport Pass, Card and Ticket Wallet, vehicle profiles, journey costing, parking, charging, cross-border travel and legal road-rule intelligence. It is not a new top-level CMR product.
@@ -616,3 +611,9 @@ This is a research scope, not a claim that every provider offers an API or permi
 - Do not duplicate account, vehicle, permit or legal-rule databases across products.
 
 All account linking, payment, purchases, renewals, document storage, identity verification, live balance retrieval and external transactions require explicit project-owner approval, authorised provider access, security review, privacy review, legal review and a documented support model.
+
+### Approval and implementation boundaries
+
+All capabilities currently documented in CMR are approved by the project owner at concept and requirements level. This approval does not authorise implementation, production integrations, ticket purchases, payments, reservations, identity verification, background tracking, personal data collection, legal claim submission or public releases.
+
+Implementation requires its own approved scope and review of data providers, licences, operator agreements, payment architecture, privacy design, security controls, legal requirements, accessibility, support responsibilities and operating costs. Research official sources and technical interfaces first. Do not scrape protected services or bypass access controls.
