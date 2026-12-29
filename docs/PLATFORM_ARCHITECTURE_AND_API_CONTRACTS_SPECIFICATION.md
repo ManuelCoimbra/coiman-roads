@@ -1,6 +1,6 @@
 # Platform Architecture and API Contracts Specification
 
-**Status: Approved concept-stage requirements.** No programming language, database, hosting platform or service architecture is selected by this document.
+**Status: Approved concept-stage requirements aligned with the recommended technical baseline in `docs/TECHNOLOGY_STACK_AND_FRAMEWORKS.md`.** Production dependencies and deployment choices require proof-of-concept validation.
 
 ## 1. Purpose
 
@@ -10,7 +10,7 @@ Define the architectural decisions and contracts needed to connect CMR clients, 
 
 Preserve one canonical data foundation and stable entity identifiers. Keep domain boundaries explicit. Separate presentation, application logic, routing, data ingestion, search, identity, notifications and operational monitoring. Avoid distributed services unless scale, ownership or deployment needs justify them.
 
-Do not choose microservices, a monolith, a database or a framework by default. Record alternatives, evidence, migration cost and operational burden in architecture decision records.
+Start with a modular monolith for shared backend capabilities. Use the recommended TypeScript, NestJS, PostgreSQL/PostGIS and native-client stack as the planning baseline. Keep domain boundaries and contracts explicit. Introduce separately deployed services only when measured scale, reliability, security or ownership needs justify them. Record alternatives, evidence, migration cost and operational burden in architecture decision records.
 
 ## 3. Client responsibilities
 
@@ -49,6 +49,10 @@ Every significant technical choice must record context, requirements, options, e
 
 The Open Ecosystem may expose approved APIs, SDKs, map embeds and exports. Each interface requires documentation, licence, quotas, security review, version support and operational ownership. Public documentation does not imply unrestricted data access.
 
-## 11. Dependencies
+## 11. Technology baseline
 
-Depends on Data Foundation, Data Standards, Search, Routing, Data Ingestion, Security, Offline and Operations. Architecture selection remains a separate decision and approval gate.
+The recommended language and framework allocation is defined in `docs/TECHNOLOGY_STACK_AND_FRAMEWORKS.md`. This document owns platform boundaries, service contracts and deployment principles. The technology specification owns the language and framework allocation. Do not duplicate or contradict its choices here.
+
+## 12. Dependencies
+
+Depends on Data Foundation, Data Standards, Search, Routing, Data Ingestion, Security, Offline, Operations and Technology Stack and Frameworks. Production adoption remains subject to proofs of concept, licence and security review, cost assessment and project-owner approval.
