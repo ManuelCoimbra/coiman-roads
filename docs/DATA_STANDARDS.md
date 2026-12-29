@@ -88,6 +88,12 @@ Keep provider account data and credentials protected. Store only the minimum inf
 
 Never infer permission from missing data. Use explicit states for confirmed compatible, confirmed incompatible, expired, suspended, pending verification and unknown. Recheck time-sensitive terms and legal rules against current official sources before routing or displaying eligibility.
 
+## Territorial, environmental and essential-service data
+
+For buildings, addresses, public services, utilities, land use, environment, hazards, demographics, economic activity and public projects, preserve the competent publisher, source identifier, licence, geographic and temporal coverage, methodology, resolution, effective date, retrieval date, known omissions and confidence. Keep official observations, administrative records, user reports, remote-sensing interpretations and modelled estimates distinct. Statistical values require a defined unit and reference period. Service availability must not be inferred from a mapped building or nearby network.
+
+Apply privacy and security controls to demographic, housing, health, education, social-service, utility and emergency information. Publish aggregate or generalised information where detailed data could identify people, expose private property or reveal critical infrastructure vulnerabilities. Publicly viewable does not mean reusable. Written permission may be needed for detailed maps, operational feeds, indoor plans or derived datasets. See `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`.
+
 ## Aviation data and aerodrome records
 
 Aviation records require authoritative facility identifiers, legal classification, operator, access status, certification or approval status, operational dates, source authority, licence, publication and effective times, last verification, confidence and change history. Preserve AIRAC and other source-effective cycles where applicable. Keep AIP/eAIP, amendments, supplements, AIC, eVFR and NOTAM-derived information versioned and subject to source terms. Separate passenger-facing airport information from operational aeronautical information. Do not infer landing permission, runway suitability, obstacle clearance or flight safety. Do not redistribute protected charts or airport plans without permission. See section 38 of the Additional Mobility Services specification.
