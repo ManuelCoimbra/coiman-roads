@@ -221,3 +221,47 @@ Estimate fuel quantity and total cost only when remaining fuel/range and consump
 When pump geometry is verified, guide from the public-road entrance to a compatible pump area and then to the exit. Respect internal one-way circulation, barriers, pedestrian areas and vehicle dimensions. Never route through a pump island, building or restricted forecourt. Do not promise a specific free pump without a reliable live source. If occupancy is unknown, state that it is unconfirmed.
 
 Fuel station and pump records require source, licence, geometry accuracy, verification date, operational validity, confidence and change history. Prefer official operator data, authorised feeds, licensed datasets and supervised field verification. Public visibility does not grant reuse rights.
+
+## 10. Multilingual voice guidance and recorded voice packs
+
+CMR Navigation must be designed for multilingual spoken guidance. The initial language plan should include:
+- European Portuguese (pt-PT).
+- British English (en-GB).
+- Italian (it).
+- Spanish (es).
+- Brazilian Portuguese (pt-BR).
+- Catalan (ca).
+- French (fr).
+- Indonesian (id).
+
+The project owner can record original voice-over and navigation guidance assets for all eight languages. Treat these recordings as first-party CMR voice packs, subject to recording, editing, pronunciation, terminology and quality review. Do not assume that one language's recordings can be reused for another language.
+
+### Voice-pack structure
+
+Keep each language pack independently versioned and include:
+- Language and regional variant.
+- Voice identity/name as approved by the speaker.
+- Recording and pack version.
+- Script ID and exact approved text for every recording.
+- Audio file, format, sample rate, channel configuration and loudness metadata.
+- Pronunciation notes for road names, place names, abbreviations, numbers, units, motorway identifiers, junctions and public transport terminology.
+- Review status, recording date, editor and approval history.
+- Licence, ownership and permitted distribution terms.
+
+Use a consistent terminology database for manoeuvres, road classes, traffic conditions, warnings, station/platform guidance, fuel stops, costs and accessibility. Keep regional vocabulary distinct, especially European and Brazilian Portuguese. Use local number, distance, time, date and road-number reading conventions.
+
+### Recording and runtime behaviour
+
+Recorded audio should cover stable, frequently used guidance phrases and alerts. Dynamic content such as street names, distances, ETAs, prices, platform numbers and live disruption details may require text-to-speech or carefully assembled speech templates. Keep dynamic values separate from fixed recordings so the system can speak current data without requiring a new recording for every possible value.
+
+Provide a consistent fallback when a phrase or pronunciation is unavailable. Never silently switch to a different language or dialect mid-instruction. Let users select voice language independently from interface language. Allow voice guidance to be muted, previewed and downloaded for offline use where licensing and storage permit.
+
+For navigation, prioritise concise, timely instructions. Avoid overlapping spoken messages, unnecessary repetition and distracting detail. Allow users to configure guidance volume, frequency and alert categories. Vehicle-display voice behaviour must follow the relevant platform's safety and interaction requirements.
+
+### Quality assurance
+
+Review each language pack with native or suitably qualified reviewers before release. The project owner's recordings provide the source voice, but do not by themselves establish that every translation, local term or pronunciation is correct. Validate translations, natural phrasing, pronunciation, number reading, road-name handling, timing, intelligibility in vehicle noise and consistency with on-screen instructions.
+
+Maintain separate approved scripts and review records for pt-PT and pt-BR. Do not label a language pack complete until its scripts, recordings, dynamic speech behaviour, fallback and QA have passed review.
+
+No recording session, voice cloning, synthetic voice generation or external voice service is authorised by this specification. Any such use requires separate explicit approval from the project owner and appropriate consent and licensing.
