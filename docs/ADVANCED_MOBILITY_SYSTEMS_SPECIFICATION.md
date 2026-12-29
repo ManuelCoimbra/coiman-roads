@@ -99,10 +99,25 @@ Where source coverage and licences permit, the Mobility Digital Twin, Mobility O
 
 Advanced CMR systems should assess transport and the wider territorial systems that shape access and resilience. Where reliable and licensed data exists, include land use, buildings, essential services, public utilities at safe levels of detail, environmental systems, hazards, population and housing statistics, employment, industry, agriculture, tourism, public spaces and planned development. Analyse how these factors interact with transport availability, infrastructure dependencies, climate exposure, service access and regional inequality. Preserve source, resolution, methodology, effective date and uncertainty. Do not expose sensitive utility or emergency infrastructure or infer individual characteristics. The canonical cross-sector model is in `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`.
 
-## Whole-system mobility and territorial analysis
+## Whole-system mobility and territorial analysis: cross-sector scope
 
 Advanced CMR systems should assess transport alongside the wider territorial systems that shape access and resilience. Where reliable and licensed data exists, include land use, buildings, essential services, public utilities at safe levels of detail, environmental systems, hazards, population and housing statistics, employment, industry, agriculture, tourism, public spaces and planned development. Analyse how these factors interact with transport availability, infrastructure dependencies, climate exposure, service access and regional differences. Preserve source, resolution, methodology, effective date and uncertainty. Do not expose sensitive utility or emergency infrastructure or infer individual characteristics. The canonical cross-sector model is in `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`.
 
 Advanced CMR systems should assess the connected mobility ecosystem rather than treating roads as the only network. Where reliable and licensed data exists, include rail, public transport, airports, aerodromes, scheduled passenger flights, ports, ferries, walking, cycling, micromobility, freight and intermodal transfer points.
 
 The Mobility Digital Twin may represent cross-mode dependencies and transfers. The Climate and Network Resilience Atlas may assess island isolation, airport and port disruption, surface access and alternative connections. The Mobility Observatory may analyse access to healthcare, education, employment, tourism and essential services across urban, rural and island regions. Infrastructure Monitor may cover public-facing asset lifecycle records for airports, aerodromes, ports and interchanges. All outputs must distinguish measured, authority-reported, modelled and inferred information, publish methodology and uncertainty, and avoid sensitive operational data.
+
+## Environmental exposure, infrastructure and active-mobility analysis
+
+The Climate and Network Resilience Atlas, Mobility Observatory and Infrastructure Monitor may incorporate the following connected analysis domains:
+
+- Street-level air-quality exposure, with clear separation between official station observations, forecasts and spatial models.
+- Strategic and municipal transport-noise exposure, preserving Lden/Lnight definitions, map edition and reference year.
+- Pedestrian heat and shade analysis, using appropriately resolved weather, building, canopy and solar inputs.
+- Drainage asset coverage and its relationship to observed flooding, flood-risk mapping and road-network vulnerability.
+- Roadside vegetation maintenance and verified visibility or access impacts.
+- Cycling-network continuity and traffic-stress analysis using a published, reproducible methodology.
+- School-street access and time-dependent restrictions as inputs to network accessibility analysis.
+- Ferry reliability and island-connectivity dependencies across mainland, Azores and Madeira.
+
+These are analytical extensions of existing systems, not separate digital twins, observatories or map databases. Each result must identify source, reference period, model version, geographic and temporal resolution, assumptions, uncertainty and validation status. Preserve observed baselines separately from modelled or hypothetical outputs. Do not claim causation, engineering certification or operational status without adequate evidence.
