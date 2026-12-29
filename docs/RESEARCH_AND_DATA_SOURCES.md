@@ -67,6 +67,10 @@ Portugal research starting points:
 
 Do not assume public availability grants redistribution rights. Record the licence, terms, update cycle, effective date, API availability, attribution requirements and permitted use for every aviation dataset. Separate passenger information from operational aeronautical information. See section 38 of the Additional Mobility Services specification.
 
+## Territorial and essential-service research
+
+Build a Portugal source register beyond transport. Investigate DGT, CAOP, SNIG and municipal GIS for boundaries, land use and planning; INE and Eurostat for population, housing and economic statistics; APA and SNIRH for water and environmental information; IPMA for weather and climate; ICNF and civil-protection authorities for forests, protected areas and hazards; ERSAR and water operators for public water and sanitation information; ERSE, DGEG, REN and E-REDES for energy context; ANACOM for public telecommunications coverage; SNS, education authorities and municipalities for essential destinations; Turismo de Portugal and heritage authorities for tourism and culture. Check each dataset's licence, resolution, update cadence, geographic coverage, API terms and personal-data restrictions. These are research leads, not blanket permission to reuse. See `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`.
+
 ## Whole-network mobility research
 
 Research each transport mode through its competent authorities and operators. In addition to road and public transport sources, assess official aviation, maritime, port, ferry, rail, walking, cycling, freight and accessibility datasets. For each dataset record geographic and temporal coverage, entity types, identifiers, update cadence, licence, attribution, permitted derivative use, API terms, data gaps and responsible publisher. Do not assume that a national portal contains complete regional or island coverage.
