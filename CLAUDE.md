@@ -13,6 +13,7 @@ Before planning or changing project files, read the relevant documents:
 - docs/AVIATION_COVERAGE_PLAN.md and section 38 of docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md before aviation, aerodrome, heliport, flight or airport work.
 - docs/CMR_DATA_FOUNDATION_SPECIFICATION.md for shared identities, multimodal network types and cross-mode transfer relationships.
 - docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md for land use, buildings, essential services, utilities, environment, hazards, economic activity, tourism, demographics and public planning records.
+- docs/PORTUGAL_TERRITORIAL_DATA_INVENTORY.md for Portuguese cross-sector source discovery, licence checks, geographic completeness and known dataset limitations.
 - docs/PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md before place, boundary, settlement, station, stop, timetable or public transport work.
 - docs/ROAD_SIGNAGE_SPECIFICATION.md and docs/SUPERVISED_DEVELOPMENT_WORKFLOW.md before signage or visual-reference work.
 - docs/MAP_SPECIFICATION.md before any map-related planning.
