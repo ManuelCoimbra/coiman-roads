@@ -135,3 +135,9 @@ CMR Wiki and approved data-research work may continue during this phase. Do not 
 ## Aviation data research and integration
 
 Aviation coverage is a cross-cutting research stream within the existing products. Research Portuguese aerodrome and heliport inventories, official aeronautical information, airport operators, passenger flight data, regional and island air links, airport ground access and source licences. This work does not change the FR map completion and CMR Maps port dependency. Do not begin flight-feed integrations, licensed indoor mapping or operational aviation functions without separate approval and safety review. See section 38 of the Additional Mobility Services specification.
+
+## Whole-network coverage and intermodal integration
+
+CMR coverage is not limited to road geometry. Research and documentation should account for the complete mobility system: roads, railways, public transport, airports and aerodromes, passenger and freight aviation, ports, ferries, walking, cycling, micromobility, parking, logistics and the places connected by these networks. Each mode has separate authority, operating rules, geometry, access controls, data quality and implementation gates.
+
+For Portugal, establish linked coverage inventories for transport facilities, services and interchanges across mainland Portugal, the Azores, Madeira and Porto Santo. Prioritise door-to-door connectivity and essential services, including healthcare, education, employment, tourism, freight and emergency response. Research and documentation can proceed while the FR map is being completed. CMR Maps implementation remains subject to the existing FR completion and approval dependency.
