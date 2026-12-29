@@ -127,3 +127,11 @@ The shared data foundation must model more than physically connected road segmen
 Use explicit transfer relationships between terminals, stations, stops, ferry berths, parking, pickup zones and public entrances. Transfer records need mode, direction, accessible path, minimum interchange time when officially published, CMR walking estimate, access restrictions, opening periods and source freshness. Preserve the difference between physical connectivity, scheduled service connectivity, ticket protection and a passenger's confirmed booking. Support freight and emergency-service relationships without exposing restricted operational details.
 
 The shared model must also connect transport facilities to administrative geography, settlements, hospitals, schools, employment areas, tourism destinations, logistics sites and essential services. Keep legal access, public access, operator permission and operational availability as separate properties.
+
+## Health observation entity family
+
+The shared foundation may represent private, permission-controlled health observations, medical-device sources, device status events, user-defined medication schedules, appointments, care relationships and consent records. Keep these records in a protected health-data domain, separate from public geographic entities, Wiki facts, map layers and public contributions.
+
+Health observations must retain source identity, original value and unit, measurement time, publication time where supplied, reception time, method, status, freshness, permission scope and transformation history. Do not treat health observations as public evidence for geographic claims. Do not expose them through public entity search or map APIs.
+
+The conceptual data model and integration boundary are defined in `docs/HEALTH_AND_MEDICAL_DEVICE_INTEGRATION_SPECIFICATION.md`. This addition does not authorise collection, synchronisation or production storage of health data.
