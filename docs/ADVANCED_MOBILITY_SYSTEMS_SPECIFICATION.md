@@ -94,3 +94,9 @@ Reuse stable identifiers, source records, temporal history, geometry and verific
 ## Aviation infrastructure and regional connectivity analysis
 
 Where source coverage and licences permit, the Mobility Digital Twin, Mobility Observatory, Climate and Network Resilience Atlas, Infrastructure Monitor and Mobility Dependency Analysis may include aerodromes, heliports, airport ground access, regional air links and island connectivity. Analyse public-service connectivity, resilience, accessibility, infrastructure lifecycle and dependencies without exposing sensitive operations or inferring flight safety. Keep passenger flight schedules separate from operational airspace and aircraft movement data. See section 38 of the Additional Mobility Services specification.
+
+## Whole-system mobility analysis
+
+Advanced CMR systems should assess the connected mobility ecosystem rather than treating roads as the only network. Where reliable and licensed data exists, include rail, public transport, airports, aerodromes, scheduled passenger flights, ports, ferries, walking, cycling, micromobility, freight and intermodal transfer points.
+
+The Mobility Digital Twin may represent cross-mode dependencies and transfers. The Climate and Network Resilience Atlas may assess island isolation, airport and port disruption, surface access and alternative connections. The Mobility Observatory may analyse access to healthcare, education, employment, tourism and essential services across urban, rural and island regions. Infrastructure Monitor may cover public-facing asset lifecycle records for airports, aerodromes, ports and interchanges. All outputs must distinguish measured, authority-reported, modelled and inferred information, publish methodology and uncertainty, and avoid sensitive operational data.
