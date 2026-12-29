@@ -52,7 +52,6 @@ Public documentation should support English and European Portuguese (PT-PT). Tec
 - [Provisional roadmap](docs/ROADMAP.md)
 - [Portugal coverage plan](docs/PORTUGAL_COVERAGE_PLAN.md)
 - [Portugal aviation coverage and facility inventory](docs/AVIATION_COVERAGE_PLAN.md)
-- [Portugal aviation coverage and facility inventory](docs/AVIATION_COVERAGE_PLAN.md)
 
 ### Product specifications
 - [CMR Maps](docs/MAP_SPECIFICATION.md)
