@@ -115,3 +115,7 @@ The CMR port must adapt the map to this shared data foundation. Do not copy FR-s
 Before implementation, approve the conceptual entity model, identifier strategy, temporal model, geometry standards, evidence model, licensing policy, technology choices, migration plan, backups, security and maintenance responsibilities.
 
 This specification is a design baseline for review. It is not a mandate to select a database, framework or storage technology prematurely.
+
+## Aviation entity family
+
+Add aviation facilities to the shared entity model, including airports, aerodromes, airfields, heliports, helipads, seaplane facilities, runways, landing areas, terminals, taxiways, aprons, stands, operators, airlines and scheduled flight services. Use stable identifiers and typed relationships. A flight service is a scheduled multimodal connection between facilities, not a road-network edge or a geometric flight path. Preserve facility classification, access restrictions, certification status, operational periods and source provenance. Separate current, historical and proposed aviation assets. See section 38 of the Additional Mobility Services specification.
