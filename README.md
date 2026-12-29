@@ -11,7 +11,7 @@ This public repository documents the concept and evolving plans. It is not a fin
 - **CMR Maps** — detailed geographical representation of road, rail, public transport, aviation, maritime, pedestrian, cycling and related infrastructure.
 - **CMR Navigation** — multimodal journey planning and ground navigation based on sufficiently verified network, service and operational data.
 - **CMR What If?** — a separate area for proposed, cancelled, delayed, modified or otherwise unbuilt infrastructure.
-- **CMR Those Old Times** — historical road encyclopaedia and time-aware map for exploring how roads and transport corridors changed across centuries.
+- **CMR Those Old Times** — historical transport encyclopaedia and time-aware map for exploring how roads, railways, ports, airports, ferry routes and public transport changed across centuries.
 
 ## CMR Those Old Times
 Explore the history of transport and infrastructure from prehistoric routes and Roman Hispania through Al-Andalus, the Portuguese Kingdom and overseas territories, the Republic, the dictatorship, the Carnation Revolution, Expo 98 and the present. Coverage includes roads, railways, ports, airports, airfields, ferry links, public transport and the places they connected. Historical coverage will use dated articles, mapped network states, a draggable timeline, manual date selection and curated historical events.
@@ -51,6 +51,7 @@ Public documentation should support English and European Portuguese (PT-PT). Tec
 - [Product requirements](docs/PRODUCT_REQUIREMENTS.md)
 - [Provisional roadmap](docs/ROADMAP.md)
 - [Portugal coverage plan](docs/PORTUGAL_COVERAGE_PLAN.md)
+- [Portugal aviation coverage and facility inventory](docs/AVIATION_COVERAGE_PLAN.md)
 - [Portugal aviation coverage and facility inventory](docs/AVIATION_COVERAGE_PLAN.md)
 
 ### Product specifications
