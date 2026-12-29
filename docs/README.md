@@ -1,5 +1,7 @@
 # CMR Documentation Index
 
+For Claude Code, use the [task-specific reading guide](development/task-guides/README.md). It maps each type of work to the smallest relevant set of canonical documents.
+
 This repository uses selective documentation loading. Start here, then open only the canonical files required for the task. Do not load every specification or inventory by default.
 
 ## Project and planning
