@@ -226,7 +226,7 @@ Fuel station and pump records require source, licence, geometry accuracy, verifi
 
 CMR Navigation must be designed for multilingual spoken guidance. The initial language plan should include:
 - European Portuguese (pt-PT).
-- British English (en-GB).
+- English (en).
 - Italian (it).
 - Spanish (es).
 - Brazilian Portuguese (pt-BR).
@@ -234,7 +234,7 @@ CMR Navigation must be designed for multilingual spoken guidance. The initial la
 - French (fr).
 - Indonesian (id).
 
-The project owner can record original voice-over and navigation guidance assets for all eight languages. Treat these recordings as first-party CMR voice packs, subject to recording, editing, pronunciation, terminology and quality review. Do not assume that one language's recordings can be reused for another language.
+The project owner can record original voice-over and navigation guidance assets for all eight languages. Label the English pack simply as English (en), not British English or another national English variant. The speaker's accent is individual and should be documented as speaker-specific pronunciation metadata rather than assigned a national dialect. Treat these recordings as first-party CMR voice packs, subject to recording, editing, pronunciation, terminology and quality review. Do not assume that one language's recordings can be reused for another language.
 
 ### Voice-pack structure
 
