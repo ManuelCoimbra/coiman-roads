@@ -120,3 +120,20 @@ Use the Portugal Territorial Data Inventory, sections 10 and 11, for the detaile
 - **Sport and recreation:** Lisbon, Oeiras and Águeda publish useful local facility examples. INE/IPDJ sports participation and municipal expenditure datasets provide aggregate context. No complete nationwide georeferenced sports-facility dataset with confirmed open reuse was established in this research pass. https://dados.gov.pt/pt/datasets/desporto-equipamentosfitness and https://dados.gov.pt/pt/datasets/equipamentos-jogo-recreio
 
 See sections 10 and 11 of the Portugal Territorial Data Inventory for limitations, readiness decisions and contact triggers.
+
+
+## Additional transport, maritime, utilities and emergency datasets, 29 December 2026
+
+- **IP national road network:** Shapefile, PT-TM06/ETRS89, CC BY 4.0, updated 15 April 2026; includes IP-managed and concessioned national roads. https://dados.gov.pt/pt/datasets/rede-rodoviaria-nacional/
+- **IP national railway network:** operational railway geometry, Shapefile, PT-TM06/ETRS89, CC BY 4.0, updated 15 April 2026. Not a timetable or live service feed. https://dados.gov.pt/pt/datasets/rede-ferroviaria-nacional/
+- **DGT transport network 1:200 000:** mainland road, rail, airport and maritime transport, CC BY 4.0, updated 3 December 2026. Regional-scale context only. https://dados.gov.pt/pt/datasets/redes-de-transporte-de-portugal-continental-1-200-000
+- **EuroGlobalMap Portugal 1:1 000 000:** transport and hydrography across mainland Portugal, Azores and Madeira, CC BY 4.0. National overview only. https://dados.gov.pt/pt/datasets/euroglobalmap-de-portugal-1-1-000-000
+- **TML Carris Metropolitana GTFS-derived data:** stop locations, route network and route shapes for AML, with CC BY 4.0 catalogue records and November 2026 updates. https://dados.gov.pt/pt/datasets/stops and https://dados.gov.pt/pt/datasets/rede-de-servicos-da-carris-metropolitana/
+- **Turismo de Portugal marinas and recreational ports:** GIS services expose existing marinas, ports and recreational docks, plus a Blue Flag layer. Service availability does not establish reuse rights. https://geo.turismodeportugal.pt/server/rest/services/TDP/OpenData_MarinasPortosDocas/MapServer
+- **APA urban-waste management zones:** high-value geospatial dataset updated March 2026, but licence unspecified. Do not ingest until resolved. https://dados.gov.pt/pt/datasets/residuos-urbanos-zonas-de-gestao-1
+- **APA ETAR dataset:** plant locations, capacity, treated load and treatment type. Catalogue licence records conflict and source data is old; verify the authoritative resource before use. https://dados.gov.pt/pt/datasets/etars-da-diretiva-das-aguas-residuais-urbanas-conjunto-de-dados-geografico-inspire
+- **ERSAR Dados+:** launched 15 September 2026, with service-quality indicators and infrastructure-management indicators; IQS data announced for 2024. This is performance context, not detailed public network geometry. https://www.ersar.pt/pt_site-comunicacao_site-noticias_Pagin_ERSAR_DadosMais_explora_informacao_setor.html
+- **Cascais fire brigade locations:** georeferenced local dataset, CC0, but its source period is 2019–2021 and it is not a national current register. https://dados.gov.pt/pt/datasets/bombeiros-1/
+- **ProCiv open occurrences:** catalogue record last updated June 2021. Do not treat it as a current live incident feed. https://dados.gov.pt/pt/datasets/prociv-ocorrencias-em-aberto/
+
+Detailed limitations and next checks are in sections 12 and 13 of the Portugal Territorial Data Inventory.
