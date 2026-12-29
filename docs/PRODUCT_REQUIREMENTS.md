@@ -3,7 +3,7 @@
 **Status: Concept-stage requirements, not proof of implementation.**
 
 ## Product model
-CMR consists of five product areas: CMR Wiki, CMR Maps, CMR Navigation, CMR What If? and CMR Those Old Times. They share a common geographical and mobility foundation with stable entity identifiers while retaining distinct purposes. The scope is multimodal: road, rail, public transport, aviation, maritime and ferry connections, walking, cycling, micromobility, freight, parking and connected places. Each mode keeps its own operational rules, geometry, access restrictions and data sources.
+CMR consists of four product areas: CMR Wiki, CMR Maps, CMR Navigation and CMR What If?. They share common geographical and mobility foundations with stable entity identifiers while retaining distinct purposes. CMR Those Old Times is a dedicated historical experience within the CMR ecosystem, not a fifth standalone product. The scope is multimodal: road, rail, public transport, aviation, maritime and ferry connections, walking, cycling, micromobility, freight, parking and connected places. Each mode keeps its own operational rules, geometry, access restrictions and data sources.
 
 ## CMR Wiki scope
 CMR Wiki covers transport infrastructure and mobility services, including roads, railways, airports, aerodromes, heliports, ports, ferry terminals, walking and cycling networks, logistics facilities, parking and mobility hubs. It also covers regions, municipalities, parishes, cities, towns, villages, settlements, boundaries, population, area, history, operators, networks, routes, stations, stops and access conditions. Its wider territorial context includes public-facing buildings and addresses, healthcare, education, civic services, utilities, environment, hazards, land use, planning, employment, industry, agriculture, tourism, culture and recreation. These records must remain source-backed, privacy-preserving and linked to mobility only through explicit relationships. Closed, abandoned and superseded infrastructure must remain documented as historical records.
@@ -33,7 +33,7 @@ Optional recurring-journey alerts may warn users the day before a disruption aff
 
 No production integrations, background tracking, news collection or automated extraction are authorised by this requirement. Source permissions, privacy design, confidence rules and operational ownership require project-owner approval. See docs/LIVE_DISRUPTION_INTELLIGENCE_SPECIFICATION.md.
 
-## CMR Those Old Times
+## Historical experience: CMR Those Old Times
 CMR Those Old Times is a dedicated historical road-infrastructure experience. It combines historical Wiki articles, a map with a draggable timeline and manual date selection, and curated historical events. It must distinguish documented facts, reconstructions and uncertain interpretations. Historical road states must never be silently presented as current infrastructure or used for active navigation. Its initial research focus is Portugal, with carefully scoped historical coverage of territories connected to Portuguese history. Spain and other countries may be considered as separate geographic expansions.
 
 ## Delivery order
