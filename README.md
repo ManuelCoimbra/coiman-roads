@@ -45,6 +45,14 @@ The first planned release focuses exclusively on Portugal: mainland Portugal, al
 ## Languages
 Public documentation should support English and European Portuguese (PT-PT). Technical specifications and AI coding-assistant instructions should be written in English.
 
+## Technical direction
+
+The selected development baseline uses TypeScript with React for web, Node.js with NestJS for the backend, Tauri 2 for desktop, Kotlin with Jetpack Compose for Android, Swift with SwiftUI for iOS, Python for geospatial data pipelines, SQL with PostgreSQL/PostGIS for canonical data, and Rust for measured performance-critical components.
+
+CMR Maps will be developed independently using MapLibre GL JS on web and desktop and MapLibre Native on mobile, subject to platform validation. CMR will own its geographic data model, road topology, data pipelines, tile publication, styles and validation. The Flags Revamp map renderer will not be ported and its completion is not a CMR dependency. Selected FR source datasets may be reused after provenance, licence, accuracy and suitability checks.
+
+The detailed stack, responsibilities, alternatives and implementation gates are defined in the [Platform Architecture and API Contracts specification](docs/PLATFORM_ARCHITECTURE_AND_API_CONTRACTS_SPECIFICATION.md).
+
 ## Documentation
 
 See the [complete documentation index](docs/README.md) for all specifications and canonical ownership.
