@@ -1,9 +1,17 @@
 # CMR Maps — Map Specification
 
-**Status: Future product specification. Map implementation is not authorised by this document.**
+**Status: Approved product and architecture direction. Map implementation is not authorised by this document.**
 
 ## Implementation gate
-Do not begin map implementation or port the existing Portugal map until the project owner explicitly authorises the work and approves the source map, data strategy and scope.
+CMR Maps will be developed as an independent CMR mapping system using MapLibre for rendering and the CMR Data Foundation for canonical geography. Do not port the Flags Revamp Canvas renderer or wait for the FR map to be completed. Do not begin production map implementation until the project owner explicitly authorises the scope, data sources, licences, architecture and validation plan.
+
+## Rendering and geographic architecture
+
+Use MapLibre GL JS for the web and React-based desktop clients, and evaluate MapLibre Native for Android and iOS. Use PostgreSQL/PostGIS as the canonical spatial store. CMR owns the geographic data model, source and licence records, road and path topology, tile-generation and publication pipeline, styles, feature interactions, editing workflows, validation and offline packaging.
+
+MapLibre supplies map rendering. It does not supply CMR's road network, verified geographic inventory, routing graph, source governance or complete map product. CMR should build these capabilities on top of the renderer rather than write a low-level renderer from scratch.
+
+The Flags Revamp project remains independent. CMR may reuse selected original geographic datasets, administrative boundaries, identifiers or processing techniques after checking source provenance, licences, positional accuracy, simplification and suitability. FR's generated flag-map geometry is simplified for visual presentation and must not be used for precise routing or topology. Completion of FR is not a CMR Maps dependency.
 
 ## Road geometry
 Represent individual carriageways where physically separate, directional roads, ramps, slip roads, roundabouts, service roads and connectors. Preserve correct topology and direction. Represent bridges, viaducts, tunnels, underpasses and elevated sections. Record elevation and vertical relationships where relevant.
