@@ -4,7 +4,7 @@
 
 ## 1. Scope
 
-CMR Wiki must document the geography and public transport of Portugal, not only its roads. Initial coverage includes mainland Portugal, all nine Azores islands, Madeira and Porto Santo. Spain is the next planned country after the first Portugal update. Other countries require separate research and approval.
+CMR Wiki must document the geography, public-facing destinations and transport systems of Portugal, not only its roads. It should connect settlements to healthcare, education, civic services, commerce, public spaces, tourism, utilities and environmental context where reliable, reusable information exists. The detailed cross-sector scope is defined in `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`. Initial coverage includes mainland Portugal, all nine Azores islands, Madeira and Porto Santo. Spain is the next planned country after the first Portugal update. Other countries require separate research and approval.
 
 ## 2. Administrative geography and settlements
 
@@ -267,6 +267,10 @@ See `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md` for Stop and Station Qu
 ## Aviation facilities and regional air connectivity
 
 Treat airports, aerodromes, regional airfields, heliports and other recognised aviation facilities as structured places, not merely points on a road map. Record authoritative identifiers, facility type, operator, ownership, certification or approval status, public access conditions, operating status, passenger facilities and landside connections. Include scheduled regional and inter-island air services in the multimodal service inventory where reliable operator data exists. Connect terminals to road, rail, bus, taxi/TVDE, ferry, walking, cycling, parking and accessible paths. Distinguish a passenger flight leg from a ground transport route. Prioritise mainland Portugal, the Azores, Madeira and Porto Santo. See section 38, Aviation, Aerodromes and Air Mobility Intelligence, for aerodrome infrastructure, passenger flight information, aviation data sources, ground access and strict aviation safety boundaries.
+
+## Essential destinations and territorial context
+
+Place records should connect to public-facing healthcare, education, social support, emergency-service locations, municipal services, libraries, markets, parks, beaches, heritage sites, employment areas and other useful destinations. Record official service identity, public entrance, opening hours, service conditions, accessibility, source and verification date where available. Keep service availability separate from building existence. Do not publish protected shelter details, personal service-user data or sensitive emergency operations. Utilities, environment, land use, hazards and aggregate demographic context follow the canonical territorial specification.
 
 ## Whole-network place and interchange coverage
 
