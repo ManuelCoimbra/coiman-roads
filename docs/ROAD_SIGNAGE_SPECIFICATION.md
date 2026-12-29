@@ -42,3 +42,6 @@ Chevron design and placement require additional supervision. The project owner h
 ## Supervised iteration
 Generate one bounded sign or junction example at a time. Present assumptions and sources. Incorporate owner corrections. Only owner-approved examples may become approved project references.
 
+## Public destination context
+
+Road-signage research should recognise destinations beyond transport interchanges, including hospitals, health centres, schools, universities, civic services, industrial areas, tourist attractions, heritage sites, parks, beaches and public facilities. Record only what the sign actually identifies, including wording, symbol, direction, distance and observation date. Do not infer a facility entrance, public access or service availability from a destination sign. The wider place and destination model is defined in `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`.
