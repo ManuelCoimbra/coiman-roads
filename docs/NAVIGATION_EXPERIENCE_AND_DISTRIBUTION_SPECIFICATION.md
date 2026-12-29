@@ -265,3 +265,68 @@ Review each language pack with native or suitably qualified reviewers before rel
 Maintain separate approved scripts and review records for pt-PT and pt-BR. Do not label a language pack complete until its scripts, recordings, dynamic speech behaviour, fallback and QA have passed review.
 
 No recording session, voice cloning, synthetic voice generation or external voice service is authorised by this specification. Any such use requires separate explicit approval from the project owner and appropriate consent and licensing.
+
+## 11. Voice personalities, playful delivery and local content
+
+Voice guidance must let users choose how the navigator communicates, independently of the selected language, voice recording and interface language. Treat personality as a presentation layer over approved navigation content. It must never alter manoeuvre meaning, road rules, distances, warnings, platform assignments or other factual instructions.
+
+### Personality modes
+
+Provide a considered set of selectable modes, with room for later additions:
+- **Professional:** concise, neutral, precise and formal.
+- **Casual:** relaxed, natural and conversational.
+- **Playful:** occasional humour, wordplay and light teasing.
+- **Friendly:** welcoming, warm and encouraging.
+- **Minimal:** only essential manoeuvres and safety-critical alerts.
+- **Enthusiastic:** energetic delivery without shouting or excessive excitement.
+- **Local:** locally relevant expressions, place references and approved facts.
+- **Custom:** user-adjustable combinations of delivery traits, humour frequency and local-content preferences.
+
+The final names, descriptions and available controls require project-owner review. Users must be able to preview a mode before selecting it. Voice personality must be optional, with a neutral default and a quick way to return to standard guidance.
+
+### Humour and interchangeable phrase variants
+
+Playful mode may use jokes, puns, cultural references and light situational remarks when they fit the language, region and context. For example, a Brazilian Portuguese voice might use the wordplay “Vire à direita para Tomar (lá ele)” when navigating to Tomar. Treat this as an illustrative, optional line, not a required or universally appropriate phrase.
+
+Every humorous or expressive line must have multiple approved alternatives, including straightforward non-joke variants. Track phrase IDs, language/locale, context, tone, content rating, approval status and usage history. Use rotation, cooldowns and repetition limits so the same joke does not recur on repeated journeys. Avoid repeating a line within a configurable period or journey. If no suitable unused line exists, use a clear ordinary instruction.
+
+Humour must never:
+- Replace, obscure, delay or change a navigation instruction.
+- Interrupt urgent safety alerts, hazard warnings, emergency instructions or complex manoeuvres.
+- Mock the driver, passengers, local residents or protected groups.
+- Depend on stereotypes, political persuasion, insults or sexual content.
+- Encourage speeding, risky manoeuvres or distraction.
+- Assume that every user understands a regional reference.
+
+Provide controls for humour frequency, local references and complete disablement. Suppress playful lines in serious or high-workload contexts, including complex junction approaches, immediate hazards, emergency diversions and repeated missed turns. Safety-critical guidance always takes priority.
+
+### City and locality greetings
+
+Where a journey enters a city, town, village or other mapped locality, the voice may optionally welcome the user or announce arrival. Examples include a short greeting, a locally relevant expression or a concise introduction to the place. Do not trigger a greeting at every administrative boundary or on every pass through the same locality.
+
+Allow users to control whether greetings are enabled, how often they occur and whether they apply only to major destinations, first visits or selected places. Avoid exposing inferred visit history. Any first-visit logic must be optional, privacy-preserving and based only on data the user has agreed to retain.
+
+### Local facts and cultural references
+
+The voice may share one or two short facts about a city or locality when the user enables local content. Facts may cover history, architecture, geography, culture, transport or notable infrastructure. Keep each spoken fact brief and separate from turn-by-turn instructions. Offer further reading in CMR Wiki when the user is not driving.
+
+Every fact requires a reliable source, date or period where relevant, editorial review, language/locale review and confidence status. Distinguish documented fact from disputed interpretation, legend or popular tradition. Do not present folklore as established history. Avoid sensitive or contentious topics unless they are relevant, well sourced and carefully contextualised.
+
+Do not play a fact while the driver needs immediate attention for a manoeuvre, hazard, lane choice or complex interchange. Queue it for a safer moment or omit it. Avoid repeating the same fact during a journey or within a configurable cooldown period.
+
+### Content selection and runtime controls
+
+The voice content engine must select a phrase using the active language pack, personality, location context, journey state, safety priority, recent phrase history and user settings. Keep all navigation facts and action semantics in structured data; personality templates may only change approved wording and delivery.
+
+Support:
+- Personality selection independent of language and voice.
+- Separate controls for humour, greetings and local facts.
+- Frequency limits and phrase cooldowns.
+- A neutral fallback for every optional expressive line.
+- Offline availability for downloaded, approved phrase packs.
+- User feedback for incorrect, repetitive, inappropriate or culturally unsuitable lines.
+- Content versioning, source records and editorial review.
+
+Dynamic names, road numbers, distances, times and other route values must retain their verified pronunciation and meaning across every personality. If a playful template cannot safely incorporate a dynamic value, use the standard instruction.
+
+The project owner must approve the initial personality catalogue, example scripts, humour policy, city-content rules and frequency defaults before implementation or recording. Each language requires suitable linguistic and cultural review. A speaker's ability to record a language does not replace independent review of its idioms, jokes, facts or translations.
