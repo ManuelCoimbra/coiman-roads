@@ -2,7 +2,7 @@
 
 **Project status: Concept stage. No production service is currently available.**
 
-Coiman Roads is a proposed multimodal infrastructure and mobility project within the Coiman ecosystem. Roads remain a core focus, alongside rail, public transport, aviation, maritime and ferry connections, walking, cycling, micromobility, freight, parking, accessibility and connected places. Its long-term vision is to connect an infrastructure encyclopaedia, detailed geographical data, multimodal journey planning and historical exploration through one shared, traceable foundation.
+Coiman Roads is a proposed multimodal infrastructure, mobility and territorial information project within the Coiman ecosystem. Roads remain a core focus, alongside rail, public transport, aviation, maritime and ferry connections, walking, cycling, micromobility, freight, parking and accessibility. CMR also documents the wider context around places and mobility, including public services, land use, buildings, utilities at safe public levels, environment, hazards, economic activity, tourism, housing, public spaces and planning. Its long-term vision is to connect an infrastructure encyclopaedia, detailed geographical data, multimodal journey planning and historical exploration through one shared, traceable foundation.
 
 This public repository documents the concept and evolving plans. It is not a finished product, live map or navigation service. No release dates are promised.
 
@@ -16,8 +16,8 @@ This public repository documents the concept and evolving plans. It is not a fin
 ## CMR Those Old Times
 Explore the history of transport and infrastructure from prehistoric routes and Roman Hispania through Al-Andalus, the Portuguese Kingdom and overseas territories, the Republic, the dictatorship, the Carnation Revolution, Expo 98 and the present. Coverage includes roads, railways, ports, airports, airfields, ferry links, public transport and the places they connected. Historical coverage will use dated articles, mapped network states, a draggable timeline, manual date selection and curated historical events.
 
-## Places and transport services
-CMR Wiki will document Portugal's regions, municipalities, parishes, cities, towns, villages and settlements, including mapped boundaries, population, area, history and notable infrastructure. It will cover road, rail, public transport, aviation, maritime and ferry facilities, operators, networks, routes, stations, stops and interchanges. Closed, abandoned and superseded infrastructure will remain documented as historical records.
+## Places, services and territorial context
+CMR Wiki will document Portugal's regions, municipalities, parishes, cities, towns, villages and settlements, including mapped boundaries, population, area, history and notable infrastructure. It will cover road, rail, public transport, aviation, maritime and ferry facilities, operators, networks, routes, stations, stops and interchanges. It will also connect places to public-facing healthcare, education, civic services, utilities, environmental information, hazards, land use, employment, industry, agriculture, tourism, culture and public spaces where reliable and reusable data exists. Closed, abandoned and superseded infrastructure will remain documented as historical records.
 
 Public transport data must distinguish published timetables, live predictions, observed operations and service alerts. Official operator sources take priority, with visible source and update times. Stale or missing live data must never be presented as an on-time service.
 
@@ -86,3 +86,7 @@ CMR Maps is also intended to be embeddable within CMR Wiki, reusing the same map
 ## Aviation and airport journeys
 
 CMR's planned scope includes airports, aerodromes, regional airfields, heliports, passenger flight connections, airport terminal information and ground access. Aviation records will connect to CMR Wiki, Maps, Navigation, What If? and Those Old Times. Passenger flight information requires authorised sources. CMR is not a pilot navigation or flight-safety service. See the [Aviation, Aerodromes and Air Mobility Intelligence specification](docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md).
+
+## Territorial context
+
+The cross-sector scope is defined in [Territorial Context and Essential Services](docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md). It connects mobility with land use, buildings, essential services, public utilities at safe levels of detail, environment, hazards, economy, tourism, housing, public events and planning. CMR remains focused on public-interest information and access, not private records or critical-infrastructure control.
