@@ -96,3 +96,13 @@ Petrol stations must be detailed navigation destinations. Map station entrances,
 CMR Navigation should initially plan voice guidance for European Portuguese, English, Italian, Spanish, Brazilian Portuguese, Catalan, French and Indonesian. The project owner can record original voice-over assets for all eight languages. Treat each language and regional variant as a separate versioned voice pack with approved scripts, pronunciation guidance, terminology, audio metadata, licence and review history.
 
 Allow voice language to be selected independently from interface language. Use recordings for stable guidance phrases and alerts. Use a controlled dynamic speech system for changing street names, distances, ETAs, prices, platform numbers and live information. Never silently switch language or dialect mid-instruction. Support preview, mute, volume and offline packs where permitted. Each language requires translation, pronunciation, naturalness and in-vehicle intelligibility review. Keep European and Brazilian Portuguese terminology separate. See docs/NAVIGATION_EXPERIENCE_AND_DISTRIBUTION_SPECIFICATION.md.
+
+## Navigation voice personalities and local content
+
+CMR Navigation must allow users to choose the delivery personality independently of voice language, recorded speaker and interface language. Planned modes include professional, casual, playful, friendly, minimal, enthusiastic, local and custom. Final names and controls require project-owner approval.
+
+Playful delivery may include jokes, wordplay and cultural references. Use multiple approved variants, cooldowns and repetition limits. Always provide straightforward non-joke alternatives. Humour must never alter or obscure navigation instructions, interrupt safety-critical guidance, distract during complex manoeuvres or encourage unsafe driving. Users control humour frequency and can disable it.
+
+Optionally welcome users to cities and localities and share one or two short local facts. Source and review every fact. Distinguish established history from folklore or disputed interpretations. Avoid repeating greetings and facts, and defer optional content when driving conditions require attention.
+
+Keep navigation instructions structured and factual. Personality changes wording and delivery only. See docs/NAVIGATION_EXPERIENCE_AND_DISTRIBUTION_SPECIFICATION.md for phrase rotation, local-content selection, safety suppression, privacy and approval requirements.
