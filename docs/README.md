@@ -43,7 +43,7 @@ This repository uses selective documentation loading. Start here, then open only
 - [Notifications](NOTIFICATIONS_AND_USER_PREFERENCES_SPECIFICATION.md)
 - [Offline and resilience](OFFLINE_AND_RESILIENCE_SPECIFICATION.md)
 - [Security and privacy](SECURITY_PRIVACY_AND_ACCOUNT_GOVERNANCE_SPECIFICATION.md)
-- [Internationalisation and localisation](INTERNATIONALISATION_AND_LOCALISATION_SPECIFICATION.md)
+- [Internationalisation](INTERNATIONALISATION_AND_LOCALISATION_SPECIFICATION.md)
 - [Journey wellbeing](JOURNEY_WELLBEING_EXPERIENCE_SPECIFICATION.md)
 - [Health and medical-device integration](HEALTH_AND_MEDICAL_DEVICE_INTEGRATION_SPECIFICATION.md)
 - [Entertainment and audio](ENTERTAINMENT_AND_AUDIO_EXPERIENCE_SPECIFICATION.md)
