@@ -80,9 +80,9 @@ Users should be able to switch between versions or overlay them. Each version mu
 - **CMR Maps** remains the map experience for existing and operational infrastructure.
 - **CMR What If?** provides the dedicated experience for proposed, cancelled, delayed, modified and never-built infrastructure.
 - Both experiences share the geographical foundation, base map context and stable references to real-world entities.
-- What If? features must not appear as operational roads in CMR Maps by default. If a future cross-product overlay is approved, it must be explicitly labelled and disabled by default.
+- What If? features must not appear as operational infrastructure or services in CMR Maps by default. If a future cross-product overlay is approved, it must be explicitly labelled and disabled by default.
 - What If? data must never be supplied to active routing or navigation as traversable infrastructure.
-- An approved project is still not an operational road. Only verified, completed and operational infrastructure may enter the active road network through the normal data validation process.
+- An approved project is still not operational infrastructure. Only verified, completed and operational assets or services may enter the relevant active network or service catalogue through the normal data validation process.
 
 ### Data and safety constraints
 
