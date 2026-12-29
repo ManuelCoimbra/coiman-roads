@@ -112,9 +112,7 @@ The CMR port must adapt the map to this shared data foundation. Do not copy FR-s
 
 ## 13. Implementation gates
 
-Before implementation, approve the conceptual entity model, identifier strategy, temporal model, geometry standards, evidence model, licensing policy, technology choices, migration plan, backups, security and maintenance responsibilities.
-
-This specification is a design baseline for review. It is not a mandate to select a database, framework or storage technology prematurely.
+Before implementation, approve the conceptual entity model, identifier strategy, temporal model, geometry standards, evidence model, licensing policy, migration plan, backups, security and maintenance responsibilities. The selected technology baseline is documented in the Platform Architecture and API Contracts specification: PostgreSQL/PostGIS, MapLibre, TypeScript, React, Node.js/NestJS, Kotlin, Swift, Python and selective Rust. Component-level choices still require validation and architecture decision records.
 
 ## Territorial context entity families
 
