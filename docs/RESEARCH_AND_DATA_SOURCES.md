@@ -110,3 +110,13 @@ The Portugal territorial inventory now records the following specific research f
 - **eBUPi GeoPortal:** launched March 2026, with a separate open-data channel. Check exact dataset terms and protect personal cadastral information. https://bupi.gov.pt/pt/publicacoes/ebupi-lana-geoportal-a-soluo-integrada-para-quem-procura-informao-geogrfica-e-estatstica-sobre-o-territrio-portugus
 
 Use the Portugal Territorial Data Inventory, sections 10 and 11, for the detailed source assessment, readiness table and next verification tasks. These sources improve discovery but do not establish national completeness or blanket permission to reuse.
+
+
+## Additional verified domains, 29 December 2026
+
+- **Employment and enterprises:** INE annual enterprise, establishment and employee statistics by economic activity and NUTS geography are published under CC BY 4.0 in the reviewed catalogue records. They are aggregate data, not a geocoded workplace register. https://dados.gov.pt/pt/datasets/empresas-n-o-4 and https://dados.gov.pt/pt/datasets/pessoal-ao-servico-n-o-das-empresas-11
+- **Agriculture and irrigation:** DGADR publishes geographic information and mapping for traditional irrigation and operating irrigation schemes. Its attribution requirement must be retained. Some related statistics are historical. https://www.dgadr.gov.pt/pt/dgadr/dados-abertos
+- **Bathing waters:** INE's annual APA bathing-water and quality-class indicators are CC BY 4.0 in the reviewed records, but they are counts by statistical geography, not beach coordinates. https://dados.gov.pt/pt/datasets/aguas-balneares-n-o-6
+- **Sport and recreation:** Lisbon, Oeiras and Águeda publish useful local facility examples. INE/IPDJ sports participation and municipal expenditure datasets provide aggregate context. No complete nationwide georeferenced sports-facility dataset with confirmed open reuse was established in this research pass. https://dados.gov.pt/pt/datasets/desporto-equipamentosfitness and https://dados.gov.pt/pt/datasets/equipamentos-jogo-recreio
+
+See sections 10 and 11 of the Portugal Territorial Data Inventory for limitations, readiness decisions and contact triggers.
