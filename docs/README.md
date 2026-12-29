@@ -1,72 +1,75 @@
 # CMR Documentation Index
 
-**Status: Canonical navigation index.** Technical specifications are written in English. Public summaries are maintained in English and European Portuguese.
+For Claude Code, use the [task-specific reading guide](development/task-guides/README.md). It maps each type of work to the smallest relevant set of canonical documents.
 
-Use this index to find the canonical owner of each requirement. A document may reference another domain but must not silently redefine its data model or rules. See the [Documentation Index and Dependency Register](DOCUMENTATION_INDEX_AND_DEPENDENCY_REGISTER.md) for ownership and change-control rules.
+This repository uses selective documentation loading. Start here, then open only the canonical files required for the task. Do not load every specification or inventory by default.
 
-## Project foundation
-- [Project Concept](PROJECT_CONCEPT.md)
-- [Product Requirements](PRODUCT_REQUIREMENTS.md)
-- [Roadmap](ROADMAP.md)
-- [Supervised Development Workflow](SUPERVISED_DEVELOPMENT_WORKFLOW.md)
-- [Flags Revamp Integration](FLAGS_INTEGRATION.md)
+## Claude task routing
+- [Task-specific document loading guide](development/task-guides/README.md). Load this only when selecting documents for a task.
 
-## Shared data and research
-- [CMR Data Foundation](CMR_DATA_FOUNDATION_SPECIFICATION.md)
-- [Data Standards](DATA_STANDARDS.md)
-- [Research and Data Sources](RESEARCH_AND_DATA_SOURCES.md)
-- [Portugal Territorial Data Inventory](PORTUGAL_TERRITORIAL_DATA_INVENTORY.md)
-- [Territorial Context and Essential Services](TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md)
-- [Portugal Coverage Plan](PORTUGAL_COVERAGE_PLAN.md)
-- [Portugal Coverage Metrics](PORTUGAL_COVERAGE_METRICS_SPECIFICATION.md)
-- [Aviation Coverage Plan](AVIATION_COVERAGE_PLAN.md)
+## Project and planning
+- [Project concept](PROJECT_CONCEPT.md)
+- [Product requirements](PRODUCT_REQUIREMENTS.md)
+- [Strategic roadmap](ROADMAP.md)
+- [Detailed milestone register index](DETAILED_MILESTONE_REGISTER.md)
+- [MVP and release acceptance criteria](MVP_AND_RELEASE_ACCEPTANCE_CRITERIA.md)
+- [Planning folder guide](planning/README.md)
 
-## Product and domain specifications
-- [CMR Maps](MAP_SPECIFICATION.md)
-- [Road Signage](ROAD_SIGNAGE_SPECIFICATION.md)
-- [Parking](PARKING_SPECIFICATION.md)
-- [Places and Public Transport](PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md)
-- [Journey Costs, Vehicles and Alerts](JOURNEY_COSTS_VEHICLES_AND_ALERTS_SPECIFICATION.md)
-- [Live Disruption Intelligence](LIVE_DISRUPTION_INTELLIGENCE_SPECIFICATION.md)
-- [Navigation Experience and Distribution](NAVIGATION_EXPERIENCE_AND_DISTRIBUTION_SPECIFICATION.md)
-- [Additional Mobility Services](ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md)
-- [Entertainment and Audio Experience](ENTERTAINMENT_AND_AUDIO_EXPERIENCE_SPECIFICATION.md)
-- [Journey Wellbeing Experience](JOURNEY_WELLBEING_EXPERIENCE_SPECIFICATION.md)
-- [Health and Medical Device Integration](HEALTH_AND_MEDICAL_DEVICE_INTEGRATION_SPECIFICATION.md)
-- [CMR What If?](WHAT_IF_SPECIFICATION.md)
-- [CMR Those Old Times](THOSE_OLD_TIMES_SPECIFICATION.md)
-- [Advanced Mobility Systems](ADVANCED_MOBILITY_SYSTEMS_SPECIFICATION.md)
+## Architecture and data foundations
+- [Platform architecture and API contracts](PLATFORM_ARCHITECTURE_AND_API_CONTRACTS_SPECIFICATION.md)
+- [Technology stack and frameworks](TECHNOLOGY_STACK_AND_FRAMEWORKS.md)
+- [CMR data foundation](CMR_DATA_FOUNDATION_SPECIFICATION.md)
+- [Data standards](DATA_STANDARDS.md)
+- [Data ingestion and lifecycle](DATA_INGESTION_AND_LIFECYCLE_SPECIFICATION.md)
+- [Architecture folder guide](architecture/README.md)
 
-## Architecture and technology
-- [Technology Stack and Frameworks](TECHNOLOGY_STACK_AND_FRAMEWORKS.md)
-- [Platform Architecture and API Contracts](PLATFORM_ARCHITECTURE_AND_API_CONTRACTS_SPECIFICATION.md)
-- [CMR Data Foundation](CMR_DATA_FOUNDATION_SPECIFICATION.md)
-- [Data Standards](DATA_STANDARDS.md)
+## Product areas
+- **Wiki:** [Editorial and content governance](WIKI_EDITORIAL_AND_CONTENT_GOVERNANCE_SPECIFICATION.md)
+- **Maps:** [Map specification](MAP_SPECIFICATION.md), [road signage](ROAD_SIGNAGE_SPECIFICATION.md), [parking](PARKING_SPECIFICATION.md)
+- **Navigation:** [Navigation index](products/navigation/README.md), [routing and journey engine](ROUTING_AND_JOURNEY_ENGINE_SPECIFICATION.md), [journey costs and vehicles](JOURNEY_COSTS_VEHICLES_AND_ALERTS_SPECIFICATION.md), [live disruptions](LIVE_DISRUPTION_INTELLIGENCE_SPECIFICATION.md)
+- **What If?:** [What If? specification](WHAT_IF_SPECIFICATION.md)
+- **Historical experience:** [Those Old Times](THOSE_OLD_TIMES_SPECIFICATION.md). This is a dedicated historical experience, not a fifth standalone product.
 
-## Application foundations
-- [Routing and Journey Engine](ROUTING_AND_JOURNEY_ENGINE_SPECIFICATION.md)
-- [Search, Geocoding and Discovery](SEARCH_GEOCODING_AND_DISCOVERY_SPECIFICATION.md)
-- [Application UX and Design System](APPLICATION_UX_AND_DESIGN_SYSTEM_SPECIFICATION.md)
-- [Data Ingestion and Lifecycle](DATA_INGESTION_AND_LIFECYCLE_SPECIFICATION.md)
-- [Platform Architecture and API Contracts](PLATFORM_ARCHITECTURE_AND_API_CONTRACTS_SPECIFICATION.md)
-- [Offline and Resilience](OFFLINE_AND_RESILIENCE_SPECIFICATION.md)
+## Mobility domain
+- [Mobility domain index](domains/mobility/README.md)
+- [Additional mobility services index](ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md)
 
-## Trust, quality and operations
-- [Accessibility and Inclusive Design](ACCESSIBILITY_AND_INCLUSIVE_DESIGN_SPECIFICATION.md)
-- [Security, Privacy and Account Governance](SECURITY_PRIVACY_AND_ACCOUNT_GOVERNANCE_SPECIFICATION.md)
-- [Testing, Acceptance and Quality Assurance](TESTING_ACCEPTANCE_AND_QUALITY_ASSURANCE_SPECIFICATION.md)
-- [Operations and Service Reliability](OPERATIONS_AND_SERVICE_RELIABILITY_SPECIFICATION.md)
-- [Performance and Resource Management](PERFORMANCE_AND_RESOURCE_MANAGEMENT_SPECIFICATION.md)
-- [Operational Cost and Sustainability](OPERATIONAL_COST_AND_SUSTAINABILITY_SPECIFICATION.md)
-- [MVP and Release Acceptance Criteria](MVP_AND_RELEASE_ACCEPTANCE_CRITERIA.md)
+## Shared capabilities
+- [UX and design system](APPLICATION_UX_AND_DESIGN_SYSTEM_SPECIFICATION.md)
+- [Accessibility](ACCESSIBILITY_AND_INCLUSIVE_DESIGN_SPECIFICATION.md)
+- [Accounts and personalisation](ACCOUNTS_SYNC_AND_PERSONALISATION_SPECIFICATION.md)
+- [Notifications](NOTIFICATIONS_AND_USER_PREFERENCES_SPECIFICATION.md)
+- [Offline and resilience](OFFLINE_AND_RESILIENCE_SPECIFICATION.md)
+- [Security and privacy](SECURITY_PRIVACY_AND_ACCOUNT_GOVERNANCE_SPECIFICATION.md)
+- [Internationalisation](INTERNATIONALISATION_AND_LOCALISATION_SPECIFICATION.md)
+- [Journey wellbeing](JOURNEY_WELLBEING_EXPERIENCE_SPECIFICATION.md)
+- [Health and medical-device integration](HEALTH_AND_MEDICAL_DEVICE_INTEGRATION_SPECIFICATION.md)
+- [Entertainment and audio](ENTERTAINMENT_AND_AUDIO_EXPERIENCE_SPECIFICATION.md)
 
-## Content and user experience
-- [Wiki Editorial and Content Governance](WIKI_EDITORIAL_AND_CONTENT_GOVERNANCE_SPECIFICATION.md)
-- [Accounts, Synchronisation and Personalisation](ACCOUNTS_SYNC_AND_PERSONALISATION_SPECIFICATION.md)
-- [Notifications and User Preferences](NOTIFICATIONS_AND_USER_PREFERENCES_SPECIFICATION.md)
-- [Internationalisation and Localisation](INTERNATIONALISATION_AND_LOCALISATION_SPECIFICATION.md)
-- [User Feedback and Support](USER_FEEDBACK_AND_SUPPORT_SPECIFICATION.md)
+## Data research
+- [Data research and sources index](RESEARCH_AND_DATA_SOURCES.md)
+- [Portugal coverage plan](PORTUGAL_COVERAGE_PLAN.md)
+- [Portugal coverage metrics](PORTUGAL_COVERAGE_METRICS_SPECIFICATION.md)
+- [Portugal territorial inventory index](PORTUGAL_TERRITORIAL_DATA_INVENTORY.md)
+- [Focused Portugal inventory files](data/README.md)
+- [Aviation coverage plan](AVIATION_COVERAGE_PLAN.md)
+- [Places and public transport](PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md)
+- [Territorial context and essential services](TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md)
 
-## Contribution
-- [Contributing](../CONTRIBUTING.md)
-- [Repository instructions](../CLAUDE.md)
+## Quality, operations and governance
+- [Testing and quality assurance](TESTING_ACCEPTANCE_AND_QUALITY_ASSURANCE_SPECIFICATION.md)
+- [Performance and resource management](PERFORMANCE_AND_RESOURCE_MANAGEMENT_SPECIFICATION.md)
+- [Operations and service reliability](OPERATIONS_AND_SERVICE_RELIABILITY_SPECIFICATION.md)
+- [Operational cost and sustainability](OPERATIONAL_COST_AND_SUSTAINABILITY_SPECIFICATION.md)
+- [User feedback and support](USER_FEEDBACK_AND_SUPPORT_SPECIFICATION.md)
+- [Supervised development workflow](SUPERVISED_DEVELOPMENT_WORKFLOW.md)
+- [Flags Revamp integration boundary](FLAGS_INTEGRATION.md)
+
+## Loading rules
+1. Read the smallest relevant specification first.
+2. Follow links only when the task crosses a documented dependency.
+3. For large inventories, use the index and open only the matching domain file.
+4. For milestones, load only the relevant period and parent milestone.
+5. Treat summaries and indexes as navigation aids, not replacements for canonical requirements.
+6. Do not duplicate canonical requirements in another document. Link to the owning specification.
+7. Update this index whenever a canonical document is added, renamed, moved or split.

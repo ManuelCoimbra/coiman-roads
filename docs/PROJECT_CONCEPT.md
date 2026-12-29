@@ -27,7 +27,7 @@ A dedicated experience for transport infrastructure and services that were propo
 
 **Critical separation rule:** What If? infrastructure must be visually and structurally separated from existing infrastructure. It must never enter operational networks or active navigation.
 
-### CMR Those Old Times
+## Historical experience: CMR Those Old Times
 A historical encyclopaedia and time-aware map for the evolution of transport infrastructure and services. Coverage includes roads, railways, ports, airports, aerodromes, heliports, ferry routes, public transport, historic vehicles and the settlements and regions they connected. Historical states must remain dated and separate from current operational networks.
 
 ## Initial geographical scope
@@ -54,7 +54,7 @@ This is a public planning repository. It does not announce that the products are
 
 ## Wider CMR ecosystem
 
-Beyond the five product areas, CMR may develop shared capabilities that make the geographical foundation useful to travellers, researchers, developers and public-interest organisations:
+Alongside the four product areas and shared foundations, CMR may develop shared capabilities that make the geographical foundation useful to travellers, researchers, developers and public-interest organisations:
 
 - Journey simulation for comparing routes, departure times, modes, vehicles, costs and clearly labelled hypothetical scenarios.
 - Infrastructure condition and maintenance records based on authorised inspections, published assessments and traceable observations.

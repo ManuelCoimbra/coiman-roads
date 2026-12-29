@@ -1,0 +1,21 @@
+# Data Documentation
+
+Start with [data standards](../DATA_STANDARDS.md), [data ingestion and lifecycle](../DATA_INGESTION_AND_LIFECYCLE_SPECIFICATION.md), and [research and data sources](../RESEARCH_AND_DATA_SOURCES.md). Then load only the relevant domain inventory.
+
+## Portugal inventory
+
+### Source register and coverage
+- [Source register and coverage](portugal/source-register-and-coverage.md)
+- [Territorial services and economy](portugal/territorial-services-and-economy.md)
+
+### Transport and public services
+- [Transport and public services](portugal/transport-and-public-services.md)
+- [Transport, environment and infrastructure index](portugal/transport-environment-and-infrastructure.md)
+- [Legal rules, tolls and audio sources](portugal/legal-tolls-and-audio.md)
+
+### Energy, territory and environment
+- [Energy, accessibility and protected areas](portugal/energy-access-and-protected-areas.md)
+- [Water, land use and tourism](portugal/water-land-and-tourism.md)
+- [Specialist mobility and environmental exposure](portugal/specialist-mobility-and-environmental-exposure.md)
+
+The [Portugal inventory index](../PORTUGAL_TERRITORIAL_DATA_INVENTORY.md) remains the top-level entry point. Legacy combined indexes are retained for link compatibility. Check source rights and approval status before acquisition or provider contact.
