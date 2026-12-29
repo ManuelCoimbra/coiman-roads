@@ -1,6 +1,6 @@
 # MVP and Release Acceptance Criteria
 
-**Status: Approved planning requirements.** This document does not set a launch date or authorise a release.
+**Status: Approved planning requirements.** Indicative release windows are recorded in section 9 and the roadmap. They are estimates, not commitments, and do not authorise a release.
 
 ## 1. Purpose
 
@@ -67,20 +67,44 @@ Smaller updates may be published between monthly milestones when they pass the r
 
 Maintain versioned release notes for each beta update. Products may follow different cadences and must not be held back by unrelated product readiness.
 
-## 9. Release candidate and public launch
+## 9. Indicative release windows
+
+The planned start of active project work is **1 January 2027 at 13:00 WET (Europe/Lisbon)**. Use the following estimates for planning and reassess them as evidence accumulates.
+
+| Release track | Indicative target |
+|---|---|
+| CMR Wiki internal alpha | Q2 2027 |
+| CMR Wiki limited pilot | Q3 2027 |
+| First public CMR beta, expected to be Wiki-led | Q4 2027–H1 2028 |
+| CMR Wiki stable release | H2 2028–2029 |
+| CMR Maps internal alpha | H2 2027–H1 2028, subject to its separate implementation approval |
+| CMR Maps regional beta | H2 2028–2029 |
+| CMR Maps stable release | 2029–2030 |
+| CMR Navigation internal alpha | 2028–2029 |
+| CMR Navigation closed beta | 2029–2030, subject to all navigation safety gates |
+| CMR Navigation public beta | 2030 or later |
+| Mature integrated Portugal platform | 2029–2030 or later |
+
+The first useful public CMR release is estimated for late 2027 to H1 2028. The estimates use the development pace demonstrated by Coiman IDE as a reference for delivery capacity, while accounting for CMR-specific geographic data, licensing, topology, legal, operational and safety dependencies. These dependencies make the estimates less predictable than ordinary application feature development.
+
+Products may release independently. CMR What If? and CMR Those Old Times may be delivered as bounded content-led experiences when their own source, editorial and acceptance requirements are met. Do not delay a ready product solely because another product is behind.
+
+These dates are planning ranges only. They are not deadlines, public launch announcements or permission to bypass acceptance criteria. Review them at monthly planning milestones and whenever scope, available development time, external data access or critical dependencies change. The project owner must approve each pilot, beta and stable release separately.
+
+## 10. Release candidate and public launch
 
 A release candidate requires completed acceptance tests, no unresolved blocking defects, documented known issues, security review, privacy review, accessibility evidence, licence approval, operational ownership, support arrangements and owner sign-off.
 
 Public launch additionally requires approved distribution, signing, update, rollback, status and incident processes.
 
-## 10. Feature maturity labels
+## 11. Feature maturity labels
 
 Use consistent states such as proposed, researched, specified, prototype, internally tested, owner-reviewed, release candidate, released, deprecated and withdrawn. A feature's presence in documentation must never imply implementation.
 
-## 11. Decision record
+## 12. Decision record
 
 Each release decision must record scope, excluded capabilities, evidence, risks, accepted limitations, test results, data coverage, responsible owner and explicit approval date.
 
-## 12. Dependencies
+## 13. Dependencies
 
 Depends on all product specifications, QA, Security, Operations, Coverage Metrics and Cost Sustainability. Release gates cannot be bypassed by roadmap pressure.
