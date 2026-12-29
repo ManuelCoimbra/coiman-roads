@@ -91,3 +91,9 @@ Never infer permission from missing data. Use explicit states for confirmed comp
 ## Aviation data and aerodrome records
 
 Aviation records require authoritative facility identifiers, legal classification, operator, access status, certification or approval status, operational dates, source authority, licence, publication and effective times, last verification, confidence and change history. Preserve AIRAC and other source-effective cycles where applicable. Keep AIP/eAIP, amendments, supplements, AIC, eVFR and NOTAM-derived information versioned and subject to source terms. Separate passenger-facing airport information from operational aeronautical information. Do not infer landing permission, runway suitability, obstacle clearance or flight safety. Do not redistribute protected charts or airport plans without permission. See section 38 of the Additional Mobility Services specification.
+
+## Multimodal data consistency
+
+Use distinct typed records for physical networks, scheduled services, transfers, tickets, reservations, access permissions and observed operations. A passenger flight or ferry service is a time-dependent connection between facilities, not a road segment. A route shown on a map does not prove a right of access, operational availability or a confirmed booking.
+
+Preserve each mode's authority, identifiers, source edition, effective period, retrieval time, verification date, licence, confidence and operational status. Never merge scheduled, predicted, confirmed and observed states. Keep passenger-facing service information separate from restricted aviation, maritime, rail and emergency operations. The canonical Portuguese aviation inventory and its source date are in `docs/AVIATION_COVERAGE_PLAN.md`.
