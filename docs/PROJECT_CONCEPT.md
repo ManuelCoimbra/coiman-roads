@@ -89,7 +89,7 @@ CMR Navigation follows the validated CMR map and network data. This sequence all
 
 CMR may investigate a network-scale Mobility Digital Twin, evidence-led Network Change Intelligence, a Climate and Network Resilience Atlas, a Road Safety Observatory, a Field Survey and Evidence Studio, an Infrastructure Carbon and Circularity Ledger and a Federated Mobility Data Exchange.
 
-These extend the existing product portfolio and shared data architecture. They are not additional top-level products. Detailed scope and boundaries are defined in the Advanced Mobility Systems specification. All remain concept-stage.
+These extend the existing product portfolio and shared data architecture. They are not additional top-level products. Detailed scope and boundaries are defined in the Advanced Mobility Systems specification. All are approved concepts at requirements level. Implementation, live data collection, partner integrations and operational control require separate approval and review.
 
 ## Additional planning, legal and data-governance capabilities
 
