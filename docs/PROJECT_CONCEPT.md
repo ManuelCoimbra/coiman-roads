@@ -48,3 +48,16 @@ Initial statuses:
 
 ## Project status
 This is a public planning repository. It does not announce that the products are implemented or available. Plans, features, technical choices and release targets may change after research and review.
+
+## Wider CMR ecosystem
+
+Beyond the five product areas, CMR may develop shared capabilities that make the geographical foundation useful to travellers, researchers, developers and public-interest organisations:
+
+- Journey simulation for comparing routes, departure times, modes, vehicles, costs and clearly labelled hypothetical scenarios.
+- Infrastructure condition and maintenance records based on authorised inspections, published assessments and traceable observations.
+- An optional private travel journal with manual recording and explicit controls for any automatic location-based collection.
+- Documented APIs, map embedding components, SDKs and licensed data exports for external developers.
+- Research into authorised connected-vehicle and vehicle-to-infrastructure information, without vehicle control or autonomous-driving functionality.
+- An aggregated Mobility Observatory for transport connectivity, accessibility and mobility research.
+
+These capabilities complement the shared geographical database, 3D infrastructure mapping, data-quality controls, CMR Journey Intelligence, CMR Maps, CMR Wiki, CMR What If? and CMR Those Old Times. They remain proposals until their individual data, licensing, privacy, security, operational and cost requirements have been reviewed and approved.
