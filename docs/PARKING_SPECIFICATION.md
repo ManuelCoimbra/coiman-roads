@@ -29,3 +29,27 @@ Extend parking records to regulated kerbside segments and individual bays where 
 Each rule needs geometry, road side, permitted vehicle/user category, days and hours, maximum duration, payment or permit requirement, effective dates, source and verification. Keep static legal rules separate from live occupancy. An empty kerb is not evidence that parking is legal. Navigation must use the correct access side and must not advise enforcement evasion.
 
 Research municipal rules individually. Do not assume a rule or permit from one municipality applies elsewhere. Link curbside segments to the shared road and parking entities rather than creating a separate parking map.
+## Parking permits, access credentials and payment accounts
+
+Keep parking infrastructure and legal parking rules separate from the user's permit or payment account. Link them through stable identifiers and jurisdiction-specific eligibility checks.
+
+Support structured records for:
+- Resident parking permits and assigned zones.
+- Company and professional permits.
+- Visitor permits and temporary authorisations.
+- Electric-vehicle parking entitlements, including Lisbon's Dístico Verde.
+- Accessible parking cards and reserved spaces.
+- Historic-area and other controlled-area access permits.
+- Loading/unloading, delivery, taxi, TVDE, school and event access.
+- Workplace, campus, residential garage, private car park and park-and-ride subscriptions.
+- Parking payment accounts and apps, including EMEL ePark, Via Verde Estacionar and other municipal/private providers.
+
+For each permit or account, record issuer, holder category, associated vehicle or registration plate where applicable, authorised area, exact entitlement, days/hours, maximum duration, fees, validity, renewal, conditions, source and last legal verification. Distinguish permission to enter, permission to stop, permission to load/unload, permission to park and tariff exemption. Do not infer one from another.
+
+Lisbon-specific research must distinguish:
+- EMEL Dístico de Residente, which applies to eligible residents within regulated parking areas and the assigned zone.
+- Dístico Verde, which is an electric-vehicle parking entitlement, not a general circulation permit or ZER exemption.
+- EMEL controlled-area and historic-neighbourhood access permits, which have different categories and access conditions.
+- Lisbon ZER circulation rules, which belong to the legal road-rule and vehicle-access model rather than the parking-permit model.
+
+Use official municipal and operator sources. Verify current regulations, tariffs, permit conditions and boundaries before routing or displaying eligibility. Never assume that a permit issued by Lisbon applies in another municipality.
