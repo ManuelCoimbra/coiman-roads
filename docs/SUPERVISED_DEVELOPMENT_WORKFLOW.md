@@ -3,7 +3,7 @@
 **Status: Required method for reference-sensitive work.**
 
 ## Purpose
-Use an iterative owner-reviewed process where visual or geographic accuracy matters, especially signage, chevrons, junction layouts and 3D infrastructure.
+Use an iterative owner-reviewed process wherever factual, legal, visual, geographic or operational accuracy matters. Examples include road geometry and signage, complex junctions, bridges and tunnels, station and terminal layouts, aerodrome mapping, public access paths, multimodal transfers and 3D infrastructure.
 
 ## Workflow
 1. Identify one bounded task and its acceptance criteria.
@@ -25,4 +25,4 @@ Use an iterative owner-reviewed process where visual or geographic accuracy matt
 Preserve the original example, feedback, changes, final status, reviewer and date. Do not treat repeated exposure to feedback as model training. Claude Code can use repository documentation and approved examples as project context, but this does not permanently train or modify the underlying model.
 
 ## Special controls
-Chevrons require closer review. Complex junctions, bridge decks, tunnel connections and lane transitions require geographic and source validation. Do not use What If? examples as operational infrastructure references. Never claim owner approval unless it was explicitly given.
+Chevrons require closer review. Complex junctions, bridge decks, tunnel connections, lane transitions, station interchanges, airport terminal access, aerodrome boundaries and multimodal transfer links require geographic and source validation. Aviation and other regulated transport domains also require competent-authority sources and specialist review. Never infer operational permission or safety from a visual reconstruction. Do not use What If? examples as operational infrastructure references. Never claim owner approval unless it was explicitly given.
