@@ -1,10 +1,62 @@
 # Provisional Roadmap
 
-**Planning document only. No dates or delivery commitments are implied. Major phase transitions require project-owner approval.**
+**Planning document only. Active project work is scheduled to begin on 1 January 2027 at 13:00 WET (Europe/Lisbon). The indicative release windows below are estimates, not delivery commitments. Major phase transitions and releases require project-owner approval.**
 
 ## Development strategy
 
 CMR Wiki, the shared data foundation and CMR Maps can be developed on their own schedules. CMR Maps will be an independent implementation using MapLibre and CMR-owned geographic data pipelines, not a port of the Flags Revamp renderer. FR completion is not a dependency. Selected FR source datasets and techniques may be reused after provenance, licensing, accuracy and suitability checks.
+
+## Progressive product releases and beta programme
+
+CMR should be released incrementally rather than waiting for every product, feature and Portuguese region to be complete. Each product may enter testing and beta independently when its own acceptance criteria and shared foundation gates are met. A beta release is a bounded, usable product increment, not a claim of complete national coverage.
+
+Use the following progression where appropriate:
+
+1. **Internal alpha:** validate core workflows with synthetic or approved test data, automated tests and controlled internal use.
+2. **Limited pilot:** invite a small, defined group to test a specific product, capability or geographic area. State the scope, known limitations and feedback channel.
+3. **Closed beta:** expand access after pilot findings have been addressed and the relevant beta acceptance criteria pass.
+4. **Public beta:** make a clearly labelled beta available to a wider audience when operational, privacy, security, accessibility, data-quality and support requirements are met.
+5. **Progressive coverage and maturity:** expand geographic coverage, data domains, platforms and capabilities in reviewed increments. Publish coverage gaps and feature maturity accurately.
+6. **Stable release:** remove the beta label only after the product-specific release acceptance criteria, operational readiness and explicit owner approval are satisfied.
+
+CMR Wiki, CMR Maps and CMR Navigation must have independent release tracks. A Wiki beta may precede a complete map. A Maps beta may cover selected areas before national coverage is achieved. Navigation must remain limited to regions, modes and journeys that pass its stricter topology, legal, operational-data and safety requirements. Do not expose unsupported areas or modes as if they were operational.
+
+The initial geographic objective remains Portugal: mainland Portugal, the nine islands of the Azores, Madeira and Porto Santo. Release coverage may grow region by region and domain by domain. A national release label must not imply complete coverage. Show the actual available geography, data domains, freshness and known gaps.
+
+### Beta release cadence
+
+Use a **monthly beta milestone** as the default planning and review rhythm. Each milestone should identify the changes, resolved issues, known limitations, coverage changes and next validation priorities. This is a coordination target, not a promise that every product must publish a new build every month.
+
+Publish smaller updates between milestones when they are ready and have passed the relevant checks. Release critical security fixes, serious defects, verified safety-related data corrections and urgent operational corrections without waiting for the monthly milestone. Do not release unfinished changes merely to maintain a weekly schedule.
+
+Keep release notes and version history for every published beta update. Where products have different readiness levels, publish them independently rather than holding one product back for another.
+
+### Project start and indicative release timeline
+
+The planned start of active CMR project work is **1 January 2027 at 13:00 WET (Europe/Lisbon)**. This is the planning baseline for the estimates below.
+
+The estimates use the development pace demonstrated by Coiman IDE as evidence that an initial useful CMR increment need not wait until 2029. They do not assume that CMR's geographic data acquisition, source licensing, topology validation, legal modelling, regional coverage and navigation safety work can progress at the same speed as IDE features.
+
+| Product or milestone | Indicative window | Expected scope |
+|---|---|---|
+| First active development cycle | January–March 2027 | Establish the working implementation plan, validate the shared data foundation, confirm the first bounded Wiki scope, and resolve the first implementation decisions. |
+| CMR Wiki internal alpha | Q2 2027 | Core article, source, search and editorial workflows using a small, reviewed dataset. |
+| CMR Wiki limited pilot | Q3 2027 | A controlled Portugal pilot with explicit geographic and content coverage. |
+| First public CMR beta | Q4 2027–H1 2028 | Most likely a Wiki-led release, with clearly stated coverage and limitations. Other products are not prerequisites. |
+| CMR Wiki stable release | H2 2028–2029 | Only after editorial governance, source quality, correction workflows, accessibility and operational requirements pass. |
+| CMR Maps internal alpha | H2 2027–H1 2028 | Map rendering, core geographic pipelines and a bounded test area, after the separate implementation gate is approved. |
+| CMR Maps regional beta | H2 2028–2029 | Validated regional coverage, expanding by area and data domain. |
+| CMR Maps stable release | 2029–2030 | A dependable map product with published coverage metrics. National completeness is not implied. |
+| CMR Navigation internal alpha | 2028–2029 | Routing and navigation simulations over validated networks, initially limited to suitable areas and modes. |
+| CMR Navigation closed beta | 2029–2030 | Controlled real-world testing only after topology, legal restrictions, operational data and safety gates pass. |
+| CMR Navigation public beta | 2030 or later | Wider access only for regions, modes and journeys that meet the stricter acceptance criteria. |
+| Mature integrated Portugal platform | 2029–2030 or later | Progressive integration of Wiki, Maps, Navigation and shared capabilities. Coverage and maturity will vary by product and region. |
+
+These windows are deliberately independent. Other content-led experiences may progress when their source and editorial requirements are ready; they do not need to wait for Navigation. Set their release timing when their first bounded scopes and acceptance criteria are defined.
+
+The first useful public CMR release is therefore estimated for **late 2027 to the first half of 2028**. A meaningful multi-product Portugal platform is estimated for **2029–2030 or later**. These are planning estimates, not promises. Data licences, external provider access, geographic validation, available development time, platform approval and safety reviews may move any window.
+
+Do not turn an estimated window into a release deadline. Reassess the estimates at each monthly planning milestone and whenever scope, dependencies or available development capacity changes. Beta stages and stable releases still require the acceptance criteria and explicit approvals defined in this roadmap and `docs/MVP_AND_RELEASE_ACCEPTANCE_CRITERIA.md`.
 
 ## Phase 0 — Governance and shared data foundation
 
