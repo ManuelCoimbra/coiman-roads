@@ -996,3 +996,59 @@ The official feed provides scheduled service data. The reviewed coverage documen
 - Preserve source editions and historical snapshots where legally permitted.
 - Verify coverage separately for mainland Portugal, the Azores, Madeira and Porto Santo.
 - Obtain project-owner approval before automated collection, paid services, partner agreements, personal-data processing or production integration.
+## 23. Portuguese toll exemptions, reductions and temporary suspensions
+
+This section is the source register for Portuguese toll benefits that depend on territory, vehicle category, professional activity, time or legal status. Toll rules must be mapped to exact motorway sections and effective periods. A motorway name alone is not sufficient to establish the geometry of an exemption.
+
+### 23.1 Alentejo residence and registered-office exemption
+
+- **Law 73-A/2025, Article 203:** https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096
+- **Ordinance 131/2026/1:** https://diariodarepublica.pt/dr/detalhe/portaria/131-2026-1078137066
+
+The exemption applies to natural persons residing and legal persons headquartered in the relevant areas:
+- A6, from the A2/A6/A13 junction to Caia, for Alto Alentejo and Alentejo Central (NUTS III).
+- A2, from the A2/A6/A13 junction to Almodôvar, for Baixo Alentejo and Alentejo Litoral (NUTS III).
+
+The legal condition is residence or registered office. Employment in the region alone is not sufficient. Applicants need an electronic toll-service contract and must request association of the on-board device with the exemption. The application requires vehicle registration evidence or the prescribed leasing documentation. Approval takes effect from the application date and lasts one year. Supporting documents must be resubmitted annually before expiry. Vehicles must use electronic toll lanes on the affected sections.
+
+The statutory area definitions must be represented as versioned territorial boundaries. Do not assume that a municipality's practical travel patterns override the published NUTS III eligibility criteria. If legislation later changes the eligible municipalities or boundaries, preserve both versions and their effective dates.
+
+### 23.2 General toll abolition
+
+- **Law 37/2024, consolidated version:** https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2024-875716621
+- **Law 73-A/2025, Article 258:** https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096
+
+Tolls were abolished on legally designated sections of A4 (Transmontana and Marão Tunnel), A13 and A13-1 (Pinhal Interior), A22 (Algarve), A23 (Beira Interior), A24 (Interior Norte), A25 and A28 (selected Litoral Norte sections). From 1 January 2026, the A25 is explicitly toll-free across its entire length. On the A28, the identified sections are Esposende–Antas and Neiva–Darque. For the other motorways, validate the exact legally covered sections against the current consolidated law and concession/road-authority records before publishing route-level claims.
+
+### 23.3 Temporary heavy-vehicle suspensions
+
+- **Law 73-A/2025, Article 204:** https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096
+
+The law suspends toll collection for heavy vehicles on:
+- A41, pending completion of the specified traffic study.
+- A19, São Jorge–Leiria Sul, and A8, Leiria Sul–Pousos, pending completion of the study concerning traffic effects around the Batalha Monastery.
+
+These are conditional temporary suspensions, not general toll abolition. Record the statutory vehicle definition, road geometry, legal start date, study completion status and resulting end date. Do not infer heavy-vehicle eligibility from a toll-class label without checking the applicable legal definition.
+
+### 23.4 Professional goods and passenger transport reductions
+
+- **Ordinance 418/2023:** https://diariodarepublica.pt/dr/detalhe/portaria/418-2023-229857694
+
+The Ordinance defines reductions for eligible class 2, 3 and 4 vehicles assigned to qualifying professional goods transport or public/contracted passenger transport on its specified motorway sections. The underlying reduction is 65% on the sections identified in the Ordinance. An additional 40% discount applies to the resulting toll amount on weekdays from 20:00 to 07:59, Saturdays, Sundays and national public holidays. No additional 40% discount applies on weekdays from 08:00 to 19:59. An electronic toll device and prescribed proof of the qualifying transport activity are required.
+
+This is a route- and time-limited professional regime. It is not a general discount for every company vehicle or every motorway. The exact sections and legal conditions must be read from the current regulation and annexes.
+
+### 23.5 Data and legal-maintenance requirements
+
+For every toll rule, retain the legal act and article, consolidated version, publication and effective dates, exact segment geometry, direction where relevant, vehicle and user eligibility, evidence requirements, time/calendar conditions, calculation order, renewal and termination conditions, source authority and last verification.
+
+Maintain separate states for:
+- General toll abolition.
+- Individual or company territorial exemption.
+- Professional transport reduction.
+- Temporary vehicle-category suspension.
+- Other concession, subscription or account discount.
+
+Do not confuse a lower tariff, a conditional suspension, an exemption requiring enrolment and a toll-free road. Do not infer entitlement from a user's workplace, employer location, vehicle registration location or electronic toll device alone.
+
+No complete nationwide register of all individual toll benefits should be assumed to exist. Coverage must be established from current legislation, official concession data and toll-provider procedures. Monitor annual budget laws and amendments because territorial boundaries, road sections and benefit periods can change.
