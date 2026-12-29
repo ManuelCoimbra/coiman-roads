@@ -285,3 +285,9 @@ See docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md section 37 and docs/PARKI
 ## Airport and aviation journey costs
 
 Extend full-journey cost comparison to include flight fares and fees only when a current provider quote or authorised fare source exists. Separate airfare, baggage, seat selection, airport transfers, parking, rental vehicles, tolls, public transport and other charges. Distinguish an indicative fare from a live quote and a confirmed booking. Include regional and inter-island flights in multimodal comparisons where schedules and fares are reliable. Never estimate an unavailable airfare as zero. See section 38 of the Additional Mobility Services specification.
+
+## Full multimodal cost comparison
+
+Total journey costs should include passenger flight and ferry fares where reliable current prices or authorised quotes exist. Separate base fare, taxes and mandatory charges, baggage, seat selection, payment fees, airport or port transfers, parking, rental vehicles, tolls and ground transport. Show currency, passenger category, fare conditions, baggage assumptions, quote time, validity and whether the price is indicative, quoted or booked. Compare the complete door-to-door cost across available modes, not only the price of an individual flight or surface leg.
+
+Never estimate an unavailable airfare or ferry fare as zero. Do not imply that a displayed fare is still purchasable after its quote validity expires. Keep ticket purchase and booking confirmation within authorised provider integrations.
