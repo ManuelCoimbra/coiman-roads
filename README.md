@@ -35,9 +35,9 @@ A configurable alert system will cover speed limits, average-speed enforcement, 
 The first planned release focuses exclusively on Portugal: mainland Portugal, all nine islands of the Azores, and Madeira including Porto Santo. Spain is the next planned country after the first Portugal update. Other international expansion will follow separate country research and approval.
 
 ## Core principles
-- Plans remain provisional until approved.
+- All concepts currently documented are approved at concept and requirements level. This does not authorise implementation, production integrations, paid services, background data collection or public releases.
 - Factual datasets must have traceable sources and licence information.
-- Never invent missing road geometry, signs, dimensions or infrastructure details.
+- Never invent missing infrastructure, service, geometry, access, timetable or operational details.
 - Hypothetical infrastructure must be separate from operational infrastructure.
 - **CMR What If? data must never be used for active navigation.**
 - Public accessibility does not automatically grant reuse rights. Check each source's licence and terms.
