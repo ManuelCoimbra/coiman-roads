@@ -131,3 +131,7 @@ CMR Wiki and approved data-research work may continue during this phase. Do not 
 - Detailed routing depends on validated CMR network topology and mode-specific quality thresholds.
 - Navigation launch depends on reliable map coverage, routing, operational data and safety review.
 - Historical and hypothetical infrastructure must remain separate from operational routing at every stage.
+
+## Aviation data research and integration
+
+Aviation coverage is a cross-cutting research stream within the existing products. Research Portuguese aerodrome and heliport inventories, official aeronautical information, airport operators, passenger flight data, regional and island air links, airport ground access and source licences. This work does not change the FR map completion and CMR Maps port dependency. Do not begin flight-feed integrations, licensed indoor mapping or operational aviation functions without separate approval and safety review. See section 38 of the Additional Mobility Services specification.
