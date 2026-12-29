@@ -32,3 +32,7 @@ Where roads approach or cross the Spanish border, document the Portuguese-side n
 
 ## Islands
 Plan island coverage independently so ferry connections, geographic separation and local road classifications are represented correctly. Do not treat maritime links as road segments.
+
+## Aviação e aeródromos
+
+Inventariar aeroportos, aeródromos civis, campos de aviação, pistas de ultraleves e heliportos em Portugal continental, Açores, Madeira e Porto Santo. Distinguir classificação legal, entidade gestora, certificação ou autorização, estado operacional, condições de acesso público e período de validade. Incluir ligações aéreas regionais e interilhas quando existam dados fiáveis. Relacionar cada instalação com os acessos rodoviários, transportes públicos, estacionamento, zonas de largada e recolha, acessibilidade e ligações a outros modos. Usar ANAC, NAV Portugal AIS e os operadores aeroportuários como pontos de partida, verificando licenças, direitos de reutilização e atualidade. Não presumir que uma instalação está aberta ao público ou autorizada para qualquer tipo de operação. Ver a secção 38 da especificação de serviços adicionais.
