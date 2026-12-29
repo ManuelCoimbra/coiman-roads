@@ -295,3 +295,75 @@ Never estimate an unavailable airfare or ferry fare as zero. Do not imply that a
 ## Journey costs and essential destinations
 
 Journey planning may target healthcare, education, employment, civic services, shopping, tourism, recreation, public events and other essential destinations. Where relevant, include verified parking tariffs, access charges, public transport fares, tolls, charging/fuel costs and booking fees. Do not estimate service eligibility, appointment cost or benefits unless an authorised source provides the applicable information. Link destination records and territorial context through the canonical specification in `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`.
+## Portugal toll exemptions, reductions and suspensions
+
+The toll-cost engine must apply Portuguese toll benefits as legally versioned rules attached to exact road segments, vehicle categories, users or organisations, credentials and effective periods. Do not model all benefits as a generic discount.
+
+### Alentejo residence and company-headquarters exemption
+
+Under Article 203 of Law 73-A/2025 and Ordinance 131/2026/1, eligible natural persons must have their residence in the relevant area. Eligible legal persons must have their registered office there. Employment in Alentejo, without qualifying residence or company headquarters, does not establish eligibility.
+
+- A6: between the A2/A6/A13 junction and Caia. The eligible area is Alto Alentejo and Alentejo Central (NUTS III).
+- A2: between the A2/A6/A13 junction and Almodôvar. The eligible area is Baixo Alentejo and Alentejo Litoral (NUTS III).
+- The exemption requires enrolment in an electronic toll service, association of the on-board device with the exemption and vehicle registration evidence.
+- The exemption takes effect from the application date and lasts one year. Supporting documents must be resubmitted annually in advance of expiry.
+- Eligible vehicles must use electronic toll lanes on the relevant sections.
+
+Sources:
+- Law 73-A/2025, Article 203: https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096
+- Ordinance 131/2026/1: https://diariodarepublica.pt/dr/detalhe/portaria/131-2026-1078137066
+
+### General toll abolition
+
+Law 37/2024, as amended by Law 73-A/2025 with effect from 1 January 2026, removes toll charges on legally designated sections of:
+- A4, Transmontana and Marão Tunnel.
+- A13 and A13-1, Pinhal Interior.
+- A22, Algarve.
+- A23, Beira Interior.
+- A24, Interior Norte.
+- A25, across its entire length from 1 January 2026.
+- A28, between Esposende and Antas, and between Neiva and Darque.
+
+The legal scope must be represented by the exact affected sections and effective dates. Do not infer that every concession section of a named motorway is toll-free unless the current legal text confirms it.
+
+Sources:
+- Law 37/2024, consolidated version: https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2024-875716621
+- Law 73-A/2025, Article 258: https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096
+
+### Temporary heavy-vehicle toll suspensions
+
+Article 204 of Law 73-A/2025 establishes temporary suspensions pending specified studies:
+- A41: toll collection is suspended for heavy vehicles until the relevant traffic study is completed.
+- A19: between São Jorge and Leiria Sul (A8/A19 junction), and A8: between Leiria Sul and Pousos, toll collection is suspended for heavy vehicles until the study concerning traffic effects around the Batalha Monastery is completed.
+
+These are temporary, vehicle-category-specific suspensions. Do not convert them into permanent toll abolition or assume that a toll-class number alone proves legal heavy-vehicle eligibility. Store the statutory vehicle definition, segment geometry, study status and suspension end condition.
+
+Source: https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096
+
+### Professional goods and passenger transport reductions
+
+Ordinance 418/2023 establishes a separate modulation regime for eligible class 2, 3 and 4 vehicles assigned to professional goods transport or public/contracted passenger transport on its listed motorway sections:
+- The underlying 65% reduction applies on the sections specified in the Ordinance.
+- An additional 40% discount applies on the resulting toll amount on weekdays from 20:00 to 07:59, and on Saturdays, Sundays and national public holidays.
+- The daytime weekday period from 08:00 to 19:59 receives no additional 40% discount.
+- An electronic toll device and the required transport activity documentation are mandatory.
+- The 40% discount is not a nationwide professional discount. It applies only to the legally listed sections and qualifying operations.
+
+Source: https://diariodarepublica.pt/dr/detalhe/portaria/418-2023-229857694
+
+### Calculation and presentation rules
+
+For every toll segment, retain:
+- Gross tariff and vehicle class.
+- Legal rule identifier, source and version.
+- Segment geometry and direction where relevant.
+- Eligibility basis: residence, registered office, vehicle category, professional activity, general abolition or another verified legal basis.
+- Required evidence, electronic device and enrolment state.
+- Effective-from and effective-until dates, including conditional expiry events.
+- Time window, calendar and public-holiday rules.
+- Exemption or reduction amount, residual charge and applicable fees.
+- Verification status and last legal review.
+
+Show the normal tariff, each applicable reduction or exemption, and the final estimated charge separately. Apply compatible rules in the legally prescribed order. Do not stack benefits unless the law explicitly permits it. If the user's eligibility, registration or evidence is unknown, show the benefit as unverified and calculate a separate standard-cost scenario. Never assume that living, working or owning a vehicle in a region is sufficient without the exact statutory condition.
+
+The legal source register and territorial boundaries are maintained in docs/PORTUGAL_TERRITORIAL_DATA_INVENTORY.md. The routing engine must consume these rules before route scoring.
