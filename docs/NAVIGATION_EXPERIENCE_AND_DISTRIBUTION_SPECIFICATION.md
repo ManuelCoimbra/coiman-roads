@@ -444,3 +444,97 @@ Student Mode must not assume a user's age, school enrolment, university enrolmen
 ## 14. Feature lifecycle and implementation gates
 
 All capabilities in sections 11–13 are concept-stage requirements. Before implementation, create feature-level specifications with user stories, data dependencies, coverage expectations, privacy assessment, safety analysis, accessibility requirements, test cases, failure states and measurable acceptance criteria. Prioritise core reliability, accurate data and safe interaction over feature count. Project-owner approval remains required for architecture, production data access, background processing, user profiling, external integrations and release.
+
+## 15. CMR Journey Simulator
+
+CMR Journey Simulator is a planning and comparison environment, not a replacement for live navigation. It lets users test alternative journey conditions before choosing a plan.
+
+Support simulations for:
+- Different departure times and arrival deadlines.
+- Alternative routes, modes and vehicle profiles.
+- Toll avoidance, fuel/energy choices and parking options.
+- Adding, removing or reordering optional stops.
+- Different dwell times and opening-hour constraints.
+- Public transport timetable changes, missed connections and service disruptions.
+- Hypothetical road closures or incidents, clearly labelled as scenarios rather than current events.
+- Weather scenarios only when supported by a documented forecast or a clearly labelled user-defined assumption.
+
+For every simulation, show assumptions, data timestamps, uncertainty and comparable outputs: travel time, arrival window, distance, itemised cost, transfers, walking distance, accessibility constraints and reliability indicators where evidence supports them. Keep simulated conditions separate from current operational status. Never present a hypothetical closure, delay or route as a live fact.
+
+Where users later choose to compare predictions with completed journeys, make that comparison optional and privacy-preserving. Do not retain precise location traces by default. Use actual journey outcomes only with explicit consent and explain the limits of comparing estimates with observed results.
+
+## 16. CMR Infrastructure Monitor
+
+CMR Infrastructure Monitor is a cross-product capability for documenting the condition, inspection and maintenance history of physical transport infrastructure. It complements CMR Maps and CMR Wiki; it is not an assumption that CMR has authority to inspect or certify infrastructure.
+
+Potential asset classes include roads, pavements, bridges, viaducts, tunnels, retaining structures, railway infrastructure, traffic signals, crossings, signage, bus stops, cycle infrastructure and public parking facilities.
+
+Where reliable and lawfully reusable information exists, records may include:
+- Asset identity, type, owner or responsible authority where known.
+- Construction, opening, modification and closure dates.
+- Inspection events, inspection authority and publication date.
+- Published condition assessments and their rating methodology.
+- Maintenance, repair and renewal works.
+- Defects or damage reports, with location, observation time, evidence and status.
+- Temporary restrictions and operational consequences.
+- Source, licence, confidence, review history and next known inspection date.
+
+Keep official inspections, authority statements, contractor information, field observations, photographs and community reports as distinct evidence classes. A user report may create a provisional observation, never an official engineering assessment. Do not invent structural condition, load capacity, safety status or maintenance priority. Do not publish sensitive security or operational details. Any professional asset-management use requires separate authority agreements, validated workflows and liability review.
+
+## 17. CMR Travel Memory
+
+CMR Travel Memory is an optional personal travel journal. Users may manually save completed journeys, roads, municipalities, stations, destinations, photographs, notes and favourite routes. The feature may provide personal summaries such as distance travelled, places visited and transport modes used, provided the underlying data is available and the calculation method is clear.
+
+Manual entry must work without background tracking. Automatic journey recording, location history and route reconstruction require separate explicit opt-in, clear retention periods and privacy review. Provide controls to inspect, edit, export, pause and delete records. Minimise precise location retention, protect shared-device privacy and never sell journey histories or use them for advertising. Do not expose home, school, workplace or recurring routines by default.
+
+Travel Memory must remain distinct from operational Navigation history, recurring-journey detection, disruption alerts and community contributions. A private travel record must never become public map data without a separate deliberate contribution action and review.
+
+## 18. CMR Open Ecosystem and developer interfaces
+
+CMR should plan a documented, permission-aware interface for external applications, researchers and public-interest projects to use approved CMR data and capabilities.
+
+Potential interfaces include:
+- Versioned read APIs for places, roads, infrastructure, public transport and historical records.
+- Routing and journey-estimate APIs when the relevant services are mature.
+- Map embedding components and SDKs.
+- Downloadable data snapshots and documented export formats.
+- Stable entity identifiers, change feeds and deprecation policies.
+- Developer documentation, examples, sandbox data and service-status information.
+
+Do not promise unrestricted or free access before hosting, capacity, abuse prevention, support, licensing and sustainability have been assessed. Apply source licences and attribution to every exported dataset and API response. Protect personal, restricted, security-sensitive and commercially licensed information. Use authentication, scoped permissions, rate limits, versioning, audit logs and clear service limits where appropriate. Public APIs must not expose individual journey histories or private user reports.
+
+The project owner must approve API terms, data licences, availability commitments, quotas, authentication and operational costs before public launch.
+
+## 19. CMR Cooperative Mobility and connected infrastructure research
+
+Research future integration with connected vehicles and roadside infrastructure, including vehicle-to-infrastructure and vehicle-to-network information, where standards, hardware, operators and legal permissions support it.
+
+Potential use cases include receiving authorised signal phase and timing information, road hazard messages, work-zone warnings, temporary restrictions, road weather observations and infrastructure status. Evaluate relevant standards and deployments before selecting technologies. Treat vehicle-provided information as untrusted until validated and authenticated.
+
+CMR must not assume that ordinary traffic signals broadcast data, that vehicles expose a particular interface, or that a public feed exists. Do not issue control commands to vehicles or infrastructure. Do not build automated driving or safety-critical control functions under the Navigation product. Any future integration requires threat modelling, authentication, integrity checks, latency/failure analysis, privacy review, interoperability testing and approval from relevant infrastructure and vehicle operators.
+
+## 20. CMR Mobility Observatory
+
+CMR Mobility Observatory is an optional research and public-information capability using aggregated, appropriately anonymised mobility and infrastructure data to describe accessibility and transport patterns.
+
+Potential analyses include:
+- Public transport and road connectivity by locality.
+- Access to essential services within defined travel-time ranges.
+- Differences between peak and off-peak journey times.
+- Service coverage, frequency and interchange quality.
+- Accessibility gaps and step-free network coverage.
+- Road, pedestrian and cycling network continuity.
+- Changes in mobility access over time.
+- Differences between urban, suburban, rural and island communities.
+
+Use official statistics, open datasets, operator information and properly licensed aggregate datasets wherever possible. Distinguish observed measurements, modelled accessibility and statistical estimates. Publish methodology, geographic resolution, reference periods, coverage gaps and uncertainty. Avoid claims about individual behaviour or small groups. Apply privacy thresholds and aggregation safeguards to prevent re-identification. Do not create individual movement profiles or sell mobility analytics.
+
+## 21. Cross-feature boundaries and delivery safeguards
+
+- Journey Simulator scenarios must never be confused with live incidents or operational routes.
+- Infrastructure Monitor observations must never be presented as certified inspections unless the source is an authorised inspection record.
+- Travel Memory is private by default and separate from community map editing.
+- Open Ecosystem interfaces expose only approved, licensed and privacy-safe data.
+- Cooperative Mobility is research and authorised data integration, not vehicle control or autonomous driving.
+- Mobility Observatory uses aggregated data and published methodology, never individual journey trails.
+- All six capabilities remain concept-stage proposals. Each requires its own data, legal, privacy, security, safety, operational and cost assessment before implementation.
