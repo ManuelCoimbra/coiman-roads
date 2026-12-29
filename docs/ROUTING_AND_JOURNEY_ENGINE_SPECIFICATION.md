@@ -79,3 +79,20 @@ Evaluate OGC API - Routes for interoperable route requests and exchange, GTFS Sc
 - https://ogcapi.ogc.org/routes/overview.html
 - https://gtfs.org/documentation/overview/
 - https://gtfs.org/documentation/realtime/reference/
+## 12. Legally versioned toll eligibility and route costing
+
+The route engine must evaluate toll rules before route scoring and cost comparison. It must consume the canonical benefit, vehicle, credential and tariff records from Journey Costs and Additional Mobility Services.
+
+For Portugal, support at least:
+- General toll-free motorway sections, including the A25 across its entire length from 1 January 2026 and the legally designated sections of A4, A13/A13-1, A22, A23, A24 and A28.
+- The Alentejo exemption for qualifying residents and companies headquartered in the relevant NUTS III areas, on the statutory A2 and A6 sections.
+- Temporary heavy-vehicle toll suspensions on the A41, A19 São Jorge–Leiria Sul and A8 Leiria Sul–Pousos, while the statutory conditions remain in force.
+- Professional goods and passenger transport reductions on the exact sections and time windows specified by Ordinance 418/2023.
+
+The engine must distinguish residence from workplace, company registered office from worksite, vehicle toll class from statutory heavy-vehicle status, and device ownership from confirmed exemption enrolment. Unknown eligibility must not be treated as permission or a zero-cost journey.
+
+For each candidate route, calculate the standard toll and the applicable legal benefit separately. Apply rules only to intersecting road segments and the relevant travel date/time. Show the final estimated toll and the source, effective date and verification status. Where eligibility is unverified, retain the standard-cost route estimate and label the possible benefit as unconfirmed.
+
+Re-evaluate legal rules against their effective dates when planning future journeys. A conditional suspension must carry its statutory termination event and must not remain active after that event without renewed legal confirmation. Keep historical legal versions so saved journey estimates can be reproduced against the rules in force on the original travel date.
+
+See docs/JOURNEY_COSTS_VEHICLES_AND_ALERTS_SPECIFICATION.md, docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md and docs/PORTUGAL_TERRITORIAL_DATA_INVENTORY.md.
