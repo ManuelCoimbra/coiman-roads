@@ -60,6 +60,7 @@ This repository uses selective documentation loading. Start here, then open only
 ## Quality, operations and governance
 - [Testing and quality assurance](TESTING_ACCEPTANCE_AND_QUALITY_ASSURANCE_SPECIFICATION.md)
 - [Performance and resource management](PERFORMANCE_AND_RESOURCE_MANAGEMENT_SPECIFICATION.md)
+- [Storage budget and capacity planning](STORAGE_BUDGET_AND_CAPACITY_PLANNING_SPECIFICATION.md)
 - [Operations and service reliability](OPERATIONS_AND_SERVICE_RELIABILITY_SPECIFICATION.md)
 - [Operational cost and sustainability](OPERATIONAL_COST_AND_SUSTAINABILITY_SPECIFICATION.md)
 - [User feedback and support](USER_FEEDBACK_AND_SUPPORT_SPECIFICATION.md)

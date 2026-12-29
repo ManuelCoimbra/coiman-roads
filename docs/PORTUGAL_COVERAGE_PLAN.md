@@ -5,6 +5,38 @@
 ## Geographic scope
 The first planned release covers mainland Portugal, all nine islands of the Azores, Madeira and Porto Santo.
 
+## First regional completion priority: Área Metropolitana de Lisboa
+
+The **Área Metropolitana de Lisboa (AML)** is CMR's first priority for full regional completion. It is the first region intended to pass the end-to-end regional coverage and quality acceptance process, and the first regional benchmark for the data pipelines, maps, routing, offline packages and cross-product workflows.
+
+Use the official AML administrative scope, currently comprising these 18 municipalities and 118 parishes:
+- Alcochete
+- Almada
+- Amadora
+- Barreiro
+- Cascais
+- Lisboa
+- Loures
+- Mafra
+- Moita
+- Montijo
+- Odivelas
+- Oeiras
+- Palmela
+- Seixal
+- Sesimbra
+- Setúbal
+- Sintra
+- Vila Franca de Xira
+
+The AML's official municipality list is published at https://www.aml.pt/municipios/. The region includes Grande Lisboa and the Península de Setúbal, on both sides of the Tagus estuary. Use the authoritative boundary dataset and record its version, licence and effective date. The 118-parish count and membership must be checked against the selected current administrative-boundary release before being used as a coverage denominator.
+
+Regional completion is measured across municipalities, parishes, settlements, road and transport networks, public-facing destinations, historical content and applicable territorial domains. Track Wiki, Maps, Navigation and What If? readiness independently. A region is not complete merely because its map renders or its Wiki has many articles. Navigation coverage requires its stricter topology, access, legal, operational-data, freshness and safety criteria. Publish unavailable or provisional capabilities honestly.
+
+Cross-boundary routes and services must connect AML to adjacent regions where needed for continuity. Those connections do not expand the AML administrative completion boundary. After AML passes its acceptance review, use the measured methods and storage results to plan the next regional expansion. The next region must be selected through a documented review rather than assumed in advance.
+
+AML is a priority sequence, not permission to bypass source licensing, validation, privacy, safety, budget or project-owner approval gates. It does not authorise data acquisition, external integrations, spending or implementation by itself.
+
 ## Administrative coverage
 Plan coverage against current official administrative boundaries and identifiers. Include all municipalities and parishes in the agreed scope. Record boundary dataset source, version, licence and effective date.
 
