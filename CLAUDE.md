@@ -10,6 +10,8 @@ Before planning or changing project files, read the relevant documents:
 - docs/ROADMAP.md for provisional sequencing.
 - docs/DATA_STANDARDS.md and docs/RESEARCH_AND_DATA_SOURCES.md before handling datasets.
 - docs/PORTUGAL_COVERAGE_PLAN.md for initial geographic scope.
+- docs/AVIATION_COVERAGE_PLAN.md and section 38 of docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md before aviation, aerodrome, heliport, flight or airport work.
+- docs/CMR_DATA_FOUNDATION_SPECIFICATION.md for shared identities, multimodal network types and cross-mode transfer relationships.
 - docs/PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md before place, boundary, settlement, station, stop, timetable or public transport work.
 - docs/ROAD_SIGNAGE_SPECIFICATION.md and docs/SUPERVISED_DEVELOPMENT_WORKFLOW.md before signage or visual-reference work.
 - docs/MAP_SPECIFICATION.md before any map-related planning.
