@@ -102,3 +102,6 @@
 - Evaluate additional countries individually.
 - Add country-specific road classifications, authorities, signage and regulations.
 - Preserve common data structures while supporting national differences.
+- Research transport card and fare-product models, beginning with Navegante, Andante, CP cards/passes and regional/island schemes. Separate physical support from stored fare products and document official coverage, validity, transfer, validation and top-up rules.
+- Assess authorised booking and ticketing integrations, passenger-rights information sources, rural and island services, freight restrictions, mobility hubs, emissions factors, group journey coordination, parking/charging reservations, cross-border rules and private journey sharing.
+- Keep all booking, payment, reservation, card access, account connection and personal-data features behind explicit owner approval and operator/legal agreements.
