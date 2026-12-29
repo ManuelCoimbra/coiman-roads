@@ -55,3 +55,14 @@ Research one road or bounded road section at a time. A dossier may cover geometr
 
 ## Evidence discipline
 Do not fill gaps by guessing. Preserve conflicting sources, record why a source was selected and distinguish verified facts from inference. Recheck time-sensitive datasets before use.
+
+## Aviation and aerodrome sources
+
+Portugal research starting points:
+- ANAC: aerodrome and heliport certification, approvals, ultralight strips, regulated operators and aeronautical restrictions. https://www.anac.pt/
+- NAV Portugal AIS: eAIP, AIP amendments and supplements, AIC, eVFR, aeronautical charts, aerodrome information and briefing services. https://ais.nav.pt/
+- ANA Aeroportos de Portugal and regional/local airport operators: passenger terminals, facilities, ground access, parking and airport services. https://www.ana.pt/
+- EASA: European aerodrome regulatory requirements. https://www.easa.europa.eu/
+- EUROCONTROL European AIS Database: aeronautical information framework and access subject to service terms. https://www.eurocontrol.int/service/european-ais-database
+
+Do not assume public availability grants redistribution rights. Record the licence, terms, update cycle, effective date, API availability, attribution requirements and permitted use for every aviation dataset. Separate passenger information from operational aeronautical information. See section 38 of the Additional Mobility Services specification.
