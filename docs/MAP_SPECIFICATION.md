@@ -87,3 +87,13 @@ Represent confirmed fixed red-light enforcement locations only when lawful sourc
 ### Integration boundaries
 
 Street-level objects should connect to the shared road, pedestrian, cycle, rail and place databases through stable identifiers. CMR Navigation may use verified objects for routing, crossing decisions, transfer guidance and access instructions. Historical, proposed and hypothetical objects remain separately classified and must not silently enter the current operational network.
+
+## Petrol stations and forecourt mapping
+
+Represent petrol stations as structured sites with a public-road connection and, where verified, an internal forecourt network. Do not model a station only as a point when detailed navigation is required.
+
+Map site boundary, public entrance/exit, internal driveways, one-way circulation, lanes, turning areas and vehicle restrictions. Where verified, map pump islands and individual dispenser positions, products and grades per dispenser, nozzle positions, vehicle approach direction and usable sides. Include shop, toilets, air/water, car wash, AdBlue, LPG, EV charging and other facilities. Map accessible paths, pedestrian crossings and restricted/service-only areas.
+
+Keep public-road routing separate from private forecourt circulation. A route may enter a forecourt only through a verified legal entrance and must follow its mapped internal circulation. Do not infer that a visible paved area is publicly accessible or that a pump is reachable from every direction.
+
+Station and pump records require source, licence, positional accuracy, verification date, operational validity, confidence and change history. Unknown pump positions, products, prices and availability must remain explicitly unknown. Do not infer individual pump assignments from aerial imagery alone. Incomplete survey coverage must not be presented as a complete forecourt map.
