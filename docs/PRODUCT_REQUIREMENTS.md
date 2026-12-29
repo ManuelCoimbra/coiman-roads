@@ -146,3 +146,10 @@ The following capabilities extend existing CMR systems. They must reuse the shar
 - **CMR Mobility Observatory:** public-interest analysis of aggregated mobility, accessibility, connectivity and transport coverage. Publish methodology, resolution, source, reference period and uncertainty. Prevent re-identification and never expose individual movement histories.
 
 These capabilities are concept-stage. Each requires feature-level specifications and separate approval for data sources, licences, privacy, security, safety, costs and operational ownership. They complement existing 3D mapping, data-quality provenance, Journey Intelligence, accessibility routing, community contributions, CMR Those Old Times, vehicle energy calculations and CMR What If? rather than replacing them.
+## Additional mobility services and passenger tools
+
+See `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md` for the detailed concept-stage requirements. This extends existing fare comparison, public transport, shared journey, parking and disruption capabilities with a transport pass/card/ticket wallet, authorised booking and ticketing, passenger-rights guidance, rural and island mobility, commercial/freight routing, mobility hubs, environmental journey comparisons, multi-person journey coordination, parking/charging reservations, cross-border travel intelligence and private journey-companion sharing.
+
+The transport wallet must distinguish the physical or digital card from the fare product stored on it. It should support Navegante and other regional/operator schemes, including passes, stored-value products, subscriptions, prepaid journeys, single tickets, reservations and supplements. It must account for existing valid products before recommending another purchase. Reading, topping up, emulating or validating physical cards requires explicit technical permission and authorised integrations.
+
+All additions remain concept-stage. No booking, payment, reservation, account connection, claim submission or personal-data collection is authorised without separate project-owner approval.
