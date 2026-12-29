@@ -105,6 +105,8 @@ The canonical record for Portuguese dataset discoveries is `docs/PORTUGAL_TERRIT
 | 13 | Water, waste, wastewater, emergency response and public safety services |
 | 14 | Postal services, public amenities, libraries, museums, trails, police and justice facilities |
 | 15 | Provider correspondence, permission workflow, contact priorities and approval states |
+| 16 | Road-fuel stations, fuel prices and public EV charging data | 
+| 17 | Physical accessibility, public Wi-Fi, markets, fairs and cemeteries |
 
 The inventory records the exact source URLs, dates, geographic scope, formats, licence evidence, technical limitations, readiness decisions and next checks. Its detailed findings take precedence over this index and over the initial candidate overview in section 3.
 
