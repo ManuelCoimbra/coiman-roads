@@ -3,22 +3,22 @@
 **Status: Concept stage. This document describes a proposal, not an implemented product.**
 
 ## Vision
-Coiman Roads (CMR) is a proposed platform for documenting, mapping and navigating road infrastructure. Its long-term objective is to connect an infrastructure encyclopaedia, a detailed map and a navigation system through one shared, authoritative and traceable road database.
+Coiman Roads (CMR) is a proposed multimodal infrastructure and mobility platform. Roads remain a core focus, while the shared system also covers rail, public transport, aviation, maritime and ferry connections, walking, cycling, micromobility, freight, parking, accessibility and the places and services connected to them. Its long-term objective is to connect an infrastructure encyclopaedia, a detailed geographical model and multimodal journey planning through one authoritative, traceable and time-aware data foundation.
 
 Priorities are factual accuracy, source traceability, geographic consistency and clear separation between real and hypothetical infrastructure.
 
 ## Product areas
 
 ### CMR Wiki
-An encyclopaedia for roads and road infrastructure, potentially covering road classifications, junctions, exits, bridges, tunnels, service areas, authorities, concessionaires, history, signage, regulations and references.
+An encyclopaedia for transport infrastructure, places and mobility services. It covers roads and road assets, but also railway networks, public transport, airports, aerodromes, heliports, ports, ferry terminals, walking and cycling networks, logistics facilities, accessibility, operators, authorities, regulations, history and references.
 
 ### CMR Maps
-A detailed geographical representation of road infrastructure. Long-term possibilities include separate carriageways, ramps, lane-level information, junction layouts, bridges, tunnels, elevation, geolocated signs and road markings.
+A detailed geographical representation of connected transport and public infrastructure. It includes road geometry and lane detail, railways and stations, public transport stops, airports and aerodromes, public-facing aviation facilities, ports and ferry terminals, pedestrian and cycling networks, parking, mobility hubs, buildings and access routes. Each mode retains its own geometry, rules, access status and network semantics.
 
 **Implementation gate:** Do not implement or port the detailed map until the project owner explicitly authorises that work and approves the source map and data strategy.
 
 ### CMR Navigation
-A driver-oriented navigation system that may eventually use verified CMR road data. Potential capabilities include turn-by-turn routing, lane guidance, junction previews, signage guidance, traffic information and parking discovery.
+A multimodal journey-planning and navigation system that may eventually use verified CMR data. It supports car, public transport, walking, running, cycling, micromobility, taxi/TVDE, ferry and passenger flight connections where reliable data exists. Ground navigation guides users to the correct airport terminal, port, station, entrance or interchange. CMR does not provide pilot navigation or operational flight guidance.
 
 Navigation is a later-stage objective. A detailed map alone is insufficient. Routing, traffic, coverage, data freshness and operational reliability must also be addressed.
 
