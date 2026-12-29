@@ -42,6 +42,14 @@ A primeira versão planeada será dedicada exclusivamente a Portugal Continental
 - **Os dados do CMR What If? nunca podem ser utilizados na navegação ativa.**
 - Acesso público não significa autorização de reutilização. É necessário verificar a licença e as condições de cada fonte.
 
+## Direção tecnológica
+
+A base tecnológica selecionada utiliza TypeScript com React para a aplicação Web, Node.js com NestJS para o servidor, Tauri 2 para a aplicação de computador, Kotlin com Jetpack Compose para Android, Swift com SwiftUI para iOS, Python para os processos geoespaciais, SQL com PostgreSQL/PostGIS para os dados canónicos e Rust para componentes cujo desempenho justifique essa escolha.
+
+O CMR Maps será desenvolvido de forma independente com MapLibre GL JS na Web e no computador e MapLibre Native nos dispositivos móveis, sujeito a validação em cada plataforma. O CMR será responsável pelo seu modelo geográfico, topologia rodoviária, processos de dados, publicação de tiles, estilos e validação. O motor cartográfico do Flags Revamp não será portado e a conclusão desse projeto não é uma dependência do CMR. Poderão ser reutilizados conjuntos de dados geográficos originais do FR após verificar a origem, licença, precisão e adequação.
+
+A [especificação de Arquitetura da Plataforma e Contratos API](docs/PLATFORM_ARCHITECTURE_AND_API_CONTRACTS_SPECIFICATION.md) define a arquitetura, as responsabilidades e os limites de implementação.
+
 ## Documentação
 
 Consulta o [índice completo da documentação](docs/README.md) para encontrar todas as especificações e respetivas áreas de responsabilidade.
