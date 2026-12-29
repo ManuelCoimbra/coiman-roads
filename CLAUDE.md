@@ -18,7 +18,11 @@ Large inventories and milestone registers are reference material. Open only the 
 - Navigation must not provide unsafe or ambiguous instructions. Distinguish verified, stale, unavailable and unknown data.
 - Health data is sensitive. Use explicit, granular consent, minimise collection and preserve source priority. CMR must not diagnose, recommend treatment, alter medical devices or claim fitness to drive.
 - Protect privacy, accessibility, security, resilience and performance across all products.
-- CMR Maps is independent of Flags Revamp map completion. Do not port the FR Canvas renderer.
+- CMR Wiki is the first development priority. Do not implement CMR Maps until the owner explicitly approves its scope, data sources, licences, architecture and validation plan. CMR Maps is independent of Flags Revamp completion. Do not port the FR Canvas renderer.
+- Do not build active navigation before road, pedestrian and public transport data, geographic coverage and routing requirements have been reviewed.
+- Do not introduce a conflicting language or framework without an owner-reviewed architecture decision. Do not select software or data licences without owner approval.
+- Do not scrape websites, bypass access controls or reuse restricted datasets. Do not derive CMR geometry from Google Maps or Street View. Respect OpenStreetMap ODbL obligations and document compatibility reviews.
+- Do not introduce production price feeds, camera databases, background location learning, continuous journey tracking or personal profiling without source/licence review, explicit approval and an appropriate privacy assessment.
 - Technology selection and documentation approval do not authorise implementation.
 
 ## Approval authority
