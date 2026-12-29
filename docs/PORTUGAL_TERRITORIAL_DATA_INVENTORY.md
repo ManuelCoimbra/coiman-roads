@@ -1052,3 +1052,15 @@ Maintain separate states for:
 Do not confuse a lower tariff, a conditional suspension, an exemption requiring enrolment and a toll-free road. Do not infer entitlement from a user's workplace, employer location, vehicle registration location or electronic toll device alone.
 
 No complete nationwide register of all individual toll benefits should be assumed to exist. Coverage must be established from current legislation, official concession data and toll-provider procedures. Monitor annual budget laws and amendments because territorial boundaries, road sections and benefit periods can change.
+### 23.6 Scheduled territorial correction for Moura and Barrancos from 2027
+
+- **Approved OE2027 amendment 2140C, Article 135-A:** https://app.parlamento.pt/webutils/docs/doc.pdf?Fich=92029537-54fd-48b9-8e5a-67e61385dcfe.pdf&Inline=true&path=6148523063484d364c793942556b356c6443397a6158526c63793959566b6c4a544556484c3039464c7a49794d6a63794d4449324d4449324d5441774f433951515338354d6a417a4e7a4a4e7a413d
+- **Presidential promulgation of OE2027, 23 December 2026:** https://www.presidencia.pt/atualidade/toda-a-atualidade/2026/12/presidente-da-republica-promulga-lei-do-orcamento-do-estado-para-2027-e-requer-a-fiscalizacao-sucessiva-de-normas-ao-tribunal-constitucional/
+
+The approved budget amendment moves the municipalities of Moura and Barrancos into the A6 eligibility area and excludes them from the A2 eligibility area. The change is scheduled to take effect with OE2027 on 1 January 2027. Until the final law and consolidated Article 203 are available in the Diário da República, retain this as an approved, scheduled legal change and do not activate it in a live eligibility decision. Preserve the pre-2027 boundary version for historical journeys.
+
+### 23.7 Rejected proposal for a broader Leiria toll exemption
+
+- **Official parliamentary proposal 1013C, Article 134-A:** https://app.parlamento.pt/webutils/docs/doc.pdf?Inline=true&fich=Dossier+de+Acompanhamento+Plen%C3%A1rio+-+24-11-2026.pdf&path=vMiDfZKMCzHBmnLlKHWoNQuCmIDwIK2SAIOXbmOPjtrCmLxErDgmUbEjxbL6PiQzeF4kqZFdxoc%2F9GgdfB9aHRMU4EC0VSaVgjUl0bqH%2FqKkmyB8gK637BaR2ofc3mppUOZvaebSGxdZMWW%2BeuNPSLbmTH9p5TQQpSpzbz1f26ZwxA0we3tLIhp%2BnGwlhdpYTE7qUe3MXux9KThLaPbkr8XpGV7VeeCmHHpzay1Q%2BdB4gqoW9h1BJSf52xzZ2AgYQlTqyL%2BxgmoI43ED%2Fh%2FnKzdi8VKVSYeS0lQyPPBOyX6eKZ%2BgaPrttU9fxvxWKnfDyyJ564PkcP9q8XzIxWOLt13Q9e%2BHfPaTBVxlM7HEXDEe0txaR2qHkdig9pm03FD%2FhvevAUIPqsR6tb%2Bu59ZnY6it9TgnCTFNfKIZw9AZBw4wRfFVi8LCIVporSVAVJ9z#page=63
+
+A proposal to exempt light and heavy vehicles on the A19 and IC36, and on the A8 between Marinha Grande Sul and Leiria Sul, from 1 January 2027 was rejected in plenary on 24 November 2026. It is not an active exemption. The existing temporary heavy-vehicle suspension on the A19 São Jorge–Leiria Sul and A8 Leiria Sul–Pousos remains a separate legal regime under Article 204 of Law 73-A/2025. Do not treat the rejected proposal as a planned or approved change.
