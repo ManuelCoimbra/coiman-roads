@@ -247,3 +247,7 @@ The project owner must approve:
 ## Aviation history
 
 Include dated historical records of airports, aerodromes, airfields, heliports, runways, terminals, airlines, regional air links and abandoned aviation infrastructure where reliable evidence exists. Map each facility's geometry and operational period separately from its current state. Record openings, extensions, renamings, closures, transfers of ownership and redevelopment. Historical runways and facilities must never appear as current destinations or enter active navigation. See section 38 of the Additional Mobility Services specification.
+
+## Historical multimodal networks
+
+Historical coverage must extend beyond roads to railways, tramways, ports, ferry routes, airports, aerodromes, heliports, passenger and freight services, public transport and the settlements they connected. Record the opening, expansion, renaming, closure, abandonment and redevelopment of facilities and routes with dated evidence. Preserve historical route alignments and service periods separately from present-day networks. A historical airport, runway, railway or ferry route must never be treated as operational by current Navigation.
