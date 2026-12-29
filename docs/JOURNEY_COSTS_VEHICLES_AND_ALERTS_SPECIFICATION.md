@@ -330,15 +330,29 @@ Sources:
 - Law 37/2024, consolidated version: https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2024-875716621
 - Law 73-A/2025, Article 258: https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096
 
-### Temporary heavy-vehicle toll suspensions
+### Temporary heavy-vehicle toll suspensions on A19 and A8
 
-Article 204 of Law 73-A/2025 establishes temporary suspensions pending specified studies:
-- A41: toll collection is suspended for heavy vehicles until the relevant traffic study is completed.
-- A19: between São Jorge and Leiria Sul (A8/A19 junction), and A8: between Leiria Sul and Pousos, toll collection is suspended for heavy vehicles until the study concerning traffic effects around the Batalha Monastery is completed.
+Article 204 of Law 73-A/2025, clarified by Law 6/2026, suspends toll collection for heavy vehicles in toll classes 3 and 4 on:
+- A19, between São Jorge and Leiria Sul (A8/A19 junction).
+- A8, between Leiria Sul and Pousos.
 
-These are temporary, vehicle-category-specific suspensions. Do not convert them into permanent toll abolition or assume that a toll-class number alone proves legal heavy-vehicle eligibility. Store the statutory vehicle definition, segment geometry, study status and suspension end condition.
+The suspension remains conditional on completion of the study concerning traffic effects around the Batalha Monastery. It is not a general exemption for light vehicles or all journeys on the A8 and A19. Store the statutory class definition, exact segment geometry, study status and conditional end event.
 
-Source: https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096
+Sources:
+- Law 73-A/2025, Article 204: https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096
+- Law 6/2026: https://diariodarepublica.pt/dr/detalhe/lei/6-2026-1058701611
+
+### A41/CREP heavy-vehicle toll exemption
+
+Decree-Law 155-A/2026 establishes an exemption on all sub-sections of the A41/IC24 CREP in the following sections:
+- Freixieiro (A28/A41) to Ermida (A41/A42).
+- Ermida (A41/A42) to Picoto (IC2).
+
+The exemption applies to heavy vehicles with at least three axles and a height, measured vertically at the first axle, of at least 1.1 metres. It entered into force on 15 September 2026.
+
+This regime replaced the earlier temporary A41 suspension under Article 204 of Law 73-A/2025, which ceased when Decree-Law 155-A/2026 entered into force. Do not retain the old suspension as a current rule or restrict the new exemption to the former suspension's eligibility wording.
+
+Source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-a-2026-1153967375
 
 ### Professional goods and passenger transport reductions
 
