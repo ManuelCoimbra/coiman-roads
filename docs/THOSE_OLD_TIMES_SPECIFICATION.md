@@ -243,3 +243,7 @@ The project owner must approve:
 - The visual language for uncertain and reconstructed geometry.
 - Any country or territory expansion beyond the approved Portugal scope.
 - Any implementation start or major scope change.
+
+## Aviation history
+
+Include dated historical records of airports, aerodromes, airfields, heliports, runways, terminals, airlines, regional air links and abandoned aviation infrastructure where reliable evidence exists. Map each facility's geometry and operational period separately from its current state. Record openings, extensions, renamings, closures, transfers of ownership and redevelopment. Historical runways and facilities must never appear as current destinations or enter active navigation. See section 38 of the Additional Mobility Services specification.
