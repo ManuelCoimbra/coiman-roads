@@ -188,7 +188,7 @@ These examples demonstrate the range of available information and the gaps that 
 The source catalogue is a starting point. Each dataset must be checked at the exact resource level before CMR accepts it.
 
 
-## 10. Research record precedence
+## Document ownership and record precedence
 
 Sections 10–15 contain detailed findings from subsequent research passes. They supersede the corresponding high-level candidate rows in section 3 where they provide more specific evidence, dates, licence findings or limitations. Section 3 remains a discovery overview, not a second live status register.
 
