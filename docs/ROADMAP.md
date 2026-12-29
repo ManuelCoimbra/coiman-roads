@@ -86,7 +86,7 @@ CMR Wiki and approved data-research work may continue during this phase. Do not 
 ## Phase 8 — CMR Navigation research and controlled development
 
 - Evaluate routing engines and define mode-specific network requirements.
-- Establish minimum data-quality thresholds for routable roads and accessible paths.
+- Establish mode-specific data-quality thresholds for routable roads, rail and public transport connections, accessible paths, ferry services and scheduled passenger flights. Keep physical network connectivity separate from timetable-based service connectivity.
 - Research live traffic, public transport, disruption, parking, toll, fuel and charging sources.
 - Build routing and journey simulation pilots only where network coverage is adequate.
 - Integrate live data only after source, licence, privacy, security and operational reviews.
