@@ -710,3 +710,27 @@ Cover passenger aviation, general aviation, air cargo, medical and emergency avi
 Treat uncrewed aircraft systems as a separate related domain. CMR may document official UAS geographical zones, public restrictions, designated facilities and links to competent authorities. It must not provide drone flight planning, operational clearance calculations or routes through controlled airspace.
 
 The Portuguese facility baseline is maintained in `docs/AVIATION_COVERAGE_PLAN.md`. Its published eAIP index is a starting point for reconciliation, not proof that every listed facility is public, operational or available for landing.
+
+## 39. Environmental exposure and active-travel extensions
+
+Extend Environmental Journey Intelligence and existing mode-specific navigation with optional air-quality, environmental-noise and pedestrian-thermal-comfort information. Use the canonical environmental definitions and evidence rules in `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`. Keep measured observations, official forecasts, modelled exposure and generic estimates distinct. Environmental preferences must not override legal access, accessibility or safety constraints.
+
+For cycling, extend Cycling Navigation and the shared network model with a transparent network-quality assessment. Relevant attributes may include physical separation, lane or path width, surface, gradient, traffic speed and volume where reliable, junction complexity, crossing provision, continuity, lighting and verified hazards. Publish the scoring method, input coverage, date and uncertainty. A modelled traffic-stress or quality score is not an official safety certification. Missing attributes must remain unknown rather than being scored as confirmed poor or good.
+
+For school travel, represent school-street boundaries, access points, operating calendars, restricted modes, authorised exemptions, drop-off and pickup arrangements, temporary closures and active-travel approaches. Every restriction must carry its legal or authority source, effective dates, days, time windows, exceptions, last verification and responsible authority. Do not infer that a school street operates whenever a school is open. Do not expose student identities, individual travel patterns or inferred attendance.
+
+Extend Mobility Hubs and Shared Journey Coordination with shared-micromobility operator and feed intelligence. Research GBFS feeds for current vehicle and station availability, service areas, vehicle types, pricing and operator status. Track feed freshness, schema/version, geographic coverage and feed-health history. GBFS availability is a current-state snapshot, not a historical trip or maintenance record. Use MDS or other restricted operational data only under explicit authority and agreement. A publicly reachable feed does not automatically grant unrestricted reuse rights.
+
+Extend Commercial and Freight Navigation with urban consolidation and last-mile transfer information. Where verified, represent consolidation centres, urban logistics facilities, parcel hubs, cargo-bike transfer points, delivery catchments, loading facilities and their operating restrictions. Distinguish an operating facility from a proposed, pilot, closed or historical project. Do not infer current capacity, public access or service availability from a project announcement. Reuse Mobility Hubs, Kerbside Management and the territorial facility model.
+
+Extend the Public Transport Reliability Observatory to ferry and maritime passenger services. Apply the same schedule, prediction, observation, cancellation, punctuality and reliability definitions used for other modes. Record operator, route, terminal, sailing/trip identifier, service date, scheduled and actual departure/arrival, cancellation reason where officially supplied, source and verification state. Compare seasonal and route-level performance only when historical samples are adequate. A published GTFS timetable is scheduled service information, not proof of live vessel position or current operation. Research mainland, Azores and Madeira operators separately.
+
+## 40. Roadside asset and access-environment extensions
+
+Extend Infrastructure Monitor and the shared map model to support roadside drainage and vegetation assets where authoritative inventories exist.
+
+Drainage records may include asset type, location, catchment or connected road segment, responsible maintainer, inspection and maintenance dates, reported blockage, condition evidence and source. Link drainage assets to flood-prone locations and verified road impacts without treating a mapped flood-risk area as a current road closure. Separate observed flooding, official warnings, historical flood extent and modelled risk.
+
+Vegetation records may include tree or vegetation type where known, roadside location, responsible authority, inspection or pruning history, maintenance status and verified effects on signs, sight lines, crossings, lighting or road access. A tree inventory does not establish that visibility is obstructed. Obstruction claims require dated evidence and a suitable review process.
+
+Both domains must preserve asset ownership, source licence, inspection provenance, temporal history and confidence. Do not publish sensitive infrastructure details or infer structural condition from incomplete records. These extensions do not replace road-authority asset-management systems.
