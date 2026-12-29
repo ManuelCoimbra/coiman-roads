@@ -1,15 +1,16 @@
 # Detailed CMR Milestone Register
 
-The 1,000 detailed milestones are split into smaller files so Claude can load only the relevant planning period. Each file retains the original identifiers, parent milestone, target window, workstream, task, dependencies, approval gates and completion evidence.
+The original 1,000 detailed entries are preserved and split into smaller files. Load only the relevant period and parent milestone.
 
-## Registers
+## 2027–2028
+- [2027 first half](planning/milestones/2027-H1.md)
+- [2027 second half](planning/milestones/2027-H2.md)
+- [2028 first half](planning/milestones/2028-H1.md)
+- [2028 second half](planning/milestones/2028-H2.md)
 
-- [2027–2028](planning/milestones/2027-2028.md)
+## Later periods
 - [2028–2029](planning/milestones/2028-2029.md)
 - [2029–2030](planning/milestones/2029-2030.md)
 - [2030 onward](planning/milestones/2030-onwards.md)
-- [2032 onward](planning/milestones/2032-onwards.md)
 
-Load only the period and parent milestones relevant to the task. The strategic roadmap remains the source for overall sequencing. These detailed entries are planning tasks, not authorisation to implement, integrate, pilot or release.
-
-Total preserved entries: **1000**.
+Each entry retains its original identifier, parent milestone, target window, workstream, task, dependencies, approval gates and completion evidence. The entries are planning tasks, not authorisation to implement, integrate, pilot or release.
