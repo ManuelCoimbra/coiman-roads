@@ -88,7 +88,9 @@ For Portugal, support at least:
 - The Alentejo exemption for qualifying residents and companies headquartered in the relevant NUTS III areas, on the statutory A2 and A6 sections.
 - Temporary toll suspensions for heavy vehicles in classes 3 and 4 on A19 São Jorge–Leiria Sul and A8 Leiria Sul–Pousos, while the statutory conditions remain in force.
 - The A41/CREP toll exemption from 15 September 2026 for heavy vehicles with at least three axles and a first-axle height of at least 1.1 metres, on the legally designated A41 sections.
-- Professional goods and passenger transport reductions on the exact sections and time windows specified by Ordinance 418/2023.
+- The Via Verde class 5 motorcycle discount, with its automatic-lane and concession exclusions.
+- Lusoponte bridge discounts based on payment product, vehicle class, crossing frequency and time band.
+- Retain the Ordinance 418/2023 professional transport reduction as historical legal context, but do not calculate it as a current saving on sections made toll-free by subsequent legislation.
 
 The engine must distinguish residence from workplace, company registered office from worksite, vehicle toll class from statutory heavy-vehicle status, and device ownership from confirmed exemption enrolment. Unknown eligibility must not be treated as permission or a zero-cost journey.
 
