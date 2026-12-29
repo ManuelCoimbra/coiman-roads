@@ -109,3 +109,15 @@ CMR Maps may include administrative boundaries, settlement footprints, addresses
 ## Whole-network map layers and mode boundaries
 
 CMR Maps should represent the full transport environment, including road, rail, public transport, aviation, maritime, pedestrian, cycling, micromobility, parking, logistics and intermodal facilities. Each layer must use the geometry and connectivity rules appropriate to its mode. Airports and aerodromes connect to landside roads and passenger paths through verified entrances and transfer links. Flight services and ferry services are time-dependent connections, not surface-network edges. Preserve public, private, restricted, airside and landside access states. Do not infer a legal connection from a two-dimensional crossing or proximity. The aviation facility inventory is in `docs/AVIATION_COVERAGE_PLAN.md`.
+
+## Environmental, roadside and time-dependent street features
+
+The shared map model should support the following feature families as extensions of existing geometry and temporal entities:
+
+- **Drainage assets:** mapped drains, gullies, channels, culverts, retention or infiltration features and other publicly documentable drainage infrastructure. Link assets to responsible operators and road segments only where verified. Keep asset geometry distinct from flood-risk and observed-flood polygons.
+- **Roadside vegetation:** trees, managed vegetation zones and relevant roadside ecological features. Store source, species or class where known, survey date and responsible authority. Do not treat vegetation presence as a visibility hazard without evidence.
+- **Cycling infrastructure quality:** retain infrastructure type, direction, width, surface, separation, gradient and continuity where sourced. Junction and crossing characteristics must be represented explicitly where the geometry supports them. Derived stress or quality classifications must reference a published methodology and input version.
+- **School streets and timed access:** represent boundaries, access points, affected links, permitted modes, calendars, days, time windows, exemptions and effective dates. Support temporary and recurring restrictions without overwriting the underlying permanent street geometry.
+- **Environmental exposure layers:** support separately versioned air-quality observations, noise-map editions, heat and shade models. Store the source resolution and temporal reference. Do not imply that raster or regional estimates are precise measurements at every point.
+
+All features must follow the common source-provenance, licence, geometry-quality, temporal-validity and unknown-state requirements. Temporary restrictions and operational conditions must remain separate from permanent physical network topology.
