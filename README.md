@@ -123,3 +123,11 @@ CMR's planned scope includes airports, aerodromes, regional airfields, heliports
 ## Territorial context
 
 The cross-sector scope is defined in [Territorial Context and Essential Services](docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md). It connects mobility with land use, buildings, essential services, public utilities at safe levels of detail, environment, hazards, economy, tourism, housing, public events and planning. CMR remains focused on public-interest information and access, not private records or critical-infrastructure control.
+
+## Journey wellbeing and health integration
+
+CMR's planned scope includes journey wellbeing features such as configurable rest reminders, rest-stop suitability, passenger comfort, sensory preferences, low-stress routing and media continuity. A separate health integration capability may present authorised medical-device information and alerts through supported audio and notification channels.
+
+The initial health use case is a source-independent Driver Health Audio Bridge, with diabetes and glucose monitoring as the first feasibility domain. CMR will not replace medical-device displays, diagnose conditions, recommend treatment or alter medical-device settings. All integrations depend on source authorisation, platform eligibility, privacy, security and regulatory review.
+
+See [Journey Wellbeing Experience](docs/JOURNEY_WELLBEING_EXPERIENCE_SPECIFICATION.md) and [Health and Medical Device Integration](docs/HEALTH_AND_MEDICAL_DEVICE_INTEGRATION_SPECIFICATION.md).
