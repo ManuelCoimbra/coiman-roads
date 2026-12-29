@@ -69,7 +69,7 @@ A milestone means that its stated evidence or deliverable is ready for review. I
 | ID | Target window | Workstream | Milestone and expected evidence |
 |---|---|---|---|
 | 27-01 | 1 Jan 2027, 13:00 WET | Project governance | Start active project work. Confirm the working repository, project board, decision log, risk register and first-quarter priorities. |
-| 27-02 | January 2027 | Scope and governance | Reconcile the five-product portfolio, shared capabilities, current specifications and approval boundaries. Record unresolved product-boundary decisions. |
+| 27-02 | January 2027 | Scope and governance | Reconcile the four product areas and shared platform foundations, current specifications and approval boundaries. Record unresolved product-boundary decisions. |
 | 27-03 | January 2027 | Planning | Break the first quarter into small tasks. Establish a monthly review record and a baseline estimate register. |
 | 27-04 | January 2027 | Data foundation | Review canonical entity types, identifiers, relationships, provenance, temporal validity and geometry requirements. Produce a gap list rather than duplicating existing specifications. |
 | 27-05 | January 2027 | Data governance | Define the first source evaluation template: publisher, authority, licence, coverage, update frequency, format, quality and permitted use. |
