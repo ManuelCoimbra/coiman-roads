@@ -90,3 +90,7 @@ This extends CMR Open Ecosystem. Open APIs expose approved CMR services; federat
 ## Shared safeguards and delivery approach
 
 Reuse stable identifiers, source records, temporal history, geometry and verification workflows defined by CMR Data Foundation. Begin with research and small pilots. A sophisticated label does not prove that underlying data is complete or current. Keep observed, official, modelled, predicted, reconstructed and hypothetical information distinct. Require source rights, privacy review, security assessment and owner approval before external data collection or partner access. Keep human review for safety-critical changes and public-facing operational decisions. Publish limitations and uncertainty alongside outputs. Do not let analytical or hypothetical layers alter operational networks without normal verification.
+
+## Aviation infrastructure and regional connectivity analysis
+
+Where source coverage and licences permit, the Mobility Digital Twin, Mobility Observatory, Climate and Network Resilience Atlas, Infrastructure Monitor and Mobility Dependency Analysis may include aerodromes, heliports, airport ground access, regional air links and island connectivity. Analyse public-service connectivity, resilience, accessibility, infrastructure lifecycle and dependencies without exposing sensitive operations or inferring flight safety. Keep passenger flight schedules separate from operational airspace and aircraft movement data. See section 38 of the Additional Mobility Services specification.
