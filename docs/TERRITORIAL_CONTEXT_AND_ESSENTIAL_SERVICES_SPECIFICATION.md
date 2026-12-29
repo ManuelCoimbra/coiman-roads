@@ -167,9 +167,22 @@ Do not infer missing services, opening hours, utility coverage, legal permission
 
 Use datasets whose licences clearly permit the intended use first. Contact an authority, operator, municipality or rights holder only when a specific gap prevents a defined CMR use, or when an API, detailed dataset, operational feed, permission or clarification is needed.
 
+Potential contact triggers in Portugal include:
+- **DGT and municipal GIS/planning departments:** detailed boundary, address, land-use, planning, public-space, building or municipal works data when published services are incomplete or reuse terms are unclear.
+- **APA, ARH and SNIRH:** water, flood, coast, environmental monitoring and hydrological data when a current feed, finer resolution or reuse clarification is required.
+- **IPMA:** official weather and warning feeds, historical observations or service terms for mobility-impacting conditions.
+- **ICNF and ANEPC:** public wildfire, protected-area, civil-protection and hazard information where authoritative data access or interpretation needs clarification.
+- **ERSAR and local water/sanitation operators:** public service territories, quality indicators and confirmed service interruptions.
+- **ERSE, DGEG, REN, E-REDES and energy operators:** public energy-network context, charging dependencies and service notices. Requests must avoid sensitive network topology or operational data.
+- **ANACOM and telecommunications operators:** public broadband/mobile coverage and connectivity-gap information at a permitted geographic resolution.
+- **SNS, health authorities, ULS, education authorities and municipalities:** authoritative public-service directories, public entrances, opening information, accessibility and service changes.
+- **Turismo de Portugal, regional tourism bodies and cultural-heritage authorities:** visitor information, public access, heritage records and reusable destination data.
+- **Airports, ports, railway and transport operators, hospitals, universities and large campuses:** indoor maps, public access paths, live service information and facility-level data where a public dataset is insufficient.
+- **NAV Portugal and other aviation rights holders:** written permission where protected AIP/eAIP content, charts, airport plans or derived data are needed beyond permitted use.
+
 For each future contact, identify the organisation and responsible department, exact dataset or permission requested, intended CMR use, affected product, display or redistribution needs, update frequency, attribution, technical format and required licence or written authorisation.
 
-Do not send requests or represent CMR to third parties without the project owner's explicit instruction. When a request becomes necessary, prepare a concise explanation, contact route, specific questions and ready-to-send draft for the project owner.
+Do not send requests or represent CMR to third parties without the project owner's explicit instruction. No outreach is needed merely to keep researching public open datasets. When a specific gap makes contact necessary, prepare a concise explanation, contact route, specific questions and ready-to-send draft for the project owner to send.
 
 ## 19. Portugal coverage and international expansion
 
