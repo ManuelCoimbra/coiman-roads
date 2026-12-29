@@ -61,3 +61,7 @@ Include airport and aerodrome car parks, short-stay and long-stay areas, drop-of
 ## Intermodal parking and access hubs
 
 Treat parking as one part of a wider interchange. Link airport and port parking, park-and-ride, railway and bus station car parks, bicycle parking, micromobility docks, taxi/TVDE pickup, rental-car areas, accessible drop-off and charging facilities to the correct public entrance and onward pedestrian route. Distinguish parking from stopping, pickup, loading and restricted access. Compare total access cost and walking or transfer time where reliable data exists. Live availability and reservations require authorised provider data.
+
+## Parking at public destinations and territorial context
+
+Parking records should link to the public destination they serve, including hospitals, health centres, schools, universities, civic buildings, cultural venues, parks, beaches, tourist attractions, workplaces, industrial areas, event venues, airports, ports and interchanges. Distinguish public parking from staff, patient, visitor, resident, delivery, accessible, fleet and restricted parking where authoritative information permits. Connect each facility to the correct public entrance and onward pedestrian or accessible route. Do not infer eligibility or parking rights from proximity to a destination. Wider destination categories and source rules are defined in `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`.
