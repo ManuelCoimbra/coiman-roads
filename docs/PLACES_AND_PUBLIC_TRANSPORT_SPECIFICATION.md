@@ -249,3 +249,10 @@ Each station record should link to its Wiki article, operator, lines, routes, pl
 The shared map must include public transport access infrastructure and the surrounding pedestrian network. This includes bus stops, station entrances, pedestrian crossings, traffic signals, railway tracks and level crossings, footways, cycle paths, taxi ranks, parking areas and access roads. Bus stops are individually mapped; a distinct bay/platform assignment is required when a bus station or stop location has multiple boarding positions or complex route allocation.
 
 Station access and transfers must use the same verified pedestrian, road and public transport entities as CMR Maps. Do not create isolated station diagrams whose entrances, exits and paths disagree with the surrounding geographic map. See docs/MAP_SPECIFICATION.md for the full street-level feature inventory and geometry requirements.
+## Rural, remote and island passenger services
+
+Extend the operator and service inventory to demand-responsive transport, community and municipal services, rural taxis, public school transport where published, seasonal routes, inter-island ferries and island flights. Record service areas, booking requirements, reservation windows, operating days, seasonal validity, eligibility, accessibility, fares and source freshness. Highlight service gaps and last-return limitations without inventing alternatives. Prioritise the Azores, Madeira and Porto Santo within the initial Portuguese scope. See `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md`.
+
+## Mobility hubs and passenger ticket products
+
+Model intermodal hubs and their actual entrances, platforms, bays, pickup points and accessible transfer paths. Link each service to the correct boarding location. The passenger wallet may store cards, passes and tickets, but card support and fare products must remain separate records. Verify product validity and operator coverage from official rules. Do not imply that separate tickets create a protected connection.
