@@ -683,7 +683,7 @@ For Portugal, start with the facility register and research workflow in `docs/AV
 - Municipalities, regional governments, hospital entities and other facility operators for public aerodromes and helipads, subject to publication and access restrictions.
 - EASA and EUROCONTROL for applicable European aerodrome rules, data standards and aeronautical information frameworks.
 
-Do not assume that public web access grants permission to bulk-copy, redistribute or commercially reuse AIP charts, airport plans, flight feeds or other protected datasets. Assess each source's licence, terms, update cycle, API availability, attribution and permitted use. Maintain a source register by dataset and facility type.
+NAV Portugal's eAIP/eVFR publications are authoritative research sources, but the eAIP states that copying or redistribution requires prior agreement. Do not reproduce protected facility tables, aeronautical charts, airport plans or detailed entries in CMR's public repository without written permission or an applicable licence. Use `docs/AVIATION_COVERAGE_PLAN.md` for the facility research workflow. Do not assume that public web access grants permission to bulk-copy, redistribute or commercially reuse AIP charts, airport plans, flight feeds or other protected datasets. Assess each source's licence, terms, update cycle, API availability, attribution and permitted use. Maintain a source register by dataset and facility type.
 
 ### 38.8 Ownership, validation and implementation boundaries
 
