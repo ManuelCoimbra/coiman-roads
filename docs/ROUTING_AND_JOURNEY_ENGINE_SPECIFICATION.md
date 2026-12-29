@@ -79,7 +79,7 @@ Evaluate OGC API - Routes for interoperable route requests and exchange, GTFS Sc
 - https://ogcapi.ogc.org/routes/overview.html
 - https://gtfs.org/documentation/overview/
 - https://gtfs.org/documentation/realtime/reference/
-## 12. Legally versioned toll eligibility and route costing
+## 13. Legally versioned toll eligibility and route costing
 
 The route engine must evaluate toll rules before route scoring and cost comparison. It must consume the canonical benefit, vehicle, credential and tariff records from Journey Costs and Additional Mobility Services.
 
