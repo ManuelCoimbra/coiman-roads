@@ -98,6 +98,7 @@ CMR Wiki and approved data-research work may continue during this phase. Do not 
 - Research the Mobility Digital Twin, Network Change Intelligence, Climate and Network Resilience Atlas and Road Safety Observatory.
 - Assess Field Survey and Evidence Studio, Infrastructure Carbon and Circularity Ledger and Federated Mobility Data Exchange.
 - Evaluate the Mobility Policy Simulator and Mobility Dependency Analysis as extensions of Journey Simulator and Mobility Observatory.
+- Research Community Planning and Public Consultation as an extension of existing community contributions and What If? feedback.
 - Research Public Works Coordination, Infrastructure Project Observatory and Community Planning using authorised public records and consultation sources.
 - Assess Road Design Review and Infrastructure Design Archive with qualified engineering and archival input.
 - Establish Legal Road Rules Intelligence with versioned official sources and jurisdiction-specific legal review.
