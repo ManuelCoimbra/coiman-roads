@@ -4,6 +4,9 @@ For Claude Code, use the [task-specific reading guide](development/task-guides/R
 
 This repository uses selective documentation loading. Start here, then open only the canonical files required for the task. Do not load every specification or inventory by default.
 
+## Claude task routing
+- [Task-specific document loading guide](development/task-guides/README.md). Load this only when selecting documents for a task.
+
 ## Project and planning
 - [Project concept](PROJECT_CONCEPT.md)
 - [Product requirements](PRODUCT_REQUIREMENTS.md)
