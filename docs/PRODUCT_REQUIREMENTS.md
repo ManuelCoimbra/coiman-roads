@@ -200,3 +200,9 @@ CMR's product scope includes an optional entertainment layer connected to mobili
 The experience must work across relevant CMR clients while respecting each platform's media and vehicle-interface rules. Navigation and safety guidance take priority over entertainment audio. Detailed browsing and configuration must not be exposed for driver interaction while moving. Content rights, provider terms, user authorisation, territorial availability, accessibility, offline permissions and source freshness must be explicit.
 
 CMR does not automatically become a music streaming service, podcast host, audiobook distributor, radio broadcaster or ticket marketplace. Any such role requires a separate business, rights, legal, technical and project-owner decision. See `docs/ENTERTAINMENT_AND_AUDIO_EXPERIENCE_SPECIFICATION.md`.
+
+## Journey wellbeing and health integration
+
+CMR Navigation may provide a Journey Wellbeing experience covering configurable rest reminders, suitable stop discovery, passenger comfort, sensory preferences, low-stress route choices, media continuity and driving-safe interaction. It may also connect to the separately specified Health and Medical Device Integration capability to present user-authorised health observations and source-originated alerts through supported, low-distraction channels.
+
+Health data must retain source, units, measurement and reception timestamps, freshness, permission and status. CMR must not replace a medical device's primary display, diagnose conditions, recommend treatment or change device settings. Detailed requirements and approval gates are maintained in `docs/JOURNEY_WELLBEING_EXPERIENCE_SPECIFICATION.md` and `docs/HEALTH_AND_MEDICAL_DEVICE_INTEGRATION_SPECIFICATION.md`.
