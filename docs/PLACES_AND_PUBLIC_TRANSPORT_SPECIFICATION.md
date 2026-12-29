@@ -256,3 +256,10 @@ Extend the operator and service inventory to demand-responsive transport, commun
 ## Mobility hubs and passenger ticket products
 
 Model intermodal hubs and their actual entrances, platforms, bays, pickup points and accessible transfer paths. Link each service to the correct boarding location. The passenger wallet may store cards, passes and tickets, but card support and fare products must remain separate records. Verify product validity and operator coverage from official rules. Do not imply that separate tickets create a protected connection.
+## Stop quality and journey-wide accessibility
+
+Extend existing stop and station records with individually verifiable passenger facilities and conditions, including shelter, seating, lighting, weather protection, passenger information, signage, pedestrian access, accessibility, maintenance observations and bicycle facilities. Keep each attribute, source, survey date, confidence and verification status separate. A quality summary must publish its methodology and coverage, distinguish unknown from absent and must not imply official safety or accessibility certification.
+
+Journey planning should validate accessibility across the complete chain, including origin access, footways, kerbs, crossings, station entrances, lifts, platforms, boarding vehicles, transfer paths and destination entrances. Identify each inaccessible, unavailable or unknown segment. Recalculate when a lift, path, platform, stop or vehicle becomes unavailable. Never label a complete journey accessible based on only one accessible component.
+
+See `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md` for Stop and Station Quality Intelligence, End-to-End Accessibility Journey Assurance, Passenger Comfort Intelligence and Public Transport Reliability Observatory. Keep reliability calculations separate from official operator punctuality claims. Publish sample size, source freshness, methodology and uncertainty.
