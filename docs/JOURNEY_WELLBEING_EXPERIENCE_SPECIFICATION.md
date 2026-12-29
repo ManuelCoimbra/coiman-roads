@@ -294,3 +294,25 @@ The project owner has approved these concepts at requirements level. Each implem
 - Driver and passenger contexts are clearly separated.
 - All health-specific functions follow the Health and Medical Device Integration specification.
 - The experience remains usable when optional permissions, providers or data sources are unavailable.
+
+## 18. Research references
+
+The following sources inform the initial research. They do not establish a universal medical recommendation or prove that a particular CMR feature improves safety.
+
+### Driving breaks and fatigue
+- Guarda Nacional Republicana, road-safety advice. Recommends stopping for 10–15 minutes every 2–3 hours, leaving the vehicle and moving; advises stopping and sleeping when necessary: https://www.gnr.pt/Cons_PrevRodoviaria.aspx
+- European Union, Regulation (EC) No 561/2006, Article 7. The 4.5-hour driving-time break requirement applies to drivers and operations within the regulation's scope. It must not be presented as the rule for every private motorist: https://eur-lex.europa.eu/eli/reg/2006/561/2024-12-31/eng/
+- European Commission, driving and rest-time rules: https://transport.ec.europa.eu/transport-modes/road/mobility-package-i/driving-rest-times_en
+
+### Music and driving
+- Systematic review and meta-analysis of music while driving, discussing effects on arousal and mental workload: https://pmc.ncbi.nlm.nih.gov/articles/PMC10790125/
+- Meta-analysis of music and driving performance: https://www.sciencedirect.com/science/article/pii/S1369847818305060
+- Research on relaxing music, driving anger and physiological measures: https://onlinelibrary.wiley.com/doi/10.1002/hfm.21031
+
+### Physical comfort and cabin conditions
+- Study comparing walking and seated breaks for discomfort during prolonged driving: https://pubmed.ncbi.nlm.nih.gov/28802463/
+- Study of post-driving discomfort and gait after a two-hour simulated drive: https://pubmed.ncbi.nlm.nih.gov/34960585/
+- Research on in-vehicle CO2 accumulation and ventilation: https://pubmed.ncbi.nlm.nih.gov/28873666/
+- CDC travel guidance on motion sickness: https://wwwnc.cdc.gov/travel/page/motion-sickness
+
+Use the original publication and its limitations when making product claims. A research finding from a simulator, small sample or specific population must not be generalised into a universal driver-safety claim.
