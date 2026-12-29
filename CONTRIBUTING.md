@@ -24,3 +24,7 @@ The initial geographical focus is mainland Portugal, the Azores and Madeira, inc
 
 ## Project decisions
 Major decisions about scope, branding, architecture, data licensing and implementation gates require approval from the project owner. Discussion and alternatives are welcome.
+
+## Multimodal contribution scope
+
+Contributions may cover roads, railways, public transport, aviation, maritime and ferry connections, walking, cycling, micromobility, freight, parking, accessibility, places and historical or proposed infrastructure. Follow the relevant domain specification and use the competent authority or operator as the primary source where available. Do not assume that a facility is public, operational or legally accessible because it appears on a map. Preserve source licences, publication and effective dates, confidence, access restrictions and review history. Aviation contributions must follow `docs/AVIATION_COVERAGE_PLAN.md` and section 38 of `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md`.
