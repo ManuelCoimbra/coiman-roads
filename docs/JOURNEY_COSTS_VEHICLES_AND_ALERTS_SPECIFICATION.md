@@ -367,3 +367,8 @@ For every toll segment, retain:
 Show the normal tariff, each applicable reduction or exemption, and the final estimated charge separately. Apply compatible rules in the legally prescribed order. Do not stack benefits unless the law explicitly permits it. If the user's eligibility, registration or evidence is unknown, show the benefit as unverified and calculate a separate standard-cost scenario. Never assume that living, working or owning a vehicle in a region is sufficient without the exact statutory condition.
 
 The legal source register and territorial boundaries are maintained in docs/PORTUGAL_TERRITORIAL_DATA_INVENTORY.md. The routing engine must consume these rules before route scoring.
+### Scheduled 2027 territorial amendment
+
+The approved OE2027 amendment 2140C moves Moura and Barrancos from the A2 resident/company exemption area to the A6 area, scheduled from 1 January 2027. Keep this as a future-effective rule until the final law and consolidated Article 203 are published and verified in the Diário da República. Journey estimates dated before the effective date must use the earlier territorial rule.
+
+Parliamentary amendment: https://app.parlamento.pt/webutils/docs/doc.pdf?Fich=92029537-54fd-48b9-8e5a-67e61385dcfe.pdf&Inline=true&path=6148523063484d364c793942556b356c6443397a6158526c63793959566b6c4a544556484c3039464c7a49794d6a63794d4449324d4449324d5441774f433951515338354d6a417a4e7a4a7a413d
