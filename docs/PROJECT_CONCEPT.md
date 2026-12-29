@@ -61,3 +61,8 @@ Beyond the five product areas, CMR may develop shared capabilities that make the
 - An aggregated Mobility Observatory for transport connectivity, accessibility and mobility research.
 
 These capabilities complement the shared geographical database, 3D infrastructure mapping, data-quality controls, CMR Journey Intelligence, CMR Maps, CMR Wiki, CMR What If? and CMR Those Old Times. They remain proposals until their individual data, licensing, privacy, security, operational and cost requirements have been reviewed and approved.
+## Additional passenger and mobility services
+
+CMR Navigation may grow beyond route planning through an optional transport pass and ticket wallet, authorised travel booking, passenger-rights guidance, rural and island mobility, professional freight routing, mobility hubs, environmental journey comparisons, multi-person journey coordination, parking/charging reservations, cross-border travel intelligence and private journey-companion sharing.
+
+These are capabilities within the existing CMR product portfolio, not new top-level products. They extend existing fare comparison, public transport, shared route planning, parking and disruption intelligence. Detailed boundaries, data requirements and approval gates are defined in `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md`. All remain concept-stage proposals.
