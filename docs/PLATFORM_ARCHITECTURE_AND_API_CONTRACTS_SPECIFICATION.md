@@ -51,7 +51,7 @@ The Open Ecosystem may expose approved APIs, SDKs, map embeds and exports. Each 
 
 ## 11. Dependencies
 
-Depends on Data Foundation, Data Standards, Search, Routing, Data Ingestion, Security, Offline and Operations. Architecture selection remains a separate decision and approval gate.
+Depends on Data Foundation, Data Standards, Search, Routing, Data Ingestion, Security, Offline and Operations. The baseline stack is selected; component-level implementation decisions, deployment choices and production integrations remain subject to separate validation and approval.
 
 ## 12. Selected language and framework baseline
 
