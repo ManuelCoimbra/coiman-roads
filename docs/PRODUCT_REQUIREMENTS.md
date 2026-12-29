@@ -41,7 +41,7 @@ CMR Those Old Times is a dedicated historical road-infrastructure experience. It
 2. Build and validate Portuguese road documentation and source records.
 3. Develop supervised signage and infrastructure reference workflows.
 4. Develop CMR What If? research and presentation.
-5. Define and research CMR Those Old Times, including historical sources, chronology and map-state requirements.
+5. Define and research the CMR Those Old Times historical experience, including historical sources, chronology and map-state requirements.
 6. Assess map readiness and obtain explicit owner approval.
 7. Develop detailed mapping only after approval.
 8. Develop navigation only after adequate road coverage, connectivity and data quality exist.
