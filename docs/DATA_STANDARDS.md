@@ -76,3 +76,14 @@ Represent road rules and restrictions with jurisdiction, competent authority, ex
 For mobility datasets, assess coverage, feature and attribute completeness, positional accuracy, topology, freshness, source reliability, verification and licence status as separate quality dimensions. A single score must not conceal missing dimensions. Missing data is unknown, not confirmed absence. Automated validation creates review tasks and must not silently overwrite verified records.
 
 For projects and public works, preserve planned and actual dates, status history, source, responsible authority and documented changes. Distinguish proposed, approved, contracted, under construction, commissioned and operational states. Only verified operational assets may enter active routing.
+## Mobility credentials, permits and legal entitlements
+
+Represent external mobility accounts and permissions as separate linked entities. Do not collapse accounts, cards, payment methods, fare products, vehicle identifiers and legal permits into one generic credential record.
+
+A credential or permit record should preserve issuer, product/type, holder category, associated vehicle or registration plate where applicable, geographic and operator scope, exact entitlement, vehicle class, conditions, operating days/hours, validity dates, activation/validation status, fees, exclusions, source, terms version, last verification and confidence.
+
+For legal restrictions, preserve the authoritative jurisdiction, legal instrument, issuing authority, geometry, vehicle/user categories, effective dates, exceptions, application requirements and supersession history. A permit's existence does not prove that it authorises every action in the area. Distinguish access, stopping, loading/unloading, parking, tariff exemption and payment capability.
+
+Keep provider account data and credentials protected. Store only the minimum information required, mask identifiers, use authorised account-linking methods and never retain passwords, payment secrets, transponder secrets or dynamic ticket credentials in plain text. Manual user-entered records must remain possible when no authorised integration exists.
+
+Never infer permission from missing data. Use explicit states for confirmed compatible, confirmed incompatible, expired, suspended, pending verification and unknown. Recheck time-sensitive terms and legal rules against current official sources before routing or displaying eligibility.
