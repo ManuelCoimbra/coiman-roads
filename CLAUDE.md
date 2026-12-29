@@ -160,3 +160,10 @@ Before work on these capabilities, read the corresponding sections 15–21 of do
 - Mobility Observatory: use appropriately aggregated data, publish methodology and uncertainty, and prevent re-identification. Never expose individual movement histories.
 
 Do not duplicate existing 3D map infrastructure, source-provenance rules, Journey Intelligence, accessibility routing, community contributions, historical timeline, vehicle energy calculations or What If? scenarios. Reuse those systems and preserve their existing data boundaries. These additions remain proposals and require separate owner approval and legal, privacy, security, safety, licensing and cost reviews before implementation.
+## Additional mobility services and transport wallet
+
+Before changing passenger ticketing, bookings, passenger rights, rural/island services, freight routing, mobility hubs, emissions, multi-person coordination, parking/charging reservations, cross-border travel or journey sharing, read `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md`.
+
+The transport wallet must distinguish a card or digital support from the fare product stored on it. Plan support for Navegante, Andante, CP cards/passes and other regional/operator products, but never assume interoperability. Check coverage by operator, mode, zones, route, date, passenger category, validity, transfer rules and supplements. Account for existing passes before recommending purchases. Do not claim physical-card reading, emulation, validation or top-up without authorised technical access. Keep QR/barcode credentials secure and respect operator terms.
+
+Booking, ticket purchase, payment, refunds, reservations, passenger-rights claim submission, account linking and live location sharing require explicit approval, authorised integrations and appropriate legal, security and privacy review. The new capabilities extend existing fare comparison, Student Mode, shared route planning, parking, public transport and disruption intelligence. Do not duplicate those systems. All remain concept-stage until approved.
