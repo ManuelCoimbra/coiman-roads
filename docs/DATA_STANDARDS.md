@@ -65,7 +65,7 @@ Signal timing and crossing-delay estimates must identify their source and method
 
 All CMR products must use canonical entity identifiers and a common evidence, geometry, relationship and temporal model. Keep entity identity separate from names, source identifiers, geometries, observations and rendered map features. Preserve valid time and transaction time, and retain source and review history when records change.
 
-CMR Wiki must remain usable without CMR Maps. The renderer is a consumer of approved geographic records, not the sole owner of infrastructure facts. CMR Maps must use the CMR Data Foundation when the completed FR map is ported. See the CMR Data Foundation specification for the proposed entity, identifier, temporal, geometry, evidence and interface model.
+CMR Wiki must remain usable without CMR Maps. The renderer is a consumer of approved geographic records, not the sole owner of infrastructure facts. CMR Maps is an independent implementation based on the CMR Data Foundation and MapLibre. FR source datasets may be reused selectively after source, licence, accuracy and suitability checks. Simplified FR presentation geometry is not authoritative CMR road or routing data. See the CMR Data Foundation and Technology Stack and Frameworks specifications.
 
 Network Change Intelligence must not silently overwrite verified geometry. Automated change detection creates review candidates. Safety-critical topology, restrictions and accessibility links require human validation. Historical and hypothetical records remain outside operational routing.
 
