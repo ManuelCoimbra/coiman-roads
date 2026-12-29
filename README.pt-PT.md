@@ -48,6 +48,7 @@ A primeira versão planeada será dedicada exclusivamente a Portugal Continental
 - [Requisitos dos produtos](docs/PRODUCT_REQUIREMENTS.md)
 - [Roteiro provisório](docs/ROADMAP.md)
 - [Plano de cobertura de Portugal](docs/PORTUGAL_COVERAGE_PLAN.md)
+- [Cobertura da aviação e inventário de aeródromos em Portugal](docs/AVIATION_COVERAGE_PLAN.md)
 
 ### Especificações dos produtos
 - [CMR Maps](docs/MAP_SPECIFICATION.md)
