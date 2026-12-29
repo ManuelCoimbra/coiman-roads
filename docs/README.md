@@ -30,6 +30,10 @@ This repository uses selective documentation loading. Start here, then open only
 - **What If?:** [What If? specification](WHAT_IF_SPECIFICATION.md)
 - **Historical experience:** [Those Old Times](THOSE_OLD_TIMES_SPECIFICATION.md). This is a dedicated historical experience, not a fifth standalone product.
 
+## Mobility domain
+- [Mobility domain index](domains/mobility/README.md)
+- [Additional mobility services index](ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md)
+
 ## Shared capabilities
 - [UX and design system](APPLICATION_UX_AND_DESIGN_SYSTEM_SPECIFICATION.md)
 - [Accessibility](ACCESSIBILITY_AND_INCLUSIVE_DESIGN_SPECIFICATION.md)
