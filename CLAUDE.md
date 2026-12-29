@@ -109,3 +109,11 @@ Before any navigation UI, signal timing, speed-triggered signal, Android/iOS, ve
 Navigation concepts for phones, tablets and car displays require project-owner review before implementation. Android Auto, Android Automotive OS and Apple CarPlay have separate technical and approval requirements. Do not promise store approval. Android APK editions require approved package IDs, signing, checksums, provenance, update and rollback rules. Prefer one modular public-store app over repetitive near-identical listings. iOS does not use APKs.
 
 CMR Maps should be a reusable shared capability that CMR Wiki can embed. Do not create a second map database or forked implementation for Wiki. Preserve stable entity IDs, source attribution and separation of operational, historical, proposed and hypothetical data.
+
+## Conditional journeys and petrol station mapping
+
+Follow the intent-aware journey and fuel-station requirements in docs/NAVIGATION_EXPERIENCE_AND_DISTRIBUTION_SPECIFICATION.md, docs/JOURNEY_COSTS_VEHICLES_AND_ALERTS_SPECIFICATION.md and docs/MAP_SPECIFICATION.md.
+
+Navigation must support saved journey variants with ordered intermediate stops and conditional use, such as a school drop-off on days when a passenger travels with the driver. Automatic pattern suggestions require separate explicit consent and user confirmation. Never infer passenger identity from sensitive signals or silently alter mandatory stops.
+
+Treat petrol stations as structured destinations. Use the confirmed vehicle profile to recommend compatible fuel products. Map individual pumps, nozzle/product assignments and internal forecourt circulation only when supported by verified evidence. Show station-specific prices with source and freshness. Never invent pump occupancy, fuel availability or prices. Only provide turn-by-turn guidance to an individual pump area when its position, product compatibility and internal access route are verified.
