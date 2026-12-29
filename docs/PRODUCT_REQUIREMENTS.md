@@ -172,3 +172,7 @@ See the roadmap and CMR Data Foundation specification.
 ## Advanced mobility systems
 
 The proposed Mobility Digital Twin, Network Change Intelligence, Climate and Network Resilience Atlas, Road Safety Observatory, Field Survey and Evidence Studio, Infrastructure Carbon and Circularity Ledger and Federated Mobility Data Exchange are documented in the Advanced Mobility Systems specification. They extend existing products and capabilities. They remain concept-stage and require separate research, validation and approval.
+
+## Additional planning, legal and quality capabilities
+
+Extend the existing CMR ecosystem with policy scenario evaluation, coordinated public-works impact analysis, structured road-design review, civil-protection evacuation planning, versioned legal road-rule intelligence, infrastructure project transparency, formal public-consultation tracking, mobility dependency analysis, infrastructure design archives and measurable data-quality monitoring. Reuse existing Journey Simulator, Mobility Observatory, Network Operations Intelligence, Emergency Mode, What If?, Those Old Times, Infrastructure Lifecycle and CMR Data Foundation. Do not create duplicate products or engines. Detailed requirements and safeguards are in `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md`. All remain concept-stage and require separate approval.
