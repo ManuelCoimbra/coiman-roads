@@ -53,3 +53,7 @@ Lisbon-specific research must distinguish:
 - Lisbon ZER circulation rules, which belong to the legal road-rule and vehicle-access model rather than the parking-permit model.
 
 Use official municipal and operator sources. Verify current regulations, tariffs, permit conditions and boundaries before routing or displaying eligibility. Never assume that a permit issued by Lisbon applies in another municipality.
+
+## Airport and aerodrome parking
+
+Include airport and aerodrome car parks, short-stay and long-stay areas, drop-off and pickup zones, rental-car return areas, accessible spaces, charging facilities, shuttle links and pedestrian routes to the correct terminal. Record operator, public access, tariffs, restrictions, booking requirements, vehicle limits, opening periods and source freshness. Live space availability and reservations require authorised provider data. Do not treat a drop-off zone as a parking space or imply access to restricted airside areas. See section 38 of the Additional Mobility Services specification.
