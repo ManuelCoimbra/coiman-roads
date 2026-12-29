@@ -840,3 +840,12 @@ The Journey Costs specification owns calculation and price presentation. The Rou
 The approved OE2027 amendment 2140C moves Moura and Barrancos from the A2 exemption area to the A6 exemption area, with the change scheduled for 1 January 2027. Until the final budget law and consolidated Article 203 are available in the Diário da República, CMR must mark this as approved and scheduled, not as an already active eligibility rule. Preserve the former boundary version for journeys before the effective date.
 
 Parliamentary amendment: https://app.parlamento.pt/webutils/docs/doc.pdf?Fich=92029537-54fd-48b9-8e5a-67e61385dcfe.pdf&Inline=true&path=6148523063484d364c793942556b356c6443397a6158526c63793959566b6c4a544556484c3039464c7a49774d6a63794d4449324d5441774f433951515338354d6a41794f54557a4e7930314e475a6c4c545134596a6b744f475531595330324e3255324d544d344e57526a5a6d55756347526d
+
+
+## Entertainment, media and audio experiences
+
+CMR may provide an integrated discovery and listening experience connected to journeys, places, culture and local events. The canonical requirements are in `docs/ENTERTAINMENT_AND_AUDIO_EXPERIENCE_SPECIFICATION.md`.
+
+This domain includes authorised music-service hand-off or integrations, podcast and audiobook discovery, local radio directories, original or licensed location-based audio guides, and discovery of concerts, festivals, cinema, theatre, exhibitions, sport and other public leisure events. Reuse the shared place, event, account, notification, map, journey and data-provenance models. Do not create a separate event-location or user-identity database.
+
+Media providers, event publishers and rights holders remain authoritative for catalogue availability, playback entitlement, ticket inventory, event changes and commercial terms. A CMR listing or outbound link does not imply a booking, ticket reservation, playback entitlement or licence. Provider integration, paid access, public performance, hosting, caching and offline distribution require separate legal and project-owner approval.
