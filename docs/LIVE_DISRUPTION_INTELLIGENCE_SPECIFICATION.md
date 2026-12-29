@@ -261,3 +261,9 @@ The project owner must approve:
 - Production integration and operational responsibilities.
 
 This specification defines intended behaviour. It does not authorise implementation, paid API use, background tracking or collection of personal location data.
+
+## Planned works coordination
+
+Where authorised schedules and notices exist, link roadworks, railway possessions, utility works, public-transport changes and major events to affected network entities and time windows. Identify possible spatial and temporal conflicts, overlapping detours, access impacts and service dependencies as review candidates. Preserve the originating authority/operator notice, planned and actual dates, retrieval time, status and confidence. CMR must not imply that it approves, schedules or controls works. Official authority and operator notices remain authoritative. Do not expose confidential utility, procurement or security-sensitive operational information.
+
+Emergency and evacuation planning may reuse disruption, climate and network data for preparedness scenarios. During an active incident, official civil-protection instructions take precedence. CMR analysis must not issue evacuation orders or promise that a route is safe.
