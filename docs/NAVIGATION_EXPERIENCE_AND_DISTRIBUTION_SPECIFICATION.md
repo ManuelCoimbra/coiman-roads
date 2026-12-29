@@ -1,0 +1,193 @@
+# CMR Navigation Experience, Traffic Signal Intelligence and App Distribution
+
+**Status: Concept-stage product specification. This document does not authorise implementation, production data collection, APK publication or store submission.**
+
+## 1. Purpose and product priority
+
+CMR Navigation is a central product and a major differentiator for Coiman Roads. Its interface must make complex road, traffic, transport and journey information understandable without distracting people or overwhelming the screen.
+
+Design and review dedicated experiences for:
+- Phones.
+- Tablets and large-screen mobile devices.
+- In-vehicle displays, including Android Auto, Android Automotive OS and Apple CarPlay where the relevant programme and entitlements permit.
+
+The experiences should share a visual language and data model, but must adapt interaction, density, layout and available functions to each display and its safety constraints. A phone layout must not simply be stretched across a car display.
+
+## 2. Traffic signal and speed-triggered signal intelligence
+
+CMR must distinguish ordinary traffic signals from installations that use vehicle-speed detection or enforcement-linked signal control.
+
+### Signal categories
+
+Use separate, evidence-backed classifications:
+- Ordinary fixed-time or actuated traffic signal.
+- Adaptive/coordinated traffic signal.
+- Vehicle-detection signal, where the detection mechanism is known.
+- Speed-triggered red-light signal, where an approaching vehicle exceeding a configured threshold can cause or request a red phase.
+- Red-light enforcement camera.
+- Conventional speed enforcement camera.
+- Average-speed enforcement section.
+- Traffic-monitoring camera or sensor that is not confirmed as enforcement equipment.
+
+Do not assume that all speed-triggered signals use the same control logic. A system may detect speed, request a phase change, enforce a speed limit or operate under a different local configuration. Record the verified behaviour rather than inferring it from appearance.
+
+### Required record
+
+Where reliable evidence exists, record:
+- Stable feature ID, location and geometry.
+- Road, carriageway, approach direction and affected lanes.
+- Signal and detection system type, manufacturer/model only when documented.
+- Applicable speed limit and verified trigger threshold, including units.
+- Detection zone or measurement location only where lawfully and reliably documented.
+- Whether exceeding the threshold can trigger a red phase, extend a red phase or activate another documented response.
+- Signal timing plan, cycle and phase information only when published or authorised.
+- Effective dates, operating schedule and temporary/out-of-service status.
+- Source, licence, publication date, last verification, confidence and reviewer status.
+
+A commonly encountered urban limit such as 50 km/h is not evidence that a particular signal uses a 50 km/h trigger. Never copy a generic threshold to nearby signals.
+
+### Navigation behaviour
+
+When approaching a verified speed-triggered signal, CMR may:
+- Show the legal speed limit and a clear advance warning.
+- Explain that the signal may change to red if the vehicle exceeds its verified threshold.
+- Show the verified threshold only when it is different from, or useful alongside, the posted legal limit.
+- Give an early, calm audio warning where enabled and lawful.
+- Show signal timing or estimated waiting time only when reliable data supports it.
+
+Warnings must encourage compliance with the posted limit and safe driving. They must not tell drivers to accelerate, brake harshly, race a signal, exploit detection zones or evade enforcement. Never promise that a signal will remain green or turn red at a precise moment.
+
+If the system type, threshold or behaviour is uncertain, show only the verified road speed limit and a generic signal warning. Do not label an ordinary camera as a speed-triggered signal or enforcement camera.
+
+### Signal waiting-time estimates
+
+Keep these values separate:
+- Published signal timing plan.
+- Authorised live signal phase or countdown.
+- Observed phase samples.
+- CMR modelled waiting-time estimate.
+
+Estimates must include method, confidence, sample period and last update. Use a range when precision is limited. Never invent a live countdown or assume a fixed cycle. If no reliable timing data exists, mark the waiting time unavailable or use a clearly labelled generic crossing estimate that is not presented as the signal's actual phase.
+
+## 3. Navigation interface concepts and review
+
+Prepare concept designs before implementation for phone, tablet and in-vehicle displays. The project owner must review and approve the concepts.
+
+The concept set should show realistic navigation states, not only a static home screen:
+- Route preview and route alternatives.
+- Active navigation with next manoeuvre, lane guidance, ETA and distance.
+- Speed-limit display and overspeed warning.
+- Approach to a verified speed-triggered traffic signal.
+- Estimated signal wait with clear uncertainty.
+- Road closure, accident and public transport disruption alerts.
+- Toll, fuel, charging, parking and total journey cost.
+- Detailed junction, pedestrian crossing and station/parking access.
+- Night mode and high-contrast conditions.
+- Offline or degraded-data state.
+- Voice guidance and minimal-interaction driving state.
+
+### Phone experience
+
+Prioritise clear next-turn guidance, speed-limit awareness, route progress, essential alerts and accessible touch targets. Secondary information such as full cost breakdowns, reports, route editing and detailed infrastructure inspection should be available without crowding the active driving screen.
+
+### Tablet experience
+
+Use the additional space for a larger map, route alternatives, side panels, journey costs, nearby infrastructure and multimodal context. Preserve a clear primary navigation hierarchy. Support landscape and portrait layouts where practical.
+
+### Vehicle display experience
+
+Prioritise glanceable information:
+- Next manoeuvre and distance.
+- Lane guidance.
+- Current legal speed limit and current speed when available.
+- Relevant verified signal or hazard warning.
+- ETA and remaining distance.
+- Essential route status.
+
+Avoid dense menus, long text, complex filters, article reading, map editing and unnecessary touch interaction while driving. Use voice and approved system templates where supported. The car interface must adapt to the platform's permitted templates and interaction rules.
+
+Concept art is for design review only. It must not be presented as a screenshot of a working product or as proof of platform approval.
+
+## 4. Android Auto, Android Automotive OS and Apple CarPlay
+
+Treat these as separate platform targets with separate technical and review requirements.
+
+### Android
+
+Research and follow the current Android for Cars App Library, navigation category, Android Auto and Android Automotive OS requirements. Validate supported templates, voice intents, turn notifications, lane guidance, ETA, instrument-cluster output, distraction rules, screen sizes and test procedures.
+
+Use the Android Auto Desktop Head Unit and Android Automotive OS emulator for testing where applicable. Car-specific functionality may require a separate release and review cycle. Do not assume a normal Android phone APK automatically qualifies for Android Auto or Automotive OS.
+
+### Apple
+
+CarPlay requires the appropriate Apple entitlement and supported app category. Use the current CarPlay frameworks and system templates. Request the relevant entitlement early, then test on supported simulators and hardware. A normal iOS app submission does not automatically grant CarPlay availability.
+
+### Store compliance
+
+Store approval is never guaranteed by concept design. Recheck the current Google Play and Apple policies before every submission. Store metadata, screenshots and previews must represent features that actually exist in the submitted build.
+
+Google Play restricts multiple apps with highly similar functionality and content. Apple's App Review Guideline 4.3 restricts creating multiple Bundle IDs for the same app. The preferred public-store direction is therefore one full CMR application with selectable product modules or editions, subject to final policy review.
+
+## 5. Android APK distribution strategy
+
+Before public store release, the project may distribute signed Android APK builds through the official CMR GitHub repository, subject to an approved release process.
+
+Planned package experiences:
+1. **CMR Complete:** all five product areas in one application.
+2. **Single-product editions:** one APK for each of CMR Wiki, CMR Maps, CMR Navigation, CMR What If? and CMR Those Old Times.
+3. **Curated combinations:** selected multi-product APKs for users who want a smaller set of product areas.
+
+Do not assume that every mathematically possible combination needs a separate APK. Define a manageable, user-relevant set of combinations after reviewing package size, maintenance cost, update complexity and user demand.
+
+### Build and release requirements
+
+- Use reproducible build configurations and a documented variant matrix.
+- Give each separately installable edition a stable application ID/package name.
+- Use a consistent signing and update strategy. Builds intended to update one another must use compatible signing identity and package identity.
+- Do not silently replace one edition with another or cause data loss during edition changes.
+- Keep shared libraries and product modules consistent across editions.
+- Make the included modules, permissions, data use, download size and limitations clear before installation.
+- Publish version, build provenance, checksums, signing certificate fingerprint, release notes and supported Android versions.
+- Provide a clear update and rollback policy.
+- Keep test, preview and stable release channels distinct.
+- Never ask users to disable Android security protections.
+- Do not distribute unsigned or unverifiable production APKs.
+- Review Android package visibility, deep links, shared storage, app links, notifications, background services and module dependencies for each edition.
+
+APK distribution is Android-only. It does not apply to iOS.
+
+## 6. iOS and public-store packaging
+
+For iOS, prefer one CMR application with modular product access and a consistent account/data experience. Do not promise separate installable iOS variants equivalent to APKs.
+
+Separate App Store listings or bundle IDs should be considered only if there is a substantial, independently useful product and a clear policy-compliant reason. Similar editions that merely remove modules create a risk under Apple's spam/repetitive-app rules and Google's repetitive-content rules.
+
+The project owner must approve the final Android and iOS distribution matrix before release engineering begins.
+
+## 7. Portable CMR Maps inside CMR Wiki
+
+CMR Maps should be designed as a reusable map capability that can also appear inside CMR Wiki.
+
+The Wiki may embed a map view for an article, place, road, station, junction, historical subject or infrastructure feature. The embedded view should:
+- Reuse the same map component, styles, data sources and stable entity IDs.
+- Open at the relevant location, extent, layer and selected feature.
+- Support a compact embedded mode and a full map mode.
+- Link map features to their Wiki articles and Wiki articles back to map features.
+- Respect visibility, attribution, source licensing and data-quality labels.
+- Preserve the distinction between operational, historical, proposed and hypothetical layers.
+- Allow users to open the full CMR Maps experience without losing the selected context.
+
+Do not build a second independent map database or fork the map implementation for Wiki. The map should be portable as a shared module or service, while each product controls its own presentation and permissions.
+
+## 8. Approval gates
+
+Project-owner approval is required before:
+- Selecting the final signal warning and speed-triggered signal presentation.
+- Treating a source as authoritative for signal thresholds, enforcement classification or live phase data.
+- Implementing background location or vehicle-speed processing.
+- Approving phone, tablet and vehicle-display concepts.
+- Selecting APK editions, package IDs, signing and update policy.
+- Publishing APKs or submitting to Google Play, Android Auto, Android Automotive OS, App Store or CarPlay.
+- Choosing the shared map integration architecture or migrating existing map work.
+
+This specification defines intended behaviour and review requirements. It does not authorise implementation or guarantee that any store or vehicle platform will approve the final product.
