@@ -100,3 +100,12 @@ Do not claim completion unless files and checks confirm it.
 
 ## Decision authority
 The project owner makes final decisions on scope, branding, architecture, data policy, reference approval and implementation priorities. Claude may research, compare and recommend options, but must not silently convert recommendations into project decisions.
+
+
+## Navigation experience, signal intelligence and app distribution
+
+Before any navigation UI, signal timing, speed-triggered signal, Android/iOS, vehicle-display, APK or store-distribution work, read docs/NAVIGATION_EXPERIENCE_AND_DISTRIBUTION_SPECIFICATION.md. Treat signal types separately. Never infer speed-trigger thresholds, enforcement-camera status or live signal timing from appearance or a generic posted limit. Preserve source, direction, threshold, confidence and last verification. Warnings must promote lawful and safe driving and must not teach enforcement evasion.
+
+Navigation concepts for phones, tablets and car displays require project-owner review before implementation. Android Auto, Android Automotive OS and Apple CarPlay have separate technical and approval requirements. Do not promise store approval. Android APK editions require approved package IDs, signing, checksums, provenance, update and rollback rules. Prefer one modular public-store app over repetitive near-identical listings. iOS does not use APKs.
+
+CMR Maps should be a reusable shared capability that CMR Wiki can embed. Do not create a second map database or forked implementation for Wiki. Preserve stable entity IDs, source attribution and separation of operational, historical, proposed and hypothetical data.
