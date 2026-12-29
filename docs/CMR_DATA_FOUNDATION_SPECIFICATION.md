@@ -6,7 +6,7 @@
 
 CMR Wiki, CMR Maps, CMR Navigation, CMR What If? and CMR Those Old Times must use one coherent information foundation. Shared records need stable identities, explicit relationships, traceable evidence and time-aware states.
 
-The foundation must support road infrastructure, administrative geography, settlements, railways, public transport, pedestrian and cycling networks, parking, charging, places, historical infrastructure, proposed projects and operational events.
+The foundation must support road infrastructure, administrative geography, settlements, buildings, addresses, public services, land use, utility service context, environment, hazards, railways, public transport, aviation, maritime, pedestrian and cycling networks, parking, charging, logistics, places, historical infrastructure, proposed projects and operational events. Use typed entities and relationships rather than forcing every domain into a transport graph.
 
 The map renderer must consume this foundation. It must not become the owner of the only copy of geographic facts. Wiki articles must remain useful without a map renderer.
 
@@ -115,6 +115,10 @@ The CMR port must adapt the map to this shared data foundation. Do not copy FR-s
 Before implementation, approve the conceptual entity model, identifier strategy, temporal model, geometry standards, evidence model, licensing policy, technology choices, migration plan, backups, security and maintenance responsibilities.
 
 This specification is a design baseline for review. It is not a mandate to select a database, framework or storage technology prematurely.
+
+## Territorial context entity families
+
+Extend the entity model to include public buildings, addresses, service locations, healthcare and education facilities, civic destinations, public spaces, land-use zones, planning areas, utility service territories, environmental observations, hazard zones, protected areas, economic and logistics sites, tourism and heritage destinations, public events and public works. Keep an organisation separate from each facility it operates, a service separate from the building that hosts it, and a legal boundary separate from a statistical or functional area. Sensitive utility and emergency infrastructure must use access classifications and generalised geometry where appropriate. See `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`.
 
 ## Aviation entity family
 
