@@ -1,6 +1,6 @@
 # CMR Data Foundation Specification
 
-**Status: Architecture proposal. The schema, storage technology and implementation approach remain undecided. This document does not authorise implementation.**
+**Status: Architecture proposal.** The canonical schema and data workflows remain under design. The selected storage and application baseline is defined in the Platform Architecture and API Contracts specification. This document does not authorise implementation.
 
 ## 1. Purpose
 
@@ -106,9 +106,7 @@ Keep renderer, database and routing engine replaceable. Do not expose private da
 
 CMR Wiki must be able to launch and operate before CMR Maps is available. It should use canonical entity identifiers, text, tables, sourced facts and optional basic locator maps. Do not build a temporary detailed map that must later be discarded.
 
-The completed Flags Revamp map is the planned source project for the future CMR Maps port. Do not begin the CMR map port until the detailed FR map is complete to the agreed scope, its data model and geometry/rendering/editing/validation behaviour are documented, source and licence compatibility is checked, the project owner approves the porting scope and architecture, and a porting and regression-test plan exists.
-
-The CMR port must adapt the map to this shared data foundation. Do not copy FR-specific assumptions into CMR's canonical data model without review.
+CMR Maps is an independent implementation built on this canonical data foundation. It is not a port of the FR map renderer and does not depend on FR completion. Reuse selected FR source datasets or administrative geography only after reviewing original provenance, licence compatibility, positional accuracy, simplification and fitness for the intended CMR use. Do not use FR's simplified presentation geometry for routing, measurement or network topology.
 
 ## 13. Implementation gates
 
