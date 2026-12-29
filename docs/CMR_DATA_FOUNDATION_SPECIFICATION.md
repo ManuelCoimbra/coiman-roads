@@ -1,6 +1,6 @@
 # CMR Data Foundation Specification
 
-**Status: Architecture proposal. The schema, storage technology and implementation approach remain undecided. This document does not authorise implementation.**
+**Status: Architecture proposal aligned with the recommended technology baseline.** The canonical schema and production storage design still require a bounded proof of concept. This document does not authorise implementation.
 
 ## 1. Purpose
 
@@ -106,15 +106,15 @@ Keep renderer, database and routing engine replaceable. Do not expose private da
 
 CMR Wiki must be able to launch and operate before CMR Maps is available. It should use canonical entity identifiers, text, tables, sourced facts and optional basic locator maps. Do not build a temporary detailed map that must later be discarded.
 
-The completed Flags Revamp map is the planned source project for the future CMR Maps port. Do not begin the CMR map port until the detailed FR map is complete to the agreed scope, its data model and geometry/rendering/editing/validation behaviour are documented, source and licence compatibility is checked, the project owner approves the porting scope and architecture, and a porting and regression-test plan exists.
+CMR Maps will be an independent implementation using the MapLibre renderer family and this shared data foundation. It does not depend on the completion or porting of the Flags Revamp map.
 
-The CMR port must adapt the map to this shared data foundation. Do not copy FR-specific assumptions into CMR's canonical data model without review.
+FR remains a separate project. CMR may selectively reuse source datasets, administrative boundaries, identifiers, research or interaction ideas only after checking the original publisher, source edition, licence, accuracy, coordinate reference system, transformations and suitability. Do not use simplified, joined, displaced or presentation-adjusted FR geometry as authoritative road, routing or measurement data. Re-import original source data when available and appropriate. Do not copy FR-specific assumptions into the CMR canonical data model.
 
 ## 13. Implementation gates
 
 Before implementation, approve the conceptual entity model, identifier strategy, temporal model, geometry standards, evidence model, licensing policy, technology choices, migration plan, backups, security and maintenance responsibilities.
 
-This specification is a design baseline for review. It is not a mandate to select a database, framework or storage technology prematurely.
+The recommended implementation baseline is documented in `docs/TECHNOLOGY_STACK_AND_FRAMEWORKS.md`: PostgreSQL with PostGIS for canonical spatial storage, SQL for data operations, and replaceable renderer and routing components. Validate the schema, indexing, temporal model, migration approach, backups and performance through bounded proofs of concept before production adoption.
 
 ## Territorial context entity families
 
