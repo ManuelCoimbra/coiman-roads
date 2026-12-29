@@ -30,6 +30,7 @@ Use this index to find the canonical owner of each requirement. A document may r
 - [Live Disruption Intelligence](LIVE_DISRUPTION_INTELLIGENCE_SPECIFICATION.md)
 - [Navigation Experience and Distribution](NAVIGATION_EXPERIENCE_AND_DISTRIBUTION_SPECIFICATION.md)
 - [Additional Mobility Services](ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md)
+- [Entertainment and Audio Experience](ENTERTAINMENT_AND_AUDIO_EXPERIENCE_SPECIFICATION.md)
 - [CMR What If?](WHAT_IF_SPECIFICATION.md)
 - [CMR Those Old Times](THOSE_OLD_TIMES_SPECIFICATION.md)
 - [Advanced Mobility Systems](ADVANCED_MOBILITY_SYSTEMS_SPECIFICATION.md)
