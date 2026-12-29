@@ -680,3 +680,99 @@ Research checked on 29 December 2026.
 7. Inspect Porto Free-WiFi CSV coordinates, identifiers and fields. Confirm whether the apparent non-georeferenced catalogue flag is a metadata error or whether coordinates are incomplete.
 8. Compare Lisbon and Cascais market datasets with municipal calendars and venue records. Identify other municipal market and fair inventories.
 9. Audit cemetery and crematorium records across municipalities and autonomous regions. Restrict mapping to public visitor information and exclude personal burial records.
+
+## 18. Protected areas, nature recreation and outdoor facilities
+
+Research checked on 29 December 2026.
+
+### 18.1 Protected-area boundaries and conservation designations
+
+- **National Network of Protected Areas (RNAP):** ICNF publishes the boundaries of protected areas classified under Decree-Law 142/2008. The national catalogue lists the dataset as a High-Value Dataset under CC BY 4.0, with a catalogue update on 13 April 2026. Its metadata still lacks temporal coverage and full documentation. https://dados.gov.pt/en/datasets/rede-nacional-de-areas-protegidas-rnap
+- **ICNF geoCATALOGO:** the official catalogue provides RNAP, Natura 2000, Ramsar sites, biosphere reserves, geoparks, biogenetic reserves, geosites, public-interest trees, forest-regime areas, burned areas, fire-risk layers, water points and nature trails. Several layers offer Shapefile, KML, WMS and WFS access. Availability and formats vary by layer. https://geocatalogo.icnf.pt/catalogo.html
+- **ICNF reuse conditions:** unless a layer says otherwise, the catalogue makes its geographic information available as open data for free use. Attribution must identify ICNF, the layer name, download URL and download date. ICNF warns that data may contain positional errors and is indicative, not a substitute for current legislation or official administrative information. Access can be changed or withdrawn. https://geocatalogo.icnf.pt/dados/condicoes_utilizacao.pdf
+- **DGT SRUP protected areas:** the DGT dataset describes protected-area public utility restrictions in force in mainland Portugal. It is CC BY 4.0 and was updated on 6 March 2026. DGT says the source geometry is based on legally deposited information in SNIT and may be updated when legal boundaries change. Metadata quality is 44%, with missing resource links, documentation, temporal coverage and frequency. https://dados.gov.pt/pt/datasets/srup-areas-protegidas
+- **National Ecological Reserve (REN):** DGT publishes the mainland REN public utility restriction dataset. The catalogue record was updated on 22 June 2026. Verify the exact resource, licence, municipal delimitation and legal status before using it as a definitive planning constraint. https://dados.gov.pt/pt/datasets/srup-reserva-ecologica-nacional
+- **Forest regime (REFLOA):** ICNF publishes mainland polygons for land under forest regime and land under ICNF jurisdiction or management. The dataset is described as continuously maintained, but its catalogue licence is unspecified. Do not ingest until reuse terms are confirmed. https://dados.gov.pt/pt/datasets/regime-florestal-e-outras-areas-refloa/
+
+**Assessment:** RNAP and the ICNF catalogue provide strong national starting points for protected-area and nature layers. DGT SRUP provides a separate legal-planning view for mainland Portugal. Keep ecological designation, legal restriction, land ownership/management and public access as distinct attributes. A protected area boundary alone does not establish a trail, visitor entrance, permitted activity or current closure.
+
+### 18.2 Nature trails, picnic areas, shelters and campsites
+
+- **ICNF nature trails:** geoCATALOGO includes a "Percursos na natureza" layer with Shapefile, KML, WMS and WFS access. Its metadata is currently shown as unavailable. ICNF reuse conditions apply unless the layer specifies otherwise. Verify geometry, route status, difficulty, access rights, maintenance and update date before publication. https://geocatalogo.icnf.pt/catalogo_tema6.html
+- **Turismo de Portugal SIGTUR:** the national tourism GIS service directory includes walking and cycling routes, ecopistas, BTT centres, religious and cultural route themes, marinas and nautical facilities. The service directory confirms that layers exist, but the service listing alone does not establish each layer's licence, completeness, update cadence or operational status. https://geo.turismodeportugal.pt/server/rest/services/TDP
+- **Camping and picnic inventory:** this research pass did not establish a single national, openly licensed and demonstrably current geospatial register covering campsites, caravan parks, motorhome areas, picnic areas, mountain shelters, refuges and public recreation sites. Tourism licensing records, ICNF facilities, municipal GIS portals and regional tourism sources need to be compared. A licensed campsite register may describe an authorised tourism business without proving current operation, available pitches or public access to adjacent land.
+- **Mountain shelters:** no national open register with verified coordinates, access conditions, capacity, seasonal operation and current maintenance was confirmed. Potential records from ICNF, municipalities, mountain associations and protected-area managers need separate validation.
+- **Picnic areas and recreation facilities:** ICNF's generic nature-recreation layers and municipal datasets are promising discovery routes. They do not yet establish national completeness or a uniform definition of a public picnic area.
+
+**Assessment:** protected-area boundaries and nature trails are promising. Campsites, shelters and picnic facilities remain a fragmented-source task. Do not mark an outdoor facility as open, staffed, maintained or accessible from a point record alone.
+
+### 18.3 Required nature and recreation attributes
+
+For each protected area, trail or visitor facility, distinguish:
+- Legal designation, managing authority, effective dates and applicable restrictions.
+- Public access, permit requirements, seasonal restrictions and temporary closures.
+- Trail geometry, direction, surface, distance, gradient, elevation gain, difficulty and accessibility.
+- Facility type, capacity where public, opening season, booking method and services.
+- Fire restrictions, water availability, weather exposure and emergency access.
+- Source, licence, geometry date, retrieval date, verification date and confidence.
+
+Do not expose sensitive species locations, vulnerable habitats or restricted conservation infrastructure where disclosure could cause harm. Do not route users through closed, private or ecologically restricted paths.
+
+
+## 19. Inland navigation, religious heritage and electricity distribution
+
+Research checked on 29 December 2026.
+
+### 19.1 Inland navigation and river facilities
+
+- **Douro Inland Waterway:** APDL identifies the Portuguese Douro waterway as 208 km long, from the river mouth to Barca d'Alva/Vega Terrón. It is Portugal's only inland waterway included in the Trans-European Transport Network. APDL describes commercial, maritime-tourism, freight, fishing and recreational navigation. https://douro.apdl.pt/via-navegavel-douro/
+- **Locks and navigation constraints:** APDL documents five navigation locks, the navigation channel, vessel-dimension limits, marked navigation routes, river quays and depth restrictions. The information is operationally important but must be versioned and checked against current navigation notices and APDL instructions. https://douro.apdl.pt/via-navegavel-douro/canal-de-navegacao/
+- **River Information Services (RIS):** APDL operates the RIS Douro portal for navigation-related services. Recreational lock passage requires prior booking through the APDL virtual service desk. Commercial and maritime-tourism requests use the relevant port systems. Some portal functions require registration and access credentials. CMR must not assume that a public webpage grants access to restricted operational data or authorises automated extraction. https://ris.apdl.pt/ and https://douro.apdl.pt/via-navegavel-douro/canal-de-navegacao/navegacao-recreio/
+- **Hydrographic charts:** the Portuguese Hydrographic Institute describes the Douro inland-waterway charting project, based on a hydrographic survey, navigation-channel definition, buoyage design and river nautical charts. The page lists chart update dates, including an estuary chart updated in July 2026 and several reservoir charts last updated in 2019 or 2023. It explicitly states that chart cells are copyright protected and reproduction or adaptation requires express permission. CMR must not copy or republish chart cells without permission. https://www.hidrografico.pt/paginas-genericas/dt/dhi/cartografia/via-navegavel-do-douro/
+- **Other rivers and water bodies:** DGT's EuroGlobalMap dataset covers the mainland, Azores and Madeira at 1:1,000,000 and includes hydrography, lakes, reservoirs and major dams under CC BY 4.0. It is national overview data, not a navigable-channel or safe-navigation dataset. https://dados.gov.pt/pt/datasets/euroglobalmap-de-portugal-1-1-000-000
+- **Public-water lakes and lagoons:** APA provides a mainland dataset for delimitation of public-water lagoons and lakes, with ZIP, WMS and WFS distributions listed as updated on 27 September 2026. Confirm the licence and the exact geographic/legal meaning of each polygon before reuse. https://dados.gov.pt/datasets/lagoas-e-lagos-de-aguas-publicas-de-portugal-continental
+
+**Assessment:** the Douro has a mature institutional navigation-information ecosystem, including APDL operational services and Hydrographic Institute charts. It is the strongest initial inland-navigation case. No equivalent national open operational navigation dataset for all Portuguese rivers was established. Keep navigable waterways, recreational access, legal navigation rights, charted depths, temporary restrictions and live navigation notices separate. Never derive safe passage from general hydrography.
+
+### 19.2 Religious heritage and pilgrimage routes
+
+- **Cultural Heritage Geoportal:** the national platform maps legally protected cultural heritage in mainland Portugal, with links to official inventory records in Ulisses, Endovélico and MatrizPCI. Its layers include classified and pending immovable heritage, protection zones, terrestrial and maritime/submarine archaeology and intangible heritage. The platform is updated continuously, with the November 2026 launch announcement describing daily updates. https://www.patrimoniocultural.gov.pt/geoportal-do-patrimonio-cultural/ and https://www.patrimoniocultural.gov.pt/2026/11/disponibilizado-novo-geoportal-do-patrimonio-cultural/
+- **Coverage distinction:** the geoportal's protected immovable and archaeological layers are described as mainland Portugal. Its intangible-heritage information also includes the autonomous regions. Do not assume complete coverage of every church, chapel, monastery, convent, shrine, cemetery, pilgrimage site or active place of worship.
+- **Tourism route layers:** Turismo de Portugal's SIGTUR service directory lists Caminhos de Fátima, Caminhos de Santiago, Marian altars, Jewish heritage and Islamic legacy themes. These are useful discovery layers, but their listing does not establish licence, completeness, route access or current signposting. https://geo.turismodeportugal.pt/server/rest/services/TDP
+- **Reuse:** the reviewed Cultural Heritage Geoportal pages establish public consultation and record links, not a blanket open-data licence or bulk-reuse permission. Obtain layer-specific terms before extracting or republishing geometry, descriptions, photographs or archival material.
+
+**Assessment:** the Cultural Heritage Geoportal is a strong authority for legally protected heritage, while SIGTUR provides additional cultural and pilgrimage-route discovery layers. A comprehensive religious-site directory still requires diocesan, municipal, parish, tourism and heritage-source checks. Distinguish a protected monument from an active place of worship, a privately managed site and a visitor attraction. Record visitor access and service times only from current authoritative sources.
+
+### 19.3 Electricity distribution infrastructure
+
+- **E-REDES Open Data Portal:** E-REDES provides open datasets under CC BY 4.0. Its portal covers energy consumption, renewable production, electric mobility, distribution-network characterisation, operations and service quality in mainland Portugal. https://e-redes.huwise.com/pages/homepage/
+- **Secondary substations (PTD):** the dataset maps medium-voltage/low-voltage distribution transformer substations and includes coordinates, installed capacity, utilisation bands, construction type, contracted capacity, customer counts and generation information. The dataset is available in CSV, JSON, GeoJSON, Shapefile, KML and other formats. The catalogue reports quarterly updates and a latest modification on 26 November 2026. https://e-redes.opendatasoft.com/explore/dataset/postos-transformacao-distribuicao/information/
+- **Limitations and security:** E-REDES says some utilisation values are withheld for security, protection or missing-data reasons. It warns that locations and values are approximate, can be omitted or inaccurate, and may change. The dataset is not a contractual network-capacity offer. CMR should use it only for appropriate high-level public information and must not infer exact network topology, protection systems, vulnerabilities or operational dependencies.
+- **Network characteristics:** E-REDES publishes a separate network-characteristics dataset with approximate available-capacity information. Its disclaimer says the data does not bind a connection to a specific asset or point and must be confirmed directly with E-REDES for connection decisions. Do not use it to advise on specific connection feasibility. https://e-redes.opendatasoft.com/explore/dataset/caracteristicas-da-rede/
+- **DGEG geographic information:** DGEG provides geographic information and download services for energy and geology infrastructure, installations, resources and activities. The service is aligned with INSPIRE metadata and data-service principles. Check the licence and disclosure conditions for each layer individually. https://www.dgeg.gov.pt/pt/servicos-online/informacao-geografica/
+- **Generation licensing:** DGEG is responsible for prior control, registration and licensing processes for electricity generation, self-consumption and storage. Its licensing records may help identify authorised generation facilities, but a licence or planned project does not prove that a plant is built, connected or operating. https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/producao-de-energia-eletrica/
+
+**Assessment:** E-REDES provides a valuable openly licensed view of distribution substations and selected network indicators. It does not provide a complete public engineering model of the electricity grid. CMR should prioritise public-facing energy facilities and high-level infrastructure context, not detailed sensitive network mapping. DGEG remains a source lead for generation and energy installations, subject to per-layer licence and status checks.
+
+### 19.4 Updated readiness decisions
+
+- **Accepted candidate, subject to layer-level validation:** ICNF RNAP boundaries, CC BY 4.0.
+- **Promising open catalogue:** ICNF geoCATALOGO layers, with mandatory attribution and positional-accuracy caveats.
+- **Accepted candidate, subject to update monitoring:** E-REDES secondary substations, CC BY 4.0, quarterly catalogue cadence.
+- **Strong institutional source, restricted reuse:** Douro operational navigation information and Hydrographic Institute charts. Charts require permission for reproduction or adaptation.
+- **High-value discovery source:** Cultural Heritage Geoportal. Public consultation is confirmed; bulk reuse permission is not.
+- **Unresolved:** national camping, caravan, picnic and mountain-shelter register; national public river-navigation datasets beyond the Douro; complete religious-site inventory; per-layer DGEG energy-data licensing.
+- **Not suitable for unrestricted publication:** sensitive grid topology, security-relevant electricity assets and restricted navigation data.
+
+### 19.5 Next verification tasks
+
+1. Download the RNAP, Natura 2000, Ramsar and other relevant ICNF layers. Compare geometry coverage with DGT SRUP, autonomous-region portals and the legal designation records.
+2. Inspect ICNF nature-trail attributes and compare trail geometry with Turismo de Portugal route layers. Identify duplicate routes, stale routes and missing access restrictions.
+3. Search municipal and regional registers for campsites, caravan parks, motorhome service areas, picnic sites and mountain shelters. Record source and coverage municipality by municipality.
+4. Ask APDL which RIS information is publicly reusable, whether any public API or feed exists, and what operational restrictions and update guarantees apply. Do not request restricted credentials.
+5. Check the Hydrographic Institute chart metadata and licence for each chart product. Seek written permission before reproducing chart geometry, symbols or derived material.
+6. Identify any additional navigable river sections and competent authorities. Do not classify a river as navigable solely because it is mapped as a watercourse.
+7. Test Cultural Heritage Geoportal layer exports, service endpoints, geographic scope, attribution and reuse terms. Ask Património Cultural, I.P. for bulk access and licensing clarification if the data is valuable to CMR.
+8. Build a religious-site source matrix covering dioceses, municipalities, protected-heritage records, pilgrimage-route managers and regional tourism entities.
+9. Inspect E-REDES dataset field definitions, geographic coverage and record dates. Confirm that the intended CMR display is consistent with the portal's security and accuracy caveats.
+10. Review DGEG energy layers one by one. Record exact licence, facility status, date, geometry precision and disclosure restrictions before accepting any layer.
