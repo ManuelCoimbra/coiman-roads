@@ -159,7 +159,7 @@ Extend the current CMR Navigation and shared data requirements with airport/port
 
 Add public transport reliability analysis as a dedicated view within the existing Mobility Observatory. Add infrastructure lifecycle records as an extension of Infrastructure Monitor, with proposed/unbuilt assets remaining in What If? until verified operational. Reuse shared map, place, vehicle, disruption, parking and timetable entities. Do not create duplicate databases or new top-level CMR products.
 
-Detailed scope, data boundaries, safety and approval requirements are in `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md`. All are concept-stage proposals. Do not implement emergency dispatch, vehicle/infrastructure control, live occupancy, bookings, payments, location sharing or partner operations without authorised integrations and explicit project-owner approval.
+Detailed scope, data boundaries, safety and approval requirements are in `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md`. These concepts are approved at concept and requirements level. Do not implement emergency dispatch, vehicle/infrastructure control, live occupancy, bookings, payments, location sharing or partner operations without authorised integrations and explicit project-owner approval.
 
 ## Development dependencies and map-first constraint
 
