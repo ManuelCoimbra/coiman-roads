@@ -81,3 +81,7 @@ As interfaces para Android Auto, Android Automotive OS e Apple CarPlay serão co
 O CMR Maps deverá poder ser integrado no CMR Wiki através do mesmo componente cartográfico e dos mesmos dados geográficos, sem manter uma segunda implementação independente.
 
 Consultar a [especificação de navegação, inteligência de semáforos e distribuição](docs/NAVIGATION_EXPERIENCE_AND_DISTRIBUTION_SPECIFICATION.md).
+
+## Aviação e viagens de avião
+
+O âmbito previsto do CMR inclui aeroportos, aeródromos, campos de aviação regionais, heliportos, ligações aéreas de passageiros, informação dos terminais e acessos terrestres. Estes registos serão integrados no CMR Wiki, Maps, Navigation, What If? e Those Old Times. A informação de voos exige fontes autorizadas e atualizadas. O CMR não é um sistema de navegação aérea para pilotos nem presta aconselhamento de segurança de voo. Consulta a especificação de aviação e aeródromos em `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md`.
