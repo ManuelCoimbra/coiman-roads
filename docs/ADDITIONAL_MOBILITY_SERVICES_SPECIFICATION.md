@@ -675,7 +675,7 @@ Do not convert aviation weather, NOTAM or operational notices into pilot safety 
 
 ### 38.7 Data sources and Portugal research priorities
 
-For Portugal, start with:
+For Portugal, start with the facility register and research workflow in `docs/AVIATION_COVERAGE_PLAN.md`, then verify every record against current authority and operator data.
 - ANAC for aerodrome and heliport certification, approvals, ultralight strips, regulated operators and published aviation requirements.
 - NAV Portugal AIS for eAIP, amendments, supplements, AIC, eVFR, NOTAM-related services, aeronautical charts and official aerodrome information.
 - ANA Aeroportos de Portugal and the relevant regional or local airport operators for passenger terminals, facilities, access, parking and airport services.
