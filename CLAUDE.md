@@ -1,26 +1,14 @@
 # Claude Code Project Instructions
 
-## Project status
-Coiman Roads (CMR) is a public concept-stage project. This repository contains planning, requirements and research documents. Do not assume production applications, databases, APIs or services exist.
+## Project status and product model
+Coiman Roads (CMR) is a public concept-stage project. This repository contains planning, requirements and research, not proof of implemented applications or services.
 
-## Product model
 CMR has four product areas: CMR Wiki, CMR Maps, CMR Navigation and CMR What If?. Shared platform foundations support all four. CMR Those Old Times is a dedicated historical experience, not a fifth standalone product.
 
-## Documentation loading policy
-Do not read every document by default. Start with `README.md`, this file and `docs/README.md`. Load only the canonical documents needed for the task, then follow their dependencies. Prefer the focused files under `docs/products/`, `docs/domains/`, `docs/data/` and `docs/planning/`. Do not load a full research inventory or all milestone periods unless the task requires them.
+## Documentation loading
+Do not read every document by default. Start with `README.md` and `docs/README.md`. Use [Claude Task Guides](docs/development/task-guides/README.md) to identify the smallest set of canonical documents for the task. Load only relevant files and follow dependencies when necessary.
 
-| Task | Load |
-|---|---|
-| Wiki | Wiki editorial and content governance, product requirements, data standards |
-| Maps | Map specification, data foundation, data standards, technology stack |
-| Navigation | Focused navigation files, routing engine, journey costs or live disruptions as relevant |
-| What If? | What If? specification and relevant map, routing and data foundation documents |
-| Historical roads | Those Old Times specification and relevant historical source records |
-| Portugal data | Only the relevant thematic file under `docs/data/portugal/`, plus source and data standards |
-| Mobility services | Only the relevant file under `docs/domains/mobility/` and its dependencies |
-| Health and wellbeing | Health integration, journey wellbeing, security and privacy, notifications |
-| Architecture | Platform architecture, technology stack, data foundation and relevant quality requirements |
-| Release planning | Strategic roadmap and only the relevant milestone period |
+Large inventories and milestone registers are reference material. Open only the relevant thematic inventory or planning period. Do not load all periods, all mobility domains or all product specifications for an unrelated task.
 
 ## Non-negotiable rules
 - Preserve source provenance, licence terms, attribution and redistribution restrictions. Do not acquire or publish data without rights review.
@@ -37,13 +25,12 @@ Do not read every document by default. Start with `README.md`, this file and `do
 Concept approval is not implementation approval. Obtain separate explicit approval before implementation, data acquisition, provider contact, external integrations, paid services, public pilots, legal claims or releases. Roadmap dates are estimates, not commitments or release authorisation.
 
 ## Working method
-1. Identify the task and its canonical specification.
-2. Check existing documentation for overlap before proposing new scope.
+1. Check the canonical specification and existing scope before proposing changes.
+2. Avoid duplicate requirements. Update the canonical owner, indexes and affected references.
 3. Preserve approved requirements and record unresolved decisions.
 4. Make the smallest coherent change.
-5. Update the documentation index and affected cross-references.
-6. Validate links, terminology, identifiers and acceptance criteria.
-7. Report changed files, assumptions, tests and unresolved issues.
+5. Validate links, terminology, identifiers and acceptance criteria.
+6. Report changed files, assumptions, tests and unresolved issues.
 
 ## Language
 Write technical specifications, Claude-facing documentation and code comments in English. Maintain public-facing English and European Portuguese (PT-PT) content where practical.
