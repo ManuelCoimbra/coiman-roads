@@ -130,7 +130,25 @@ Prioritise:
 
 Use existing available storage first. Clean only reproducible build caches and temporary files after confirming they are safe to remove. An external HDD may be considered later for cold archives if suitable and affordable; it is not a substitute for a tested independent backup. No purchase is required by this specification.
 
-## 9. Capacity monitoring and thresholds
+## 9. Regional-first development and storage strategy
+
+The **Área Metropolitana de Lisboa (AML)** is the first target for a fully completed CMR region. It is the initial end-to-end regional benchmark before geographic expansion to the rest of Portugal.
+
+Use the current official AML boundary and administrative membership. The AML currently comprises 18 municipalities and 118 parishes, split between Grande Lisboa and the Península de Setúbal. The official municipality list and boundary reference are maintained by the [Área Metropolitana de Lisboa](https://www.aml.pt/municipios/). Record the boundary dataset, version, licence and effective date used by CMR.
+
+Regional-first storage rules:
+- Process and retain only the AML datasets required for the current approved workstream.
+- Partition source, canonical and derived data by region and dataset version where technically appropriate.
+- Build repeatable regional ingestion, validation, tile, search, routing and offline-package pipelines before national bulk processing.
+- Include both banks of the Tagus and all 18 municipalities in AML-wide coverage tests. Do not equate central Lisbon coverage with AML completion.
+- Preserve cross-boundary connections to adjacent regions where needed for correct transport and routing, without silently expanding the AML completion boundary.
+- Measure raw, compressed, imported, indexed, tiled, routed, temporary and offline-package sizes separately.
+- Use AML results to calibrate estimates for dense urban, suburban, rural, coastal and protected-area contexts. Do not extrapolate AML storage ratios directly to all Portugal.
+- Keep the region's product readiness explicit. Wiki, Maps, Navigation and What If? may reach different readiness states. A regional completion claim requires the relevant agreed acceptance criteria for every included product and data domain; unsupported navigation coverage must remain clearly unavailable.
+
+AML is the first completion priority, not an instruction to collect every possible dataset or to bypass source licensing, quality, privacy, safety, spending or owner-approval gates. No data acquisition, paid service, hardware purchase or implementation is authorised by this prioritisation alone.
+
+## 10. Capacity monitoring and thresholds
 
 Record total capacity, free capacity, growth rate, largest datasets, temporary peak usage, cache size, backup footprint and forecast time to exhaustion.
 
@@ -143,7 +161,7 @@ Define configurable alerts based on remaining capacity and forecast growth. Befo
 
 Block or pause jobs safely when capacity is insufficient. Do not leave partially published datasets visible as complete. Provide cleanup guidance that distinguishes disposable caches from source data, accepted datasets, audit records and backups.
 
-## 10. Benchmark and validation plan
+## 11. Benchmark and validation plan
 
 Before committing to hardware or hosting capacity:
 1. Select representative urban, rural, island and cross-region samples.
@@ -159,7 +177,7 @@ Before committing to hardware or hosting capacity:
 
 A national estimate must not be extrapolated from one dense urban area alone. Include rural areas, islands, coastlines and mountainous terrain.
 
-## 11. Procurement and spending gates
+## 12. Procurement and spending gates
 
 No hardware purchase, cloud storage subscription, paid dataset, hosting commitment or provider integration is authorised by this specification.
 
@@ -172,7 +190,7 @@ A future proposal must include:
 - Security, privacy, licence and operational ownership.
 - Approval from the project owner before any spending or account commitment.
 
-## 12. Dependencies
+## 13. Dependencies
 
 This specification complements:
 - [Performance and Resource Management](PERFORMANCE_AND_RESOURCE_MANAGEMENT_SPECIFICATION.md)
