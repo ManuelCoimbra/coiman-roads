@@ -40,3 +40,7 @@ Inventory airports, civil aerodromes, airfields, ultralight strips and heliports
 ## Whole-network coverage
 
 Portugal coverage must connect road, rail, public transport, aviation, maritime and ferry services, walking, cycling, parking, logistics and essential destinations. Treat the mainland, nine Azores islands, Madeira and Porto Santo as connected but geographically distinct mobility systems. Record inter-island and mainland connections as scheduled services with their own operator, timetable, fare, transfer and disruption evidence. Do not represent a ferry or flight as a road segment. Compare coverage and access to healthcare, education, employment, public services and tourism across urban, rural and island communities.
+
+## Cross-sector territorial coverage
+
+The Portugal coverage inventory must extend beyond transport networks. Track public-facing destinations and datasets for healthcare, education, civic services, social support, utilities at safe public levels, land use, environment, hazards, employment, industry, agriculture, tourism, culture, recreation, housing and public planning. Audit coverage separately across mainland Portugal, the Azores, Madeira and Porto Santo, and across urban, peri-urban, rural, remote, coastal and mountain areas. Record publisher, licence, resolution, update cadence, geographic gaps and verification status. Do not claim completeness because a national dataset exists. The canonical domain model and source strategy are in `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`.
