@@ -91,76 +91,36 @@ Additional Portuguese cross-checks:
 - **ANAC certified aerodrome flight-information service providers:** use the current ANAC list to cross-check the operators and status of aerodromes offering AFIS. https://www.anac.pt/vPT/OrganizacoeseEmpresas/PrestadoresServicosNavegacaoAerea/CertificacaoPrestadorServicosInformacaoVooAerodromo/Paginas/CertificacaodePrestadordeServicosdeInformacaodeVoodeAerodromo.aspx
 
 
-## Verified territorial source discoveries, 29 December 2026
+## Portugal source register and detailed findings
 
-The Portugal territorial inventory now records the following specific research findings. These remain subject to exact resource-level licence and technical checks.
+The canonical record for Portuguese dataset discoveries is `docs/PORTUGAL_TERRITORIAL_DATA_INVENTORY.md`. Use the section references below rather than copying detailed source descriptions into this index.
 
-- **INE CE-SIG:** national interactive geospatial discovery for public and private facilities and services of general interest, including point-based facilities, service areas and accessibility/demand analysis. It is not yet confirmed as a bulk-reuse dataset. https://www.ine.pt/ine_novidades/CE_SIG/ManualAjuda/
-- **INE Base Nacional de Moradas:** vector address data for mainland Portugal, catalogue licence CC BY 4.0; resource links and temporal metadata are incomplete. No island coverage is established by this record. https://dados.gov.pt/en/datasets/base-nacional-de-moradas
-- **INE Base Geográfica de Edifícios:** High-Value Dataset record, but licence unspecified and resources/coverage metadata incomplete. Do not ingest until clarified. https://dados.gov.pt/pt/datasets/base-geografica-de-edificios/
-- **GEO.ANACOM:** fixed, mobile and satellite internet coverage datasets published in July 2026, OGC WMS/open formats, quarterly updates stated by ANACOM. Check each resource licence and resolution. https://anacom.pt/render.jsp?contentId=1852442
-- **MOBI.Data:** national public charging network reported to the National Access Point, with live availability specifically for the Mobi.E-connected subset. Verify API and reuse terms. https://data.mobie.pt/
-- **DGEG DGEGSIG:** geographic viewer and open-data download route for energy and geology datasets. Assess each resource and exclude sensitive infrastructure details. https://www.dgeg.gov.pt/pt/servicos-online/informacao-geografica/
-- **IPMA API:** forecasts, warnings and seismic-event information; generally two forecast runs daily. Its published guidance asks users to read terms and notify IPMA by email about intended use. The project owner must send any required notification. https://api.ipma.pt/
-- **ICNF:** annual burned-area cartography and annual conjunctural fire-hazard maps, including 2025 burned-area and 2026 hazard products. These are historical/risk layers, not live incident feeds. https://www.icnf.pt/florestas/gfr/gfrgestaoinformacao/dfciinformacaocartografica
-- **Azores territorial-planning portal:** geospatial information for plans, natural risks, land occupation and landscape management across all nine islands. Check individual dataset terms. https://ot.azores.gov.pt/Informacao-Geografica.aspx
-- **Madeira geoportal:** discovery route for regional vector and raster data, but its portal description still refers to a demonstration/test application and authenticated services. Do not assume open bulk access. https://geoportal-irig.madeira.gov.pt/
-- **SIGTUR / TravelBI:** renewed SIGTUR launched 16 November 2026, with geographic search, open-data themes and downloads such as CSV and GeoJSON for accommodation, activities and tourism planning. Verify each theme's licence. https://www.turismodeportugal.pt/pt/Noticias/Paginas/sigtur-simplifica-navegacao-reforca-ferramentas-analise-geografica.aspx
-- **Cultural Heritage Geoportal:** launched November 2026, daily-updated georeferenced protected heritage and archaeology information. Public viewing does not itself establish bulk-reuse rights. https://www.patrimoniocultural.gov.pt/geoportal-do-patrimonio-cultural/
-- **eBUPi GeoPortal:** launched March 2026, with a separate open-data channel. Check exact dataset terms and protect personal cadastral information. https://bupi.gov.pt/pt/publicacoes/ebupi-lana-geoportal-a-soluo-integrada-para-quem-procura-informao-geogrfica-e-estatstica-sobre-o-territrio-portugus
+| Inventory section | Research domain |
+|---|---|
+| 3 | Initial cross-sector candidate source register |
+| 5–6 | Geographic completeness, evidence states and validation rules |
+| 10 | Addresses, buildings, essential services, connectivity, energy, environment, hazards, tourism, culture and planning |
+| 11 | Employment, enterprises, agriculture, irrigation, bathing waters, sport and recreation |
+| 12 | National road and railway geometry, public transport datasets, ports, marinas and recreational docks |
+| 13 | Water, waste, wastewater, emergency response and public safety services |
+| 14 | Postal services, public amenities, libraries, museums, trails, police and justice facilities |
+| 15 | Provider correspondence, permission workflow, contact priorities and approval states |
 
-Use the Portugal Territorial Data Inventory, sections 10 and 11, for the detailed source assessment, readiness table and next verification tasks. These sources improve discovery but do not establish national completeness or blanket permission to reuse.
+The inventory records the exact source URLs, dates, geographic scope, formats, licence evidence, technical limitations, readiness decisions and next checks. Its detailed findings take precedence over this index and over the initial candidate overview in section 3.
 
+### Research-use rules
 
-## Additional verified domains, 29 December 2026
+- A catalogue entry, public map, downloadable file or queryable service does not by itself grant permission to reuse or redistribute its content.
+- Assess the exact resource and intended use, including caching, transformation, public display and redistribution.
+- Preserve the source's actual geographic and temporal coverage. A national portal or national statistical dataset does not prove complete facility-level coverage.
+- Keep source publication date, retrieval date, effective date, operational status and last verification distinct.
+- Keep unknown, stale, incomplete, inaccessible and unavailable states distinct.
+- Do not infer facility presence, public access, opening hours, service availability, legal access or operational status from a map marker alone.
+- Keep aggregate statistics separate from geocoded facility records.
+- Do not copy detailed source findings into this index. Update the inventory first, then revise this index only when its section map, source categories or navigation links change.
 
-- **Employment and enterprises:** INE annual enterprise, establishment and employee statistics by economic activity and NUTS geography are published under CC BY 4.0 in the reviewed catalogue records. They are aggregate data, not a geocoded workplace register. https://dados.gov.pt/pt/datasets/empresas-n-o-4 and https://dados.gov.pt/pt/datasets/pessoal-ao-servico-n-o-das-empresas-11
-- **Agriculture and irrigation:** DGADR publishes geographic information and mapping for traditional irrigation and operating irrigation schemes. Its attribution requirement must be retained. Some related statistics are historical. https://www.dgadr.gov.pt/pt/dgadr/dados-abertos
-- **Bathing waters:** INE's annual APA bathing-water and quality-class indicators are CC BY 4.0 in the reviewed records, but they are counts by statistical geography, not beach coordinates. https://dados.gov.pt/pt/datasets/aguas-balneares-n-o-6
-- **Sport and recreation:** Lisbon, Oeiras and Águeda publish useful local facility examples. INE/IPDJ sports participation and municipal expenditure datasets provide aggregate context. No complete nationwide georeferenced sports-facility dataset with confirmed open reuse was established in this research pass. https://dados.gov.pt/pt/datasets/desporto-equipamentosfitness and https://dados.gov.pt/pt/datasets/equipamentos-jogo-recreio
+### Provider correspondence
 
-See sections 10 and 11 of the Portugal Territorial Data Inventory for limitations, readiness decisions and contact triggers.
+The inventory's section 15 is the single operational record for provider correspondence. It defines when to contact a provider, the register fields, draft and owner-approval process, contact priorities, candidate providers and correspondence statuses.
 
-
-## Additional transport, maritime, utilities and emergency datasets, 29 December 2026
-
-- **IP national road network:** Shapefile, PT-TM06/ETRS89, CC BY 4.0, updated 15 April 2026; includes IP-managed and concessioned national roads. https://dados.gov.pt/pt/datasets/rede-rodoviaria-nacional/
-- **IP national railway network:** operational railway geometry, Shapefile, PT-TM06/ETRS89, CC BY 4.0, updated 15 April 2026. Not a timetable or live service feed. https://dados.gov.pt/pt/datasets/rede-ferroviaria-nacional/
-- **DGT transport network 1:200 000:** mainland road, rail, airport and maritime transport, CC BY 4.0, updated 3 December 2026. Regional-scale context only. https://dados.gov.pt/pt/datasets/redes-de-transporte-de-portugal-continental-1-200-000
-- **EuroGlobalMap Portugal 1:1 000 000:** transport and hydrography across mainland Portugal, Azores and Madeira, CC BY 4.0. National overview only. https://dados.gov.pt/pt/datasets/euroglobalmap-de-portugal-1-1-000-000
-- **TML Carris Metropolitana GTFS-derived data:** stop locations, route network and route shapes for AML, with CC BY 4.0 catalogue records and November 2026 updates. https://dados.gov.pt/pt/datasets/stops and https://dados.gov.pt/pt/datasets/rede-de-servicos-da-carris-metropolitana/
-- **Turismo de Portugal marinas and recreational ports:** GIS services expose existing marinas, ports and recreational docks, plus a Blue Flag layer. Service availability does not establish reuse rights. https://geo.turismodeportugal.pt/server/rest/services/TDP/OpenData_MarinasPortosDocas/MapServer
-- **APA urban-waste management zones:** high-value geospatial dataset updated March 2026, but licence unspecified. Do not ingest until resolved. https://dados.gov.pt/pt/datasets/residuos-urbanos-zonas-de-gestao-1
-- **APA ETAR dataset:** plant locations, capacity, treated load and treatment type. Catalogue licence records conflict and source data is old; verify the authoritative resource before use. https://dados.gov.pt/pt/datasets/etars-da-diretiva-das-aguas-residuais-urbanas-conjunto-de-dados-geografico-inspire
-- **ERSAR Dados+:** launched 15 September 2026, with service-quality indicators and infrastructure-management indicators; IQS data announced for 2024. This is performance context, not detailed public network geometry. https://www.ersar.pt/pt_site-comunicacao_site-noticias_Pagin_ERSAR_DadosMais_explora_informacao_setor.html
-- **Cascais fire brigade locations:** georeferenced local dataset, CC0, but its source period is 2019–2021 and it is not a national current register. https://dados.gov.pt/pt/datasets/bombeiros-1/
-- **ProCiv open occurrences:** catalogue record last updated June 2021. Do not treat it as a current live incident feed. https://dados.gov.pt/pt/datasets/prociv-ocorrencias-em-aberto/
-
-Detailed limitations and next checks are in sections 12 and 13 of the Portugal Territorial Data Inventory.
-
-
-## Postal, amenity, culture, trails and public-institution sources, 29 December 2026
-
-- **CTT:** offers licensed geospatial address data, with coordinates, streets and postal codes. Its 2025 report confirms structured postal-establishment records with services, opening hours and coordinates. ANACOM requires public letter-box location, last collection time and accepted service information to be disclosed and kept updated. This is not an open-data licence; inspect CTT's current publication and terms. https://www.ctt.pt/empresas/marketing-publicidade/servicos-geograficos/ and https://anacom.pt/render.jsp?contentId=1409003
-- **Lisbon public toilets:** GeoJSON, CC0, catalogue updated November 2026. https://dados.cm-lisboa.pt/dataset/instalacoes-sanitarias
-- **Lisbon water points:** GeoJSON, CC0, catalogue updated November 2026. Presence does not prove potable water or current operation. https://dados.cm-lisboa.pt/dataset/elementos-de-agua
-- **Coimbra public-space facilities:** buildings, public toilets and kiosks in CSV/SHP; licence unspecified, data last updated October 2024. https://dados.gov.pt/pt/datasets/edificacoes-em-espaco-publico/
-- **DGLAB RNBP:** official directory reports 494 municipal public libraries across 266 municipalities and 70 mobile libraries; its network page was updated July 2024. Government search service updated October 2026. Statistical data for 2019–2024 was published in April 2026. https://bibliotecas.dglab.gov.pt/pt/Bibliotecas/Paginas/default.aspx and https://www.gov.pt/servicos/consultar-a-rede-nacional-de-bibliotecas-publicas
-- **SIGTUR nature routes:** GIS service exposes walking, ecopista, cycling, EuroVelo and BTT layers with JSON/GeoJSON/PBF queries. Technical access does not prove reuse permission or route status. https://geo.turismodeportugal.pt/server/rest/services/TDP/SIGTUR_TurismoNatureza/MapServer
-- **Lisbon museums:** municipal GeoJSON, CC0, local coverage only. https://dados.cm-lisboa.pt/dataset/museus
-- **Cultural Heritage Geoportal:** georeferenced protected heritage and links to inventory records, with layer-specific territorial scope. Public access does not imply bulk reuse. https://www.patrimoniocultural.gov.pt/geoportal-do-patrimonio-cultural/
-- **PSP:** public-facing directory with unit names, addresses and contact details. Exclude sensitive specialist/operational facilities from public mapping. https://www.psp.pt/Pages/onde-estamos.aspx?lang=en
-- **Justice equipment map:** location discovery for courts, arbitration centres, prisons, justices of the peace, forensic medicine and registry/notary services. Bulk reuse terms remain unconfirmed. https://justicanomapa.justica.gov.pt/
-
-See section 14 of the Portugal Territorial Data Inventory for detailed limitations and next checks.
-
-
-## Data-provider correspondence workflow
-
-CMR may prepare written requests to authorities, operators, municipalities and rights holders during the long research and development period. The project owner will review and send messages unless they explicitly authorise another sender. No message is sent automatically.
-
-Before contact, document the exact source gap and test existing public access. Ask separately about machine-readable access, geographic coverage, update frequency, licence, attribution, caching, transformation, public display, redistribution, fees and technical onboarding. Record provider responses, conditions, expiry and evidence in a correspondence register. Keep confidential agreements out of the public repository.
-
-Contact planning is part of research and can start early where approval lead times may be long. Actual messages should be prepared when a concrete technical or licensing question exists, then submitted to the owner for approval. Approval to send a message does not approve data ingestion or production integration.
-
-See section 15 of the Portugal Territorial Data Inventory for priorities, candidate providers and status vocabulary.
+The project owner prepares and sends approved messages, unless another sender is explicitly authorised. No message is sent automatically. Approval to send a message does not approve data ingestion, publication or production integration. Keep confidential correspondence and agreements outside the public repository.
