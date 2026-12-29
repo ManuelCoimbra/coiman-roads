@@ -60,3 +60,11 @@ Do not classify an ordinary camera as a red-light enforcement camera without rel
 For station interiors and complex sites, preserve floor/level identifiers and valid pedestrian connectivity. Do not connect paths through walls, tracks, restricted areas or inaccessible vertical transitions. Mark unmapped areas and uncertain links explicitly. A missing feature must not be interpreted as proof that the area has been fully surveyed or that the feature does not exist.
 
 Signal timing and crossing-delay estimates must identify their source and method, use ranges where precision is limited, and carry a freshness and confidence value. Never represent a modelled estimate as a live signal state. All enforcement-related mapping must comply with applicable law and must not facilitate evasion.
+
+## Shared data foundation
+
+All CMR products must use canonical entity identifiers and a common evidence, geometry, relationship and temporal model. Keep entity identity separate from names, source identifiers, geometries, observations and rendered map features. Preserve valid time and transaction time, and retain source and review history when records change.
+
+CMR Wiki must remain usable without CMR Maps. The renderer is a consumer of approved geographic records, not the sole owner of infrastructure facts. CMR Maps must use the CMR Data Foundation when the completed FR map is ported. See the CMR Data Foundation specification for the proposed entity, identifier, temporal, geometry, evidence and interface model.
+
+Network Change Intelligence must not silently overwrite verified geometry. Automated change detection creates review candidates. Safety-critical topology, restrictions and accessibility links require human validation. Historical and hypothetical records remain outside operational routing.
