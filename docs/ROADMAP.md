@@ -6,6 +6,31 @@
 
 CMR Wiki, the shared data foundation and CMR Maps can be developed on their own schedules. CMR Maps will be an independent implementation using MapLibre and CMR-owned geographic data pipelines, not a port of the Flags Revamp renderer. FR completion is not a dependency. Selected FR source datasets and techniques may be reused after provenance, licensing, accuracy and suitability checks.
 
+## Progressive product releases and beta programme
+
+CMR should be released incrementally rather than waiting for every product, feature and Portuguese region to be complete. Each product may enter testing and beta independently when its own acceptance criteria and shared foundation gates are met. A beta release is a bounded, usable product increment, not a claim of complete national coverage.
+
+Use the following progression where appropriate:
+
+1. **Internal alpha:** validate core workflows with synthetic or approved test data, automated tests and controlled internal use.
+2. **Limited pilot:** invite a small, defined group to test a specific product, capability or geographic area. State the scope, known limitations and feedback channel.
+3. **Closed beta:** expand access after pilot findings have been addressed and the relevant beta acceptance criteria pass.
+4. **Public beta:** make a clearly labelled beta available to a wider audience when operational, privacy, security, accessibility, data-quality and support requirements are met.
+5. **Progressive coverage and maturity:** expand geographic coverage, data domains, platforms and capabilities in reviewed increments. Publish coverage gaps and feature maturity accurately.
+6. **Stable release:** remove the beta label only after the product-specific release acceptance criteria, operational readiness and explicit owner approval are satisfied.
+
+CMR Wiki, CMR Maps and CMR Navigation must have independent release tracks. A Wiki beta may precede a complete map. A Maps beta may cover selected areas before national coverage is achieved. Navigation must remain limited to regions, modes and journeys that pass its stricter topology, legal, operational-data and safety requirements. Do not expose unsupported areas or modes as if they were operational.
+
+The initial geographic objective remains Portugal: mainland Portugal, the nine islands of the Azores, Madeira and Porto Santo. Release coverage may grow region by region and domain by domain. A national release label must not imply complete coverage. Show the actual available geography, data domains, freshness and known gaps.
+
+### Beta release cadence
+
+Use a **monthly beta milestone** as the default planning and review rhythm. Each milestone should identify the changes, resolved issues, known limitations, coverage changes and next validation priorities. This is a coordination target, not a promise that every product must publish a new build every month.
+
+Publish smaller updates between milestones when they are ready and have passed the relevant checks. Release critical security fixes, serious defects, verified safety-related data corrections and urgent operational corrections without waiting for the monthly milestone. Do not release unfinished changes merely to maintain a weekly schedule.
+
+Keep release notes and version history for every published beta update. Where products have different readiness levels, publish them independently rather than holding one product back for another.
+
 ## Phase 0 — Governance and shared data foundation
 
 - Confirm the five-product portfolio, initial Portugal scope and project status.
