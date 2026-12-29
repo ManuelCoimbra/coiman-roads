@@ -2,19 +2,19 @@
 
 **Estado do projeto: fase de conceito. Ainda não existe qualquer serviço de produção.**
 
-O Coiman Roads é um projeto proposto no ecossistema Coiman. A sua visão a longo prazo consiste em reunir uma enciclopédia de infraestruturas rodoviárias, cartografia detalhada e navegação através de uma base de dados comum e rastreável.
+O Coiman Roads é um projeto proposto de infraestruturas e mobilidade multimodal no ecossistema Coiman. As estradas continuam a ser uma área central, em conjunto com caminhos de ferro, transportes públicos, aviação, ligações marítimas e fluviais, mobilidade pedonal e ciclável, micromobilidade, logística, estacionamento, acessibilidade e os lugares e serviços associados. A visão a longo prazo consiste em reunir uma enciclopédia de infraestruturas, cartografia detalhada e planeamento de viagens multimodais através de uma base de dados comum, rastreável e atualizada no tempo.
 
 Este repositório público documenta o conceito e os planos em evolução. Não representa um produto concluído, um mapa em funcionamento ou um serviço de navegação. Não existem datas de lançamento prometidas.
 
 ## Áreas do projeto
-- **CMR Wiki** — enciclopédia de estradas e infraestruturas rodoviárias.
-- **CMR Maps** — representação geográfica detalhada das redes rodoviárias e infraestruturas associadas.
-- **CMR Navigation** — sistema de navegação orientado para condutores, baseado em dados rodoviários suficientemente verificados.
+- **CMR Wiki** — enciclopédia de infraestruturas de transporte, lugares, operadores e serviços de mobilidade.
+- **CMR Maps** — representação geográfica detalhada de redes rodoviárias, ferroviárias, transportes públicos, aviação, infraestruturas marítimas, percursos pedonais, ciclovias e infraestruturas associadas.
+- **CMR Navigation** — planeamento de viagens multimodais e navegação terrestre, com base em dados de redes, serviços e operações devidamente verificados.
 - **CMR What If?** — área separada para infraestruturas propostas, canceladas, adiadas, modificadas ou nunca construídas.
 - **CMR Those Old Times** — enciclopédia histórica e mapa temporal para explorar a evolução das estradas e dos corredores de transporte ao longo dos séculos.
 
 ## CMR Those Old Times
-Explora a história rodoviária desde os percursos pré-históricos e a Hispânia romana, passando por Al-Andalus, o Reino de Portugal e os territórios ultramarinos, a República, a ditadura, a Revolução dos Cravos, a Expo 98 e a atualidade. Inclui artigos históricos, estados datados da rede, um mapa com linha temporal arrastável, seleção manual de datas e acontecimentos relevantes.
+Explora a história dos transportes e das infraestruturas desde os percursos pré-históricos e a Hispânia romana, passando por Al-Andalus, o Reino de Portugal e os territórios ultramarinos, a República, a ditadura, a Revolução dos Cravos, a Expo 98 e a atualidade. Abrange estradas, caminhos de ferro, portos, aeroportos, aeródromos, ligações marítimas, transportes públicos e os lugares que estes ligavam. Inclui artigos históricos, estados datados das redes, um mapa com linha temporal arrastável, seleção manual de datas e acontecimentos relevantes.
 
 ## Lugares e transportes públicos
 O CMR Wiki documentará as regiões, municípios, freguesias, cidades, vilas, aldeias e outras localidades de Portugal, incluindo mapas, limites administrativos, população, área, história e infraestruturas relevantes. Abrangerá também operadores, redes, linhas, carreiras, estações e paragens de transportes públicos. As infraestruturas encerradas, abandonadas ou substituídas serão preservadas como registos históricos.
