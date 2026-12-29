@@ -10,6 +10,7 @@ Start with [data standards](../DATA_STANDARDS.md), [data ingestion and lifecycle
 
 ### Transport and public services
 - [Transport and public services](portugal/transport-and-public-services.md)
+- [Transport, environment and infrastructure index](portugal/transport-environment-and-infrastructure.md)
 - [Legal rules, tolls and audio sources](portugal/legal-tolls-and-audio.md)
 
 ### Energy, territory and environment
