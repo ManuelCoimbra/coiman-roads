@@ -3,7 +3,7 @@
 **Status: Initial requirements. All reference designs require project-owner review.**
 
 ## Scope
-Document Portuguese road signage and markings, prioritising motorway exits, junctions, advance direction signs, destination panels, chevrons and lane guidance.
+Document Portuguese road signage and markings, prioritising motorway exits, junctions, advance direction signs, destination panels, chevrons and lane guidance. Include road signs directing travellers to airports, aerodromes, ports, ferry terminals, railway stations, logistics hubs and other major interchanges. Keep public-road signage separate from internal airport, airside, railway and port wayfinding systems, which require their own authorities, standards and source records.
 
 ## Sign records
 Where applicable, record a stable identifier, sign type, geographic position, orientation, direction of travel, road/carriageway/lane relationship, destinations, route numbers, distances, restrictions, source, date, licence, confidence, temporal status and review history.
