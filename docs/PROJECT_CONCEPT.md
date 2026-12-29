@@ -23,17 +23,20 @@ A multimodal journey-planning and navigation system that may eventually use veri
 Navigation is a later-stage objective. A detailed map alone is insufficient. Routing, traffic, coverage, data freshness and operational reliability must also be addressed.
 
 ### CMR What If?
-A dedicated experience for infrastructure that was proposed, cancelled, delayed, modified or never built. Entries may include the original proposal, location, timeline, documented design, status, reconstructions, sources, confidence and unresolved questions.
+A dedicated experience for transport infrastructure and services that were proposed, cancelled, delayed, modified or never built. Coverage may include roads, railways, airports, aerodromes, runways, ports, ferry terminals and public transport projects. Entries may include the original proposal, location, timeline, documented design, status, reconstructions, sources, confidence and unresolved questions.
 
-**Critical separation rule:** What If? infrastructure must be visually and structurally separated from existing infrastructure. It must never enter operational road graphs or active navigation.
+**Critical separation rule:** What If? infrastructure must be visually and structurally separated from existing infrastructure. It must never enter operational networks or active navigation.
+
+### CMR Those Old Times
+A historical encyclopaedia and time-aware map for the evolution of transport infrastructure and services. Coverage includes roads, railways, ports, airports, aerodromes, heliports, ferry routes, public transport, historic vehicles and the settlements and regions they connected. Historical states must remain dated and separate from current operational networks.
 
 ## Initial geographical scope
 The first planned release focuses on mainland Portugal, all nine islands of the Azores, and Madeira including Porto Santo. The project should support later international expansion without requiring a rebrand or fundamental data-model redesign.
 
 ## Shared data model
-The product areas should share stable identifiers and relationships. Articles should link to geographical representations; junctions should link to locations and connected road segments; navigation may consume verified segments when they meet defined quality thresholds. What If? proposals may reference real roads, but unbuilt segments must remain outside the operational network.
+The product areas should share stable identifiers and relationships. Articles should link to geographical representations; roads, tracks, paths, facilities and terminals should link to their valid networks; scheduled services should link facilities through time-dependent service records; and transfers should connect modes only where a real and permitted passenger path exists. Navigation may consume verified network segments and scheduled services when they meet mode-specific quality thresholds. What If? proposals may reference real assets, but unbuilt infrastructure must remain outside operational networks.
 
-The database schema and technology stack have not been selected.
+The database schema and technology stack have not been selected. The shared model must not force every mode into a road-shaped graph. Each mode retains its own topology, service model, access rules, operating calendar and authority.
 
 ## Data quality
 Important records should support source, source licence, publication or capture date, last verification date, confidence status, validation history, reviewer status and known limitations.
