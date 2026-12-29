@@ -342,3 +342,70 @@ No contact is required merely to continue this research. If later technical test
 - Ask utility regulators/operators only for safe public service coverage and confirmed public notices, never sensitive network plans.
 
 The project owner will send any required messages. Prepare exact questions and a ready-to-send draft only when the technical gap is demonstrated.
+
+
+## 12. Transport networks, public transport and maritime facilities
+
+Research checked on 29 December 2026.
+
+### 12.1 National road and rail geometry
+
+- **Rede Rodoviária Nacional, Infraestruturas de Portugal:** downloadable Shapefile in PT-TM06/ETRS89, covering the national road network under direct and indirect IP management and the remaining concessioned network. The catalogue reports CC BY 4.0 and an update on 15 April 2026, with 89% metadata quality. This is a strong starting geometry for the national road network, but it does not replace detailed municipal streets, access roads, private roads, paths or field verification. https://dados.gov.pt/pt/datasets/rede-rodoviaria-nacional/
+- **Rede Ferroviária Nacional:** geometry of the railway network in operation, also Shapefile in PT-TM06/ETRS89, CC BY 4.0, updated 15 April 2026. It is an infrastructure baseline, not a timetable, live train position, platform assignment or proof that every track is available for passenger service. https://dados.gov.pt/pt/datasets/rede-ferroviaria-nacional/
+- **DGT Redes de Transporte 1:200 000:** high-value dataset covering mainland road, rail, airports and maritime transport, CC BY 4.0, updated 3 December 2026. Its 1:200 000 scale is suitable for regional context and cross-modal discovery, not detailed navigation geometry. https://dados.gov.pt/pt/datasets/redes-de-transporte-de-portugal-continental-1-200-000
+- **EuroGlobalMap Portugal 1:1 000 000:** CC BY 4.0 and includes transport and hydrographic networks across mainland Portugal, the Azores and Madeira. This is a useful national overview and island-coverage cross-check, not a detailed map source. https://dados.gov.pt/pt/datasets/euroglobalmap-de-portugal-1-1-000-000
+
+### 12.2 Public transport datasets and the GTFS opportunity
+
+- **Carris Metropolitana stops:** TML publishes stop locations from its GTFS feed, covering the 18 AML municipalities. The catalogue record states CC BY 4.0 and was updated 23 November 2026. https://dados.gov.pt/pt/datasets/stops
+- **Carris Metropolitana routes and shapes:** TML also publishes route and shape datasets derived from GTFS. The routes dataset describes lines, paths and geographic representation across AML; the shapes dataset was updated 12 November 2026. Both catalogue records state CC BY 4.0. https://dados.gov.pt/pt/datasets/rede-de-servicos-da-carris-metropolitana/ and https://dados.gov.pt/en/datasets/rota-carris-metropolitana-shapes-gtfs
+- These are strong examples of structured operator data that can feed stops, routes and service geometry. They do not establish national coverage or live vehicle information. Each feed version must be archived with retrieval time, validity dates and source attribution.
+- **CP station data:** the reviewed Oeiras dataset is municipal and covers only stations in that municipality. It must not be treated as a national CP station register. https://dados.gov.pt/pt/datasets/mobilidade-estacoes-da-cp
+- The IP national railway geometry is the better network baseline. Station entrances, platforms, facilities, passenger service patterns and live operational states require separate authoritative sources.
+
+### 12.3 Ports, marinas and recreational docks
+
+- Turismo de Portugal exposes a GIS service layer named **Marinas, Portos e Docas de Recreio Existentes**, with query formats including JSON and GeoJSON. A separate service exposes ports and marinas with Blue Flag status. This gives CMR a practical discovery and technical-inspection route for recreational maritime facilities. The service endpoint alone does not establish an open-data licence, update frequency, completeness or permission to cache and redistribute. https://geo.turismodeportugal.pt/server/rest/services/TDP/OpenData_MarinasPortosDocas/MapServer and https://geo.turismodeportugal.pt/server/rest/services/TDP/OpenData_PortosMarinasBA/MapServer
+- DGT's 1:200 000 transport dataset includes maritime transport context, but it is not a port-terminal operations database.
+- Commercial ports, fishing ports, ferry terminals, cruise terminals, cargo facilities, shipyards, nautical ramps and public passenger embarkation points need separate inventories and authority/operator cross-checks. Keep public visitor access, passenger service, freight operation, restricted port areas and recreational berthing distinct.
+
+**Assessment:** national road and rail baselines have strong reusable starting datasets. TML offers a well-structured regional GTFS example. Maritime facility discovery is promising, but service terms and operational coverage remain unresolved.
+
+## 13. Water, waste, emergency response and public safety services
+
+### 13.1 Waste management
+
+- **Urban waste management zones:** APA publishes a high-value geospatial dataset delimiting areas covered by urban waste-management systems, updated 5 March 2026. Its catalogue licence is unspecified and metadata quality is 67%. Do not ingest or redistribute until the licence and actual resource terms are confirmed. https://dados.gov.pt/pt/datasets/residuos-urbanos-zonas-de-gestao-1
+- **Urban waste quantities:** INE publishes annual quantities collected and managed by statistical geography and waste destination, under CC BY 4.0 in the reviewed records. These are aggregate statistics, not mapped collection routes, bin locations or service boundaries. https://dados.gov.pt/pt/datasets/residuos-urbanos-recolhidos-t-3 and https://dados.gov.pt/pt/datasets/residuos-urbanos-geridos-t/
+- CMR may map public recycling points, ecocentres, waste containers, collection centres and municipal service facilities where current municipal or operator data is reusable. Do not infer collection schedules or accepted materials from a point location.
+
+### 13.2 Wastewater treatment and water infrastructure
+
+- **Urban wastewater treatment plants (ETAR):** APA's INSPIRE dataset describes plant location, capacity, treated load, treatment type and aggregated performance. Catalogue records are inconsistent: one record identifies CC BY 4.0 while another currently displays an unspecified licence; the source data dates to February 2021 and metadata quality is low. Treat this as a research lead only until the live resource and licence are reconciled. https://dados.gov.pt/pt/datasets/etars-da-diretiva-das-aguas-residuais-urbanas-conjunto-de-dados-geografico-inspire and https://dados.gov.pt/pt/datasets/etars-da-diretiva-das-aguas-residuais-urbanas/
+- ERSAR's new **Dados+** platform, launched 15 September 2026, includes IQS service-quality indicators and AssetWise infrastructure-management indicators. The available IQS data described in the launch announcement covers 2024. This is useful for comparing service performance and asset-management context, not a public detailed network map or proof of service at an individual property. https://www.ersar.pt/pt_site-comunicacao_site-noticias_Pagin_ERSAR_DadosMais_explora_informacao_setor.html
+- DGEG publishes locations of mainland natural mineral-water capture points under CC BY 4.0. This is a specialised resource, not a complete register of public drinking-water fountains or potable-water access points. https://dados.gov.pt/pt/datasets/captacoes-de-agua-de-nascente/
+
+### 13.3 Emergency services and operational incidents
+
+- Cascais publishes a georeferenced fire-brigade dataset with station locations, service areas and contact details. Its underlying period is April 2019 to July 2021, last data update 25 June 2024, and CC0 licence. It is a useful local example but not a current national register. https://dados.gov.pt/pt/datasets/bombeiros-1/
+- The old ProCiv open-occurrences catalogue record describes ongoing emergency incidents, but was last updated 24 June 2021. It is not evidence of a current, maintained real-time feed. Do not build live incident integration on that record. https://dados.gov.pt/pt/datasets/prociv-ocorrencias-em-aberto/
+- Emergency service locations and operational readiness must be separate. A mapped fire station, police station, hospital or ambulance base does not prove that a crew or unit is currently available. Sensitive facilities, protected response sites and operational resource positions require disclosure review.
+
+### 13.4 Data readiness decisions
+
+- **Proceed to technical testing:** IP national road geometry, IP national rail geometry, DGT 1:200 000 transport network, EuroGlobalMap national overview, TML GTFS-derived stops/routes/shapes, ERSAR Dados+ public indicators.
+- **Discovery only pending terms or validation:** Turismo de Portugal marina/port GIS layers, APA urban-waste management zones, APA ETAR datasets, DGEG natural-water capture points.
+- **Dated/local examples only:** Cascais fire-brigade stations and Oeiras CP stations.
+- **Do not treat as live:** ProCiv open-occurrences catalogue record last updated in 2021.
+- **Still missing:** a verified nationwide register of fire, police, ambulance and emergency facilities; national current waste-bin and recycling-point locations; current passenger and freight port service inventory; detailed national public transport stop/route/timetable feeds outside the operators that publish them.
+
+### 13.5 Next verification tasks
+
+1. Download and inspect the IP road and rail Shapefiles, record schema, topology, geometry quality, network status attributes and version dates.
+2. Compare the DGT regional transport layer and EuroGlobalMap island coverage with IP geometry without treating small-scale lines as navigation-grade.
+3. Inspect the full TML GTFS feed, including agency, routes, trips, stop_times, calendar, calendar_dates, shapes and feed validity. Check whether real-time feeds are separately available and licensed.
+4. Inspect the Turismo de Portugal marina and port layers, query their attributes and metadata, and identify the applicable reuse policy.
+5. Resolve the APA ETAR licence conflict against the actual authoritative resource and establish whether the 2021 data has been superseded.
+6. Ask APA only if the urban-waste management-zone dataset remains valuable after a technical inspection and the licence is still unclear.
+7. Identify current official emergency-facility directories and operational alert feeds. Treat emergency incidents as a separate live-data workstream with explicit freshness and source status.
+8. Build a national port and maritime-service source matrix covering mainland, Azores and Madeira.
