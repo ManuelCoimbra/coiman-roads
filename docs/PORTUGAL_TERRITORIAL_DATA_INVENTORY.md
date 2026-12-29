@@ -284,3 +284,61 @@ Research checked on 29 December 2026. These findings refine the initial candidat
 9. Build a national/local source crosswalk for healthcare, education, social support, culture, sport and recreation, with duplicate resolution and dated status.
 10. Only after these tests, prepare narrowly scoped written requests for unresolved data or reuse permissions. The project owner will send any requests.
 
+
+
+## 11. Follow-up research: economy, agriculture, beaches and sport
+
+Additional catalogue and official-source checks completed on 29 December 2026.
+
+### 11.1 Employment, businesses and economic activity
+
+- INE's Integrated Business Accounts series includes annual counts of enterprises and establishments by economic activity and NUTS geography. The catalogue records carry CC BY 4.0, but several have incomplete resource and coverage metadata. These are aggregate statistics, not a geocoded register of individual businesses or workplaces.
+- Examples: https://dados.gov.pt/pt/datasets/empresas-n-o-4 and https://dados.gov.pt/pt/datasets/numero-de-estabelecimentos
+- INE also publishes annual employee counts by enterprise and economic activity. These can support regional employment context, but not exact workplace access or individual worker flows. https://dados.gov.pt/pt/datasets/pessoal-ao-servico-n-o-das-empresas-11
+- INE confirms that some enterprise indicators can be disaggregated to municipality level, subject to the indicator's available geography and statistical disclosure rules. https://ine.pt/xportal/xmain?FAQSfaq_boui=157562945&FAQSmodo=1&xpgid=ine_faqs&xpid=INE
+
+**Assessment:** strong basis for regional economic context and accessibility analysis. A public, reusable nationwide point register of workplaces and business entrances has not been established. Do not infer exact premises from enterprise statistics.
+
+### 11.2 Agriculture, irrigation and rural infrastructure
+
+- DGADR publishes geographic information and downloadable mapping for traditional irrigation systems and operating irrigation schemes. Its open-data page provides an explicit attribution requirement: “Informação cedida pela Direção-Geral de Agricultura e Desenvolvimento Rural”. Some statistical series are historical, including traditional-irrigation survey data from 2004/2005 and Group II irrigation statistics from 1986–2008. https://www.dgadr.gov.pt/pt/dgadr/dados-abertos
+- This is a useful source for agricultural water infrastructure and rural territorial context, but it does not provide a complete parcel-level register of crops, farms or landowners.
+- Parcel-level agricultural and subsidy information remains subject to access, personal-data and licensing controls. Use aggregated statistics and published infrastructure boundaries unless a specific resource clearly permits broader reuse.
+
+**Assessment:** DGADR offers a concrete, reusable starting point with attribution. Current operational status of each irrigation scheme and the age of individual layers must be checked.
+
+### 11.3 Beaches and bathing waters
+
+- INE republishes APA annual statistics on bathing waters and quality classes under CC BY 4.0. The catalogue records were updated in September 2026, but the listed indicators are counts by statistical geography, not a geocoded beach inventory. https://dados.gov.pt/pt/datasets/aguas-balneares-n-o-6 and https://dados.gov.pt/pt/datasets/aguas-balneares-n-o
+- A Cascais beach dataset is georeferenced but archived, with source data from May 2015 and last update 1 June 2022. It must not be used as a current national beach register. https://dados.gov.pt/pt/datasets/praias/
+- CMR should seek current bathing-water identifiers, season dates, official quality classifications, temporary bathing prohibitions, facilities and accessible routes from APA and the competent regional authorities. The official status for a particular bathing season must remain date-specific.
+
+**Assessment:** quality statistics are available nationally, but a current georeferenced register with facilities and access conditions remains a source gap. Mainland-only products must not be assumed to cover island beaches.
+
+### 11.4 Sport, recreation and outdoor facilities
+
+- Municipal open-data examples include Lisbon's sports entities and outdoor fitness equipment, Oeiras playground and recreation equipment, and Águeda's major sports facilities. These examples show useful local detail but do not establish national coverage. Examples: https://dados.gov.pt/pt/datasets/desporto-entidadesdesportivas, https://dados.gov.pt/pt/datasets/desporto-equipamentosfitness, https://dados.gov.pt/pt/datasets/equipamentos-jogo-recreio and https://dados.gov.pt/pt/datasets/equipamentos
+- INE and IPDJ publish sports participation and municipal expenditure indicators. These are statistical measures, not mapped facility inventories. https://dados.gov.pt/pt/datasets/68704d168c1cd0da86631763 and https://dados.gov.pt/pt/datasets/despesas-em-atividades-e-equipamentos-desportivos-dos-municipios-por-habitante-eur-1
+- Tourism-related sports and recreation layers in SIGTUR may add golf, nautical stations, surf-related destinations, ski resorts and tourist activities. Check the theme's geographic extent, licence and current status before using it as a facility source.
+
+**Assessment:** local point datasets can support a municipality-by-municipality build, but national coverage requires a standard CMR schema and a systematic municipal source audit. A national sports-facility dataset with confirmed open reuse was not established in this research pass.
+
+### 11.5 Updated source-readiness decisions
+
+- **Can progress to technical testing:** BNM mainland addresses, CE-SIG facility discovery, GEO.ANACOM coverage, DGEG geographic catalogue, MOBI.Data public charging inventory, IPMA API, ICNF annual fire layers, DGADR irrigation mapping, SIGTUR themes and the Cultural Heritage Geoportal.
+- **Can use as dated statistical context subject to exact dataset licence:** INE population, housing, education, health, enterprise, employment, bathing-water and sports indicators.
+- **Local-only supplements:** Cascais schools and beaches, Águeda health and sports facilities, Lisbon health/pharmacy/sports records, Oeiras recreation/playground records.
+- **Do not ingest yet:** INE Base Geográfica de Edifícios until its licence and resources are resolved; APA flood-risk resources with unspecified licence; any tourism or heritage service layer without confirmed reuse terms; utility data that exposes sensitive network topology.
+- **Still unresolved:** nationwide address and building geometry for all islands; current nationwide facility points for health, education and social support; water/wastewater service-area geometry including the autonomous regions; national current beaches and recreation facilities; current workplace locations; consistent hazard datasets across mainland, Azores and Madeira.
+
+### 11.6 Contact preparation triggers
+
+No contact is required merely to continue this research. If later technical tests confirm a blocking gap:
+- Ask INE about CE-SIG underlying datasets, machine-readable access, export completeness and resource-level reuse.
+- Ask regional authorities for island address, building, hazard and bathing-water datasets not available through reusable catalogues.
+- Ask APA and regional environment authorities for current beach identifiers, bathing-water status and flood/water datasets with explicit reuse terms.
+- Ask DGADR only if an operational update or clarification is needed beyond the published irrigation mapping.
+- Ask IPDJ or municipalities if a national sports-facility register cannot be assembled from reusable local sources.
+- Ask utility regulators/operators only for safe public service coverage and confirmed public notices, never sensitive network plans.
+
+The project owner will send any required messages. Prepare exact questions and a ready-to-send draft only when the technical gap is demonstrated.
