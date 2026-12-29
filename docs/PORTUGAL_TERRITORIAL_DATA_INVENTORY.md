@@ -1020,15 +1020,28 @@ The statutory area definitions must be represented as versioned territorial boun
 
 Tolls were abolished on legally designated sections of A4 (Transmontana and Marão Tunnel), A13 and A13-1 (Pinhal Interior), A22 (Algarve), A23 (Beira Interior), A24 (Interior Norte), A25 and A28 (selected Litoral Norte sections). From 1 January 2026, the A25 is explicitly toll-free across its entire length. On the A28, the identified sections are Esposende–Antas and Neiva–Darque. For the other motorways, validate the exact legally covered sections against the current consolidated law and concession/road-authority records before publishing route-level claims.
 
-### 23.3 Temporary heavy-vehicle suspensions
+### 23.3 Temporary heavy-vehicle suspensions on A19 and A8
 
 - **Law 73-A/2025, Article 204:** https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096
+- **Law 6/2026:** https://diariodarepublica.pt/dr/detalhe/lei/6-2026-1058701611
 
-The law suspends toll collection for heavy vehicles on:
-- A41, pending completion of the specified traffic study.
-- A19, São Jorge–Leiria Sul, and A8, Leiria Sul–Pousos, pending completion of the study concerning traffic effects around the Batalha Monastery.
+Toll collection is suspended for heavy vehicles in toll classes 3 and 4 on:
+- A19, São Jorge–Leiria Sul.
+- A8, Leiria Sul–Pousos.
 
-These are conditional temporary suspensions, not general toll abolition. Record the statutory vehicle definition, road geometry, legal start date, study completion status and resulting end date. Do not infer heavy-vehicle eligibility from a toll-class label without checking the applicable legal definition.
+The suspension remains conditional on completion of the study concerning traffic effects around the Batalha Monastery. It is not a general exemption for light vehicles or all sections of the A8 and A19. Retain the statutory vehicle classes, exact geometry, study status and conditional end event.
+
+### 23.4 A41/CREP heavy-vehicle toll exemption
+
+- **Decree-Law 155-A/2026:** https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-a-2026-1153967375
+
+From 15 September 2026, all heavy vehicles with at least three axles and a height measured vertically at the first axle of at least 1.1 metres are exempt from tolls on all sub-sections of the A41/IC24 CREP in:
+- Freixieiro (A28/A41)–Ermida (A41/A42).
+- Ermida (A41/A42)–Picoto (IC2).
+
+This regime replaced the temporary A41 toll suspension established by Article 204 of Law 73-A/2025. The earlier suspension ceased when Decree-Law 155-A/2026 entered into force. Preserve the historical rule and its end date. Do not treat the current A41 exemption as a general exemption for light vehicles or all heavy vehicles on other roads.
+
+### 23.5 Professional goods and passenger transport reductions
 
 ### 23.4 Professional goods and passenger transport reductions
 
