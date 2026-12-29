@@ -281,3 +281,15 @@ A disruption to one mode may make a connection in another mode infeasible. Recal
 ## Cross-sector disruptions affecting mobility
 
 Extend incident correlation to public-facing disruptions outside transport when they materially affect journeys or access to essential destinations. Examples include power failures affecting traffic signals, railway systems, lifts, charging networks or public lighting; water or infrastructure failures causing road closures; severe weather and environmental events; public-building or campus closures; major public events; and confirmed telecommunications outages that affect passenger information or emergency communications. Only include incidents from competent authorities, operators or sources whose use is permitted. Keep the underlying utility or facility incident separate from its verified mobility consequences. Never expose sensitive network topology, control systems, vulnerabilities or operational telemetry. Do not infer a utility outage from a service failure alone. Record affected area, source, issue time, retrieval time, confidence, confirmed impact and expiry or recheck time. The wider territorial domain model is defined in `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`.
+
+## Environmental and infrastructure-related mobility impacts
+
+Extend disruption detection and routing impact analysis to verified road-flooding, drainage failure, vegetation obstruction and weather-related access events. Keep the underlying hazard or asset report separate from its confirmed effect on a road, path, stop or service. A flood-risk polygon, drainage asset, tree inventory or weather forecast does not by itself establish an active disruption.
+
+For each operational impact, retain the affected network entity and direction where known, event and detection times, expected review or end time, source, confidence, evidence class and last verification. Distinguish official warning, modelled hazard, user report, observed condition and authority-confirmed closure. A stale report must become stale or unknown, not silently remain active or be treated as resolved.
+
+## Ferry and maritime passenger disruptions
+
+Apply the existing public-transport incident lifecycle to passenger ferries and other supported maritime services. Cover cancellations, delays, timetable changes, terminal closures, berth changes, weather restrictions and missed connections where official or otherwise authorised sources provide evidence. Link incidents to the operator, route, sailing, terminal and affected connections where identifiers exist.
+
+Recalculate multimodal journeys when a ferry disruption affects road, rail, bus, walking or island connections. Distinguish scheduled departure, predicted departure, observed movement and confirmed operator status. Absence of an alert does not establish that a sailing is operating normally. Keep official operator notices authoritative and retain the original publication and retrieval timestamps.
