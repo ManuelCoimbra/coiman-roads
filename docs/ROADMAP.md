@@ -2,106 +2,125 @@
 
 **Planning document only. No dates or delivery commitments are implied. Major phase transitions require project-owner approval.**
 
-## Phase 0 — Project foundation
-- Define scope, terminology and contribution rules.
-- Establish source, licence and data-quality policies.
-- Compare architecture options.
-- Define shared identifiers and relationships across all five product areas.
-- Select software and data licensing before distributing reusable code or datasets.
+## Development strategy
+
+CMR work may begin on the Wiki and data foundation while the detailed Flags Revamp (FR) map is being completed. CMR Maps must wait for the FR map to reach its agreed completion and quality gates. The CMR port must then be reviewed and adapted to CMR's own data foundation.
+
+This separates map-engineering work from encyclopaedia and data-research work. It avoids building a temporary detailed map that would later be discarded.
+
+## Phase 0 — Governance and shared data foundation
+
+- Confirm the five-product portfolio, initial Portugal scope and project status.
+- Review the CMR Data Foundation specification.
+- Define canonical entity identifiers, relationships, temporal states, evidence and geometry requirements.
+- Establish source, licence, privacy, security and data-quality policies.
+- Compare architecture options without committing to a technology prematurely.
+- Define approval gates, review responsibilities and contribution workflows.
 
 ## Phase 1 — CMR Wiki foundation
-- Design information architecture and article types.
-- Define place, administrative boundary, settlement, road, station, stop, operator and route entities.
-- Establish citation, population-statistics and source-recording conventions.
-- Build a small, reviewed Portugal pilot.
 
-## Phase 2 — Portugal coverage
-- Cover mainland Portugal, the Azores and Madeira, including Porto Santo.
+- Design Wiki information architecture, article types, navigation and search.
+- Define municipality, parish, settlement, road, junction, bridge, tunnel, station, stop, operator, route and infrastructure article templates.
+- Link articles to canonical entity identifiers, source evidence and dated facts.
+- Build a small, reviewed Portugal pilot using text, tables and basic locator maps where useful.
+- Ensure all Wiki content remains usable without CMR Maps.
+
+## Phase 2 — Portugal encyclopaedia coverage
+
+- Cover mainland Portugal, all nine Azores islands and Madeira, including Porto Santo.
 - Document all municipalities and parishes, plus cities, towns, villages and settlements.
-- Add boundary maps, population and area statistics with dates and sources.
-- Expand road, station, stop and public transport records.
+- Add boundary information, population and area statistics with dates and sources.
+- Expand road, railway, station, stop, public transport and infrastructure records.
 - Document closed, abandoned and superseded infrastructure.
-- Track missing, disputed and outdated information.
+- Track missing, disputed, incomplete and outdated information.
+- Do not claim full coverage solely because an area has an article.
 
-## Phase 3 — Public transport data research
+## Phase 3 — Public transport and mobility data research
+
 - Build an operator-by-operator source and capability matrix.
 - Verify official schedules, GTFS, GTFS Realtime, NeTEx, SIRI and APIs where available.
-- Research CP and Fertagus live-information capabilities and permitted integration methods.
-- Define freshness, fallback, delay and punctuality rules.
-- Obtain owner approval before automated extraction or production integration.
+- Research CP, Fertagus, Carris Metropolitana, metro, bus, ferry and island operator information.
+- Define timetable, prediction, observation, freshness, fallback, delay and punctuality rules.
+- Research fares, passes, tickets, accessibility, booking rules and operator data licences.
+- Obtain approval before automated extraction or production integration.
 
-## Phase 4 — Signage and infrastructure references
-- Catalogue road-sign types and examples.
-- Record applicable Portuguese standards and source documents.
-- Develop supervised workflows for junction panels, signs and road markings.
-- Keep approved, provisional, corrected and rejected examples separate.
+## Phase 4 — Historical and proposed infrastructure
 
-## Phase 5 — CMR What If?
-- Define historical and proposal data structures.
+- Define CMR What If? and CMR Those Old Times article, timeline and data structures.
 - Research cancelled, delayed, modified and unbuilt infrastructure.
 - Label documented, reconstructed and hypothetical material.
-- Ensure What If? data cannot enter operational routing.
+- Research dated historical road and transport networks and their sources.
+- Keep historical and hypothetical infrastructure outside operational routing.
+- Prepare map-independent articles and timelines; map visualisation can be integrated later.
 
-## Phase 6 — CMR Those Old Times- Define historical periods, article types and event records.
-- Research dated road corridors, Roman routes, medieval networks and later infrastructure.
-- Document the Portuguese Kingdom, overseas connections, Republic, dictatorship, Carnation Revolution, Expo 98 and contemporary changes.
-- Design the historical map, draggable timeline and manual date selector.
-- Keep historical geometry, uncertainty and source provenance explicit.
-- Treat Spain and other countries as separately scoped expansions.
+## Phase 5 — Complete and assess the FR map
 
-## Phase 7 — CMR Maps planning and authorisation
-- Assess geographic datasets and licences.
-- Define accuracy and validation requirements.
-- Review the existing Portugal map and its suitability.
-- Obtain explicit project-owner approval before implementation.
+- Continue detailed map development in the Flags Revamp project.
+- Complete the agreed FR map scope before starting the CMR map port.
+- Document its geometry, topology, rendering, editing, validation, performance and data dependencies.
+- Review source provenance, licence compatibility, maintainability and portability.
+- Define a CMR-specific porting plan and regression suite.
+- Obtain explicit project-owner approval to begin the port.
 
-## Phase 8 — Detailed mapping
-- Develop road geometry and connectivity.
-- Add junctions, ramps, bridges, tunnels and elevation.
-- Add lane-level information where reliable sources support it.
-- Add geolocated signage and road markings.
-- Validate geometry against permitted authoritative sources.
+CMR Wiki and approved data-research work may continue during this phase. Do not divert FR work into premature CMR map integration.
 
-## Phase 8B — Journey cost and vehicle intelligence research
-- Research official toll tariffs and vehicle classes, DGEG fuel prices, Mobi.E charging tariffs, operator fares, municipal/private parking tariffs and licensed taxi/TVDE pricing.
-- Define total journey cost calculations and fare-product comparison.
-- Define vehicle profiles and a defensible, calibrated vehicle-specific consumption model.
-- Research legal speed-limit, fixed-camera and average-speed enforcement data and country-specific restrictions.
-- Design user alerts and Waze-style reports with corroboration, moderation and expiry.
-- Complete privacy review before learning segment-level speed or efficiency profiles.
+## Phase 6 — CMR Maps port and integration
 
-## Phase 9 — Live disruption intelligence research
-- Build a source matrix for road authorities, concessionaires, emergency services, transport operators, news publishers and user reports.
-- Verify official alert feeds, APIs, website notices, GTFS Realtime, NeTEx, SIRI and permitted news feeds.
-- Define incident records, source provenance, confidence, severity, freshness and lifecycle rules.
-- Design user-report moderation, duplicate detection and corroboration.
-- Define road and public transport disruption impact on route feasibility.
-- Complete privacy and security assessment for optional saved journeys and recurring-route alerts.
-- Obtain explicit approval before automated collection, background location processing or production integration.
+- Port the completed FR map into the CMR Maps product under an approved architecture.
+- Adapt it to CMR canonical identifiers, geometry standards, source provenance and temporal model.
+- Preserve the FR project independently; avoid tightly coupling the two repositories.
+- Validate rendering, editing, geometry accuracy, network topology, accessibility, performance and data import.
+- Integrate Wiki entity links and map deep links.
+- Add operational, historical and What If? layers with strict separation.
+- Do not treat the port as complete until acceptance tests pass.
 
-## Phase 10 — CMR Navigation
-- Evaluate routing engines and data requirements.
-- Define minimum data-quality thresholds for routable roads.
-- Integrate live disruption intelligence only after source, licence, privacy and operational reviews.
-- Define multimodal alternatives and transfer-feasibility rules.
-- Develop routing only after adequate geographical coverage and reliable operational data exist.
+## Phase 7 — Detailed Portugal mapping and data validation
 
-## Phase 9 — CMR Navigation
-- Evaluate routing engines and data requirements.
-- Define minimum data-quality thresholds for routable roads.
-- Investigate reliable traffic and parking data sources.
-- Develop routing only after adequate geographical coverage exists.
+- Expand roads, carriageways, junctions, ramps, bridges, tunnels, lanes and restrictions.
+- Add signs, road markings, crossings, signals, railway features and street-level infrastructure.
+- Add station interiors, platforms, pedestrian connections, parking and roadside services.
+- Validate road and pedestrian connectivity, levels, direction and mode restrictions.
+- Establish change detection, field survey and review workflows.
+- Define minimum quality thresholds for each map use case.
+
+## Phase 8 — CMR Navigation research and controlled development
+
+- Evaluate routing engines and define mode-specific network requirements.
+- Establish minimum data-quality thresholds for routable roads and accessible paths.
+- Research live traffic, public transport, disruption, parking, toll, fuel and charging sources.
+- Build routing and journey simulation pilots only where network coverage is adequate.
+- Integrate live data only after source, licence, privacy, security and operational reviews.
+- Validate multimodal transfers, vehicle restrictions, costs and route alternatives.
+- Keep uncertain or missing data visible.
+
+## Phase 9 — Advanced mobility systems
+
+- Research the Mobility Digital Twin, Network Change Intelligence, Climate and Network Resilience Atlas and Road Safety Observatory.
+- Assess Field Survey and Evidence Studio, Infrastructure Carbon and Circularity Ledger and Federated Mobility Data Exchange.
+- Start with small, measurable pilots and publish assumptions, uncertainty and data limitations.
+- Reuse the shared data foundation and existing product capabilities.
+- Obtain separate approval for partner integrations, operational dashboards and sensitive datasets.
 
 ## Phase 10 — Spain expansion
-- Start after the first Portugal update, subject to project-owner approval.
-- Research Spanish administrative divisions, settlements, road classifications, signage and transport operators.
-- Establish official data sources, language and licence policies.
+
+- Start after the first Portugal update and review.
+- Research Spanish administrative divisions, settlements, road classifications, signage, transport operators, laws and licences.
+- Establish official data sources and language policies.
 - Preserve cross-border continuity without assuming Portuguese rules apply in Spain.
 
 ## Phase 11 — Further international expansion
+
 - Evaluate additional countries individually.
-- Add country-specific road classifications, authorities, signage and regulations.
+- Add country-specific road classifications, authorities, signage, regulations and transport systems.
 - Preserve common data structures while supporting national differences.
-- Research transport card and fare-product models, beginning with Navegante, Andante, CP cards/passes and regional/island schemes. Separate physical support from stored fare products and document official coverage, validity, transfer, validation and top-up rules.
-- Assess authorised booking and ticketing integrations, passenger-rights information sources, rural and island services, freight restrictions, mobility hubs, emissions factors, group journey coordination, parking/charging reservations, cross-border rules and private journey sharing.
-- Keep all booking, payment, reservation, card access, account connection and personal-data features behind explicit owner approval and operator/legal agreements.
+- Research local passes, tickets, fares, booking and passenger-rights rules.
+- Keep all external integrations, payments, reservations and personal-data features behind explicit approval and appropriate agreements.
+
+## Dependencies and non-negotiable sequencing
+
+- CMR Data Foundation precedes production data modelling across products.
+- CMR Wiki does not depend on CMR Maps and may progress while FR map work continues.
+- CMR Maps port depends on completion, documentation, licence review and approval of the FR map.
+- Detailed routing depends on validated CMR network topology and mode-specific quality thresholds.
+- Navigation launch depends on reliable map coverage, routing, operational data and safety review.
+- Historical and hypothetical infrastructure must remain separate from operational routing at every stage.
