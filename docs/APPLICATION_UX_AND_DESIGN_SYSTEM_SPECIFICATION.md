@@ -53,3 +53,20 @@ A design is ready for implementation only when primary flows, error states, acce
 ## 11. Dependencies
 
 Depends on Product Requirements, Navigation Experience, Accessibility, Search, Notifications, Internationalisation and Platform Architecture. No final visual identity or interface is approved solely by this specification.
+
+
+## Map appearance and display-aware colour tokens
+
+The shared design system must define semantic map-colour tokens in coordination with `docs/MAP_SPECIFICATION.md`. CMR Maps owns the canonical cartographic palettes; CMR Navigation and embedded map views consume them rather than creating independent map colours.
+
+The initial map appearance direction is:
+- Dark map: pitch-black canvas (`#000000`) with road and feature colours lifted enough to preserve hierarchy and legibility.
+- Light map: toasted-white warm off-white canvas, initially evaluated at `#F2E8D5`.
+- Floating map controls: transparent or translucent neutral treatments where contrast, visibility, focus states and touch targets remain clear.
+- Shared semantic colours and symbols for route, traffic, hazards, closures, accessibility and selected features across both themes.
+
+Application appearance and map appearance must support system, automatic/scheduled and manual choices. A map-specific override may be independent of the application theme. Follow-system remains the default relationship unless the user chooses otherwise.
+
+Do not rely on colour alone to communicate meaning. Validate text and symbol contrast, road hierarchy, route visibility and control discoverability across both themes, representative map densities, OLED/AMOLED and LCD displays, daylight and low-light conditions. Pure-black areas may reduce power use on OLED/AMOLED screens, but no design can guarantee prevention of burn-in or image retention.
+
+See `docs/MAP_SPECIFICATION.md` for the canonical palette direction, control treatment, validation requirements and design references.
