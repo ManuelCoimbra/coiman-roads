@@ -26,3 +26,7 @@ Preserve the original example, feedback, changes, final status, reviewer and dat
 
 ## Special controls
 Chevrons require closer review. Complex junctions, bridge decks, tunnel connections, lane transitions, station interchanges, airport terminal access, aerodrome boundaries and multimodal transfer links require geographic and source validation. Aviation and other regulated transport domains also require competent-authority sources and specialist review. Never infer operational permission or safety from a visual reconstruction. Do not use What If? examples as operational infrastructure references. Never claim owner approval unless it was explicitly given.
+
+## Cross-sector geographic review
+
+Apply source, geometry, access and privacy review to territorial layers as well as transport assets. Public buildings, service entrances, utility coverage, land-use zones, environmental observations, hazard layers and demographic data have different accuracy, resolution, temporal and legal requirements. Do not infer access, service availability, utility connection, legal status or safety from proximity or visual appearance. Generalise sensitive infrastructure and small-population statistics. Use `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md` as the domain boundary reference.
