@@ -191,3 +191,33 @@ Project-owner approval is required before:
 - Choosing the shared map integration architecture or migrating existing map work.
 
 This specification defines intended behaviour and review requirements. It does not authorise implementation or guarantee that any store or vehicle platform will approve the final product.
+
+## 8. Intent-aware journeys and conditional intermediate stops
+
+CMR Navigation must support journeys whose route and stop sequence depend on the driver's plans and travel context. A destination is not always the only meaningful point in a journey. Represent the purpose and conditions of intermediate stops so the system calculates the complete journey.
+
+Allow drivers to save named journey plans with an origin, final destination and ordered intermediate stops. Each stop may have a purpose, such as passenger drop-off/pick-up, school, university, work, shopping, appointment, refuelling, charging or parking. Support optional arrival/departure windows, expected dwell time, days of week, date ranges, school-term dates where configured, vehicle, access point, side of road, stopping restrictions and mandatory/optional status.
+
+Example: a recurring home-to-university journey has two variants. When the driver's sister is travelling, the route includes the school as a drop-off before continuing to the university. On other days, the route goes directly to the university. The driver can select the plan or confirm a suggested variant.
+
+Let users define conditions and templates manually. With separate explicit opt-in, CMR may learn recurring stop sequences and suggest a likely plan. Suggestions remain editable and require confirmation when the context is uncertain. Never infer a passenger's identity from contacts, messages, microphones, cameras or other sensitive signals. Never silently add, remove or skip a mandatory stop based only on prediction.
+
+Allow safe, low-distraction controls to add, remove, reorder, skip or complete stops during a journey. Recalculate ETA, costs, tolls, fuel/energy use, parking needs and disruption impact for the full sequence. Account for dwell time, opening hours and arrival windows only when reliable data or user settings exist. Keep the driver's stated stop purpose distinct from an automatically suggested purpose. Keep saved plans separate from automatic recurring-journey detection and disruption-alert consent.
+
+The active route must identify the next stop and final destination. Do not expose passenger details on shared displays by default.
+
+## 9. Petrol stations, fuel products and individual pump guidance
+
+Represent petrol stations as detailed destinations with usable internal layouts. A station must not be treated as a single point when the driver needs a compatible fuel product and a specific pump area.
+
+For each station, record where verified: stable ID, operator/brand, address, entrance/exit geometry, opening hours, operational status, fuel products and grades such as petrol 95/98 and standard or additivated diesel, price per litre, effective time, source, retrieval time, confidence, payment methods, self-service/full-service status, restrictions, vehicle access limits and facilities such as toilets, shop, air/water, car wash, AdBlue, LPG and EV charging. Record live queues and availability only when an authorised, sufficiently fresh source supports them.
+
+Where reliable evidence exists, map individual pump islands and dispensers with stable IDs, available products and grades, nozzle positions, vehicle approach direction, usable sides, size constraints, internal one-way circulation, lanes, turning space, access/exit paths and verified out-of-service status. Do not infer individual pump layouts or nozzle assignments from aerial imagery alone. Mark incomplete internal layouts. Without verified pump-level data, recommend a station only and do not claim guidance to a specific pump.
+
+Use the confirmed vehicle profile to filter compatible fuel products. If the required fuel specification is unknown, ask the driver to confirm it rather than guessing. Rank stations using compatibility, current price, estimated refuelling cost, route detour, expected arrival time, opening status, verified availability/queue, legal access, direction of travel and user preferences. Consider the correct side of divided roads and avoid impractical diversions.
+
+Estimate fuel quantity and total cost only when remaining fuel/range and consumption data support a useful estimate. Otherwise show the station and unit price without pretending to know the required quantity. Keep station prices, regional averages and stale prices distinct.
+
+When pump geometry is verified, guide from the public-road entrance to a compatible pump area and then to the exit. Respect internal one-way circulation, barriers, pedestrian areas and vehicle dimensions. Never route through a pump island, building or restricted forecourt. Do not promise a specific free pump without a reliable live source. If occupancy is unknown, state that it is unconfirmed.
+
+Fuel station and pump records require source, licence, geometry accuracy, verification date, operational validity, confidence and change history. Prefer official operator data, authorised feeds, licensed datasets and supervised field verification. Public visibility does not grant reuse rights.
