@@ -734,3 +734,68 @@ Drainage records may include asset type, location, catchment or connected road s
 Vegetation records may include tree or vegetation type where known, roadside location, responsible authority, inspection or pruning history, maintenance status and verified effects on signs, sight lines, crossings, lighting or road access. A tree inventory does not establish that visibility is obstructed. Obstruction claims require dated evidence and a suitable review process.
 
 Both domains must preserve asset ownership, source licence, inspection provenance, temporal history and confidence. Do not publish sensitive infrastructure details or infer structural condition from incomplete records. These extensions do not replace road-authority asset-management systems.
+## 41. Portuguese toll exemptions, professional reductions and temporary suspensions
+
+CMR must represent Portuguese toll benefits as separate legal rule types connected to the existing toll credential, vehicle, organisation, road-segment and journey-cost models.
+
+### 41.1 Alentejo resident and company exemption
+
+Under Article 203 of Law 73-A/2025 and Ordinance 131/2026/1, eligible natural persons must reside in the statutory area and eligible legal persons must have their registered office there. Working in Alentejo alone does not qualify.
+
+- A6, from the A2/A6/A13 junction to Caia: eligible territory is Alto Alentejo and Alentejo Central (NUTS III).
+- A2, from the A2/A6/A13 junction to Almodôvar: eligible territory is Baixo Alentejo and Alentejo Litoral (NUTS III).
+- The applicant must have an electronic toll-service contract and request association of the on-board device with the exemption.
+- The application requires vehicle registration evidence, or the prescribed leasing documentation.
+- Approval takes effect on the application date and remains valid for one year. Evidence must be resubmitted annually before expiry.
+- The vehicle must use electronic toll lanes on the affected sections.
+
+The exemption is tied to qualifying residence or registered office, the vehicle and its enrolled electronic device. It is not a general discount for employees, visitors or all vehicles travelling in Alentejo.
+
+Official legal sources:
+- https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096
+- https://diariodarepublica.pt/dr/detalhe/portaria/131-2026-1078137066
+
+### 41.2 General toll-free sections
+
+Law 37/2024, amended by Law 73-A/2025 from 1 January 2026, abolishes tolls on legally designated sections of A4, A13, A13-1, A22, A23, A24 and A28. The A25 is toll-free across its entire length from 1 January 2026. A28 coverage is limited to Esposende–Antas and Neiva–Darque.
+
+CMR must use the legal segment scope, not a motorway-wide label where the law only names selected sections. These exemptions apply to road users generally and do not require a resident credential.
+
+Legal sources:
+- https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2024-875716621
+- https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096
+
+### 41.3 Temporary heavy-vehicle suspensions
+
+Article 204 of Law 73-A/2025 suspends toll collection for heavy vehicles:
+- On the A41, until completion of the specified traffic study.
+- On the A19 between São Jorge and Leiria Sul, and on the A8 between Leiria Sul and Pousos, until completion of the study concerning traffic effects around the Batalha Monastery.
+
+These suspensions must retain their temporary legal status and conditional end event. Do not present them as permanent toll-free roads. Do not infer eligibility solely from a vehicle's displayed toll class; apply the statutory definition of heavy vehicle.
+
+Legal source: https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096
+
+### 41.4 Professional transport reductions
+
+Ordinance 418/2023 provides reductions for qualifying class 2, 3 and 4 vehicles assigned to professional goods transport or public/contracted passenger transport on specified motorway sections. It provides an underlying 65% reduction and an additional 40% discount on the resulting toll amount during weekday nights (20:00–07:59), Saturdays, Sundays and national public holidays. The additional discount does not apply during weekdays from 08:00 to 19:59.
+
+Eligibility requires an electronic toll device and prescribed documentation proving the qualifying transport activity. The regime is limited to the road sections listed in the Ordinance. It must not be presented as a general nationwide discount for all commercial vehicles.
+
+Legal source: https://diariodarepublica.pt/dr/detalhe/portaria/418-2023-229857694
+
+### 41.5 Shared rule and credential requirements
+
+Each benefit record must include:
+- Legal basis and current consolidated version.
+- Benefit type and whether it is permanent, time-limited or conditional.
+- Eligible person, organisation, vehicle category and professional activity.
+- Geographic eligibility boundary and exact road-segment geometry.
+- Required electronic toll provider, device and enrolment state.
+- Supporting evidence and renewal interval.
+- Effective dates, time windows, public holidays and conditional termination events.
+- Normal tariff, reduction formula, residual charge and exclusions.
+- Source publication date, last verification and confidence.
+
+The toll credential model must distinguish device ownership from benefit eligibility. A valid electronic toll device does not itself establish entitlement to a regional or professional exemption. CMR may store a user's declared eligibility and verification status, but must not claim official approval unless the provider or competent authority confirms it.
+
+The Journey Costs specification owns calculation and price presentation. The Routing and Journey Engine applies verified rules to candidate routes. The Portugal Territorial Data Inventory maintains the legal and geographic source register. Do not create duplicate toll-account or eligibility databases.
