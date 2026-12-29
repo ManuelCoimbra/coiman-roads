@@ -1049,9 +1049,27 @@ This regime replaced the temporary A41 toll suspension established by Article 20
 
 The Ordinance defines reductions for eligible class 2, 3 and 4 vehicles assigned to qualifying professional goods transport or public/contracted passenger transport on its specified motorway sections. The underlying reduction is 65% on the sections identified in the Ordinance. An additional 40% discount applies to the resulting toll amount on weekdays from 20:00 to 07:59, Saturdays, Sundays and national public holidays. No additional 40% discount applies on weekdays from 08:00 to 19:59. An electronic toll device and prescribed proof of the qualifying transport activity are required.
 
-This is a route- and time-limited professional regime. It is not a general discount for every company vehicle or every motorway. The exact sections and legal conditions must be read from the current regulation and annexes.
+This was a route- and time-limited professional regime, not a general discount for every company vehicle or motorway. The sections listed in the Ordinance were subsequently covered by toll abolition measures under Law 37/2024 and its 2026 amendment. Do not treat the 65% and 40% reductions as current savings on toll-free sections. Retain the Ordinance for historical legal reconstruction and recheck its scope if toll collection is reintroduced or the regulation changes.
 
-### 23.5 Data and legal-maintenance requirements
+### 23.5 Motorcycle toll discount
+
+- **Via Verde motorcycle discount:** https://www.viaverde.pt/particulares/apoio-ao-cliente/perguntas-frequentes/perguntas-frequentes?faqId=111&themeId=224
+- **Manual-lane exclusion:** https://www.viaverde.pt/particulares/apoio-ao-cliente/perguntas-frequentes/perguntas-frequentes?faqId=305&themeId=224
+- **Lusoponte 25 de Abril vehicle classes:** https://www.lusoponte.pt/25-de-abril/informacoes-gerais
+
+Via Verde class 5 motorcycles receive a 30% discount against the class 1 tariff on toll concessions across Portugal, except the Vasco da Gama Bridge. The discount requires a Via Verde identifier and is valid only in automatic toll lanes. Lusoponte confirms the 30% class 5 discount on automatic lanes at the 25 de Abril Bridge. Do not apply it to manual lanes or the Vasco da Gama Bridge.
+
+### 23.6 Lusoponte bridge frequency and payment discounts
+
+- **25 de Abril Bridge:** https://www.lusoponte.pt/25-de-abril/informacoes-gerais
+- **Vasco da Gama Bridge:** https://www.lusoponte.pt/vasco-da-gama/informacoes-gerais
+- **ViaCard product:** https://www.lusoponte.pt/viacard
+
+Lusoponte offers payment-product discounts that depend on bridge, payment method, vehicle class, crossing count and time band. At the time of this review, the 25 de Abril Bridge schedule included ViaCard discounts of 10% for crossings 1–12, 70% for crossings 13–70 and 100% from crossing 71 in the same calendar month. ViaCard ECO offered 15%, 80% and 100%. Via Verde offered 0%, 70% and 100% for the same crossing bands.
+
+At the time of this review, the Vasco da Gama Bridge ViaCard schedule offered 5% on weekdays from 07:00 to 10:00, 10% on weekdays from 10:00 to 07:00, and 10% at weekends and on public holidays. ViaCard ECO offered 10%, 20% and 20% respectively. These are account/payment-product discounts, not resident or employer-area exemptions. Recheck the concession's current tariff and terms before calculation.
+
+### 23.7 Data and legal-maintenance requirements
 
 For every toll rule, retain the legal act and article, consolidated version, publication and effective dates, exact segment geometry, direction where relevant, vehicle and user eligibility, evidence requirements, time/calendar conditions, calculation order, renewal and termination conditions, source authority and last verification.
 
