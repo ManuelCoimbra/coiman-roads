@@ -3,7 +3,7 @@
 **Status: Initial requirements. All reference designs require project-owner review.**
 
 ## Scope
-Document Portuguese road signage and markings, prioritising motorway exits, junctions, advance direction signs, destination panels, chevrons and lane guidance. Include road signs directing travellers to airports, aerodromes, ports, ferry terminals, railway stations, logistics hubs and other major interchanges. Keep public-road signage separate from internal airport, airside, railway and port wayfinding systems, which require their own authorities, standards and source records.
+Document Portuguese road signage and markings, prioritising motorway exits, junctions, advance direction signs, destination panels, chevrons and lane guidance. Include public-road signs directing travellers to airports, aerodromes, ports, ferry terminals, railway stations, bus terminals, park-and-ride facilities, logistics hubs and other major interchanges. For each sign, preserve the road approach, direction, destination wording, symbol, distance, lane assignment, source and observation date where verifiable. Keep public-road signage separate from internal airport terminal wayfinding, airside signs, railway platform signs and port operational signage, which require their own authorities, standards and source records.
 
 ## Sign records
 Where applicable, record a stable identifier, sign type, geographic position, orientation, direction of travel, road/carriageway/lane relationship, destinations, route numbers, distances, restrictions, source, date, licence, confidence, temporal status and review history.
@@ -42,6 +42,3 @@ Chevron design and placement require additional supervision. The project owner h
 ## Supervised iteration
 Generate one bounded sign or junction example at a time. Present assumptions and sources. Incorporate owner corrections. Only owner-approved examples may become approved project references.
 
-## Multimodal destination signage and interchange access
-
-Road-signage records should identify signs that guide road users to airports, aerodromes, ports, ferry terminals, railway stations, bus terminals, park-and-ride facilities and logistics hubs. Record the road approach, direction, destination wording, symbol, distance, lane assignment and date where visible and verifiable. Do not use this road-signage specification to define airport terminal wayfinding, airside signs, railway platform signs or port operational signage. Those systems require separate source authorities and domain-specific standards.
