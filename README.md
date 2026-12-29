@@ -2,19 +2,19 @@
 
 **Project status: Concept stage. No production service is currently available.**
 
-Coiman Roads is a proposed road-infrastructure project within the Coiman ecosystem. Its long-term vision is to connect an infrastructure encyclopaedia, detailed mapping, driver-oriented navigation and historical exploration through a shared, traceable geographical foundation.
+Coiman Roads is a proposed multimodal infrastructure and mobility project within the Coiman ecosystem. Roads remain a core focus, alongside rail, public transport, aviation, maritime and ferry connections, walking, cycling, micromobility, freight, parking, accessibility and connected places. Its long-term vision is to connect an infrastructure encyclopaedia, detailed geographical data, multimodal journey planning and historical exploration through one shared, traceable foundation.
 
 This public repository documents the concept and evolving plans. It is not a finished product, live map or navigation service. No release dates are promised.
 
 ## Product areas
-- **CMR Wiki** — an encyclopaedia of roads and road infrastructure.
-- **CMR Maps** — detailed geographical representation of road networks and related infrastructure.
-- **CMR Navigation** — driver-oriented navigation based on sufficiently verified road data.
+- **CMR Wiki** — an encyclopaedia of transport infrastructure, places, operators and mobility services.
+- **CMR Maps** — detailed geographical representation of road, rail, public transport, aviation, maritime, pedestrian, cycling and related infrastructure.
+- **CMR Navigation** — multimodal journey planning and ground navigation based on sufficiently verified network, service and operational data.
 - **CMR What If?** — a separate area for proposed, cancelled, delayed, modified or otherwise unbuilt infrastructure.
 - **CMR Those Old Times** — historical road encyclopaedia and time-aware map for exploring how roads and transport corridors changed across centuries.
 
 ## CMR Those Old Times
-Explore road history from prehistoric routes and Roman Hispania through Al-Andalus, the Portuguese Kingdom and overseas territories, the Republic, the dictatorship, the Carnation Revolution, Expo 98 and the present. Historical coverage will use dated articles, mapped road states, a draggable timeline, manual date selection and curated historical events.
+Explore the history of transport and infrastructure from prehistoric routes and Roman Hispania through Al-Andalus, the Portuguese Kingdom and overseas territories, the Republic, the dictatorship, the Carnation Revolution, Expo 98 and the present. Coverage includes roads, railways, ports, airports, airfields, ferry links, public transport and the places they connected. Historical coverage will use dated articles, mapped network states, a draggable timeline, manual date selection and curated historical events.
 
 ## Places and public transport
 CMR Wiki will document Portugal's regions, municipalities, parishes, cities, towns, villages and settlements, including mapped boundaries, population, area, history and notable infrastructure. It will also cover public transport operators, networks, routes, stations and stops. Closed, abandoned and superseded infrastructure will remain documented as historical records.
