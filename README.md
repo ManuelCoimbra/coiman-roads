@@ -79,3 +79,7 @@ CMR Navigation is planned for phones, tablets and supported vehicle displays. It
 Vehicle interfaces will be designed separately for Android Auto, Android Automotive OS and Apple CarPlay, subject to each platform's technical requirements and approval. Before public store release, Android test and preview APKs may be distributed through the official GitHub repository. Planned editions include a complete five-product application, individual product builds and selected combinations. Public stores will favour one modular CMR application to reduce repetitive-listing policy risks. iOS distribution will use iOS app packages, never APKs.
 
 CMR Maps is also intended to be embeddable within CMR Wiki, reusing the same map component and geographic data rather than maintaining a separate map implementation.
+
+## Aviation and airport journeys
+
+CMR's planned scope includes airports, aerodromes, regional airfields, heliports, passenger flight connections, airport terminal information and ground access. Aviation records will connect to CMR Wiki, Maps, Navigation, What If? and Those Old Times. Passenger flight information requires authorised sources. CMR is not a pilot navigation or flight-safety service. See the [Aviation, Aerodromes and Air Mobility Intelligence specification](docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md).
