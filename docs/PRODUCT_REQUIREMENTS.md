@@ -55,7 +55,7 @@ The first planned release is limited to mainland Portugal, all nine Azores islan
 - Road, junction, bridge, tunnel and other infrastructure entities need stable identifiers.
 - Wiki articles should link to map entities when mapping is authorised.
 - Map entities should link back to relevant Wiki articles.
-- Navigation may consume only operational road data that meets explicit quality thresholds.
+- Navigation may consume only current operational network data and scheduled services that meet explicit, mode-specific quality, freshness, access and safety thresholds. Flight and ferry legs must remain time-dependent service connections, not traversable road segments.
 - What If? entities must remain outside operational routing.
 - Source, licence, dates, verification state and change history must be traceable.
 
