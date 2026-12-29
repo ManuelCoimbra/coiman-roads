@@ -66,3 +66,9 @@ Portugal research starting points:
 - EUROCONTROL European AIS Database: aeronautical information framework and access subject to service terms. https://www.eurocontrol.int/service/european-ais-database
 
 Do not assume public availability grants redistribution rights. Record the licence, terms, update cycle, effective date, API availability, attribution requirements and permitted use for every aviation dataset. Separate passenger information from operational aeronautical information. See section 38 of the Additional Mobility Services specification.
+
+## Whole-network mobility research
+
+Research each transport mode through its competent authorities and operators. In addition to road and public transport sources, assess official aviation, maritime, port, ferry, rail, walking, cycling, freight and accessibility datasets. For each dataset record geographic and temporal coverage, entity types, identifiers, update cadence, licence, attribution, permitted derivative use, API terms, data gaps and responsible publisher. Do not assume that a national portal contains complete regional or island coverage.
+
+The Portuguese aviation facility baseline is documented in `docs/AVIATION_COVERAGE_PLAN.md`. Its aerodrome and heliport index is a research starting point and must be reconciled with current ANAC, NAV Portugal AIS and operator records before user-facing publication.
