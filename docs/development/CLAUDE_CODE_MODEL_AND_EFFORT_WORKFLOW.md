@@ -347,8 +347,8 @@ This workflow does not authorise any AI capability in CMR itself. It only govern
 
 ## 11. Relationship to other documentation
 
-- [Claude Code project instructions](../../../CLAUDE.md) define repository-wide rules and selective context loading.
-- [Documentation index](../../README.md) is the canonical documentation entry point.
+- [Claude Code project instructions](../../CLAUDE.md) define repository-wide rules and selective context loading.
+- [Documentation index](../README.md) is the canonical documentation entry point.
 - [Task-specific reading guide](task-guides/README.md) identifies which project specifications to load.
 - [Supervised Development Workflow](../../SUPERVISED_DEVELOPMENT_WORKFLOW.md) governs reference-sensitive work and approval.
 - Future CMR runtime model-management requirements, if approved, must remain separate from this development workflow.
