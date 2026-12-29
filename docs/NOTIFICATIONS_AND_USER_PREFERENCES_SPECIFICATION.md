@@ -39,3 +39,11 @@ Request notification permission only after explaining the benefit. The app must 
 ## 9. Dependencies
 
 Depends on Live Disruption, Routing, Accounts, Security, UX and Operations. Provider selection, background processing, retention and costs require separate approval.
+
+## Health and medical-device notifications
+
+Health-device events may be supported as a distinct notification category with source-defined priority, original event identity, measurement time, reception time, freshness, connection state and delivery state. Keep manufacturer alerts separate from CMR-generated reminders.
+
+The user must control which events can be spoken, displayed or shared. Sensitive health content must not appear on a lock screen or shared vehicle display by default. Do not suppress or downgrade a source-defined urgent medical alert. Do not claim that an alert was delivered or heard without evidence from the platform.
+
+The Driver Health Audio Bridge is subject to `docs/HEALTH_AND_MEDICAL_DEVICE_INTEGRATION_SPECIFICATION.md`. Navigation, hazard and emergency instructions retain higher audio priority.
