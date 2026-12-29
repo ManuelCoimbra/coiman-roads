@@ -43,9 +43,8 @@ Portugal coverage must connect road, rail, public transport, aviation, maritime 
 
 ## Cross-sector territorial coverage
 
+The Portugal coverage inventory must extend beyond transport networks. Track public-facing destinations and datasets for healthcare, education, civic services, social support, utilities at safe public levels, land use, environment, hazards, employment, industry, agriculture, tourism, culture, recreation, housing and public planning. Audit coverage separately across mainland Portugal, the Azores, Madeira and Porto Santo, and across urban, peri-urban, rural, remote, coastal and mountain areas. Record publisher, licence, resolution, update cadence, geographic gaps and verification status. Do not claim completeness because a national dataset exists. The canonical domain model and source strategy are in `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`.
+
 ## Territorial source inventory
 
 Use `docs/PORTUGAL_TERRITORIAL_DATA_INVENTORY.md` to track candidate datasets, licences, coverage, resolution, update cadence and gaps. The inventory is a research register, not a complete list of Portuguese facilities or an approved import list. Audit each domain separately across mainland Portugal, the Azores, Madeira and Porto Santo.
-
-
-The Portugal coverage inventory must extend beyond transport networks. Track public-facing destinations and datasets for healthcare, education, civic services, social support, utilities at safe public levels, land use, environment, hazards, employment, industry, agriculture, tourism, culture, recreation, housing and public planning. Audit coverage separately across mainland Portugal, the Azores, Madeira and Porto Santo, and across urban, peri-urban, rural, remote, coastal and mountain areas. Record publisher, licence, resolution, update cadence, geographic gaps and verification status. Do not claim completeness because a national dataset exists. The canonical domain model and source strategy are in `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`.
