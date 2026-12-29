@@ -192,3 +192,9 @@ The project owner must separately approve implementation scope, provider integra
 - Offline audio is unavailable unless explicit offline rights are recorded.
 - Event discovery reports geographic gaps and does not claim complete national coverage without evidence.
 - Provider failure, stale data and unavailable streams are presented as such, not as confirmed availability.
+
+## Health alert audio interoperability
+
+Entertainment audio must yield to authorised health alerts when the user has enabled the relevant integration and the platform permits it. The proposed Driver Health Audio Bridge is specified in `HEALTH_AND_MEDICAL_DEVICE_INTEGRATION_SPECIFICATION.md`.
+
+Use platform-supported audio focus, ducking, pause and resume. Preserve navigation and emergency priority. Never promise that a provider stream resumes unless the platform confirms it. Health announcements must identify the source context, avoid exposing sensitive details to passengers by default and follow user-configured privacy settings. This does not authorise a medical provider integration or a CMR streaming service.
