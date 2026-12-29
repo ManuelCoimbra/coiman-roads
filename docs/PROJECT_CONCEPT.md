@@ -73,3 +73,17 @@ CMR Navigation may also include airport and port journeys, passenger comfort inf
 The wider CMR ecosystem may provide a traveller-facing essential-services access explorer, a restricted network-operations workspace for authorised partners, public transport reliability analysis within the Mobility Observatory and infrastructure lifecycle history within Infrastructure Monitor. These are capabilities and views within the existing five-product portfolio, not new top-level products.
 
 All reuse the shared road, place, transport, vehicle, parking and disruption data. Detailed boundaries and approval requirements are defined in `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md`. All remain concept-stage.
+
+## Development sequence and map dependency
+
+CMR Wiki and the shared data foundation may be developed while the detailed Flags Revamp map is being completed. CMR Wiki must remain useful without CMR Maps through sourced articles, structured records, tables and basic locator maps.
+
+CMR Maps will be created by porting the completed FR map only after its scope, data model, geometry, editing, validation, performance, source rights and portability have been reviewed. The port must adapt to CMR's shared data foundation and must not make CMR dependent on FR-specific internal assumptions.
+
+CMR Navigation follows the validated CMR map and network data. This sequence allows the encyclopaedia and data research to progress without rushing or duplicating map engineering. See the roadmap and CMR Data Foundation specification.
+
+## Advanced mobility systems
+
+CMR may investigate a network-scale Mobility Digital Twin, evidence-led Network Change Intelligence, a Climate and Network Resilience Atlas, a Road Safety Observatory, a Field Survey and Evidence Studio, an Infrastructure Carbon and Circularity Ledger and a Federated Mobility Data Exchange.
+
+These extend the existing product portfolio and shared data architecture. They are not additional top-level products. Detailed scope and boundaries are defined in the Advanced Mobility Systems specification. All remain concept-stage.
