@@ -166,8 +166,8 @@ At the start of each storage-sensitive session, Claude Code should:
 - Treat the laptop as the primary development machine unless the owner explicitly updates this constraint.
 - Ask for or inspect the current free-space measurement before planning a disk-intensive operation, especially after OS or partition changes.
 - State the estimated final and peak temporary storage before starting that operation.
-- Preserve at least 5 GB of free SSD space.
-- Keep the total CMR footprint within the 15 GB initial envelope, adjusting downward if unrelated laptop use grows.
+- Preserve at least 5 GB of free SSD space, or a larger measured reserve if required.
+- Calculate the available CMR budget from current measurements. Do not apply a fixed footprint ceiling or assume an earlier free-space estimate remains valid.
 - Prefer synthetic data, small AML samples, incremental processing and reproducible pipelines.
 - Avoid national bulk downloads and parallel large jobs.
 - Never delete files or move data off-device without explicit approval.
