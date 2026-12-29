@@ -137,3 +137,19 @@ See sections 10 and 11 of the Portugal Territorial Data Inventory for limitation
 - **ProCiv open occurrences:** catalogue record last updated June 2021. Do not treat it as a current live incident feed. https://dados.gov.pt/pt/datasets/prociv-ocorrencias-em-aberto/
 
 Detailed limitations and next checks are in sections 12 and 13 of the Portugal Territorial Data Inventory.
+
+
+## Postal, amenity, culture, trails and public-institution sources, 29 December 2026
+
+- **CTT:** offers licensed geospatial address data, with coordinates, streets and postal codes. Its 2025 report confirms structured postal-establishment records with services, opening hours and coordinates. ANACOM requires public letter-box location, last collection time and accepted service information to be disclosed and kept updated. This is not an open-data licence; inspect CTT's current publication and terms. https://www.ctt.pt/empresas/marketing-publicidade/servicos-geograficos/ and https://anacom.pt/render.jsp?contentId=1409003
+- **Lisbon public toilets:** GeoJSON, CC0, catalogue updated November 2026. https://dados.cm-lisboa.pt/dataset/instalacoes-sanitarias
+- **Lisbon water points:** GeoJSON, CC0, catalogue updated November 2026. Presence does not prove potable water or current operation. https://dados.cm-lisboa.pt/dataset/elementos-de-agua
+- **Coimbra public-space facilities:** buildings, public toilets and kiosks in CSV/SHP; licence unspecified, data last updated October 2024. https://dados.gov.pt/pt/datasets/edificacoes-em-espaco-publico/
+- **DGLAB RNBP:** official directory reports 494 municipal public libraries across 266 municipalities and 70 mobile libraries; its network page was updated July 2024. Government search service updated October 2026. Statistical data for 2019–2024 was published in April 2026. https://bibliotecas.dglab.gov.pt/pt/Bibliotecas/Paginas/default.aspx and https://www.gov.pt/servicos/consultar-a-rede-nacional-de-bibliotecas-publicas
+- **SIGTUR nature routes:** GIS service exposes walking, ecopista, cycling, EuroVelo and BTT layers with JSON/GeoJSON/PBF queries. Technical access does not prove reuse permission or route status. https://geo.turismodeportugal.pt/server/rest/services/TDP/SIGTUR_TurismoNatureza/MapServer
+- **Lisbon museums:** municipal GeoJSON, CC0, local coverage only. https://dados.cm-lisboa.pt/dataset/museus
+- **Cultural Heritage Geoportal:** georeferenced protected heritage and links to inventory records, with layer-specific territorial scope. Public access does not imply bulk reuse. https://www.patrimoniocultural.gov.pt/geoportal-do-patrimonio-cultural/
+- **PSP:** public-facing directory with unit names, addresses and contact details. Exclude sensitive specialist/operational facilities from public mapping. https://www.psp.pt/Pages/onde-estamos.aspx?lang=en
+- **Justice equipment map:** location discovery for courts, arbitration centres, prisons, justices of the peace, forensic medicine and registry/notary services. Bulk reuse terms remain unconfirmed. https://justicanomapa.justica.gov.pt/
+
+See section 14 of the Portugal Territorial Data Inventory for detailed limitations and next checks.
