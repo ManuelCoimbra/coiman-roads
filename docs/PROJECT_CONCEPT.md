@@ -15,7 +15,7 @@ An encyclopaedia for transport infrastructure, places and mobility services. It 
 ### CMR Maps
 A detailed geographical representation of connected transport and public infrastructure. It includes road geometry and lane detail, railways and stations, public transport stops, airports and aerodromes, public-facing aviation facilities, ports and ferry terminals, pedestrian and cycling networks, parking, mobility hubs, buildings and access routes. Each mode retains its own geometry, rules, access status and network semantics.
 
-**Implementation gate:** Do not implement or port the detailed map until the project owner explicitly authorises that work and approves the source map and data strategy.
+**Implementation gate:** Do not begin CMR Maps implementation until the project owner explicitly authorises its scope, data sources, licences, architecture and validation plan. CMR Maps uses an independent MapLibre-based implementation. The Flags Revamp renderer will not be ported.
 
 ### CMR Navigation
 A multimodal journey-planning and navigation system that may eventually use verified CMR data. It supports car, public transport, walking, running, cycling, micromobility, taxi/TVDE, ferry and passenger flight connections where reliable data exists. Ground navigation guides users to the correct airport terminal, port, station, entrance or interchange. CMR does not provide pilot navigation or operational flight guidance.
@@ -77,13 +77,13 @@ The wider CMR ecosystem may provide a traveller-facing essential-services access
 
 All reuse the shared road, place, transport, vehicle, parking and disruption data. Detailed boundaries and approval requirements are defined in `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md`. All are approved concepts at requirements level. Implementation, provider access, licensing, privacy, security, safety, operational ownership and cost still require their own reviews and approval.
 
-## Development sequence and map dependency
+## Development sequence and map architecture
 
-CMR Wiki and the shared data foundation may be developed while the detailed Flags Revamp map is being completed. CMR Wiki must remain useful without CMR Maps through sourced articles, structured records, tables and basic locator maps.
+CMR Wiki and the shared data foundation can progress independently of CMR Maps. CMR Maps will be developed as an independent product using MapLibre for rendering and the CMR Data Foundation for canonical geography. It will not port the Flags Revamp Canvas renderer and will not wait for FR completion.
 
-CMR Maps will be created by porting the completed FR map only after its scope, data model, geometry, editing, validation, performance, source rights and portability have been reviewed. The port must adapt to CMR's shared data foundation and must not make CMR dependent on FR-specific internal assumptions.
+CMR may reuse selected original FR geographic datasets, administrative boundaries, identifiers or processing techniques after checking source provenance, licence compatibility, positional accuracy, simplification and suitability. FR's presentation geometry is not suitable for precise road routing or topology.
 
-CMR Navigation follows the validated CMR map and network data. This sequence allows the encyclopaedia and data research to progress without rushing or duplicating map engineering. See the roadmap and CMR Data Foundation specification.
+CMR Navigation follows validated CMR map geometry, network topology and operational data. Map implementation remains subject to explicit project-owner approval, approved data sources and licences, platform benchmarks and a validation plan. See the roadmap, Map specification, CMR Data Foundation and Platform Architecture specification.
 
 ## Advanced mobility systems
 

@@ -43,11 +43,11 @@ Product areas: CMR Wiki, CMR Maps, CMR Navigation, CMR What If? and CMR Those Ol
 The first planned release covers mainland Portugal, all nine islands of the Azores, Madeira and Porto Santo. Plan administrative coverage for municipalities and parishes. Do not expand the first-release scope without explicit project-owner approval.
 
 ## Core architecture principle
-All five product areas should ultimately share a common, traceable multimodal mobility database with stable identifiers and relationships. Roads remain central, but the model must support mode-specific networks, scheduled services, facilities, transfers, access rules and operational states for rail, public transport, aviation, maritime, walking, cycling, freight and other documented modes. Do not force every mode into a road graph. Database technology, application stack and hosting architecture are not approved. Research and compare options before recommending a selection.
+All five product areas share a common, traceable multimodal data foundation with stable identifiers and relationships. Roads remain central, but the model must support mode-specific networks, scheduled services, facilities, transfers, access rules and operational states for rail, public transport, aviation, maritime, walking, cycling, freight and other documented modes. Do not force every mode into a road graph. Follow the selected baseline in docs/PLATFORM_ARCHITECTURE_AND_API_CONTRACTS_SPECIFICATION.md: TypeScript, React, Node.js/NestJS, Kotlin, Swift, Python, SQL, PostgreSQL/PostGIS, MapLibre, Tauri 2 and selective Rust. Do not introduce a conflicting language or framework without an owner-reviewed architecture decision record.
 
 ## Critical implementation gates
 - CMR Wiki is the first product development priority.
-- Do not implement or port CMR Maps until the project owner explicitly authorises it and approves the source map and data strategy.
+- Do not implement CMR Maps until the project owner explicitly authorises the CMR scope, data sources, licences, architecture and validation plan. CMR Maps is independent of Flags Revamp completion. Do not port the FR Canvas renderer.
 - Do not build active navigation before road, pedestrian and public transport data, coverage and routing requirements have been reviewed.
 - Do not turn provisional roadmap items into committed release dates.
 - Do not select or add a software or data licence without project-owner approval.
@@ -183,15 +183,15 @@ Keep passenger comfort and live occupancy dependent on authorised, fresh sources
 
 Network Operations Intelligence is restricted to authorised partners, with roles, audit logs and separation of public and sensitive operational data. Do not control signals, barriers, vehicles or infrastructure. All capabilities remain concept-stage and require explicit project-owner approval, source/licence checks, privacy, security, safety, legal and cost review.
 
-## Development sequencing and FR map dependency
+## Development sequencing and independent CMR Maps architecture
 
-The detailed Flags Revamp map must be completed before the CMR Maps port begins. Do not rush, partially port or build a temporary detailed CMR map. CMR Wiki and CMR Data Foundation work may proceed while FR map engineering continues.
+CMR Wiki, CMR Data Foundation and CMR Maps are independent development tracks. CMR Maps uses MapLibre for rendering and the CMR Data Foundation for canonical geography. It is not a port of the Flags Revamp renderer and does not depend on FR completion.
 
-Keep CMR Wiki map-independent. It must provide useful sourced articles, structured records, tables and basic locator maps without requiring CMR Maps. Establish canonical entity identifiers, relationships, temporal states, geometry standards and evidence provenance before production data modelling.
+Keep CMR Wiki useful without CMR Maps. It must provide sourced articles, structured records, tables and basic locator maps. Establish canonical entity identifiers, relationships, temporal states, geometry standards and evidence provenance before production data modelling.
 
-Before porting FR into CMR Maps, verify completion against the agreed FR scope, document its architecture and data model, review licences and source rights, prepare CMR-specific adaptation and regression tests, and obtain explicit owner approval. Do not import FR-specific assumptions into the CMR canonical data model without review. CMR Navigation follows validated CMR map topology and adequate operational data.
+Reuse selected FR geographic source data, administrative boundaries, identifiers or processing techniques only after reviewing original provenance, licence compatibility, positional accuracy, simplification and fitness for the intended CMR use. Never use FR's simplified presentation geometry for precise routing, measurement or topology. Keep the FR map and CMR map implementations independent.
 
-Read the CMR Data Foundation specification and roadmap before proposing implementation or changing the sequence.
+Follow the language, framework and platform responsibilities in the Platform Architecture and API Contracts specification. CMR Navigation follows validated CMR map topology and adequate operational data. Read the CMR Data Foundation, Map specification and roadmap before proposing implementation.
 
 ## Advanced mobility systems
 

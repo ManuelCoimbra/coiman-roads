@@ -18,7 +18,8 @@ Provide one navigation point for CMR's specifications and show which documents o
 | Sources and research methodology | RESEARCH_AND_DATA_SOURCES.md |
 | Portuguese dataset inventory | PORTUGAL_TERRITORIAL_DATA_INVENTORY.md |
 | Country-level coverage | PORTUGAL_COVERAGE_PLAN.md |
-| Map geometry and rendering | MAP_SPECIFICATION.md |
+| Map geometry, rendering and CMR Maps architecture | MAP_SPECIFICATION.md |
+| Platform architecture, languages, frameworks and API contracts | PLATFORM_ARCHITECTURE_AND_API_CONTRACTS_SPECIFICATION.md |
 | Public places and transport services | PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md |
 | Route calculation | ROUTING_AND_JOURNEY_ENGINE_SPECIFICATION.md |
 | Search and geocoding | SEARCH_GEOCODING_AND_DISCOVERY_SPECIFICATION.md |
@@ -29,7 +30,6 @@ Provide one navigation point for CMR's specifications and show which documents o
 | Security and privacy | SECURITY_PRIVACY_AND_ACCOUNT_GOVERNANCE_SPECIFICATION.md |
 | Testing and acceptance evidence | TESTING_ACCEPTANCE_AND_QUALITY_ASSURANCE_SPECIFICATION.md |
 | Service operations | OPERATIONS_AND_SERVICE_RELIABILITY_SPECIFICATION.md |
-| Architecture and APIs | PLATFORM_ARCHITECTURE_AND_API_CONTRACTS_SPECIFICATION.md |
 | Wiki editorial workflow | WIKI_EDITORIAL_AND_CONTENT_GOVERNANCE_SPECIFICATION.md |
 | CMR user accounts and sync | ACCOUNTS_SYNC_AND_PERSONALISATION_SPECIFICATION.md |
 | Notifications and preferences | NOTIFICATIONS_AND_USER_PREFERENCES_SPECIFICATION.md |
@@ -60,4 +60,4 @@ Periodically check internal links, duplicate headings, broken anchors, orphan do
 
 ## 7. Language policy
 
-Technical specifications remain in English. Public project summaries should be maintained in English and European Portuguese. Translation parity is a tracked quality requirement, not a reason to duplicate every technical specification.
+Technical specifications and architecture decision records remain in English. Public project summaries should be maintained in English and European Portuguese. The selected programming languages, frameworks and platform responsibilities are owned by PLATFORM_ARCHITECTURE_AND_API_CONTRACTS_SPECIFICATION.md. Translation parity is a tracked quality requirement, not a reason to duplicate every technical specification.

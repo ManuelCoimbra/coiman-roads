@@ -18,3 +18,8 @@ Do not invent missing flags, silently substitute unofficial designs or present u
 
 ## Flags Revamp relationship
 Flags Revamp is the intended source project for the flag system. Reuse approved assets and documented rules only after checking repository availability, licence and version. Keep CMR integration modular so flag updates do not require rewriting geographical content.
+
+
+## Independence from the FR map renderer
+
+The Flags Revamp map renderer is not part of the CMR Maps architecture and is not a dependency for CMR mapping or navigation. CMR Maps has its own MapLibre-based rendering and geographic-data pipeline. Flags Revamp remains the source project for approved flag assets and related flag metadata. Any reuse of geographic source datasets from FR requires a separate provenance, licence, accuracy and suitability review.
