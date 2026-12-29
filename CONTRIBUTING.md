@@ -28,3 +28,7 @@ Major decisions about scope, branding, architecture, data licensing and implemen
 ## Multimodal contribution scope
 
 Contributions may cover roads, railways, public transport, aviation, maritime and ferry connections, walking, cycling, micromobility, freight, parking, accessibility, places and historical or proposed infrastructure. Follow the relevant domain specification and use the competent authority or operator as the primary source where available. Do not assume that a facility is public, operational or legally accessible because it appears on a map. Preserve source licences, publication and effective dates, confidence, access restrictions and review history. Aviation contributions must follow `docs/AVIATION_COVERAGE_PLAN.md` and section 38 of `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md`.
+
+## Cross-sector contributions
+
+CMR contributions may cover public-facing places and services, land use, environment, hazards, utilities at safe public levels, tourism, culture, recreation, housing statistics and public planning records, as well as transport. Follow `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`. Do not submit personal records, sensitive utility layouts, protected emergency information or unlicensed datasets.
