@@ -60,6 +60,8 @@ Do not turn an estimated window into a release deadline. Reassess the estimates 
 
 ## Detailed dated delivery plan
 
+The 100 parent milestones in this summary are decomposed into **1,000 individually numbered sub-milestones** in [the detailed milestone register](DETAILED_MILESTONE_REGISTER.md). The companion register assigns each sub-milestone a parent ID, inherited target window, workstream, actionable task and completion evidence. Use the register for execution tracking and this roadmap for strategic sequencing, release forecasts and approval gates.
+
 This section turns the strategic phases into a working sequence of reviewable milestones. It is intentionally more detailed than the release summary above. Dates are ambitious planning windows based on a project start of 1 January 2027 at 13:00 WET and the demonstrated project delivery pace. They must be revised when actual capacity, research findings, source access, implementation approval or test results differ from the assumptions.
 
 Milestone IDs are stable references and do not encode the revised target year. A milestone means that its stated evidence or deliverable is ready for review. It does not automatically mean that implementation, data acquisition, external integration, public testing or release is authorised. Work may be moved, split, repeated or dropped through an owner-reviewed roadmap update. Where a month is shown, use the final week as the review point rather than treating it as a guaranteed completion date.
