@@ -129,3 +129,11 @@ Before implementation of each major component, record its alternatives, compatib
 ## 14. Dependencies
 
 Depends on Data Foundation, Data Standards, Search, Routing, Data Ingestion, Security, Offline and Operations. The technology baseline is maintained here. Domain specifications may define requirements but must not silently select conflicting frameworks.
+
+## Health integration architecture boundary
+
+Health integrations use isolated adapters behind versioned contracts. Candidate interfaces include manufacturer-authorised APIs/SDKs, HealthKit, Health Connect, FHIR-compatible services and documented local interfaces. Notification access is conditional on platform policy and user permission. Undocumented or reverse-engineered endpoints may be evaluated only in isolated research and must not become production dependencies by default.
+
+Health data contracts must preserve source identity, original units, measurement time, reception time, data type, measurement method, freshness, source status and permission scope. Health data must not be mixed into public geographic records. Use synthetic data for early vehicle-interface and audio-priority testing.
+
+No medical-device integration, clinical interpretation, background collection or regulated medical function is authorised by the technology baseline. See `docs/HEALTH_AND_MEDICAL_DEVICE_INTEGRATION_SPECIFICATION.md`.
