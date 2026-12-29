@@ -41,3 +41,7 @@ Chevron design and placement require additional supervision. The project owner h
 
 ## Supervised iteration
 Generate one bounded sign or junction example at a time. Present assumptions and sources. Incorporate owner corrections. Only owner-approved examples may become approved project references.
+
+## Multimodal destination signage and interchange access
+
+Road-signage records should identify signs that guide road users to airports, aerodromes, ports, ferry terminals, railway stations, bus terminals, park-and-ride facilities and logistics hubs. Record the road approach, direction, destination wording, symbol, distance, lane assignment and date where visible and verifiable. Do not use this road-signage specification to define airport terminal wayfinding, airside signs, railway platform signs or port operational signage. Those systems require separate source authorities and domain-specific standards.
