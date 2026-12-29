@@ -209,3 +209,29 @@ This document owns the cross-sector territorial-context model and institutional-
 - WHAT_IF_SPECIFICATION for hypothetical and proposed states.
 - THOSE_OLD_TIMES_SPECIFICATION for historical states.
 - DATA_STANDARDS for evidence, quality, legal reuse and privacy rules.
+
+## Environmental exposure and pedestrian microclimate extensions
+
+Extend the existing environmental context model with three linked but separately measured or modelled domains:
+
+### Air quality exposure
+- Represent monitoring stations, station type, measured pollutants, measurement period, validation state, publication time and retrieval time.
+- Distinguish roadside, urban-background, suburban, rural, industrial and other station classifications when supplied by the publisher.
+- Support pollutant-specific observations, historical series, official forecasts and modelled spatial estimates as different evidence types.
+- Allow route and destination comparisons only when spatial and temporal resolution support them. Identify station distance, coverage gaps and model uncertainty.
+- Never present a station measurement as the measured concentration on every nearby street. Label interpolated and modelled values explicitly.
+
+### Environmental noise exposure
+- Represent strategic and municipal noise-map editions, transport source, indicator, reference period, calculation method, geographic resolution and responsible authority.
+- Support Lden and Lnight where supplied, retaining the original units and definitions.
+- Allow users to compare modelled exposure around destinations and along routes, including quieter alternatives where the network and data justify the comparison.
+- Preserve map edition history. A strategic noise map is not a live sound-level measurement and must not be presented as one.
+
+### Pedestrian thermal comfort and shade
+- Combine weather observations and forecasts with building geometry, tree canopy, land cover and solar position only where the inputs have suitable coverage and resolution.
+- Distinguish air temperature, land-surface temperature, shade estimates and derived thermal-comfort indicators.
+- Support time-of-day and seasonal route comparisons, shaded public spaces and verified public drinking-water locations.
+- Do not infer street-level shade from coarse satellite pixels or treat a regional heat-island layer as a pedestrian-level measurement.
+- Publish model inputs, resolution, assumptions, validation status and uncertainty.
+
+These capabilities extend Environmental Journey Intelligence and the Climate and Network Resilience Atlas. They do not create independent environmental databases. Preserve source rights, publication and retrieval dates, geographic coverage and model version for every derived layer.
