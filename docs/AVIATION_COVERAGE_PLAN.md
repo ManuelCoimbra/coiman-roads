@@ -19,7 +19,7 @@ This document is a research baseline. An entry in an aeronautical publication do
 | ANA Aeroportos de Portugal | Airport operation and passenger-facing facilities at its managed airports | Terminal, access, passenger services, parking and operator information |
 | SATA Gestão de Aeroportos | Management of several Azores aerodromes | Local airport facilities, operations and passenger access |
 | Military AIP and competent military authorities | Military aerodrome information | Do not reproduce operational detail; record only appropriately public, non-sensitive facts |
-| DGT and SNIT | Aeronautical easements and public-law land-use restrictions | Contextual land-use and planning layers, subject to licence and legal interpretation |
+| DGT and SNIT | Aeronautical easements and public-law land-use restrictions | Contextual land-use and planning layers. The dados.gov.pt SRUP dataset is published under CC BY 4.0 and its metadata was updated 6 March 2026, but its metadata record reports missing resource, documentation, temporal-coverage and frequency fields. Verify the actual service endpoint, coverage and current version before use |
 | Municipalities and regional authorities | Local aerodromes, planning, public access and local transport | Local facility status, planning history and landside access |
 | EASA and EUROCONTROL | European regulatory and aeronautical information frameworks | Standards, definitions and lawful data access |
 
@@ -32,112 +32,38 @@ Official starting points:
 - EASA: https://www.easa.europa.eu/
 - EUROCONTROL: https://www.eurocontrol.int/service/european-ais-database
 
-## 3. Aerodrome index baseline
+## 3. Official aerodrome and heliport index
 
-The following names and location indicators are transcribed from the NAV Portugal eAIP AD 1.3 index effective 26 November 2026. The published traffic categories must be retained as source classifications, not converted into assumptions about public access or commercial service.
+NAV Portugal publishes an official index of aerodromes and heliports in eAIP section AD 1.3. The current publication identified during this research is AIRAC 008-2026, effective 26 November 2026. It distinguishes aerodromes and heliports and records the categories of traffic permitted at each listed facility.
 
-| Aerodrome | Location indicator | Published traffic category |
-|---|---|---|
-| Alverca (Depósito Geral de Material da Força Aérea) | LPAR | MIL |
-| Amendoeira (Montemor-o-Novo) | LPMN | NTL / VFR / NS / OTR |
-| Aveiro | LPAV | MIL |
-| Beja (Air Base NR 11) | LPBJ | NTL / INTL / IFR / VFR / S / NS / MIL |
-| Braga | LPBR | NTL / VFR / NS / OTR |
-| Bragança | LPBG | NTL / VFR / S / NS / OTR |
-| Cascais | LPCS | NTL / IFR / VFR / NS |
-| Castelo Branco | LPCB | NTL / VFR / NS / OTR |
-| Chaves | LPCH | NTL / VFR / S / NS / OTR |
-| Coimbra | LPCO | NTL / VFR / NS / OTR |
-| Corvo | LPCR | NTL / VFR / S / NS |
-| Espinho | LPIN | NTL / VFR / NS / OTR |
-| Évora | LPEV | NTL / IFR / VFR / NS |
-| Faro | LPFR | INTL / IFR / VFR / S / NS |
-| Ferreira do Alentejo | LPFA | NTL / VFR / NS / OTR |
-| Figueira dos Cavaleiros | LPFC | NTL / VFR / OTR |
-| Flores | LPFL | NTL / IFR / VFR / S / NS |
-| Graciosa | LPGR | NTL / IFR / VFR / S / NS |
-| Horta | LPHR | NTL / IFR / VFR / S / NS |
-| Lajes (Air Base NR 4) | LPLA | INTL / IFR / VFR / S / NS / MIL |
-| Leiria | LPJF | NTL / VFR / NS / OTR |
-| Lisboa | LPPT | INTL / IFR / VFR / S / NS |
-| Lousã | LPLZ | NTL / VFR / OTR |
-| Madeira | LPMA | INTL / IFR / VFR / S / NS |
-| Mirandela | LPMI | NTL / VFR / NS / OTR |
-| Mogadouro | LPMU | NTL / VFR / NS / OTR |
-| Monte Real (Air Base NR 5) | LPMR | MIL |
-| Montijo (Air Base NR 6) | LPMT | MIL |
-| Ota (Centro de Formação Militar e Técnica da Força Aérea) | LPOT | MIL |
-| Ovar (Manoeuvre Aerodrome NR 1) | LPOV | MIL |
-| Pico | LPPI | NTL / IFR / VFR / S / NS |
-| Ponta Delgada | LPPD | INTL / IFR / VFR / S / NS |
-| Ponte de Sor | LPSO | NTL / IFR / VFR / NS |
-| Portimão | LPPM | NTL / VFR / NS / OTR |
-| Porto | LPPR | INTL / IFR / VFR / S / NS |
-| Porto Santo | LPPS | INTL / IFR / VFR / S / NS |
-| Proença-a-Nova | LPPN | NTL / VFR / OTR |
-| São Jorge | LPSJ | NTL / VFR / S / NS |
-| Santa Cruz | LPSC | NTL / VFR / NS / OTR |
-| Santa Maria | LPAZ | INTL / IFR / VFR / S / NS |
-| Santarém | LPSR | NTL / VFR / OTR |
-| Seia | LPSE | NTL / VFR / NS / OTR |
-| Sintra (Air Base NR 1) | LPST | MIL |
-| Tancos (Brigada de Reação Rápida) | LPTN | MIL |
-| Vila Real | LPVR | NTL / IFR / VFR / S / NS |
-| Vilar de Luz (Maia) | LPVL | NTL / VFR / NS / OTR |
-| Viseu | LPVZ | NTL / VFR / S / NS / OTR |
+Use this index as a discovery and verification source. Do not copy its facility tables, chart images, detailed facility entries or other protected content into this public repository. NAV Portugal's publication states that its contents are protected by copyright and that reproduction or redistribution requires prior written permission, subject to the stated limited exception for use with the downloaded publication. Obtain written permission or a suitable data licence before storing or republishing AIP-derived tables or detailed records.
 
-Asterisk markers in the source indicate that a location is not connected to the Aeronautical Fixed Service network. They are intentionally omitted from the table because they are not facility access or operating-status indicators. Preserve them in the source record if needed for aeronautical data provenance.
+The same restriction applies when considering eVFR/VFR Manual content, aeronautical charts, airport plans, runway data, operational details and other NAV Portugal publications. Free public download does not mean open data or permission for bulk extraction, republication or derivative databases.
 
-## 4. Heliport index baseline
+The research inventory must therefore track:
+- The source publication and section, such as eAIP AD 1.3 or eVFR GEN 2.4.
+- The publication edition, AIRAC amendment, effective date and retrieval date.
+- Whether the source is being used for discovery, internal verification, display, storage or redistribution.
+- The applicable copyright notice, licence or written permission.
+- The responsible authority or operator that can independently confirm facility identity, classification, approval and access.
+- The CMR record's own source and evidence, without presenting a protected source table as CMR-owned open data.
 
-The following list is transcribed from the same eAIP AD 1.3 index. Some entries do not have an ICAO location indicator in that index. Do not invent one. The separate eVFR location-indicator publication may use non-operational identifiers for certain heliports without ICAO indicators. Those identifiers must never be treated as operational ICAO codes.
+AIP traffic categories such as international, national, IFR, VFR, scheduled, non-scheduled, general aviation, military and other must remain source classifications. Do not translate them into public-access, passenger-service or landing-permission claims.
 
-| Heliport | Location indicator in AD 1.3 |
-|---|---|
-| Abrantes Hospital | LPAB |
-| Aguiar da Beira | Not listed |
-| Albergaria-a-Velha (Areeiros) | LPAG |
-| Alfragide | LPAF |
-| Algés | LPJB |
-| Almada Hospital | LPGO |
-| Amadora Hospital | LPAS |
-| Barlavento Algarvio Hospital | LPBA |
-| Beja | LPPJ |
-| Braga Hospital | LPBH |
-| Bragança Hospital | LPTM |
-| Carnaxide (Hospital de Santa Cruz) | LPFX |
-| Lisboa Hospital Santa Maria | LPSM |
-| Litoral Alentejano Hospital (Santiago do Cacém) | Not listed |
-| Loulé | LPLO |
-| Loures (Hospital Beatriz Ângelo) | Not listed |
-| Lourinhã | Not listed |
-| Macedo de Cavaleiros | LPMC |
-| Mafra | LPMP |
-| Massarelos | LPDA |
-| Matosinhos (Hospital Pedro Hispano) | LPPH |
-| Mirandela Hospital | LPMD |
-| Monchique | Not listed |
-| Morgado de Apra (Loulé) | LPMB |
-| Paredes (Baltar) | LPPB |
-| Penafiel Hospital | LPPA |
-| Pernes | Not listed |
-| Polícia Judiciária Headquarters | Not listed |
-| Porto Moniz | LPMZ |
-| Salemas | LPSA |
-| Santa Comba Dão | LPCD |
-| Santa Maria da Feira Hospital | LPSS |
-| Santarém Hospital | Not listed |
-| Sardoal | LPSD |
-| Sines | LPSI |
-| Tomar Hospital | LPTH |
-| Torres Novas Hospital | LPNV |
-| Torres Vedras | Not listed |
-| Unidade Local de Saúde de Gaia / Espinho | Not listed |
-| Viana do Castelo Hospital | LPVC |
-| Vila Franca de Xira Hospital | LPXR |
-| Viseu Hospital | LPTT |
+## 4. Facility status and permitted access
 
-The eAIP index identifies heliport traffic categories separately from commercial airport services. Many of these facilities are intended for specialist or other operations. Do not list them as public passenger airports or route ordinary passengers to them.
+Do not infer that a facility is open to the public because it appears in an aeronautical index. Do not infer that a civil aircraft may land at a location because CMR maps it. NAV Portugal's AIP describes restrictions on landing at aerodromes not listed in the AIP, subject to emergency and special-permission exceptions. The authoritative current publication and competent authority must be checked for any operational question.
+
+For each CMR record, independently verify and separately store:
+- Legal facility type and competent authority.
+- Certification, approval or registration status.
+- Published permitted traffic category.
+- Public access status and any prior-permission requirement.
+- Passenger, cargo, general-aviation, emergency or specialist service availability.
+- Operational status and effective period.
+- Restrictions, exceptions and source edition.
+
+A certification entry is not proof of scheduled passenger service. A published flight is not proof of a confirmed booking. A mapped facility is not proof of public access or landing permission.
 
 ## 5. Inventory expansion beyond the eAIP index
 
