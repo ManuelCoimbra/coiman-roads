@@ -103,3 +103,7 @@ What If? infrastructure must have a separate data status and presentation layer.
 CMR What If? may link to the Infrastructure Project Observatory for documented project milestones, public consultation, environmental assessment, approvals, procurement, contract awards, budgets, construction progress, delays, modifications and opening. Preserve source, date, status history and the distinction between planned, awarded, revised and final financial figures. Do not infer project completion or expenditure from incomplete reporting. A project remains outside active routing until its resulting infrastructure is verified as completed and operational.
 
 Road Design Review may compare documented proposal revisions and approved designs, but it does not certify engineering compliance. Link source drawings through the Infrastructure Design Archive and preserve revision, scale, coordinate reference, licence and as-built status.
+
+## Proposed and hypothetical aviation infrastructure
+
+CMR What If? may document proposed, cancelled, delayed, modified or never-built airports, aerodromes, runways, terminals, heliports and regional air links. Preserve evidence class, project status, dates, source material and uncertainty. Keep every unbuilt aviation asset separate from operational facility records and current passenger routing. A proposal or approval does not mean an aerodrome is built, certified or open. See section 38 of the Additional Mobility Services specification.
