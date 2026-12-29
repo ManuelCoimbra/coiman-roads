@@ -43,6 +43,8 @@ A primeira versão planeada será dedicada exclusivamente a Portugal Continental
 - Acesso público não significa autorização de reutilização. É necessário verificar a licença e as condições de cada fonte.
 
 ## Documentação
+
+Consulta o [índice completo da documentação](docs/README.md) para encontrar todas as especificações e respetivas áreas de responsabilidade.
 ### Fundação do projeto
 - [Conceito do projeto](docs/PROJECT_CONCEPT.md)
 - [Requisitos dos produtos](docs/PRODUCT_REQUIREMENTS.md)
@@ -56,8 +58,31 @@ A primeira versão planeada será dedicada exclusivamente a Portugal Continental
 - [Estacionamento](docs/PARKING_SPECIFICATION.md)
 - [CMR What If?](docs/WHAT_IF_SPECIFICATION.md)
 - [CMR Those Old Times](docs/THOSE_OLD_TIMES_SPECIFICATION.md)
-- [Lugares, localidades e transportes públicos](docs/PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md)\n- [Inteligência de perturbações em tempo real](docs/LIVE_DISRUPTION_INTELLIGENCE_SPECIFICATION.md)
+- [Lugares, localidades e transportes públicos](docs/PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md)
+- [Inteligência de perturbações em tempo real](docs/LIVE_DISRUPTION_INTELLIGENCE_SPECIFICATION.md)
 - [Integração do Flags Revamp](docs/FLAGS_INTEGRATION.md)
+
+### Fundação da aplicação e qualidade
+- [Motor de encaminhamento e viagens](docs/ROUTING_AND_JOURNEY_ENGINE_SPECIFICATION.md)
+- [Pesquisa, geocodificação e descoberta](docs/SEARCH_GEOCODING_AND_DISCOVERY_SPECIFICATION.md)
+- [Experiência de utilização e sistema de design](docs/APPLICATION_UX_AND_DESIGN_SYSTEM_SPECIFICATION.md)
+- [Ingestão e ciclo de vida dos dados](docs/DATA_INGESTION_AND_LIFECYCLE_SPECIFICATION.md)
+- [Funcionamento offline e resiliência](docs/OFFLINE_AND_RESILIENCE_SPECIFICATION.md)
+- [Acessibilidade e design inclusivo](docs/ACCESSIBILITY_AND_INCLUSIVE_DESIGN_SPECIFICATION.md)
+- [Segurança, privacidade e gestão de contas](docs/SECURITY_PRIVACY_AND_ACCOUNT_GOVERNANCE_SPECIFICATION.md)
+- [Testes, aceitação e garantia da qualidade](docs/TESTING_ACCEPTANCE_AND_QUALITY_ASSURANCE_SPECIFICATION.md)
+- [Operações e fiabilidade dos serviços](docs/OPERATIONS_AND_SERVICE_RELIABILITY_SPECIFICATION.md)
+- [Arquitetura da plataforma e contratos API](docs/PLATFORM_ARCHITECTURE_AND_API_CONTRACTS_SPECIFICATION.md)
+- [Gestão editorial e de conteúdos do Wiki](docs/WIKI_EDITORIAL_AND_CONTENT_GOVERNANCE_SPECIFICATION.md)
+- [Contas, sincronização e personalização](docs/ACCOUNTS_SYNC_AND_PERSONALISATION_SPECIFICATION.md)
+- [Notificações e preferências do utilizador](docs/NOTIFICATIONS_AND_USER_PREFERENCES_SPECIFICATION.md)
+- [Internacionalização e localização](docs/INTERNATIONALISATION_AND_LOCALISATION_SPECIFICATION.md)
+- [Desempenho e gestão de recursos](docs/PERFORMANCE_AND_RESOURCE_MANAGEMENT_SPECIFICATION.md)
+- [Feedback e apoio ao utilizador](docs/USER_FEEDBACK_AND_SUPPORT_SPECIFICATION.md)
+- [Critérios de aceitação do MVP e dos lançamentos](docs/MVP_AND_RELEASE_ACCEPTANCE_CRITERIA.md)
+- [Índice da documentação e registo de dependências](docs/DOCUMENTATION_INDEX_AND_DEPENDENCY_REGISTER.md)
+- [Métricas de cobertura de Portugal](docs/PORTUGAL_COVERAGE_METRICS_SPECIFICATION.md)
+- [Custos operacionais e sustentabilidade](docs/OPERATIONAL_COST_AND_SUSTAINABILITY_SPECIFICATION.md)
 
 ### Investigação e contribuição
 - [Investigação e fontes de dados](docs/RESEARCH_AND_DATA_SOURCES.md)

@@ -18,6 +18,20 @@ This separates map-engineering work from encyclopaedia and data-research work. I
 - Compare architecture options without committing to a technology prematurely.
 - Define approval gates, review responsibilities and contribution workflows.
 
+## Phase 0.5 — Product foundations and release quality
+
+Before expanding implementation scope, complete the cross-product specifications for routing, search, UX, data ingestion, offline operation, accessibility, security, testing, operations and platform architecture. Complete the supporting specifications for Wiki governance, accounts, notifications, localisation, performance, support, MVP acceptance, documentation dependencies, coverage metrics and operational sustainability.
+
+This phase is a documentation, research and decision-readiness phase. It does not authorise implementation or change the existing map dependency. CMR Wiki and data research may continue independently. CMR Maps remains gated on completion and assessment of the FR map, source and licence review, a CMR-specific porting plan and explicit approval. CMR Navigation remains dependent on validated map topology and operational data.
+
+Exit criteria:
+- The new specifications have been checked against existing canonical documents.
+- Shared requirements have one clear document owner.
+- Critical user journeys and release acceptance criteria are measurable.
+- Security, privacy, accessibility, offline and operational risks are understood.
+- Portugal coverage and cost methodologies are documented.
+- The project owner approves any subsequent implementation scope separately.
+
 ## Phase 1 — CMR Wiki foundation
 
 - Design Wiki information architecture, article types, navigation and search.

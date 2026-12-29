@@ -46,6 +46,8 @@ The first planned release focuses exclusively on Portugal: mainland Portugal, al
 Public documentation should support English and European Portuguese (PT-PT). Technical specifications and AI coding-assistant instructions should be written in English.
 
 ## Documentation
+
+See the [complete documentation index](docs/README.md) for all specifications and canonical ownership.
 ### Project foundation
 - [Project concept](docs/PROJECT_CONCEPT.md)
 - [Product requirements](docs/PRODUCT_REQUIREMENTS.md)
@@ -59,10 +61,33 @@ Public documentation should support English and European Portuguese (PT-PT). Tec
 - [Parking](docs/PARKING_SPECIFICATION.md)
 - [CMR What If?](docs/WHAT_IF_SPECIFICATION.md)
 - [CMR Those Old Times](docs/THOSE_OLD_TIMES_SPECIFICATION.md)
-- [Places, settlements and public transport](docs/PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md)\n- [Live disruption intelligence](docs/LIVE_DISRUPTION_INTELLIGENCE_SPECIFICATION.md)
+- [Places, settlements and public transport](docs/PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md)
+- [Live disruption intelligence](docs/LIVE_DISRUPTION_INTELLIGENCE_SPECIFICATION.md)
 - [Journey costs, vehicles and alerts](docs/JOURNEY_COSTS_VEHICLES_AND_ALERTS_SPECIFICATION.md)
 - [Additional mobility services](docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md)
 - [Flags Revamp integration](docs/FLAGS_INTEGRATION.md)
+
+### Application foundations and quality
+- [Routing and Journey Engine](docs/ROUTING_AND_JOURNEY_ENGINE_SPECIFICATION.md)
+- [Search, Geocoding and Discovery](docs/SEARCH_GEOCODING_AND_DISCOVERY_SPECIFICATION.md)
+- [Application UX and Design System](docs/APPLICATION_UX_AND_DESIGN_SYSTEM_SPECIFICATION.md)
+- [Data Ingestion and Lifecycle](docs/DATA_INGESTION_AND_LIFECYCLE_SPECIFICATION.md)
+- [Offline and Resilience](docs/OFFLINE_AND_RESILIENCE_SPECIFICATION.md)
+- [Accessibility and Inclusive Design](docs/ACCESSIBILITY_AND_INCLUSIVE_DESIGN_SPECIFICATION.md)
+- [Security, Privacy and Account Governance](docs/SECURITY_PRIVACY_AND_ACCOUNT_GOVERNANCE_SPECIFICATION.md)
+- [Testing, Acceptance and Quality Assurance](docs/TESTING_ACCEPTANCE_AND_QUALITY_ASSURANCE_SPECIFICATION.md)
+- [Operations and Service Reliability](docs/OPERATIONS_AND_SERVICE_RELIABILITY_SPECIFICATION.md)
+- [Platform Architecture and API Contracts](docs/PLATFORM_ARCHITECTURE_AND_API_CONTRACTS_SPECIFICATION.md)
+- [Wiki Editorial and Content Governance](docs/WIKI_EDITORIAL_AND_CONTENT_GOVERNANCE_SPECIFICATION.md)
+- [Accounts, Synchronisation and Personalisation](docs/ACCOUNTS_SYNC_AND_PERSONALISATION_SPECIFICATION.md)
+- [Notifications and User Preferences](docs/NOTIFICATIONS_AND_USER_PREFERENCES_SPECIFICATION.md)
+- [Internationalisation and Localisation](docs/INTERNATIONALISATION_AND_LOCALISATION_SPECIFICATION.md)
+- [Performance and Resource Management](docs/PERFORMANCE_AND_RESOURCE_MANAGEMENT_SPECIFICATION.md)
+- [User Feedback and Support](docs/USER_FEEDBACK_AND_SUPPORT_SPECIFICATION.md)
+- [MVP and Release Acceptance Criteria](docs/MVP_AND_RELEASE_ACCEPTANCE_CRITERIA.md)
+- [Documentation Index and Dependency Register](docs/DOCUMENTATION_INDEX_AND_DEPENDENCY_REGISTER.md)
+- [Portugal Coverage Metrics](docs/PORTUGAL_COVERAGE_METRICS_SPECIFICATION.md)
+- [Operational Cost and Sustainability](docs/OPERATIONAL_COST_AND_SUSTAINABILITY_SPECIFICATION.md)
 
 ### Research and contribution
 - [Research and data sources](docs/RESEARCH_AND_DATA_SOURCES.md)
