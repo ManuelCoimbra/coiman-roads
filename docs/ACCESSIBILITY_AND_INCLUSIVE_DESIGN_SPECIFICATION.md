@@ -47,3 +47,9 @@ Critical journeys must be completable without relying on a single sensory channe
 ## 10. Dependencies
 
 Depends on UX, Maps, Routing, Places and Public Transport, Offline, Notifications and QA. Physical infrastructure data quality remains separate from digital interface accessibility.
+
+## Health-related accessibility
+
+Health and Journey Wellbeing experiences must support screen readers, scalable text, voice interaction, predictable announcements, reduced motion, low-stimulation presentation and accessible controls. Driver-facing information must remain concise and avoid requiring visual interaction while moving.
+
+Support user-selected sensory, cognitive, mobility and communication preferences without inferring disability or medical status. Provide passenger-specific and parked-only experiences where detailed information is necessary. See `docs/JOURNEY_WELLBEING_EXPERIENCE_SPECIFICATION.md` and `docs/HEALTH_AND_MEDICAL_DEVICE_INTEGRATION_SPECIFICATION.md`.
