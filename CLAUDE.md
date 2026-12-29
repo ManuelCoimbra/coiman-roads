@@ -147,3 +147,16 @@ Both configurations support schedules, weekdays, term dates, holidays, variable 
 Do not infer age, enrolment, vehicle ownership, passenger identity or discount eligibility. Provide manual setup and controls to edit, pause and delete schedules. Automatic pattern detection requires separate opt-in. Do not enable continuous background tracking by default. Protect school locations, student routines and live location, especially for minors.
 
 All these requirements remain concept-stage. Do not implement them or connect production services without the required feature-level specifications, privacy/safety review and project-owner approval.
+
+## Additional CMR ecosystem capabilities
+
+Before work on these capabilities, read the corresponding sections 15–21 of docs/NAVIGATION_EXPERIENCE_AND_DISTRIBUTION_SPECIFICATION.md.
+
+- Journey Simulator: keep hypothetical scenarios separate from live operational data. Expose assumptions, timestamps and uncertainty.
+- Infrastructure Monitor: distinguish official inspections and published assessments from field observations and community reports. Never infer structural safety or certification.
+- Travel Memory: private by default. Manual logging must work without background tracking. Automatic recording requires separate consent, retention limits and deletion/export controls. Never publish personal history automatically.
+- Open Ecosystem: expose only approved and licensed data through documented, versioned APIs, SDKs, map embeds and exports. Require owner approval for terms, quotas, authentication, service commitments and costs.
+- Cooperative Mobility: research authorised and authenticated connected-vehicle/V2I/V2N data only. Do not issue vehicle or infrastructure control commands or build autonomous-driving functions.
+- Mobility Observatory: use appropriately aggregated data, publish methodology and uncertainty, and prevent re-identification. Never expose individual movement histories.
+
+Do not duplicate existing 3D map infrastructure, source-provenance rules, Journey Intelligence, accessibility routing, community contributions, historical timeline, vehicle energy calculations or What If? scenarios. Reuse those systems and preserve their existing data boundaries. These additions remain proposals and require separate owner approval and legal, privacy, security, safety, licensing and cost reviews before implementation.
