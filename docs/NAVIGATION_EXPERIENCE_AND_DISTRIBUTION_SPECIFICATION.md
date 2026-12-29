@@ -192,7 +192,7 @@ Project-owner approval is required before:
 
 This specification defines intended behaviour and review requirements. It does not authorise implementation or guarantee that any store or vehicle platform will approve the final product.
 
-## 8. Intent-aware journeys and conditional intermediate stops
+## 9. Intent-aware journeys and conditional intermediate stops
 
 CMR Navigation must support journeys whose route and stop sequence depend on the driver's plans and travel context. A destination is not always the only meaningful point in a journey. Represent the purpose and conditions of intermediate stops so the system calculates the complete journey.
 
@@ -206,7 +206,7 @@ Allow safe, low-distraction controls to add, remove, reorder, skip or complete s
 
 The active route must identify the next stop and final destination. Do not expose passenger details on shared displays by default.
 
-## 9. Petrol stations, fuel products and individual pump guidance
+## 10. Petrol stations, fuel products and individual pump guidance
 
 Represent petrol stations as detailed destinations with usable internal layouts. A station must not be treated as a single point when the driver needs a compatible fuel product and a specific pump area.
 
@@ -222,7 +222,7 @@ When pump geometry is verified, guide from the public-road entrance to a compati
 
 Fuel station and pump records require source, licence, geometry accuracy, verification date, operational validity, confidence and change history. Prefer official operator data, authorised feeds, licensed datasets and supervised field verification. Public visibility does not grant reuse rights.
 
-## 10. Multilingual voice guidance and recorded voice packs
+## 11. Multilingual voice guidance and recorded voice packs
 
 CMR Navigation must be designed for multilingual spoken guidance. The initial language plan should include:
 - European Portuguese (pt-PT).
@@ -266,7 +266,7 @@ Maintain separate approved scripts and review records for pt-PT and pt-BR. Do no
 
 No recording session, voice cloning, synthetic voice generation or external voice service is authorised by this specification. Any such use requires separate explicit approval from the project owner and appropriate consent and licensing.
 
-## 11. Voice personalities, playful delivery and local content
+## 12. Voice personalities, playful delivery and local content
 
 Voice guidance must let users choose how the navigator communicates, independently of the selected language, voice recording and interface language. Treat personality as a presentation layer over approved navigation content. It must never alter manoeuvre meaning, road rules, distances, warnings, platform assignments or other factual instructions.
 
@@ -331,7 +331,7 @@ Dynamic names, road numbers, distances, times and other route values must retain
 
 The project owner must approve the initial personality catalogue, example scripts, humour policy, city-content rules and frequency defaults before implementation or recording. Each language requires suitable linguistic and cultural review. A speaker's ability to record a language does not replace independent review of its idioms, jokes, facts or translations.
 
-## 11. Advanced navigation capabilities
+## 13. Advanced navigation capabilities
 
 The following capabilities are approved as product requirements for planning and specification. Their inclusion does not authorise implementation, production integrations or data collection. Each capability must be researched, scoped, validated and prioritised before development.
 
@@ -398,7 +398,7 @@ Consider Road Trip Mode, Tourist Mode, Historical Mode, Discovery Mode, Local Mo
 - Driving Practice Mode offers additional advance guidance but does not replace a qualified instructor or override road rules.
 - Offline Explorer uses downloaded, dated data and clearly marks information that cannot be refreshed.
 
-## 12. CMR Journey Intelligence
+## 14. CMR Journey Intelligence
 
 Plan a unified Journey Intelligence capability that evaluates the complete planned journey before departure and monitors relevant changes during travel. It should combine route geometry, traffic, road restrictions, weather, public transport, stops, vehicle profile, costs, accessibility preferences and disruption intelligence.
 
@@ -406,7 +406,7 @@ Before departure, summarise expected arrival, major risks and uncertainties, cos
 
 All estimates must expose their assumptions, source freshness and confidence. Unknown data remains unknown. Do not imply certainty, guarantee safety or make autonomous changes to mandatory stops. The driver remains in control.
 
-## 13. Student Mode
+## 15. Student Mode
 
 Student Mode is a dedicated navigation profile for recurring journeys to school and university. It must support two distinct configurations: School and University. Both can support public transport and car travel, but their defaults, assumptions and available planning detail differ.
 
@@ -441,11 +441,11 @@ Student Mode is a dedicated navigation profile for recurring journeys to school 
 
 Student Mode must not assume a user's age, school enrolment, university enrolment, vehicle ownership, passenger identity or eligibility for discounted fares. Ask for confirmation where a required fact is unknown. School mode must prioritise realistic public transport and safe drop-off planning; University mode must offer a fuller car-planning experience without making car ownership the default.
 
-## 14. Feature lifecycle and implementation gates
+## 16. Feature lifecycle and implementation gates
 
 All capabilities in sections 11–13 are concept-stage requirements. Before implementation, create feature-level specifications with user stories, data dependencies, coverage expectations, privacy assessment, safety analysis, accessibility requirements, test cases, failure states and measurable acceptance criteria. Prioritise core reliability, accurate data and safe interaction over feature count. Project-owner approval remains required for architecture, production data access, background processing, user profiling, external integrations and release.
 
-## 15. CMR Journey Simulator
+## 17. CMR Journey Simulator
 
 CMR Journey Simulator is a planning and comparison environment, not a replacement for live navigation. It lets users test alternative journey conditions before choosing a plan.
 
@@ -463,7 +463,7 @@ For every simulation, show assumptions, data timestamps, uncertainty and compara
 
 Where users later choose to compare predictions with completed journeys, make that comparison optional and privacy-preserving. Do not retain precise location traces by default. Use actual journey outcomes only with explicit consent and explain the limits of comparing estimates with observed results.
 
-## 16. CMR Infrastructure Monitor
+## 18. CMR Infrastructure Monitor
 
 CMR Infrastructure Monitor is a cross-product capability for documenting the condition, inspection and maintenance history of physical transport infrastructure. It complements CMR Maps and CMR Wiki; it is not an assumption that CMR has authority to inspect or certify infrastructure.
 
@@ -481,7 +481,7 @@ Where reliable and lawfully reusable information exists, records may include:
 
 Keep official inspections, authority statements, contractor information, field observations, photographs and community reports as distinct evidence classes. A user report may create a provisional observation, never an official engineering assessment. Do not invent structural condition, load capacity, safety status or maintenance priority. Do not publish sensitive security or operational details. Any professional asset-management use requires separate authority agreements, validated workflows and liability review.
 
-## 17. CMR Travel Memory
+## 19. CMR Travel Memory
 
 CMR Travel Memory is an optional personal travel journal. Users may manually save completed journeys, roads, municipalities, stations, destinations, photographs, notes and favourite routes. The feature may provide personal summaries such as distance travelled, places visited and transport modes used, provided the underlying data is available and the calculation method is clear.
 
@@ -489,7 +489,7 @@ Manual entry must work without background tracking. Automatic journey recording,
 
 Travel Memory must remain distinct from operational Navigation history, recurring-journey detection, disruption alerts and community contributions. A private travel record must never become public map data without a separate deliberate contribution action and review.
 
-## 18. CMR Open Ecosystem and developer interfaces
+## 20. CMR Open Ecosystem and developer interfaces
 
 CMR should plan a documented, permission-aware interface for external applications, researchers and public-interest projects to use approved CMR data and capabilities.
 
@@ -505,7 +505,7 @@ Do not promise unrestricted or free access before hosting, capacity, abuse preve
 
 The project owner must approve API terms, data licences, availability commitments, quotas, authentication and operational costs before public launch.
 
-## 19. CMR Cooperative Mobility and connected infrastructure research
+## 21. CMR Cooperative Mobility and connected infrastructure research
 
 Research future integration with connected vehicles and roadside infrastructure, including vehicle-to-infrastructure and vehicle-to-network information, where standards, hardware, operators and legal permissions support it.
 
@@ -513,7 +513,7 @@ Potential use cases include receiving authorised signal phase and timing informa
 
 CMR must not assume that ordinary traffic signals broadcast data, that vehicles expose a particular interface, or that a public feed exists. Do not issue control commands to vehicles or infrastructure. Do not build automated driving or safety-critical control functions under the Navigation product. Any future integration requires threat modelling, authentication, integrity checks, latency/failure analysis, privacy review, interoperability testing and approval from relevant infrastructure and vehicle operators.
 
-## 20. CMR Mobility Observatory
+## 22. CMR Mobility Observatory
 
 CMR Mobility Observatory is an optional research and public-information capability using aggregated, appropriately anonymised mobility and infrastructure data to describe accessibility and transport patterns.
 
@@ -529,7 +529,7 @@ Potential analyses include:
 
 Use official statistics, open datasets, operator information and properly licensed aggregate datasets wherever possible. Distinguish observed measurements, modelled accessibility and statistical estimates. Publish methodology, geographic resolution, reference periods, coverage gaps and uncertainty. Avoid claims about individual behaviour or small groups. Apply privacy thresholds and aggregation safeguards to prevent re-identification. Do not create individual movement profiles or sell mobility analytics.
 
-## 21. Cross-feature boundaries and delivery safeguards
+## 23. Cross-feature boundaries and delivery safeguards
 
 - Journey Simulator scenarios must never be confused with live incidents or operational routes.
 - Infrastructure Monitor observations must never be presented as certified inspections unless the source is an authorised inspection record.

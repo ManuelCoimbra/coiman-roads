@@ -1,0 +1,54 @@
+# Platform Architecture and API Contracts Specification
+
+**Status: Approved concept-stage requirements.** No programming language, database, hosting platform or service architecture is selected by this document.
+
+## 1. Purpose
+
+Define the architectural decisions and contracts needed to connect CMR clients, shared capabilities, data services and approved external providers without duplicating domain logic.
+
+## 2. Architecture principles
+
+Preserve one canonical data foundation and stable entity identifiers. Keep domain boundaries explicit. Separate presentation, application logic, routing, data ingestion, search, identity, notifications and operational monitoring. Avoid distributed services unless scale, ownership or deployment needs justify them.
+
+Do not choose microservices, a monolith, a database or a framework by default. Record alternatives, evidence, migration cost and operational burden in architecture decision records.
+
+## 3. Client responsibilities
+
+Define which work occurs on phone, tablet, desktop, web and vehicle interfaces. Local capabilities may include cached maps, local search, preferences and offline routing when supported. Server capabilities may include shared search, authorised data processing, cross-device sync and approved live feeds. Avoid requiring network access for basic screens where local data is sufficient.
+
+## 4. Service boundaries
+
+Specify contracts for entity and place lookup, map features, route calculation, timetable and disruption queries, source provenance, user profiles, notifications, offline package manifests and editorial workflows. Reuse canonical models; do not create duplicate identifiers or incompatible representations.
+
+## 5. API design
+
+Use documented, versioned interfaces with explicit schemas, authentication, authorisation, pagination, filtering, sorting, error models, idempotency where needed, rate limits and deprecation policies. Publish examples and machine-readable contracts. OpenAPI may describe HTTP APIs; OGC API standards should be evaluated for geospatial feature and routing interfaces.
+
+References:
+- https://spec.openapis.org/oas/latest.html
+- https://www.ogc.org/standards/ogcapi-features/
+- https://ogcapi.ogc.org/routes/overview.html
+
+## 6. Data exchange and interoperability
+
+Evaluate GTFS Schedule and Realtime for public transport, GeoJSON and suitable OGC standards for geospatial exchange, and established identifiers and metadata formats where appropriate. Standards must be adopted selectively and profiled for CMR needs. Document extensions and deviations.
+
+## 7. Versioning and compatibility
+
+Version APIs, schemas, event payloads and offline packages. Define compatibility windows, migration steps, deprecation notices and rollback. A breaking change must not silently invalidate saved journeys or downloaded data.
+
+## 8. Reliability and security
+
+Define timeouts, retries, circuit breakers, caching, request limits, authentication scopes, secret handling, audit requirements and failure isolation. Retries must not duplicate bookings, payments or user submissions. Sensitive operations require idempotency and explicit confirmation.
+
+## 9. Architecture decision records
+
+Every significant technical choice must record context, requirements, options, evaluation criteria, decision, consequences, status, date and owner approval. Keep rejected alternatives for future reassessment.
+
+## 10. Developer ecosystem
+
+The Open Ecosystem may expose approved APIs, SDKs, map embeds and exports. Each interface requires documentation, licence, quotas, security review, version support and operational ownership. Public documentation does not imply unrestricted data access.
+
+## 11. Dependencies
+
+Depends on Data Foundation, Data Standards, Search, Routing, Data Ingestion, Security, Offline and Operations. Architecture selection remains a separate decision and approval gate.
