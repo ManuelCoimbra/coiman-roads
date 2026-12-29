@@ -15,7 +15,7 @@ An encyclopaedia for transport infrastructure, places and mobility services. It 
 ### CMR Maps
 A detailed geographical representation of connected transport and public infrastructure. It includes road geometry and lane detail, railways and stations, public transport stops, airports and aerodromes, public-facing aviation facilities, ports and ferry terminals, pedestrian and cycling networks, parking, mobility hubs, buildings and access routes. Each mode retains its own geometry, rules, access status and network semantics.
 
-**Implementation gate:** Do not implement or port the detailed map until the project owner explicitly authorises that work and approves the source map and data strategy.
+**Implementation gate:** CMR Maps is an independent MapLibre-based implementation. Do not begin implementation until the project owner explicitly approves the milestone, data strategy, sources, licences and scope.
 
 ### CMR Navigation
 A multimodal journey-planning and navigation system that may eventually use verified CMR data. It supports car, public transport, walking, running, cycling, micromobility, taxi/TVDE, ferry and passenger flight connections where reliable data exists. Ground navigation guides users to the correct airport terminal, port, station, entrance or interchange. CMR does not provide pilot navigation or operational flight guidance.
@@ -36,7 +36,7 @@ The first planned release focuses on mainland Portugal, all nine islands of the 
 ## Shared data model
 The product areas should share stable identifiers and relationships. Articles should link to geographical representations; roads, tracks, paths, facilities and terminals should link to their valid networks; scheduled services should link facilities through time-dependent service records; and transfers should connect modes only where a real and permitted passenger path exists. Navigation may consume verified network segments and scheduled services when they meet mode-specific quality thresholds. What If? proposals may reference real assets, but unbuilt infrastructure must remain outside operational networks.
 
-The database schema and technology stack have not been selected. The shared model must not force every mode into a road-shaped graph. Each mode retains its own topology, service model, access rules, operating calendar and authority.
+The recommended technology baseline is documented in `docs/TECHNOLOGY_STACK_AND_FRAMEWORKS.md`. The canonical schema and production dependencies still require bounded proofs of concept. The shared model must not force every mode into a road-shaped graph. Each mode retains its own topology, service model, access rules, operating calendar and authority.
 
 ## Data quality
 Important records should support source, source licence, publication or capture date, last verification date, confidence status, validation history, reviewer status and known limitations.
