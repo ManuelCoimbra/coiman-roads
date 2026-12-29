@@ -76,7 +76,7 @@ Use reusable geographic datasets to build an independent CMR inventory and cross
 
 Do not infer that a dataset's open licence covers unrelated AIP content, operator data, imagery, charts or airport plans. Record the licence and attribution separately for every source and every derived layer.
 
-## 6. Inventory expansion beyond the eAIP index
+## 7. Inventory expansion beyond the eAIP index
 
 The eAIP index is a starting point, not the complete CMR facility universe. Research and classify the following separately:
 - Approved ultralight strips and their current approval status.
@@ -109,7 +109,7 @@ Every facility record should include:
 
 A published location indicator is not proof of public access. A certification record is not proof that scheduled passenger flights operate. A flight timetable is not proof of a confirmed booking.
 
-## 7. Airport and aerodrome infrastructure coverage
+## 8. Airport and aerodrome infrastructure coverage
 
 Where source rights and public access permit, map:
 - Aerodrome boundary and public entrance.
@@ -124,7 +124,7 @@ Where source rights and public access permit, map:
 
 Keep airside, landside, public, staff-only and restricted areas distinct. Do not map sensitive security arrangements, access-control weaknesses, restricted military infrastructure or operational procedures.
 
-## 8. Whole-journey and regional mobility perspective
+## 9. Whole-journey and regional mobility perspective
 
 Treat an air journey as one part of a complete door-to-door trip:
 - Origin access by walking, cycling, private car, taxi/TVDE, bus, coach, rail, metro, ferry and other available modes.
@@ -139,7 +139,7 @@ Treat an air journey as one part of a complete door-to-door trip:
 
 Do not assume that the closest airport is the best option. Compare total journey time, cost, reliability, accessibility, transfer risk and available service frequency.
 
-## 9. Freight, emergency services and specialist aviation
+## 10. Freight, emergency services and specialist aviation
 
 Aviation is not limited to passenger travel. CMR may document public-facing information about:
 - Air cargo routes and airport freight facilities.
@@ -151,13 +151,13 @@ Aviation is not limited to passenger travel. CMR may document public-facing info
 
 Do not expose sensitive emergency readiness, deployment patterns, response times, security arrangements or restricted operational locations. Do not turn specialist facilities into public navigation destinations without verified access permission.
 
-## 10. UAS and drone context
+## 11. UAS and drone context
 
 Treat UAS as a separate but related aviation domain. CMR may provide sourced public information about registration obligations, operator responsibilities, published geographical zones, restrictions, designated flying sites and official links to competent authorities. The applicable rules, maps and dates must be explicit.
 
 CMR must not create drone flight plans, calculate operational clearances, recommend routes through controlled airspace or present a map as permission to fly. Users must be directed to current official aviation information and the relevant authority.
 
-## 11. Land use, environment and communities
+## 12. Land use, environment and communities
 
 Where official and reusable data exists, connect aviation facilities to:
 - Aeronautical easements and legally established safeguarding zones.
@@ -170,13 +170,13 @@ Where official and reusable data exists, connect aviation facilities to:
 
 A planning restriction is not automatically a navigational restriction. Do not interpret legal boundaries or noise contours as legal advice. Preserve the issuing authority, legal instrument, geometry version and effective date.
 
-## 12. Historical and proposed aviation infrastructure
+## 13. Historical and proposed aviation infrastructure
 
 CMR Those Old Times should preserve dated airports, airfields, heliports, runways, terminals, airlines, air routes and abandoned facilities. CMR What If? should preserve proposed, modified, delayed, cancelled and never-built aviation infrastructure.
 
 Historical and hypothetical facilities must never enter current maps as operational destinations or be used by Navigation. Record evidence class, dates, source material, uncertainty and relationship to any facility built later.
 
-## 13. Coverage workflow and quality gates
+## 14. Coverage workflow and quality gates
 
 For every region:
 1. Import the current official aerodrome and heliport indexes under permitted terms.
@@ -190,7 +190,7 @@ For every region:
 
 Initial coverage must include mainland Portugal, all nine Azores islands, Madeira and Porto Santo. Publish coverage metrics separately for airports, aerodromes, ultralight strips, heliports, historical facilities and passenger flight services.
 
-## 14. Source and safety rules
+## 15. Source and safety rules
 
 The eAIP index states that civil aircraft are generally not permitted to land at aerodromes not listed in the AIP except in a real emergency or where special permission has been granted. CMR must not imply that map inclusion authorises access or landing.
 
@@ -198,7 +198,7 @@ Do not reproduce protected aeronautical charts, airport plans or flight data wit
 
 Keep operational aeronautical information separate from passenger-facing status. Preserve source issue, effective time, retrieval time, expiry and supersession. Unknown or stale data remains unknown or stale.
 
-## 15. Relationship to the wider CMR documentation
+## 16. Relationship to the wider CMR documentation
 
 The canonical aviation requirements live in section 38 of `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md`. This coverage plan defines the Portuguese research inventory and workflow.
 
