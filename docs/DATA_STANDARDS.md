@@ -87,3 +87,7 @@ For legal restrictions, preserve the authoritative jurisdiction, legal instrumen
 Keep provider account data and credentials protected. Store only the minimum information required, mask identifiers, use authorised account-linking methods and never retain passwords, payment secrets, transponder secrets or dynamic ticket credentials in plain text. Manual user-entered records must remain possible when no authorised integration exists.
 
 Never infer permission from missing data. Use explicit states for confirmed compatible, confirmed incompatible, expired, suspended, pending verification and unknown. Recheck time-sensitive terms and legal rules against current official sources before routing or displaying eligibility.
+
+## Aviation data and aerodrome records
+
+Aviation records require authoritative facility identifiers, legal classification, operator, access status, certification or approval status, operational dates, source authority, licence, publication and effective times, last verification, confidence and change history. Preserve AIRAC and other source-effective cycles where applicable. Keep AIP/eAIP, amendments, supplements, AIC, eVFR and NOTAM-derived information versioned and subject to source terms. Separate passenger-facing airport information from operational aeronautical information. Do not infer landing permission, runway suitability, obstacle clearance or flight safety. Do not redistribute protected charts or airport plans without permission. See section 38 of the Additional Mobility Services specification.
