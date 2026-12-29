@@ -129,3 +129,21 @@ Follow the voice personality requirements in docs/NAVIGATION_EXPERIENCE_AND_DIST
 Playful voice lines may include jokes, puns and cultural references, but every line needs approved alternatives, including plain instructions. Implement phrase rotation, cooldowns and repetition limits. Humour must never change navigation meaning, delay safety alerts, distract during complex manoeuvres or encourage unsafe behaviour. Provide user controls to disable humour and local content.
 
 City greetings and short local facts are optional. Source and review every fact, distinguish documented history from folklore, and suppress optional narration when driver workload is high. Never invent local facts or use unreviewed translations and jokes. Keep route instructions structured and factual, with personality affecting delivery only. Obtain project-owner approval for the initial mode catalogue, scripts, content rules and defaults before implementation or recording.
+
+## Expanded Navigation scope and Student Mode
+
+Before any work on advanced navigation, read sections 11–14 of docs/NAVIGATION_EXPERIENCE_AND_DISTRIBUTION_SPECIFICATION.md. These sections define intelligent lane guidance, roundabout guidance, 3D junction previews, road-sign matching, complex-road warnings, route preference profiles, scenic and weather-aware routing, stop optimisation, destination/indoor/parking arrival guidance, driving awareness, pre-departure journey risk summaries, rest-stop suggestions, connection protection, multimodal improvements, accessibility profiles, community reporting, shared routes and travel experience modes.
+
+Plan CMR Journey Intelligence as a unified journey evaluation and monitoring capability. It must explain route changes and time/cost trade-offs, expose source freshness and uncertainty, preserve user control and never invent certainty or silently change mandatory stops.
+
+### Student Mode requirements
+
+Student Mode has two distinct configurations:
+- School: public transport is the default. Offer car journeys only when realistic and appropriate, such as confirmed parent/guardian drop-off or collection. Never assume the student drives or has vehicle access.
+- University: public transport and car are both first-class choices. Include fuller car planning for confirmed vehicle access, fuel/energy, tolls, campus parking and permits, entrances, drop-off points and walking routes to buildings. Never assume car ownership.
+
+Both configurations support schedules, weekdays, term dates, holidays, variable timetables, arrival deadlines, departure buffers, recurring journey variants, intermediate stops, walking connections, fare rules and verified student discounts. Distinguish official calendar/operator data from user-entered schedules. Recalculate disrupted and missed connections and compare modes by time, cost, reliability, accessibility and walking distance.
+
+Do not infer age, enrolment, vehicle ownership, passenger identity or discount eligibility. Provide manual setup and controls to edit, pause and delete schedules. Automatic pattern detection requires separate opt-in. Do not enable continuous background tracking by default. Protect school locations, student routines and live location, especially for minors.
+
+All these requirements remain concept-stage. Do not implement them or connect production services without the required feature-level specifications, privacy/safety review and project-owner approval.
