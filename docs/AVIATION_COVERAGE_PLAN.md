@@ -76,7 +76,7 @@ Use reusable geographic datasets to build an independent CMR inventory and cross
 
 Do not infer that a dataset's open licence covers unrelated AIP content, operator data, imagery, charts or airport plans. Record the licence and attribution separately for every source and every derived layer.
 
-## 7. Inventory expansion beyond the eAIP index
+## 6. Inventory expansion beyond the eAIP index
 
 The eAIP index is a starting point, not the complete CMR facility universe. Research and classify the following separately:
 - Approved ultralight strips and their current approval status.
@@ -91,7 +91,7 @@ The eAIP index is a starting point, not the complete CMR facility universe. Rese
 
 Every additional record needs an authoritative source. Do not treat a directory, hobbyist map, aerial image or social post as proof of approval or current operation.
 
-## 6. Facility record and status model
+## 7. Facility record and status model
 
 Every facility record should include:
 - Stable CMR identifier and official names, aliases and language variants.
