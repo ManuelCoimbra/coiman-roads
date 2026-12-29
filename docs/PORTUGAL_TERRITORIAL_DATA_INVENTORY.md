@@ -700,11 +700,11 @@ Research checked on 29 December 2026.
 
 - **ICNF nature trails:** geoCATALOGO includes a "Percursos na natureza" layer with Shapefile, KML, WMS and WFS access. Its metadata is currently shown as unavailable. ICNF reuse conditions apply unless the layer specifies otherwise. Verify geometry, route status, difficulty, access rights, maintenance and update date before publication. https://geocatalogo.icnf.pt/catalogo_tema6.html
 - **Turismo de Portugal SIGTUR:** the national tourism GIS service directory includes walking and cycling routes, ecopistas, BTT centres, religious and cultural route themes, marinas and nautical facilities. The service directory confirms that layers exist, but the service listing alone does not establish each layer's licence, completeness, update cadence or operational status. https://geo.turismodeportugal.pt/server/rest/services/TDP
-- **Camping and picnic inventory:** this research pass did not establish a single national, openly licensed and demonstrably current geospatial register covering campsites, caravan parks, motorhome areas, picnic areas, mountain shelters, refuges and public recreation sites. Tourism licensing records, ICNF facilities, municipal GIS portals and regional tourism sources need to be compared. A licensed campsite register may describe an authorised tourism business without proving current operation, available pitches or public access to adjacent land.
+- **Camping and caravan establishments:** a national georeferenced RNET dataset under CC0 has since been identified. See section 20 for its scope, daily update claim and limitations. RNET does not cover every motorhome stopover, picnic area, mountain shelter or informal overnight location.
 - **Mountain shelters:** no national open register with verified coordinates, access conditions, capacity, seasonal operation and current maintenance was confirmed. Potential records from ICNF, municipalities, mountain associations and protected-area managers need separate validation.
 - **Picnic areas and recreation facilities:** ICNF's generic nature-recreation layers and municipal datasets are promising discovery routes. They do not yet establish national completeness or a uniform definition of a public picnic area.
 
-**Assessment:** protected-area boundaries and nature trails are promising. Campsites, shelters and picnic facilities remain a fragmented-source task. Do not mark an outdoor facility as open, staffed, maintained or accessible from a point record alone.
+**Assessment:** protected-area boundaries and nature trails are promising. Licensed camping and caravan establishments have a national RNET source, while motorhome stopovers, picnic facilities, shelters and refuges still require fragmented municipal and regional research. Do not mark an outdoor facility as open, staffed, maintained or accessible from a point record alone.
 
 ### 18.3 Required nature and recreation attributes
 
@@ -761,14 +761,14 @@ Research checked on 29 December 2026.
 - **Accepted candidate, subject to update monitoring:** E-REDES secondary substations, CC BY 4.0, quarterly catalogue cadence.
 - **Strong institutional source, restricted reuse:** Douro operational navigation information and Hydrographic Institute charts. Charts require permission for reproduction or adaptation.
 - **High-value discovery source:** Cultural Heritage Geoportal. Public consultation is confirmed; bulk reuse permission is not.
-- **Unresolved:** national camping, caravan, picnic and mountain-shelter register; national public river-navigation datasets beyond the Douro; complete religious-site inventory; per-layer DGEG energy-data licensing.
+- **Unresolved:** complete national inventory of motorhome service/overnight areas, picnic sites and mountain shelters; national public river-navigation datasets beyond the Douro; complete religious-site inventory; per-layer DGEG energy-data licensing.
 - **Not suitable for unrestricted publication:** sensitive grid topology, security-relevant electricity assets and restricted navigation data.
 
 ### 19.5 Next verification tasks
 
 1. Download the RNAP, Natura 2000, Ramsar and other relevant ICNF layers. Compare geometry coverage with DGT SRUP, autonomous-region portals and the legal designation records.
 2. Inspect ICNF nature-trail attributes and compare trail geometry with Turismo de Portugal route layers. Identify duplicate routes, stale routes and missing access restrictions.
-3. Search municipal and regional registers for campsites, caravan parks, motorhome service areas, picnic sites and mountain shelters. Record source and coverage municipality by municipality.
+3. Use RNET as the national baseline for licensed camping/caravan establishments. Search municipal and regional registers specifically for motorhome service and overnight areas, picnic sites and mountain shelters. Record source and coverage municipality by municipality.
 4. Ask APDL which RIS information is publicly reusable, whether any public API or feed exists, and what operational restrictions and update guarantees apply. Do not request restricted credentials.
 5. Check the Hydrographic Institute chart metadata and licence for each chart product. Seek written permission before reproducing chart geometry, symbols or derived material.
 6. Identify any additional navigable river sections and competent authorities. Do not classify a river as navigable solely because it is mapped as a watercourse.
