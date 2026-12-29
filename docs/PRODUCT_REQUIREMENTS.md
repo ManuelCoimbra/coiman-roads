@@ -106,3 +106,30 @@ Playful delivery may include jokes, wordplay and cultural references. Use multip
 Optionally welcome users to cities and localities and share one or two short local facts. Source and review every fact. Distinguish established history from folklore or disputed interpretations. Avoid repeating greetings and facts, and defer optional content when driving conditions require attention.
 
 Keep navigation instructions structured and factual. Personality changes wording and delivery only. See docs/NAVIGATION_EXPERIENCE_AND_DISTRIBUTION_SPECIFICATION.md for phrase rotation, local-content selection, safety suppression, privacy and approval requirements.
+
+## Expanded CMR Navigation capabilities
+
+CMR Navigation's planned scope includes intelligent lane guidance, roundabout guidance, 3D previews of complex junctions and interchanges, road-sign matching, merging guidance, road-width/height/weight restrictions, gradients, bends, surface conditions and tunnel restrictions. All geometry and restrictions require verified sources and confidence metadata.
+
+Journey planning should support fastest, cheapest, simplest, scenic, least stressful, most reliable and fewest-transfer preferences, plus motorway/toll/ferry/unpaved-road avoidance, optional-stop optimisation, weather-aware alternatives and departure-time comparison. Destination guidance should identify correct entrances, drop-off/pick-up points, accessible access, delivery access, indoor maps and parking-to-destination pedestrian paths where mapped and authorised.
+
+Driving awareness should include verified hazard, visibility, weather, school-zone, wildlife, work-zone and vehicle-restriction warnings. A pre-departure journey risk overview must explain its inputs and uncertainty rather than imply a safety guarantee. Multimodal navigation should protect connections, handle platform/bay changes, estimate mapped interchange times and show occupancy or boarding-position details only from authorised fresh data.
+
+Provide user-configured accessibility preferences and separate travel profiles for driving, cycling, walking, running and public transport. Community reports, shared routes and collaborative trip planning require moderation, provenance, privacy controls, expiry and verification. Planned travel experiences include Road Trip, Tourist, Historical, Discovery, Local, Night Mode Plus, Relaxed, Driving Practice and Offline Explorer. Historical Mode must link to CMR Those Old Times without allowing historical roads into active routing.
+
+### CMR Journey Intelligence
+
+Plan a unified capability that evaluates the complete journey before departure and monitors relevant changes during travel. It combines route, traffic, restrictions, weather, public transport, stops, vehicle, costs, accessibility and disruption information. Explain route changes and meaningful time/cost trade-offs. Keep assumptions, freshness and confidence visible. Never invent certainty, guarantee safety or silently alter mandatory stops.
+
+### Student Mode
+
+Student Mode is a dedicated profile with two configurations:
+
+- **School:** public transport is the default. Car routing is available when realistic and appropriate, such as confirmed parent/guardian drop-off or collection. Do not assume the student drives or has vehicle access.
+- **University:** public transport and car are both first-class options. Provide fuller car planning, including confirmed vehicle profile, fuel/energy, tolls, campus parking and permits, campus entrances, drop-off points and walking routes to buildings. Do not assume car ownership.
+
+Both configurations support recurring weekday schedules, term dates, holidays, variable timetables, arrival deadlines, departure buffers, journey variants, intermediate stops, walking connections, fares and verified student discounts. Support official school/university calendars and transport data only where available and authorised; distinguish official information from user-entered schedules. Recalculate missed or disrupted connections and compare modes by total time, cost, reliability, accessibility and walking distance.
+
+Student Mode must not infer age, enrolment, vehicle ownership, passenger identity or discount eligibility. Provide manual setup, explicit controls to edit/pause/delete schedules, and no continuous background tracking by default. Automatic recurring-pattern detection requires separate opt-in. Protect school locations, student routines and live location, especially for minors. Keep School and University configurations distinct.
+
+All expanded navigation capabilities remain concept-stage requirements. Create feature-level specifications and obtain project-owner approval before implementation, production integrations, background processing or personal profiling. See docs/NAVIGATION_EXPERIENCE_AND_DISTRIBUTION_SPECIFICATION.md.
