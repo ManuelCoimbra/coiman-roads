@@ -3,10 +3,10 @@
 **Status: Concept-stage requirements, not proof of implementation.**
 
 ## Product model
-CMR consists of five product areas: CMR Wiki, CMR Maps, CMR Navigation, CMR What If? and CMR Those Old Times. They should share a common geographical foundation and stable entity identifiers while retaining distinct purposes.
+CMR consists of five product areas: CMR Wiki, CMR Maps, CMR Navigation, CMR What If? and CMR Those Old Times. They share a common geographical and mobility foundation with stable entity identifiers while retaining distinct purposes. The scope is multimodal: road, rail, public transport, aviation, maritime and ferry connections, walking, cycling, micromobility, freight, parking and connected places. Each mode keeps its own operational rules, geometry, access restrictions and data sources.
 
 ## CMR Wiki scope
-CMR Wiki covers roads and infrastructure, plus regions, municipalities, parishes, cities, towns, villages, settlements, boundaries, population, area, history, public transport operators, networks, stations and stops. Closed, abandoned and superseded infrastructure must remain documented as historical records.
+CMR Wiki covers transport infrastructure and mobility services, including roads, railways, airports, aerodromes, heliports, ports, ferry terminals, walking and cycling networks, logistics facilities, parking and mobility hubs. It also covers regions, municipalities, parishes, cities, towns, villages, settlements, boundaries, population, area, history, operators, networks, routes, stations, stops and access conditions. Closed, abandoned and superseded infrastructure must remain documented as historical records.
 
 ## Public transport and navigation data
 Separate scheduled timetables, real-time predictions, observed operations and service alerts. Prioritise current official operator and authority sources. Display source and update timestamps. Never infer that a service is on time from missing or stale data. Verify each operator's actual feed coverage and do not assume CP or Fertagus exposes a public real-time API.
