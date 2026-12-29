@@ -153,3 +153,10 @@ See `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md` for the detailed concep
 The transport wallet must distinguish the physical or digital card from the fare product stored on it. It should support Navegante and other regional/operator schemes, including passes, stored-value products, subscriptions, prepaid journeys, single tickets, reservations and supplements. It must account for existing valid products before recommending another purchase. Reading, topping up, emulating or validating physical cards requires explicit technical permission and authorised integrations.
 
 All additions remain concept-stage. No booking, payment, reservation, account connection, claim submission or personal-data collection is authorised without separate project-owner approval.
+## Additional mobility and passenger capabilities
+
+Extend the current CMR Navigation and shared data requirements with airport/port journeys, passenger comfort information, stop/station quality attributes, end-to-end accessibility validation, roadside assistance, specialist private vehicle profiles, advanced EV energy and charging estimates, kerbside restrictions, event mobility, emergency support, roadside services discovery, urban access exploration and authorised network-operations tools.
+
+Add public transport reliability analysis as a dedicated view within the existing Mobility Observatory. Add infrastructure lifecycle records as an extension of Infrastructure Monitor, with proposed/unbuilt assets remaining in What If? until verified operational. Reuse shared map, place, vehicle, disruption, parking and timetable entities. Do not create duplicate databases or new top-level CMR products.
+
+Detailed scope, data boundaries, safety and approval requirements are in `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md`. All are concept-stage proposals. Do not implement emergency dispatch, vehicle/infrastructure control, live occupancy, bookings, payments, location sharing or partner operations without authorised integrations and explicit project-owner approval.
