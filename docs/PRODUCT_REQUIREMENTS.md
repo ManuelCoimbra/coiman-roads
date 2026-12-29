@@ -161,13 +161,15 @@ Add public transport reliability analysis as a dedicated view within the existin
 
 Detailed scope, data boundaries, safety and approval requirements are in `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md`. These concepts are approved at concept and requirements level. Do not implement emergency dispatch, vehicle/infrastructure control, live occupancy, bookings, payments, location sharing or partner operations without authorised integrations and explicit project-owner approval.
 
-## Development dependencies and map-first constraint
+## Development dependencies and map architecture
 
-CMR Wiki and CMR Data Foundation can progress while the detailed Flags Revamp map is being completed. Wiki articles, structured records, source research and administrative geography must not depend on the detailed map renderer.
+CMR Wiki and CMR Data Foundation can progress independently of CMR Maps. Wiki articles, structured records, source research and administrative geography must not depend on the map renderer.
 
-CMR Maps porting is gated on completion and documentation of the FR map, licence and source compatibility review, a CMR-specific porting plan and explicit project-owner approval. The port must use CMR canonical entity identifiers and data standards. CMR Navigation depends on validated CMR map topology and suitable operational data.
+CMR Maps will be developed independently using MapLibre and the CMR Data Foundation. It will not port the Flags Revamp renderer and does not depend on FR completion. Selected FR source datasets, administrative boundaries or processing techniques may be reused only after provenance, licence, accuracy and suitability checks.
 
-See the roadmap and CMR Data Foundation specification.
+CMR Navigation depends on validated CMR map topology and suitable operational data. CMR Maps implementation requires separate project-owner approval, source and licence review, platform benchmarks and a CMR-specific validation plan.
+
+See the Map specification, Platform Architecture and API Contracts, roadmap and CMR Data Foundation specification.
 
 ## Advanced mobility systems
 
