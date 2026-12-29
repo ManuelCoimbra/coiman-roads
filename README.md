@@ -16,18 +16,18 @@ This public repository documents the concept and evolving plans. It is not a fin
 ## CMR Those Old Times
 Explore the history of transport and infrastructure from prehistoric routes and Roman Hispania through Al-Andalus, the Portuguese Kingdom and overseas territories, the Republic, the dictatorship, the Carnation Revolution, Expo 98 and the present. Coverage includes roads, railways, ports, airports, airfields, ferry links, public transport and the places they connected. Historical coverage will use dated articles, mapped network states, a draggable timeline, manual date selection and curated historical events.
 
-## Places and public transport
-CMR Wiki will document Portugal's regions, municipalities, parishes, cities, towns, villages and settlements, including mapped boundaries, population, area, history and notable infrastructure. It will also cover public transport operators, networks, routes, stations and stops. Closed, abandoned and superseded infrastructure will remain documented as historical records.
+## Places and transport services
+CMR Wiki will document Portugal's regions, municipalities, parishes, cities, towns, villages and settlements, including mapped boundaries, population, area, history and notable infrastructure. It will cover road, rail, public transport, aviation, maritime and ferry facilities, operators, networks, routes, stations, stops and interchanges. Closed, abandoned and superseded infrastructure will remain documented as historical records.
 
 Public transport data must distinguish published timetables, live predictions, observed operations and service alerts. Official operator sources take priority, with visible source and update times. Stale or missing live data must never be presented as an on-time service.
 
 ## Live disruption intelligence
-CMR Navigation is planned to monitor current and planned road and public transport disruptions using authorised official sources, operator feeds, permitted news sources and voluntary user reports. AI may correlate evidence, identify affected routes and explain alternatives, while keeping confirmed information separate from unverified reports and estimates. Every alert must show its source, confidence and last update.
+CMR Navigation is planned to monitor current and planned disruptions across roads, rail, public transport, passenger aviation, ferries and connected ground access using authorised official sources, operator feeds, permitted news sources and voluntary user reports. AI may correlate evidence, identify affected routes and explain alternatives, while keeping confirmed information separate from unverified reports and estimates. Every alert must show its source, confidence and last update.
 
 Users may optionally save recurring journeys and receive relevant disruption warnings the day before travel. This feature must be disabled by default and require explicit consent. Automatic journey detection requires separate consent, privacy review and user controls to inspect, pause and delete journey profiles. Continuous location tracking is not enabled by default.
 
 ## Journey costs, vehicles and alerts
-CMR Navigation is planned to compare the full cost of journeys, including tolls, fuel, electric charging, public transport fares, parking and taxi/TVDE costs. Optional vehicle profiles will support model- and engine-specific consumption estimates. Users may compare car, public transport, walking, running, cycling and other modes.
+CMR Navigation is planned to compare the full cost of journeys, including tolls, fuel, electric charging, public transport fares, flight and ferry fares, baggage and booking fees, parking and taxi/TVDE costs. Optional vehicle profiles will support model- and engine-specific consumption estimates. Users may compare car, public transport, passenger flights, ferries, walking, running, cycling and other modes.
 
 A configurable alert system will cover speed limits, average-speed enforcement, road hazards, closures, public transport disruptions and user reports. Optional learned driving profiles require explicit consent and privacy review. Speed guidance must promote compliance with the legal limit and never advise evading enforcement.
 
@@ -51,6 +51,7 @@ Public documentation should support English and European Portuguese (PT-PT). Tec
 - [Product requirements](docs/PRODUCT_REQUIREMENTS.md)
 - [Provisional roadmap](docs/ROADMAP.md)
 - [Portugal coverage plan](docs/PORTUGAL_COVERAGE_PLAN.md)
+- [Portugal aviation coverage and facility inventory](docs/AVIATION_COVERAGE_PLAN.md)
 
 ### Product specifications
 - [CMR Maps](docs/MAP_SPECIFICATION.md)
@@ -59,6 +60,8 @@ Public documentation should support English and European Portuguese (PT-PT). Tec
 - [CMR What If?](docs/WHAT_IF_SPECIFICATION.md)
 - [CMR Those Old Times](docs/THOSE_OLD_TIMES_SPECIFICATION.md)
 - [Places, settlements and public transport](docs/PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md)\n- [Live disruption intelligence](docs/LIVE_DISRUPTION_INTELLIGENCE_SPECIFICATION.md)
+- [Journey costs, vehicles and alerts](docs/JOURNEY_COSTS_VEHICLES_AND_ALERTS_SPECIFICATION.md)
+- [Additional mobility services](docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md)
 - [Flags Revamp integration](docs/FLAGS_INTEGRATION.md)
 
 ### Research and contribution
