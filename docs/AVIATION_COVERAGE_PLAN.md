@@ -200,6 +200,8 @@ Keep operational aeronautical information separate from passenger-facing status.
 
 ## 16. Relationship to the wider CMR documentation
 
+The cross-sector territorial context, including essential services, utilities, environment, hazards, land use, economic activity and public planning, is defined in `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`.
+
 The canonical aviation requirements live in section 38 of `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md`. This coverage plan defines the Portuguese research inventory and workflow.
 
 Related requirements:
