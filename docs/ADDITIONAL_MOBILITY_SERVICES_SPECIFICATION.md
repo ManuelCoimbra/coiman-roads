@@ -787,7 +787,7 @@ This regime replaced the temporary A41 suspension under Article 204 of Law 73-A/
 
 Legal source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-a-2026-1153967375
 
-### 41.4 Professional transport reductions
+### 41.5 Professional transport reductions
 
 Ordinance 418/2023 provides reductions for qualifying class 2, 3 and 4 vehicles assigned to professional goods transport or public/contracted passenger transport on specified motorway sections. It provides an underlying 65% reduction and an additional 40% discount on the resulting toll amount during weekday nights (20:00–07:59), Saturdays, Sundays and national public holidays. The additional discount does not apply during weekdays from 08:00 to 19:59.
 
@@ -795,7 +795,7 @@ Eligibility requires an electronic toll device and prescribed documentation prov
 
 Legal source: https://diariodarepublica.pt/dr/detalhe/portaria/418-2023-229857694
 
-### 41.5 Shared rule and credential requirements
+### 41.6 Shared rule and credential requirements
 
 Each benefit record must include:
 - Legal basis and current consolidated version.
@@ -811,7 +811,7 @@ Each benefit record must include:
 The toll credential model must distinguish device ownership from benefit eligibility. A valid electronic toll device does not itself establish entitlement to a regional or professional exemption. CMR may store a user's declared eligibility and verification status, but must not claim official approval unless the provider or competent authority confirms it.
 
 The Journey Costs specification owns calculation and price presentation. The Routing and Journey Engine applies verified rules to candidate routes. The Portugal Territorial Data Inventory maintains the legal and geographic source register. Do not create duplicate toll-account or eligibility databases.
-### 41.6 Scheduled 2027 correction for Moura and Barrancos
+### 41.7 Scheduled 2027 correction for Moura and Barrancos
 
 The approved OE2027 amendment 2140C moves Moura and Barrancos from the A2 exemption area to the A6 exemption area, with the change scheduled for 1 January 2027. Until the final budget law and consolidated Article 203 are available in the Diário da República, CMR must mark this as approved and scheduled, not as an already active eligibility rule. Preserve the former boundary version for journeys before the effective date.
 
