@@ -133,3 +133,16 @@ Both configurations support recurring weekday schedules, term dates, holidays, v
 Student Mode must not infer age, enrolment, vehicle ownership, passenger identity or discount eligibility. Provide manual setup, explicit controls to edit/pause/delete schedules, and no continuous background tracking by default. Automatic recurring-pattern detection requires separate opt-in. Protect school locations, student routines and live location, especially for minors. Keep School and University configurations distinct.
 
 All expanded navigation capabilities remain concept-stage requirements. Create feature-level specifications and obtain project-owner approval before implementation, production integrations, background processing or personal profiling. See docs/NAVIGATION_EXPERIENCE_AND_DISTRIBUTION_SPECIFICATION.md.
+
+## Additional cross-product capabilities
+
+The following capabilities extend existing CMR systems. They must reuse the shared geographical foundation and must not duplicate existing products or weaken data separation.
+
+- **CMR Journey Simulator:** a pre-travel simulation and comparison environment for departure times, modes, routes, vehicles, optional stops, costs, timetable scenarios and clearly labelled hypothetical disruptions. Show assumptions, freshness and uncertainty. Never confuse scenarios with live conditions.
+- **CMR Infrastructure Monitor:** a cross-product record of sourced infrastructure inspections, published condition assessments, maintenance, repairs and provisional observations. Community reports are not official engineering assessments. Never invent structural safety or condition ratings.
+- **CMR Travel Memory:** an optional private travel journal for saved journeys, roads, places, stations, photographs and personal summaries. Manual logging works without background tracking. Automatic recording requires separate opt-in, retention controls and privacy review. Private records never become public map contributions automatically.
+- **CMR Open Ecosystem:** documented, versioned APIs, map embedding components, SDKs and data exports for approved CMR information. Access, licensing, attribution, security, quotas, support and operational costs require explicit policy.
+- **CMR Cooperative Mobility:** research into authorised connected-vehicle and vehicle-to-infrastructure data, such as signal phase information and road hazard messages. No vehicle or infrastructure control, autonomous-driving function or assumed public feed.
+- **CMR Mobility Observatory:** public-interest analysis of aggregated mobility, accessibility, connectivity and transport coverage. Publish methodology, resolution, source, reference period and uncertainty. Prevent re-identification and never expose individual movement histories.
+
+These capabilities are concept-stage. Each requires feature-level specifications and separate approval for data sources, licences, privacy, security, safety, costs and operational ownership. They complement existing 3D mapping, data-quality provenance, Journey Intelligence, accessibility routing, community contributions, CMR Those Old Times, vehicle energy calculations and CMR What If? rather than replacing them.
