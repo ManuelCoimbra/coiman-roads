@@ -4,7 +4,7 @@
 
 ## 1. Purpose
 
-This document identifies candidate Portuguese sources for CMR's wider territorial coverage. It extends beyond roads and aviation to settlements, buildings, essential services, land use, environment, hazards, utilities, economy, culture and public planning.
+This document is the canonical, detailed research register for candidate Portuguese datasets and source assessments. It extends beyond roads and aviation to settlements, buildings, essential services, land use, environment, hazards, utilities, economy, culture and public planning. `docs/RESEARCH_AND_DATA_SOURCES.md` is the concise navigation index and must not maintain a competing detailed assessment. When a summary differs from a detailed record here, this inventory is authoritative until the source is rechecked.
 
 The initial scope is mainland Portugal, all nine Azores islands, Madeira and Porto Santo. Every source must be assessed separately for geographic coverage, spatial resolution, temporal coverage, licence, access method, update cadence, completeness and suitability.
 
@@ -94,7 +94,7 @@ For each domain and geography, record:
 - Confidence, verification method and responsible reviewer.
 - Whether public display, caching, redistribution and derivative use are allowed.
 
-Use explicit states: not researched, source identified, licence unclear, access tested, coverage assessed, accepted for use, rejected, stale, incomplete and requires institutional clarification. Never convert an empty cell into a claim that no facility or feature exists.
+Use source-assessment states consistently: not researched, source identified, licence unclear, access tested, coverage assessed, accepted for use, rejected, stale, incomplete and requires institutional clarification. These describe the evidence and dataset, not provider correspondence. Section 15 uses a separate workflow vocabulary for contact preparation and permission outcomes. Never convert an empty cell into a claim that no facility or feature exists.
 
 ## 6. Entity validation and integration
 
@@ -123,6 +123,8 @@ Before importing a source:
 Priorities do not imply that every dataset is already reusable or available for every region.
 
 ## 8. Institutional contact triggers
+
+This section defines when contact may be justified. Section 15 is the canonical operational workflow, contact register, candidate list and correspondence status vocabulary. Do not maintain a second contact-status system here.
 
 Do not contact organisations simply because they publish data through a portal. First exhaust available open datasets and document the precise gap.
 
@@ -185,6 +187,18 @@ These examples demonstrate the range of available information and the gaps that 
 
 The source catalogue is a starting point. Each dataset must be checked at the exact resource level before CMR accepts it.
 
+
+## 10. Research record precedence
+
+Sections 10–15 contain detailed findings from subsequent research passes. They supersede the corresponding high-level candidate rows in section 3 where they provide more specific evidence, dates, licence findings or limitations. Section 3 remains a discovery overview, not a second live status register.
+
+For cross-document consistency:
+- This inventory owns detailed Portuguese dataset findings, source-readiness assessments, unresolved licence questions and next verification tasks.
+- `docs/RESEARCH_AND_DATA_SOURCES.md` provides concise source categories and links to the relevant inventory sections. It must not duplicate detailed claims, counts, dates or readiness decisions.
+- `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md` owns the cross-sector domain model and CMR requirements, not dataset-by-dataset research status.
+- `docs/PORTUGAL_COVERAGE_PLAN.md` owns geographic coverage goals and completeness criteria, not source licensing decisions.
+
+Source-assessment states in section 5 and correspondence states in section 15 are separate vocabularies. A source may be technically accessible while its licence remains unclear. A message may be approved to send while the dataset remains unapproved for ingestion.
 
 ## 10. Follow-up research: verified source discoveries
 
@@ -557,11 +571,11 @@ These are research candidates, not messages already sent.
 | IPMA | Weather and warning API | Confirm intended-use requirements, attribution and production access | Before integration planning or use beyond permitted testing |
 | ANACOM / telecom operators | Connectivity coverage | Clarify resolution, methods and redistribution | After resource-level licence review |
 
-The project owner has stated that they are willing to write to providers when the relevant stage is reached. Prepare the correspondence plan and drafts in advance, then present them for owner review. The development timeline is not a reason to postpone identifying permission dependencies.
+The project owner has stated that they are willing to write to providers when the relevant stage is reached. Prepare the correspondence plan and drafts in advance, then present them for owner review. The project owner sends the approved message unless they explicitly authorise another sender. No message is sent automatically. The development timeline is not a reason to postpone identifying permission dependencies.
 
 ### 15.6 Approval and status vocabulary
 
-Use these statuses consistently:
+Use these statuses only for the provider-correspondence workflow. They do not replace the source-assessment states in section 5:
 - research-needed
 - technical-test
 - draft-needed
