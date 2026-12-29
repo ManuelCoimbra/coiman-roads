@@ -52,7 +52,7 @@ The estimates use the development pace demonstrated by Coiman IDE as evidence th
 | CMR Navigation public beta | 2030 or later | Wider access only for regions, modes and journeys that meet the stricter acceptance criteria. |
 | Mature integrated Portugal platform | 2029–2030 or later | Progressive integration of Wiki, Maps, Navigation and shared capabilities. Coverage and maturity will vary by product and region. |
 
-These windows are deliberately independent. CMR What If? and CMR Those Old Times may progress as content-led experiences when their source and editorial requirements are ready; they do not need to wait for Navigation. Their release timing should be set when their first bounded scopes and acceptance criteria are defined.
+These windows are deliberately independent. Other content-led experiences may progress when their source and editorial requirements are ready; they do not need to wait for Navigation. Set their release timing when their first bounded scopes and acceptance criteria are defined.
 
 The first useful public CMR release is therefore estimated for **late 2027 to the first half of 2028**. A meaningful multi-product Portugal platform is estimated for **2029–2030 or later**. These are planning estimates, not promises. Data licences, external provider access, geographic validation, available development time, platform approval and safety reviews may move any window.
 
