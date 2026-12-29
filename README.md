@@ -45,6 +45,9 @@ The first planned release focuses exclusively on Portugal: mainland Portugal, al
 ## Languages
 Public documentation should support English and European Portuguese (PT-PT). Technical specifications and AI coding-assistant instructions should be written in English.
 
+## Development technology
+The recommended baseline uses TypeScript, React, Node.js and NestJS for web and backend development; Kotlin and Jetpack Compose for Android; Swift and SwiftUI for iOS; Tauri 2 for desktop packaging; MapLibre for map rendering; Python for geospatial processing; PostgreSQL with PostGIS and SQL for canonical data; and Rust only for performance-critical components where benchmarks justify it. See [Technology Stack and Frameworks](docs/TECHNOLOGY_STACK_AND_FRAMEWORKS.md). CMR Maps will be built independently and will not port or depend on the Flags Revamp map renderer.
+
 ## Documentation
 
 See the [complete documentation index](docs/README.md) for all specifications and canonical ownership.
