@@ -2,7 +2,7 @@
 
 **Estado do projeto: fase de conceito. Ainda não existe qualquer serviço de produção.**
 
-O Coiman Roads é um projeto proposto de infraestruturas e mobilidade multimodal no ecossistema Coiman. As estradas continuam a ser uma área central, em conjunto com caminhos de ferro, transportes públicos, aviação, ligações marítimas e fluviais, mobilidade pedonal e ciclável, micromobilidade, logística, estacionamento, acessibilidade e os lugares e serviços associados. A visão a longo prazo consiste em reunir uma enciclopédia de infraestruturas, cartografia detalhada e planeamento de viagens multimodais através de uma base de dados comum, rastreável e atualizada no tempo.
+O Coiman Roads é um projeto proposto de infraestruturas, mobilidade e informação territorial multimodal no ecossistema Coiman. As estradas continuam a ser uma área central, em conjunto com caminhos de ferro, transportes públicos, aviação, ligações marítimas e fluviais, mobilidade pedonal e ciclável, micromobilidade, logística, estacionamento e acessibilidade. O CMR abrange também o contexto dos lugares e da vida quotidiana, incluindo serviços públicos, uso do solo, edifícios, serviços de utilidade pública a um nível adequado, ambiente, riscos naturais, atividade económica, turismo, habitação, espaços públicos e planeamento. A visão a longo prazo consiste em reunir uma enciclopédia de infraestruturas e lugares, cartografia detalhada e planeamento de viagens multimodais através de uma base de dados comum, rastreável e atualizada no tempo.
 
 Este repositório público documenta o conceito e os planos em evolução. Não representa um produto concluído, um mapa em funcionamento ou um serviço de navegação. Não existem datas de lançamento prometidas.
 
@@ -16,8 +16,8 @@ Este repositório público documenta o conceito e os planos em evolução. Não 
 ## CMR Those Old Times
 Explora a história dos transportes e das infraestruturas desde os percursos pré-históricos e a Hispânia romana, passando por Al-Andalus, o Reino de Portugal e os territórios ultramarinos, a República, a ditadura, a Revolução dos Cravos, a Expo 98 e a atualidade. Abrange estradas, caminhos de ferro, portos, aeroportos, aeródromos, ligações marítimas, transportes públicos e os lugares que estes ligavam. Inclui artigos históricos, estados datados das redes, um mapa com linha temporal arrastável, seleção manual de datas e acontecimentos relevantes.
 
-## Lugares e serviços de transporte
-O CMR Wiki documentará as regiões, municípios, freguesias, cidades, vilas, aldeias e outras localidades de Portugal, incluindo mapas, limites administrativos, população, área, história e infraestruturas relevantes. Abrangerá redes rodoviárias e ferroviárias, transportes públicos, aeroportos, aeródromos, heliportos, portos, terminais fluviais, operadores, serviços, estações, paragens e interfaces. As infraestruturas encerradas, abandonadas ou substituídas serão preservadas como registos históricos.
+## Lugares, serviços e contexto territorial
+O CMR Wiki documentará as regiões, municípios, freguesias, cidades, vilas, aldeias e outras localidades de Portugal, incluindo mapas, limites administrativos, população, área, história e infraestruturas relevantes. Abrangerá redes rodoviárias e ferroviárias, transportes públicos, aeroportos, aeródromos, heliportos, portos, terminais fluviais, operadores, serviços, estações, paragens e interfaces. Relacionará também os lugares com serviços de saúde, educação, apoio social e administração pública, edifícios e entradas públicas, serviços de utilidade pública a um nível seguro, ambiente, riscos naturais, uso do solo, emprego, indústria, agricultura, turismo, cultura, lazer, habitação e projetos de planeamento. As infraestruturas encerradas, abandonadas ou substituídas serão preservadas como registos históricos.
 
 Os dados de transportes públicos devem distinguir horários publicados, previsões em tempo real, circulação observada e avisos de serviço. As fontes oficiais dos operadores têm prioridade e devem apresentar a origem e a hora da última atualização. Dados em tempo real desatualizados ou em falta nunca podem ser apresentados como prova de pontualidade.
 
@@ -88,3 +88,7 @@ Consultar a [especificação de navegação, inteligência de semáforos e distr
 O âmbito previsto do CMR inclui aeroportos, aeródromos, campos de aviação regionais, heliportos, ligações aéreas de passageiros, informação dos terminais e acessos terrestres. Estes registos serão integrados no CMR Wiki, Maps, Navigation, What If? e Those Old Times. A informação de voos exige fontes autorizadas e atualizadas. O CMR não é um sistema de navegação aérea para pilotos nem presta aconselhamento de segurança de voo. Consulta a especificação de aviação e aeródromos em `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md`.
 
 O inventário de instalações de aviação em Portugal está em `docs/AVIATION_COVERAGE_PLAN.md`. A especificação geral encontra-se na secção 38 de `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md`.
+
+## Contexto territorial e serviços essenciais
+
+A especificação transversal define a cobertura de uso do solo, edifícios, serviços essenciais, serviços de utilidade pública, ambiente, riscos, economia, turismo, habitação, espaços públicos e planeamento: [Contexto Territorial e Serviços Essenciais](docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md). O CMR limita-se à informação de interesse público e ao acesso aos lugares. Não publica dados pessoais nem detalhes sensíveis de infraestruturas críticas.
