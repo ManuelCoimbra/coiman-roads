@@ -1,6 +1,6 @@
 # Provisional Roadmap
 
-**Planning document only. No dates or delivery commitments are implied. Major phase transitions require project-owner approval.**
+**Planning document only. Active project work is scheduled to begin on 1 January 2027 at 13:00 WET (Europe/Lisbon). The indicative release windows below are estimates, not delivery commitments. Major phase transitions and releases require project-owner approval.**
 
 ## Development strategy
 
@@ -30,6 +30,33 @@ Use a **monthly beta milestone** as the default planning and review rhythm. Each
 Publish smaller updates between milestones when they are ready and have passed the relevant checks. Release critical security fixes, serious defects, verified safety-related data corrections and urgent operational corrections without waiting for the monthly milestone. Do not release unfinished changes merely to maintain a weekly schedule.
 
 Keep release notes and version history for every published beta update. Where products have different readiness levels, publish them independently rather than holding one product back for another.
+
+### Project start and indicative release timeline
+
+The planned start of active CMR project work is **1 January 2027 at 13:00 WET (Europe/Lisbon)**. This is the planning baseline for the estimates below.
+
+The estimates use the development pace demonstrated by Coiman IDE as evidence that an initial useful CMR increment need not wait until 2029. They do not assume that CMR's geographic data acquisition, source licensing, topology validation, legal modelling, regional coverage and navigation safety work can progress at the same speed as IDE features.
+
+| Product or milestone | Indicative window | Expected scope |
+|---|---|---|
+| First active development cycle | January–March 2027 | Establish the working implementation plan, validate the shared data foundation, confirm the first bounded Wiki scope, and resolve the first implementation decisions. |
+| CMR Wiki internal alpha | Q2 2027 | Core article, source, search and editorial workflows using a small, reviewed dataset. |
+| CMR Wiki limited pilot | Q3 2027 | A controlled Portugal pilot with explicit geographic and content coverage. |
+| First public CMR beta | Q4 2027–H1 2028 | Most likely a Wiki-led release, with clearly stated coverage and limitations. Other products are not prerequisites. |
+| CMR Wiki stable release | H2 2028–2029 | Only after editorial governance, source quality, correction workflows, accessibility and operational requirements pass. |
+| CMR Maps internal alpha | H2 2027–H1 2028 | Map rendering, core geographic pipelines and a bounded test area, after the separate implementation gate is approved. |
+| CMR Maps regional beta | H2 2028–2029 | Validated regional coverage, expanding by area and data domain. |
+| CMR Maps stable release | 2029–2030 | A dependable map product with published coverage metrics. National completeness is not implied. |
+| CMR Navigation internal alpha | 2028–2029 | Routing and navigation simulations over validated networks, initially limited to suitable areas and modes. |
+| CMR Navigation closed beta | 2029–2030 | Controlled real-world testing only after topology, legal restrictions, operational data and safety gates pass. |
+| CMR Navigation public beta | 2030 or later | Wider access only for regions, modes and journeys that meet the stricter acceptance criteria. |
+| Mature integrated Portugal platform | 2029–2030 or later | Progressive integration of Wiki, Maps, Navigation and shared capabilities. Coverage and maturity will vary by product and region. |
+
+These windows are deliberately independent. CMR What If? and CMR Those Old Times may progress as content-led experiences when their source and editorial requirements are ready; they do not need to wait for Navigation. Their release timing should be set when their first bounded scopes and acceptance criteria are defined.
+
+The first useful public CMR release is therefore estimated for **late 2027 to the first half of 2028**. A meaningful multi-product Portugal platform is estimated for **2029–2030 or later**. These are planning estimates, not promises. Data licences, external provider access, geographic validation, available development time, platform approval and safety reviews may move any window.
+
+Do not turn an estimated window into a release deadline. Reassess the estimates at each monthly planning milestone and whenever scope, dependencies or available development capacity changes. Beta stages and stable releases still require the acceptance criteria and explicit approvals defined in this roadmap and `docs/MVP_AND_RELEASE_ACCEPTANCE_CRITERIA.md`.
 
 ## Phase 0 — Governance and shared data foundation
 
