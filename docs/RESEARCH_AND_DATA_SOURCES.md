@@ -153,3 +153,14 @@ Detailed limitations and next checks are in sections 12 and 13 of the Portugal T
 - **Justice equipment map:** location discovery for courts, arbitration centres, prisons, justices of the peace, forensic medicine and registry/notary services. Bulk reuse terms remain unconfirmed. https://justicanomapa.justica.gov.pt/
 
 See section 14 of the Portugal Territorial Data Inventory for detailed limitations and next checks.
+
+
+## Data-provider correspondence workflow
+
+CMR may prepare written requests to authorities, operators, municipalities and rights holders during the long research and development period. The project owner will review and send messages unless they explicitly authorise another sender. No message is sent automatically.
+
+Before contact, document the exact source gap and test existing public access. Ask separately about machine-readable access, geographic coverage, update frequency, licence, attribution, caching, transformation, public display, redistribution, fees and technical onboarding. Record provider responses, conditions, expiry and evidence in a correspondence register. Keep confidential agreements out of the public repository.
+
+Contact planning is part of research and can start early where approval lead times may be long. Actual messages should be prepared when a concrete technical or licensing question exists, then submitted to the owner for approval. Approval to send a message does not approve data ingestion or production integration.
+
+See section 15 of the Portugal Territorial Data Inventory for priorities, candidate providers and status vocabulary.
