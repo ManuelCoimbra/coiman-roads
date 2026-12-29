@@ -86,7 +86,7 @@ Users should be able to switch between versions or overlay them. Each version mu
 
 ### Data and safety constraints
 
-Store What If? geometries and project states separately from the operational road graph. Enforce this separation in the data model, APIs, map layers, exports and routing interfaces, not only through visual styling.
+Store What If? geometries and project states separately from all current operational networks and services. Enforce this separation in the data model, APIs, map layers, exports and routing interfaces, not only through visual styling.
 
 Every geometry must record its source, date, confidence, precision and whether it is exact, approximate, reconstructed or hypothetical. Where a proposal has multiple possible alignments, preserve the alternatives rather than merging them into one apparently certain route.
 
@@ -96,7 +96,7 @@ The dedicated What If? map is a product requirement. It does not authorise imple
 Use official project documents, planning applications, environmental assessments, procurement records, historical maps, authority publications and reputable reporting. Preserve conflicting sources. Ask the project owner for additional material when research is insufficient.
 
 ## Strict operational separation
-What If? infrastructure must have a separate data status and presentation layer. Unbuilt road segments must never enter the operational road graph, routing engine or active navigation. A proposal may reference existing roads without becoming part of the live network.
+What If? infrastructure must have a separate data status and presentation layer. Unbuilt roads, railways, airports, runways, ports, terminals and other facilities must never enter operational networks, routing engines or active navigation. A proposal may reference existing assets without becoming part of the live network.
 
 ## Project progress and public evidence
 
