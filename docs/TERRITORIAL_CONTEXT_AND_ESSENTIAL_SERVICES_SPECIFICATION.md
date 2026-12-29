@@ -208,5 +208,4 @@ This document owns the cross-sector territorial-context model and institutional-
 - LIVE_DISRUPTION_INTELLIGENCE_SPECIFICATION for current incidents and disruptions.
 - WHAT_IF_SPECIFICATION for hypothetical and proposed states.
 - THOSE_OLD_TIMES_SPECIFICATION for historical states.
-- RESEARCH_AND_DATA_SOURCES for dataset discovery and source licensing.
 - DATA_STANDARDS for evidence, quality, legal reuse and privacy rules.
