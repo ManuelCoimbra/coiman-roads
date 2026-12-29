@@ -8,6 +8,10 @@ A place is more than a road network with a name. A municipality, neighbourhood, 
 
 This is a cross-cutting specification, not a sixth top-level product. It complements transport-specific requirements and connects CMR Wiki, Maps, Navigation, What If? and Those Old Times.
 
+### Intended audiences
+
+CMR should support residents, commuters, students, workers, families, caregivers, visitors, tourists, people with accessibility needs, professional drivers, freight and delivery operators, local businesses, researchers, journalists, planners, municipalities, public authorities and infrastructure operators. The same shared facts can serve different tasks: finding a service, reaching an appointment, understanding a neighbourhood, planning deliveries, researching a project, assessing regional access or reviewing infrastructure history. Interfaces should adapt to the task and the user's authorised role. A single shared platform does not mean every user needs every tool or access to every dataset. Do not infer a user's age, health, employment, disability, family status or professional authority.
+
 ## 2. Scope and limits
 
 CMR may document public, reusable and appropriately licensed information about:
