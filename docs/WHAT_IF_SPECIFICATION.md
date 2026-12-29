@@ -97,3 +97,9 @@ Use official project documents, planning applications, environmental assessments
 
 ## Strict operational separation
 What If? infrastructure must have a separate data status and presentation layer. Unbuilt road segments must never enter the operational road graph, routing engine or active navigation. A proposal may reference existing roads without becoming part of the live network.
+
+## Project progress and public evidence
+
+CMR What If? may link to the Infrastructure Project Observatory for documented project milestones, public consultation, environmental assessment, approvals, procurement, contract awards, budgets, construction progress, delays, modifications and opening. Preserve source, date, status history and the distinction between planned, awarded, revised and final financial figures. Do not infer project completion or expenditure from incomplete reporting. A project remains outside active routing until its resulting infrastructure is verified as completed and operational.
+
+Road Design Review may compare documented proposal revisions and approved designs, but it does not certify engineering compliance. Link source drawings through the Infrastructure Design Archive and preserve revision, scale, coordinate reference, licence and as-built status.
