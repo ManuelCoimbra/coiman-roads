@@ -111,3 +111,7 @@ CMR What If? may document proposed, cancelled, delayed, modified or never-built 
 ## Proposed multimodal infrastructure
 
 CMR What If? may document proposed, cancelled, delayed, modified or never-built projects across transport modes, including roads, railways, public transport, airports, aerodromes, runways, heliports, ports, ferry terminals, logistics hubs and intermodal connections. Preserve the source proposal, responsible authority, evidence class, status, timeline, design revisions and uncertainty. Keep proposals separate from current infrastructure and active routing. Approval of a project does not mean construction is complete or that a service is operational.
+
+## Territorial proposals and service changes
+
+Proposed land-use, public-service, utility-service, environmental-restoration and public-space changes follow the cross-sector boundaries in `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`. Preserve legal status, evidence, responsible authority and dates. A proposal or planning designation must never be treated as an operational service, completed asset or legal permission.
