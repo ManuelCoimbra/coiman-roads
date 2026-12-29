@@ -291,3 +291,7 @@ Extend full-journey cost comparison to include flight fares and fees only when a
 Total journey costs should include passenger flight and ferry fares where reliable current prices or authorised quotes exist. Separate base fare, taxes and mandatory charges, baggage, seat selection, payment fees, airport or port transfers, parking, rental vehicles, tolls and ground transport. Show currency, passenger category, fare conditions, baggage assumptions, quote time, validity and whether the price is indicative, quoted or booked. Compare the complete door-to-door cost across available modes, not only the price of an individual flight or surface leg.
 
 Never estimate an unavailable airfare or ferry fare as zero. Do not imply that a displayed fare is still purchasable after its quote validity expires. Keep ticket purchase and booking confirmation within authorised provider integrations.
+
+## Journey costs and essential destinations
+
+Journey planning may target healthcare, education, employment, civic services, shopping, tourism, recreation, public events and other essential destinations. Where relevant, include verified parking tariffs, access charges, public transport fares, tolls, charging/fuel costs and booking fees. Do not estimate service eligibility, appointment cost or benefits unless an authorised source provides the applicable information. Link destination records and territorial context through the canonical specification in `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`.
