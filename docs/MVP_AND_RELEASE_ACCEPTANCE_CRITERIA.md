@@ -8,7 +8,7 @@ Prevent CMR's long-term scope from obscuring the minimum evidence required for a
 
 ## 2. Release units
 
-Assess CMR Wiki, CMR Maps and CMR Navigation independently, with shared foundation gates. A product may be useful before all five product areas are complete. CMR What If? and Those Old Times retain strict separation from operational routing.
+Assess CMR Wiki, CMR Maps and CMR Navigation independently, with shared foundation gates. A product may be useful before all four product areas are complete. CMR What If? and Those Old Times retain strict separation from operational routing.
 
 A CMR-wide launch is not required before individual products can enter alpha, pilot or beta. Each product and each geographic coverage increment must have a separately defined scope and acceptance decision. A beta in one area or product does not imply that other products, regions, modes or datasets are ready.
 
