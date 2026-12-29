@@ -29,7 +29,7 @@ Define a bounded geographic and entity scope. Require reliable source citations,
 
 ## 5. Maps readiness
 
-The map-first dependency remains unchanged: complete and assess the FR map, approve the porting plan and source rights, then authorise CMR Maps implementation. Require topology tests, positional accuracy measures, layer separation, editing safeguards, performance budgets and clear treatment of unknown geometry.
+CMR Maps is developed independently of FR. Before a map release, require approved original data sources and licences, documented provenance, positional accuracy measures, topology tests, layer separation, editing safeguards, offline behaviour, cross-platform rendering tests, performance budgets and clear treatment of unknown geometry. Reuse of FR source datasets is optional and requires separate source, licence and suitability checks. The FR renderer is not a CMR dependency.
 
 ## 6. Navigation readiness
 
