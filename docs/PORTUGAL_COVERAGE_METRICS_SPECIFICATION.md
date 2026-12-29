@@ -47,3 +47,16 @@ Set thresholds by feature risk and use case. Navigation requires stricter topolo
 ## 10. Dependencies
 
 Depends on Portugal Coverage Plan, Territorial Data Inventory, Data Foundation, Data Standards, QA and Mobility Data Quality Observatory.
+## 11. Legal toll-benefit coverage
+
+Track the geographic and legal coverage of Portuguese toll rules independently from road-network geometry and tariff completeness.
+
+Coverage records must distinguish general toll-free sections, territorial resident/company exemptions, professional transport reductions, temporary vehicle-category suspensions and account-specific discounts. Report:
+- Percentage of legally covered road sections with verified geometry.
+- Percentage of active rules with an authoritative current legal source.
+- Eligibility-area coverage and boundary-version date.
+- Vehicle categories and professional activities for which eligibility has been validated.
+- Effective-date, expiry and conditional-termination completeness.
+- Tariff and discount calculation validation status.
+
+Do not count an exemption as operationally supported merely because its law is documented. The required segment geometry, user/vehicle eligibility conditions, electronic-device enrolment process and current tariff logic must also be represented and tested. Keep mainland and regional coverage separate where relevant. Preserve historical snapshots when legal scope changes.
