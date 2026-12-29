@@ -176,3 +176,19 @@ Reuse existing booking, mobility hub, indoor map, occupancy, accessibility, vehi
 Keep passenger comfort and live occupancy dependent on authorised, fresh sources. Never infer a free seat, charger, parking bay, gate or service availability. End-to-end accessibility must identify unknown or broken links and must not guarantee the full journey when any required segment is unverified. Specialist vehicle routing requires confirmed dimensions and jurisdiction-specific restrictions. Emergency Mode must not replace emergency services, automatically dispatch help without authority or delay an emergency call.
 
 Network Operations Intelligence is restricted to authorised partners, with roles, audit logs and separation of public and sensitive operational data. Do not control signals, barriers, vehicles or infrastructure. All capabilities remain concept-stage and require explicit project-owner approval, source/licence checks, privacy, security, safety, legal and cost review.
+
+## Development sequencing and FR map dependency
+
+The detailed Flags Revamp map must be completed before the CMR Maps port begins. Do not rush, partially port or build a temporary detailed CMR map. CMR Wiki and CMR Data Foundation work may proceed while FR map engineering continues.
+
+Keep CMR Wiki map-independent. It must provide useful sourced articles, structured records, tables and basic locator maps without requiring CMR Maps. Establish canonical entity identifiers, relationships, temporal states, geometry standards and evidence provenance before production data modelling.
+
+Before porting FR into CMR Maps, verify completion against the agreed FR scope, document its architecture and data model, review licences and source rights, prepare CMR-specific adaptation and regression tests, and obtain explicit owner approval. Do not import FR-specific assumptions into the CMR canonical data model without review. CMR Navigation follows validated CMR map topology and adequate operational data.
+
+Read the CMR Data Foundation specification and roadmap before proposing implementation or changing the sequence.
+
+## Advanced mobility systems
+
+Read the Advanced Mobility Systems specification before proposing work on the Mobility Digital Twin, Network Change Intelligence, Climate and Network Resilience Atlas, Road Safety Observatory, Field Survey and Evidence Studio, Infrastructure Carbon and Circularity Ledger or Federated Mobility Data Exchange.
+
+These capabilities extend existing CMR products. Reuse shared identifiers, evidence, temporal history, geometry and validation. A digital model or digital shadow must not be described as a live digital twin without validated synchronisation. Automated map change detection creates review candidates and must not silently overwrite verified data. Safety analytics must publish methodology and uncertainty. Field evidence must respect privacy and access restrictions. Federated data access must respect owner permissions and licences. All remain concept-stage and require project-owner approval.
