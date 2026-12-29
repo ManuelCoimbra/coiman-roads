@@ -255,3 +255,7 @@ Historical coverage should include more than transport assets. Where credible da
 ## Historical multimodal networks
 
 Historical coverage must extend beyond roads to railways, tramways, ports, ferry routes, airports, aerodromes, heliports, passenger and freight services, public transport and the settlements they connected. Record the opening, expansion, renaming, closure, abandonment and redevelopment of facilities and routes with dated evidence. Preserve historical route alignments and service periods separately from present-day networks. A historical airport, runway, railway or ferry route must never be treated as operational by current Navigation.
+
+## Historical territorial context reference
+
+Historical place coverage beyond transport infrastructure follows `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`. Preserve dated land use, settlement boundaries, public buildings, essential services, economic activity and environmental change only where credible historical evidence exists. Do not infer historical conditions from current datasets.
