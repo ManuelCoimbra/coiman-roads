@@ -12,15 +12,16 @@ This separates map-engineering work from encyclopaedia and data-research work. I
 
 - Confirm the five-product portfolio, initial Portugal scope and project status.
 - Review the CMR Data Foundation specification.
-- Define canonical entity identifiers, relationships, temporal states, evidence and geometry requirements.
+- Define canonical entity identifiers, relationships, temporal states, evidence and geometry requirements for transport, places, public services, land use, environment, hazards and other approved territorial domains.
 - Establish source, licence, privacy, security and data-quality policies.
+- Define the cross-sector coverage matrix and safe public-data boundaries in the Territorial Context and Essential Services specification.
 - Compare architecture options without committing to a technology prematurely.
 - Define approval gates, review responsibilities and contribution workflows.
 
 ## Phase 1 — CMR Wiki foundation
 
 - Design Wiki information architecture, article types, navigation and search.
-- Define municipality, parish, settlement, road, junction, bridge, tunnel, station, stop, operator, route and infrastructure article templates.
+- Define municipality, parish, settlement, building, address, public service, land-use area, natural feature, hazard, road, junction, bridge, tunnel, station, stop, operator, route and infrastructure article templates.
 - Link articles to canonical entity identifiers, source evidence and dated facts.
 - Build a small, reviewed Portugal pilot using text, tables and basic locator maps where useful.
 - Ensure all Wiki content remains usable without CMR Maps.
@@ -30,7 +31,9 @@ This separates map-engineering work from encyclopaedia and data-research work. I
 - Cover mainland Portugal, all nine Azores islands and Madeira, including Porto Santo.
 - Document all municipalities and parishes, plus cities, towns, villages and settlements.
 - Add boundary information, population and area statistics with dates and sources.
-- Expand road, railway, station, stop, public transport and infrastructure records.
+- Add public-facing buildings, addresses, healthcare, education, civic services, utilities at safe public levels, environmental context, hazards, land use, employment, industry, agriculture, tourism, culture and public spaces where reliable reusable sources exist.
+- Expand road, railway, station, stop, public transport, aviation, maritime, logistics and intermodal infrastructure records.
+- Audit coverage by domain and by urban, rural, remote, coastal, mountain and island geography.
 - Document closed, abandoned and superseded infrastructure.
 - Track missing, disputed, incomplete and outdated information.
 - Do not claim full coverage solely because an area has an article.
@@ -42,7 +45,8 @@ This separates map-engineering work from encyclopaedia and data-research work. I
 - Research CP, Fertagus, Carris Metropolitana, metro, bus, ferry and island operator information.
 - Define timetable, prediction, observation, freshness, fallback, delay and punctuality rules.
 - Research fares, passes, tickets, accessibility, booking rules and operator data licences.
-- Obtain approval before automated extraction or production integration.
+- Research cross-sector datasets that affect passenger access, including weather, hazards, public service opening information, public event impacts and relevant utility service notices.
+- Obtain permission where licences, live feeds or detailed datasets require it. Obtain approval before automated extraction or production integration.
 
 ## Phase 4 — Historical and proposed infrastructure
 
@@ -104,6 +108,8 @@ CMR Wiki and approved data-research work may continue during this phase. Do not 
 - Establish Legal Road Rules Intelligence with versioned official sources and jurisdiction-specific legal review.
 - Develop the Mobility Data Quality Observatory as a governance capability of CMR Data Foundation.
 - Research Emergency and Evacuation Planner with competent civil-protection authorities before any operational use.
+- Extend analysis to land use, essential services, public utilities at safe levels, environmental exposure, hazards, housing, employment, tourism and regional service gaps.
+- Evaluate dependencies across transport, energy, water, communications and essential public services without exposing sensitive network details.
 - Start with small, measurable pilots and publish assumptions, uncertainty and data limitations.
 - Reuse the shared data foundation and existing product capabilities.
 - Obtain separate approval for partner integrations, operational dashboards and sensitive datasets.
