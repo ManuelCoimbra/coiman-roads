@@ -585,3 +585,12 @@ The platform model remains defined by this specification. The following matrix c
 | Ferry reliability | Full | Full | Sailing and connection status | Full | Full |
 
 “Full” describes the intended product capability on that form factor, not a promise that every source or function is available on every device. Source coverage, permissions, hardware capability, user role and operational context still apply. Android Auto, Android Automotive OS and Apple CarPlay must follow their respective platform interaction and distraction rules. Do not expose professional asset editing, complex map analysis or administrative workflows on a moving-vehicle display.
+
+
+## Media controls and road-trip audio
+
+Navigation clients may expose safe controls for the user's authorised media service, including play or pause, skip, resume and return to the navigation experience where supported by the operating system and provider. Prefer native system media sessions and provider hand-off over building a CMR streaming player. Respect platform rules for Android Auto, Android Automotive OS and CarPlay.
+
+Navigation guidance has priority over entertainment audio. Safety-critical manoeuvres, hazard alerts and emergency instructions must remain intelligible. Apply configurable ducking or pause behaviour where platform APIs permit. Never allow entertainment controls or visual browsing to distract a driver. Detailed browsing, queue management, event discovery and guide selection belong in parked or passenger contexts.
+
+Road-trip experiences may connect scenic routes with verified viewpoints, heritage places, local events and optional audio guides. Location-triggered playback must be opt-in, explain its trigger radius and behaviour, avoid repeated interruptions, and stop or defer when navigation or safety context requires. Offline audio is limited to content whose rights explicitly permit local storage and offline playback.

@@ -191,3 +191,12 @@ Use one shared credential and permit model across vehicle profiles, journey cost
 ## Aviation and aerodrome coverage
 
 CMR must support aviation as a cross-cutting transport and infrastructure domain. Cover public airports, regional aerodromes, civil airfields, heliports and other recognised facilities with distinct legal classifications, access status and operational periods. Link airport and aerodrome records to maps, Wiki articles, ground navigation, public transport, parking, booking, flight disruption, accessibility, historical records and What If? proposals. Include flight legs as scheduled multimodal services, never as road-network edges or pilot flight paths. Use authorised aviation sources and preserve licences, effective dates and confidence. CMR is not a pilot navigation, flight-planning, air traffic control or aircraft safety system. See section 38 of the Additional Mobility Services specification and the Portugal Aviation Coverage Plan.
+
+
+## Entertainment and audio experience
+
+CMR's product scope includes an optional entertainment layer connected to mobility and territorial discovery. It covers external music-service hand-off and separately authorised provider integrations, podcasts and audiobooks, Portuguese and international radio directories, original or licensed location-based audio guides, and discovery of cultural, sporting, family and leisure events.
+
+The experience must work across relevant CMR clients while respecting each platform's media and vehicle-interface rules. Navigation and safety guidance take priority over entertainment audio. Detailed browsing and configuration must not be exposed for driver interaction while moving. Content rights, provider terms, user authorisation, territorial availability, accessibility, offline permissions and source freshness must be explicit.
+
+CMR does not automatically become a music streaming service, podcast host, audiobook distributor, radio broadcaster or ticket marketplace. Any such role requires a separate business, rights, legal, technical and project-owner decision. See `docs/ENTERTAINMENT_AND_AUDIO_EXPERIENCE_SPECIFICATION.md`.

@@ -235,3 +235,12 @@ Extend the existing environmental context model with three linked but separately
 - Publish model inputs, resolution, assumptions, validation status and uncertainty.
 
 These capabilities extend Environmental Journey Intelligence and the Climate and Network Resilience Atlas. They do not create independent environmental databases. Preserve source rights, publication and retrieval dates, geographic coverage and model version for every derived layer.
+
+
+## Cultural, leisure and entertainment destinations
+
+Extend the canonical place and event model to cover concert venues, theatres, cinemas, museums, galleries, festivals, cultural centres, sports venues, nightlife, family activities, community events, heritage attractions, viewpoints and nature or interpretation trails. Connect each venue and event to its authoritative place, entrance, administrative area, public-transport access, walking and cycling access, parking, accessibility information and relevant road restrictions.
+
+Event records should preserve organiser or publisher, event identity, category, venue, geographic position, start and end times with timezone, recurrence where supplied, cancellation or postponement state, age restrictions where published, accessibility details, ticket provider link, source licence, publication and retrieval times, and last verification. Keep event schedules separate from confirmed operational status. An event listing must not imply ticket availability or guarantee that an event is proceeding.
+
+Use the canonical entertainment specification for media, audio guides and event discovery. Keep cultural and leisure place records within the existing territorial and place models.

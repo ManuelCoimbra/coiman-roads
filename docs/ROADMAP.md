@@ -170,3 +170,10 @@ For Portugal, establish linked coverage inventories for transport facilities, se
 Integrate the ten recently reviewed research areas into their existing owners rather than creating new standalone systems: air quality, transport noise, pedestrian thermal comfort and shade, drainage and flooding, roadside vegetation, school streets, cycling-network quality, shared micromobility, urban freight consolidation and ferry reliability.
 
 This work belongs within the existing environmental, infrastructure, navigation, public-transport reliability, freight and territorial-context phases. Research and documentation may proceed independently of CMR Maps implementation. Any map integration remains subject to data-foundation, licence, validation and project-owner approval gates. Consult section 22 of the Portugal Territorial Data Inventory for the source register. Do not treat research inclusion as approval for automated collection, paid feeds, partner integration or production deployment.
+
+
+## Entertainment, culture and audio discovery
+
+Add the entertainment and audio experience as a cross-product capability, not a prerequisite for the core mapping or navigation engine. Early work is limited to the canonical data model, source and rights register, event discovery requirements, provider capability assessment and user-experience design. Later work may add authorised provider hand-off, original or licensed audio guides, radio directories and road-trip experiences after platform, accessibility, privacy and legal validation.
+
+Prioritise Portuguese event and cultural coverage using sources with clear reuse terms. Validate source coverage across mainland Portugal, the Azores and Madeira. Do not assume a national feed is complete. Streaming playback, paid provider APIs, content hosting, public performance, offline distribution and ticket transactions remain separate approval gates. Navigation safety and vehicle-platform restrictions apply throughout.

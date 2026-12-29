@@ -277,3 +277,10 @@ Place records should connect to public-facing healthcare, education, social supp
 Treat transport facilities as connected places within the geography they serve. Link airports, aerodromes, heliports, ports, ferry terminals, railway stations, bus and coach terminals, metro stations, mobility hubs, parking facilities and shared-mobility sites to their surrounding settlements and administrative areas. Record the pedestrian and accessible paths between modes, not only the facility's representative point.
 
 Passenger aviation and maritime services should appear in the wider transport directory when reliable operator schedules exist. Keep flight and ferry services distinct from surface routes. Document cargo and logistics facilities where they have a public or regional mobility role, while keeping restricted operational areas separate. Compare the availability of services across mainland, rural, remote and island communities. The Portuguese aviation facility inventory is in `docs/AVIATION_COVERAGE_PLAN.md`.
+
+
+## Entertainment venues and event relationships
+
+Represent entertainment venues and temporary event locations as canonical places linked to event records, public entrances and transport access. Support concert halls, theatres, cinemas, museums, galleries, cultural centres, sports venues, festival grounds, nightlife areas and community activity locations. Link events to scheduled public-transport services, temporary service changes, road closures, pedestrian access, parking, cycling and accessible routes where authoritative data exists.
+
+Preserve organiser, event source, licence, event dates, timezone, status, last verification and accessibility attributes. Treat event feeds as time-sensitive. Distinguish announced, scheduled, updated, postponed, cancelled, completed and unverified states when supported by evidence. Do not infer ticket availability, admission rights or live attendance from an event record.
