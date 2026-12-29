@@ -95,6 +95,9 @@ Consulta o [índice completo da documentação](docs/README.md) para encontrar t
 ## Idiomas
 A documentação pública deverá suportar inglês e português europeu. As especificações técnicas e instruções para assistentes de programação devem ser escritas em inglês.
 
+## Tecnologias de desenvolvimento
+A base tecnológica recomendada utiliza TypeScript, React, Node.js e NestJS para a aplicação web e o backend; Kotlin e Jetpack Compose para Android; Swift e SwiftUI para iOS; Tauri 2 para a aplicação de computador; MapLibre para a cartografia; Python para processamento geográfico; PostgreSQL com PostGIS e SQL para os dados canónicos; e Rust apenas em componentes cujo desempenho justifique essa escolha. Consulta a [especificação de tecnologias e frameworks](docs/TECHNOLOGY_STACK_AND_FRAMEWORKS.md). O CMR Maps será desenvolvido de forma independente e não irá portar nem depender do motor cartográfico do Flags Revamp.
+
 ## Licenciamento
 Ainda não foi escolhida uma licença para o software ou para os dados. Até ser adicionada uma licença de forma explícita, não se deve assumir que os conteúdos podem ser reutilizados. Os conjuntos de dados de terceiros mantêm as respetivas licenças e condições.
 
