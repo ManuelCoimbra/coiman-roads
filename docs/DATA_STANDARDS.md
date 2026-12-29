@@ -45,7 +45,7 @@ Distinguish:
 Historical or hypothetical signage must not be presented as an officially installed sign.
 
 ## What If? isolation
-What If? records must use a separate status or data layer. They must not be included in operational road graphs, routing calculations or live navigation instructions.
+What If? records must use a separate status or data layer. They must not be included in operational networks, scheduled-service assumptions, routing calculations or live navigation instructions.
 
 ## Review
 Complex junctions, bridges, tunnels, lane arrangements and signage require human review before being marked verified. Preserve enough history to understand what changed, why it changed and which evidence supports the correction.
