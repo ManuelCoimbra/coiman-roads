@@ -99,7 +99,9 @@ Where source coverage and licences permit, the Mobility Digital Twin, Mobility O
 
 Advanced CMR systems should assess transport and the wider territorial systems that shape access and resilience. Where reliable and licensed data exists, include land use, buildings, essential services, public utilities at safe levels of detail, environmental systems, hazards, population and housing statistics, employment, industry, agriculture, tourism, public spaces and planned development. Analyse how these factors interact with transport availability, infrastructure dependencies, climate exposure, service access and regional inequality. Preserve source, resolution, methodology, effective date and uncertainty. Do not expose sensitive utility or emergency infrastructure or infer individual characteristics. The canonical cross-sector model is in `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`.
 
-## Whole-system mobility analysis
+## Whole-system mobility and territorial analysis
+
+Advanced CMR systems should assess transport alongside the wider territorial systems that shape access and resilience. Where reliable and licensed data exists, include land use, buildings, essential services, public utilities at safe levels of detail, environmental systems, hazards, population and housing statistics, employment, industry, agriculture, tourism, public spaces and planned development. Analyse how these factors interact with transport availability, infrastructure dependencies, climate exposure, service access and regional differences. Preserve source, resolution, methodology, effective date and uncertainty. Do not expose sensitive utility or emergency infrastructure or infer individual characteristics. The canonical cross-sector model is in `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`.
 
 Advanced CMR systems should assess the connected mobility ecosystem rather than treating roads as the only network. Where reliable and licensed data exists, include rail, public transport, airports, aerodromes, scheduled passenger flights, ports, ferries, walking, cycling, micromobility, freight and intermodal transfer points.
 
