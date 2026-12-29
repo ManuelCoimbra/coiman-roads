@@ -130,3 +130,9 @@ The inventory records the exact source URLs, dates, geographic scope, formats, l
 The inventory's section 15 is the single operational record for provider correspondence. It defines when to contact a provider, the register fields, draft and owner-approval process, contact priorities, candidate providers and correspondence statuses.
 
 The project owner prepares and sends approved messages, unless another sender is explicitly authorised. No message is sent automatically. Approval to send a message does not approve data ingestion, publication or production integration. Keep confidential correspondence and agreements outside the public repository.
+
+## Additional environmental and multimodal source research
+
+The Portugal Territorial Data Inventory now includes a dedicated section for the ten environmental, roadside, active-mobility, logistics and maritime research areas. Use section 22 of `docs/PORTUGAL_TERRITORIAL_DATA_INVENTORY.md` as the canonical source register. Do not duplicate its detailed source records here.
+
+Research conclusions and source limitations must remain explicit: air-quality stations do not provide measured values for every street; strategic noise maps are not live measurements; coarse heat products do not establish pedestrian-level shade; flood-risk maps do not prove current flooding; tree inventories do not prove visibility obstruction; mapped cycleways do not establish safety or continuity; GBFS does not provide historical trip or maintenance records; project announcements do not prove a logistics facility is operating; and scheduled ferry feeds do not prove live sailing status.
