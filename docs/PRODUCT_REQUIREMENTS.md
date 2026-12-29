@@ -71,3 +71,16 @@ CMR Navigation must guide passengers to the correct station entrance, platform, 
 Major and complex stations should have detailed indoor/outdoor maps with levels, platforms, tracks, entrances, exits, concourses, corridors, stairs, escalators, lifts, ticket gates, facilities and connections to bus bays, taxi ranks, parking and nearby streets. Transfer guidance must use valid pedestrian paths, account for vertical movement and accessibility, and estimate transfer time from route geometry rather than straight-line distance. Live platform changes, lift outages and access closures must retain source and timestamps.
 
 Traffic signal waiting times may be estimated only from reliable timing plans, authorised live data or documented observations. Show estimates as ranges with confidence and freshness. Never invent a fixed signal cycle or a live countdown. See docs/MAP_SPECIFICATION.md and docs/PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md for detailed requirements.
+
+
+## Navigation experience, traffic signal intelligence and distribution
+
+CMR Navigation requires dedicated, owner-reviewed experiences for phones, tablets and vehicle displays. The interfaces must adapt to each form factor and driving-safety constraints. Concept designs must show active navigation, route preview, lane guidance, speed limits, verified speed-triggered signal warnings, signal waiting estimates, disruptions, journey costs, detailed infrastructure, night mode and degraded/offline states.
+
+CMR must distinguish ordinary traffic signals, adaptive signals, vehicle-detection signals, verified speed-triggered red-light signals, red-light enforcement cameras, conventional speed cameras and average-speed enforcement. Record thresholds, direction, detection behaviour and timing only when reliable evidence supports them. Do not infer a 50 km/h trigger from a posted 50 km/h limit. Signal wait estimates must show method, confidence and freshness. Never invent live phases or countdowns, and never advise drivers to evade enforcement or manipulate signal behaviour.
+
+Android Auto, Android Automotive OS and Apple CarPlay are separate platform targets. Their current technical, distraction-safety, template, entitlement and store-review requirements must be researched and tested independently. Store approval is not guaranteed by concept art.
+
+Before public store release, Android APKs may be distributed through the official GitHub repository after approval of signing, package identity, checksums, provenance, update and rollback policies. Planned editions include one all-five-products build, individual product builds and a limited set of curated combinations. Do not generate every possible combination without evidence of user need. For Google Play and the Apple App Store, prefer one modular CMR application because repetitive or near-identical listings may violate store policies. iOS does not use APK distribution.
+
+CMR Maps must be reusable inside CMR Wiki as an embedded map capability. Wiki embeds should reuse the shared map component, styles, data sources and stable entity IDs, with compact and full-map modes, contextual deep links and clear separation of operational, historical, proposed and hypothetical layers. See docs/NAVIGATION_EXPERIENCE_AND_DISTRIBUTION_SPECIFICATION.md.
