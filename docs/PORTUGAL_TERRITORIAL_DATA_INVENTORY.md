@@ -776,3 +776,50 @@ Research checked on 29 December 2026.
 8. Build a religious-site source matrix covering dioceses, municipalities, protected-heritage records, pilgrimage-route managers and regional tourism entities.
 9. Inspect E-REDES dataset field definitions, geographic coverage and record dates. Confirm that the intended CMR display is consistent with the portal's security and accuracy caveats.
 10. Review DGEG energy layers one by one. Record exact licence, facility status, date, geometry precision and disclosure restrictions before accepting any layer.
+
+## 20. National tourism register, camping facilities and tourism geodata
+
+Research checked on 29 December 2026.
+
+### 20.1 National Register of Tourism Establishments (RNET)
+
+- **RNET public register:** Turismo de Portugal's National Register of Tourism provides public records for tourist enterprises with valid opening titles. Its RNET category includes camping and caravan parks, as well as other categories of tourist accommodation. Individual records can include registration number, establishment name, typology, address, region, contacts, classification status, capacity, operating periods, facilities and operator details. https://rnt.turismodeportugal.pt/RNT/
+- **Camping examples:** individual RNET records confirm that camping and caravan parks are represented as a distinct establishment typology. Records can expose useful attributes such as capacity, site area, operator, classification state and closure periods. These are register examples, not evidence that every field is complete for every establishment. https://rnt.turismodeportugal.pt/RNT/RNET.aspx?nr=3000 and https://rnt.turismodeportugal.pt/RNT/RNET.aspx?nr=9147
+- **Georeferenced open dataset:** Turismo de Portugal's "Empreendimentos Turísticos – Registo Nacional" dataset is published by Turismo de Portugal in Lisbon's open-data portal under CC0. The portal describes a JSON resource, daily update frequency and a latest update on 26 November 2026. Its metadata says RNET records include name, classification, capacity, location, coordinates, address, operating periods and operator. The dataset's actual resource schema and current update timestamp must be tested directly. https://dados.cm-lisboa.pt/dataset/empreendimentos-turisticos-registo-nacional
+- **SIGTUR tourism accommodation layer:** Turismo de Portugal's ArcGIS services expose existing tourist accommodation and registered tourist establishments. One inspected feature for a camping park included capacity, coordinate reliability, municipality, parish, protected-area relationships, contact details, opening year and RNET identifier. This demonstrates that camping facilities can be queried as part of the geospatial register. https://geo.turismodeportugal.pt/server/rest/services/TDP/SIGTur_Internet_Search/MapServer
+- **Daily synchronisation and geocoding quality:** Turismo de Portugal says SIGTUR's RNT alphanumeric information is synchronised daily at 04:00 with RNET, RNAL, RNAAT and RNAVT. It also warns that georeferencing for much of RNAL and for RNAAT/RNAVT is automatically derived from addresses and is indicative; the reliability is shown in each establishment's detail. Do not treat all points as surveyed entrances or exact building coordinates. https://business.turismodeportugal.pt/pt/Planear_Iniciar/Ordenamento_Turistico/Sistema_Informacao_Geografica/Paginas/default.aspx
+- **New SIGTUR platform:** Turismo de Portugal announced a renewed SIGTUR on 19 November 2026, launched on 16 November. It combines previous applications, adds improved map themes including nature and religious tourism, and provides richer metadata with the open-data area. Recheck service URLs and dataset identifiers against the new platform before building an integration. https://www.turismodeportugal.pt/pt/Noticias/Paginas/sigtur-simplifica-navegacao-reforca-ferramentas-analise-geografica.aspx
+
+**Assessment:** RNET/SIGTUR is now the strongest national starting point for licensed camping and caravan establishments. The earlier conclusion that no national camping register had been identified is superseded. CC0 is explicitly stated for the georeferenced RNET dataset in the Lisbon open-data catalogue; verify that the downloaded resource is the same dataset and that all fields are included in the stated licence. RNET does not establish a complete register of informal overnight parking, motorhome service areas, municipal stopovers or unlicensed/unauthorised facilities.
+
+### 20.2 Tourism data boundaries
+
+Keep these categories separate:
+- RNET tourist enterprises, including licensed camping and caravan parks.
+- RNAL local accommodation.
+- RNAT tourist-entertainment operators and activities.
+- RNAVT travel agencies.
+- Municipal motorhome service and overnight-stop areas.
+- Public picnic areas, mountain shelters and refuges.
+- Informal or private overnight parking.
+
+A valid tourism opening title does not guarantee that a site is open today, has vacancies, accepts every vehicle type or permits overnight stays outside its designated areas. Store registration status, classification status, actual operating period, source update time and independent operational verification separately.
+
+### 20.3 Additional energy and water infrastructure context
+
+- **DGEG electricity statistics:** DGEG publishes annual electricity production, availability and installed capacity by technology and NUTS I, including mainland Portugal and the autonomous regions. Its installed-capacity series extends through 2025, and it also publishes installed capacity by municipality. These are statistical tables, not a georeferenced plant inventory. https://dgeg.gov.pt/en/statistics/energy-statistics/electricity/annual-production-and-installed-capacity/
+- **APA hydraulic concessions:** APA identifies 295 hydraulic developments associated with 211 concession contracts and provides geographic context, purpose and contract validity, including public supply, hydroelectric generation and irrigation. The page reports that nearly 60% of the identified developments have hydroelectric generation as their main use. This is a valuable national discovery source, but the reviewed page does not itself establish a downloadable open-data licence or an API. https://apambiente.pt/agua/aproveitamentos-hidraulicos-concessoes
+- **DGEG geographic data:** DGEG provides an open-data download area and geographic visualiser for energy and geology infrastructure, installations, resources and activities. The service is aligned with INSPIRE metadata principles. The licence and permitted reuse must still be checked for each layer. https://www.dgeg.gov.pt/pt/servicos-online/informacao-geografica/
+
+**Assessment:** national energy statistics and APA's hydraulic-concession inventory improve coverage of energy and water infrastructure context. They do not replace a validated, point-level inventory of operating power stations. Distinguish licensed, under-construction, commissioned, operating, decommissioned and proposed facilities. Do not infer generation from a concession or planning approval.
+
+### 20.4 Verification tasks
+
+1. Download the RNET CC0 JSON resource and inspect schema, record count, coordinate reference, update timestamp, typology values, operating-period fields and closure fields.
+2. Compare the RNET dataset against the live public RNET search and SIGTUR feature service. Quantify missing records, duplicate registration IDs and coordinate-reliability categories.
+3. Confirm whether the CC0 licence covers the full resource, including operator and contact fields, and retain required source attribution if the provider's terms require it.
+4. Identify RNET records specifically typed as camping/caravan parks, including private establishments. Do not treat all RNET establishments as campsites.
+5. Search municipal and regional registers for motorhome service areas, authorised overnight parking, picnic sites and mountain shelters. These remain outside the scope of the RNET camping category unless separately registered.
+6. Recheck SIGTUR service endpoints and data terms following the November 2026 platform renewal.
+7. Inspect APA's 295 hydraulic-development records and concession information. Determine whether downloadable geometry, machine access and reuse terms exist.
+8. Compare DGEG installed-capacity statistics with DGEG geographic layers and APA hydraulic developments. Record the different spatial resolution and reference periods; do not force aggregate figures into individual plant records.
