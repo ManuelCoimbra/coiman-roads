@@ -107,6 +107,8 @@ The canonical record for Portuguese dataset discoveries is `docs/PORTUGAL_TERRIT
 | 15 | Provider correspondence, permission workflow, contact priorities and approval states |
 | 16 | Road-fuel stations, fuel prices and public EV charging data | 
 | 17 | Physical accessibility, public Wi-Fi, markets, fairs and cemeteries |
+| 18 | Protected areas, nature trails, outdoor recreation and camping research |
+| 19 | Inland navigation, religious heritage and electricity distribution infrastructure |
 
 The inventory records the exact source URLs, dates, geographic scope, formats, licence evidence, technical limitations, readiness decisions and next checks. Its detailed findings take precedence over this index and over the initial candidate overview in section 3.
 
