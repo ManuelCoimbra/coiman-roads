@@ -1,9 +1,17 @@
 # CMR Maps — Map Specification
 
-**Status: Future product specification. Map implementation is not authorised by this document.**
+**Status: Future product specification. The independent MapLibre-based architecture is the approved planning direction. Map implementation is not authorised by this document.**
 
 ## Implementation gate
-Do not begin map implementation or port the existing Portugal map until the project owner explicitly authorises the work and approves the source map, data strategy and scope.
+CMR Maps is an independent implementation. It does not port the Flags Revamp renderer and does not depend on FR map completion. Begin implementation only after the project owner separately approves the milestone scope, data strategy, source rights, architecture and acceptance criteria.
+
+## Renderer and data architecture
+
+Use MapLibre GL JS for web and the React-based desktop frontend. Use MapLibre Native for Android and iOS, subject to platform-specific integration tests. Keep renderer implementations separate from the canonical geographic database, network topology and routing engine.
+
+Use the CMR Data Foundation as the canonical source of geographic facts. PostgreSQL with PostGIS is the recommended spatial storage baseline. Deliver map data through vector tiles where appropriate, while retaining authoritative geometry and attributes independently of display generalisation. The vector-tile generation and serving stack remains subject to a proof of concept.
+
+FR remains separate. CMR may reuse selected original geographic datasets, administrative boundaries, identifiers and research after provenance, licence, positional accuracy and suitability checks. Do not use FR's simplified or displaced presentation geometry as authoritative navigation geometry. See `docs/TECHNOLOGY_STACK_AND_FRAMEWORKS.md`.
 
 ## Road geometry
 Represent individual carriageways where physically separate, directional roads, ramps, slip roads, roundabouts, service roads and connectors. Preserve correct topology and direction. Represent bridges, viaducts, tunnels, underpasses and elevated sections. Record elevation and vertical relationships where relevant.
