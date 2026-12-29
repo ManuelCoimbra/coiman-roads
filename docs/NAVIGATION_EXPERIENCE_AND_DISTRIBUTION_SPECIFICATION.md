@@ -537,7 +537,7 @@ Use official statistics, open datasets, operator information and properly licens
 - Open Ecosystem interfaces expose only approved, licensed and privacy-safe data.
 - Cooperative Mobility is research and authorised data integration, not vehicle control or autonomous driving.
 - Mobility Observatory uses aggregated data and published methodology, never individual journey trails.
-- All six capabilities remain concept-stage proposals. Each requires its own data, legal, privacy, security, safety, operational and cost assessment before implementation.
+- All six capabilities are approved at concept and requirements level. Each requires its own data, legal, privacy, security, safety, operational and cost assessment before implementation.
 ## Additional passenger services, transport wallet and trip coordination
 
 Follow `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md`. Navigation planning should account for the user's saved transport cards, passes, subscriptions, stored-value products, tickets, reservations and supplements. The wallet must distinguish card/support from the fare product and validate coverage by operator, mode, zone, route, date, time, passenger category and transfer rules. Include Navegante and other regional/operator schemes without assuming they are interoperable. Do not claim physical-card reading, top-up or validation without authorised technical access.
