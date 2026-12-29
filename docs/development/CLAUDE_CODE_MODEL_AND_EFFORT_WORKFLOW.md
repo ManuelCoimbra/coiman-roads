@@ -34,9 +34,25 @@ This is a supervised workflow. The project owner remains responsible for task sc
 9. Preserve the project's selective-loading approach. More context is not automatically better.
 10. Stop when a required decision belongs to the project owner.
 
+## Current model snapshot (verified 29 December 2026)
+
+The latest generally announced Claude Code model lineup relevant to this workflow is:
+
+| Model | Current model identifier | Primary role |
+|---|---|---|
+| Opus 5.6 | `claude-opus-5-6` | Complex reasoning, architecture, difficult debugging and independent review |
+| Sonnet 5.6 | `claude-sonnet-5-6` | Default implementation, testing, documentation and routine debugging |
+| Haiku 5.5 | `claude-haiku-5-5` | Narrow, repetitive, high-volume and easily verified tasks |
+
+Fable remains explicitly excluded. Do not assume that every model announced by Anthropic is selectable in Claude Code or on the project owner's subscription. The active `/model` picker is authoritative for account-specific availability. If a listed model is absent, use the best available model from the same role and record the actual identifier.
+
+Opus 5.6 and Sonnet 5.6 were announced on 21 December 2026. Haiku 5.5 remains the current Haiku model in the published lineup at the time of this snapshot. Treat this table as a dated snapshot, not a permanent guarantee. Recheck Anthropic's model announcements and the active Claude Code picker before changing model-specific guidance.
+
 ## 3. Model responsibilities
 
 ### 3.1 Opus
+
+Use Opus 5.6 when available. Opus 5.5 or another currently selectable Opus model is the fallback when Opus 5.6 is unavailable.
 
 Use Opus when a task has substantial uncertainty, many interacting constraints or a high cost of error.
 
@@ -56,6 +72,8 @@ Do not use Opus automatically for every implementation task. A clear, bounded ta
 
 ### 3.2 Sonnet
 
+Use Sonnet 5.6 as the default implementation model when available. Sonnet 5.5 or another currently selectable Sonnet model is the fallback.
+
 Use Sonnet as the default model for most active development work.
 
 Typical work:
@@ -74,6 +92,8 @@ Escalate to Opus when the task reveals architectural uncertainty, repeated faile
 
 ### 3.3 Haiku
 
+Use Haiku 5.5 when available. If it is not exposed in the active model picker, use Sonnet for small tasks when the remaining usage budget permits.
+
 Use Haiku for narrow tasks with clear inputs and objectively checkable outputs.
 
 Typical work:
@@ -91,7 +111,7 @@ Do not delegate open-ended architecture, safety-sensitive analysis, legal interp
 
 ## 4. Effort levels
 
-Effort controls the amount of reasoning a model applies. The available values depend on the selected model and the current Claude Code version. Use only the effort options actually exposed by the environment. Do not assume that every model supports every level.
+Effort controls the amount of reasoning a model applies. Current Claude Code documentation lists Low, Medium, High, XHigh and Max, but availability depends on the selected model, plan and installed Claude Code version. Use only options actually exposed by the environment. Do not assume every model supports every level. The `/effort ultracode` option enables dynamic workflow orchestration and uses XHigh effort; it is not simply another reasoning tier. Workflows can spawn multiple agents and consume usage much faster, so enable them only for tasks that benefit from coordinated multi-stage execution.
 
 The following descriptions define the intended work profiles, not guaranteed provider settings.
 
@@ -100,7 +120,8 @@ The following descriptions define the intended work profiles, not guaranteed pro
 | Low | The task is simple, bounded and easy to verify | Extraction, formatting, simple summaries and mechanical edits |
 | Medium | The task needs ordinary multi-step reasoning | Routine implementation, tests, documentation and focused debugging |
 | High | Several constraints interact or errors would be costly | Complex implementation, non-trivial debugging, detailed reviews and design analysis |
-| Maximum, where available | The task is unusually difficult and justifies the extra time and usage | Difficult architecture, unresolved root causes, complex cross-system reasoning and critical review |
+| XHigh | The task needs extended reasoning across multiple interacting stages | Difficult architecture, unresolved root causes and complex cross-system reasoning |
+| Max | The hardest tasks justify the highest available reasoning and usage cost | Critical architecture decisions and unusually difficult independent reviews |
 
 ### Effort selection rules
 
@@ -109,7 +130,8 @@ The following descriptions define the intended work profiles, not guaranteed pro
 - Use Medium for Haiku tasks that require comparing several supplied items or following a multi-step extraction procedure.
 - Use High for Sonnet when implementation or debugging requires several interacting constraints.
 - Use Medium or High for Opus according to the depth of analysis required.
-- Reserve the highest available effort for tasks where additional reasoning can materially improve the result.
+- Use XHigh or Max only when the task warrants extended reasoning and the current usage phase has sufficient capacity.
+- Treat Ultracode as an explicit workflow-orchestration choice, not a default effort setting. It can multiply agent activity and accelerate usage consumption.
 - Do not use maximum effort to compensate for missing requirements, missing evidence, an oversized task or an overloaded context.
 - If the required effort is unavailable for a model, choose the closest supported level and record the actual setting.
 
@@ -289,9 +311,45 @@ Do not silently downgrade a difficult task to a smaller model because of usage l
 
 ## 8. Usage and session planning
 
-Claude Code availability and usage limits can vary by plan, model, effort, context size and provider policy.
+Claude Code usage limits vary by subscription, model, effort, context size, feature use and provider policy. Check the live account indicators rather than relying on remembered quota amounts.
 
-Use the following principles:
+### 8.1 Temporary doubled-limit period: 29 December 2026 to 4 January 2027
+
+The project owner reports that both the five-hour usage limit and the weekly usage limit are temporarily doubled until 4 January 2027. Anthropic's published holiday promotion describes up to twice the usage on eligible paid plans from 21 December 2026 until 3 January 2027 at 4 p.m. Pacific Time. That published end time corresponds to 4 January 2027 at 00:00 in Portugal (WET).
+
+Apply the temporary accelerated plan only while the account visibly shows the increased limits. The promotion is eligibility-dependent and described by Anthropic as "up to" twice the usage; do not assume that every account receives identical treatment. The project owner's observed account limits take precedence for practical scheduling.
+
+During this temporary period:
+
+1. Prioritise high-value tasks that unblock multiple CMR workstreams or reduce major project risks.
+2. Use Opus 5.6 for architecture, difficult planning, complex technical decisions and independent reviews.
+3. Use Sonnet 5.6 for the bulk of implementation, tests, documentation and integration work.
+4. Use Haiku 5.5 for bounded inventories, mechanical documentation checks, classification and repetitive verification.
+5. Increase the number of coherent tasks completed per cycle, while retaining task plans, acceptance criteria, tests and review.
+6. Use High or XHigh effort where it materially improves difficult work. Use Max selectively for exceptional tasks.
+7. Consider Ultracode only for work that benefits from parallel, multi-stage agent workflows. It can consume the larger allowance quickly and must not be enabled globally just to maximise activity.
+8. Front-load tasks with dependencies, difficult unknowns or long validation paths. Leave independent, low-risk tasks for the normal-capacity period.
+9. Keep work checkpointed. Before the promotion ends, finish or safely pause each active task and write a handover with repository state, changed files, tests, outstanding issues and next action.
+10. Do not relax approval, source, licensing, privacy, safety, testing or release gates to take advantage of the temporary increase.
+
+The objective is to use the temporary capacity to move more approved work into validated states, not to maximise token consumption, commit count or unfinished parallel activity.
+
+### 8.2 Normal-capacity fallback from 4 January 2027
+
+At the end of the temporary period, return to the ordinary quota-aware workflow without pausing CMR development.
+
+1. Recheck the five-hour and weekly limits shown in Claude Code.
+2. Use Sonnet 5.6 at Medium as the default for implementation, tests and documentation.
+3. Reserve Opus 5.6 at Medium or High for architecture, complex debugging, high-impact decisions and independent reviews.
+4. Use Haiku 5.5 at Low or Medium for suitable narrow tasks when it is available.
+5. Keep XHigh, Max and Ultracode for exceptional work. Do not use them routinely under the normal allowance.
+6. Split large tasks into smaller independently testable checkpoints.
+7. Prioritise blockers, dependency-unlocking work, regression fixes and tasks close to acceptance.
+8. Prepare specifications, review diffs and organise source material between usage windows where these activities do not require a Claude session.
+9. When a quota limit is reached, preserve the current state and resume after reset. Do not silently downgrade a complex task or abandon validation.
+10. Re-estimate the schedule after observing at least two normal weekly cycles.
+
+### 8.3 Persistent scheduling rules
 
 - Prioritise high-risk blockers and work that unlocks other tasks.
 - Use Haiku for suitable repetitive work to preserve stronger models for tasks that need them.
@@ -356,10 +414,12 @@ This workflow does not authorise any AI capability in CMR itself. It only govern
 ## 12. Maintenance
 
 Review this document when:
+- The temporary holiday usage promotion ends on 4 January 2027 and the normal-capacity fallback becomes active.
+- The project owner's account no longer displays the temporary doubled limits.
 
 - Claude Code changes model or effort controls.
 - A model family is added, renamed, retired or materially updated.
 - Actual CMR development evidence shows that the allocation matrix is inefficient.
 - The project owner changes the development workflow.
 
-Keep model versions and provider-specific details current only after checking authoritative Anthropic documentation and the active Claude Code environment. Do not add Fable to this workflow unless the project owner explicitly changes the exclusion.
+Keep model versions and provider-specific details current only after checking authoritative Anthropic documentation and the active Claude Code environment. Recheck the temporary-versus-normal usage schedule after promotions or plan changes. Do not add Fable to this workflow unless the project owner explicitly changes the exclusion.
