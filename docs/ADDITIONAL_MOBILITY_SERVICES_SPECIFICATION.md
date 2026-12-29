@@ -698,3 +698,13 @@ All aviation data requires source, licence, authority, publication time, effecti
 All capabilities currently documented in CMR are approved by the project owner at concept and requirements level. This approval does not authorise implementation, production integrations, ticket purchases, payments, reservations, identity verification, background tracking, personal data collection, legal claim submission or public releases.
 
 Implementation requires its own approved scope and review of data providers, licences, operator agreements, payment architecture, privacy design, security controls, legal requirements, accessibility, support responsibilities and operating costs. Research official sources and technical interfaces first. Do not scrape protected services or bypass access controls.
+
+### 38.9 Whole-system aviation integration
+
+Aviation must connect to the wider mobility ecosystem rather than operate as an isolated airport directory. Link facilities and passenger services to regional geography, roads, public transport, rail, ferries, ports, parking, walking, cycling, taxis, rental vehicles, logistics, healthcare, education, tourism, employment and emergency-service access. Support door-to-door comparisons that account for access time, check-in and boarding deadlines, transfer time, baggage collection, ticket protection, accessibility, fare conditions and disruption risk where authoritative information exists.
+
+Cover passenger aviation, general aviation, air cargo, medical and emergency aviation, firefighting and other specialist services at the appropriate public-information level. Keep service availability, facility permission and operational status distinct. Air cargo records may connect airports to freight terminals, logistics parks, ports, rail freight and road corridors. Emergency and specialist facilities must not expose sensitive readiness, deployment patterns or restricted operational detail.
+
+Treat uncrewed aircraft systems as a separate related domain. CMR may document official UAS geographical zones, public restrictions, designated facilities and links to competent authorities. It must not provide drone flight planning, operational clearance calculations or routes through controlled airspace.
+
+The Portuguese facility baseline is maintained in `docs/AVIATION_COVERAGE_PLAN.md`. Its published eAIP index is a starting point for reconciliation, not proof that every listed facility is public, operational or available for landing.
