@@ -409,3 +409,77 @@ Research checked on 29 December 2026.
 6. Ask APA only if the urban-waste management-zone dataset remains valuable after a technical inspection and the licence is still unclear.
 7. Identify current official emergency-facility directories and operational alert feeds. Treat emergency incidents as a separate live-data workstream with explicit freshness and source status.
 8. Build a national port and maritime-service source matrix covering mainland, Azores and Madeira.
+
+
+## 14. Postal services, public amenities, culture, recreation and public institutions
+
+Research checked on 29 December 2026.
+
+### 14.1 Postal network and parcel services
+
+- **CTT geographic services:** CTT offers licensed address and geospatial databases, including postal codes, streets, door numbers, dwellings and coordinates associated with mailboxes. Delivery is by secure file transfer, usually quarterly, with alternative frequencies negotiable. This is a commercial licensing route, not an open-data source. Coordinates identify the mailbox associated with an address and may not precisely identify a building entrance, especially in rural areas. https://www.ctt.pt/empresas/marketing-publicidade/servicos-geograficos/
+- **Postal establishments:** CTT's 2025 integrated report describes a national dataset of postal establishments with type, name, address, municipality, parish, services, opening hours and coordinates. It reports 97.4% of the population within 6 km of the nearest postal establishment. The report confirms the existence of structured records, not an open licence for reuse. https://www.ctt.pt/dA/9bbe13cb6c79c812f194fe28b278797b/ficheiro/Relat%C3%83%C2%B3rio_Integrado_2025_20260318_VF.pdf
+- **Letter boxes:** ANACOM's 2017 decision requires CTT to disclose public letter-box locations, last collection time by weekday and accepted postal service types, and to keep the information updated. It recommends a downloadable complete listing. This is a regulatory disclosure obligation, but CMR must inspect the current CTT publication and its terms before automated extraction or redistribution. https://anacom.pt/render.jsp?contentId=1409003
+
+**Assessment:** CTT's own data appears to contain the attributes CMR needs. Letter-box information has a specific public disclosure basis. A separate written request may be useful for machine-readable access and reuse terms, but should follow inspection of the current public listing.
+
+### 14.2 Public toilets, drinking fountains and street amenities
+
+- **Lisbon public toilets:** the municipal open-data catalogue provides GeoJSON under CC0. Its catalogue was updated on 18 November 2026 and states a bimonthly update cadence. Verify the source layer's actual last data update, opening status, access restrictions, fees and accessibility before display. https://dados.cm-lisboa.pt/dataset/instalacoes-sanitarias
+- **Lisbon water points:** the municipal catalogue provides a CC0 dataset identifying water points by type, updated 18 November 2026, with a stated bimonthly cadence. A mapped water point is not proof that water is potable, currently flowing or publicly accessible. Store drinking-water confirmation separately. https://dados.cm-lisboa.pt/dataset/elementos-de-agua
+- **Coimbra public-space facilities:** the catalogue includes buildings, public toilets and kiosks in CSV and Shapefile formats, but the licence is unspecified and the dataset was last updated 22 October 2024. Treat it as a discovery lead until reuse permission and currentness are confirmed. https://dados.gov.pt/pt/datasets/edificacoes-em-espaco-publico/
+- **Lisbon street equipment:** a municipal ArcGIS FeatureServer exposes street lamps, automatic public toilets and kiosks. Technical query access is visible, but this alone does not establish a reuse licence or permission to redistribute. https://services.arcgis.com/1dSrzEWVQn5kHHyK/ArcGIS/rest/services/Equipamentos_EspacoPublico/FeatureServer
+
+**Assessment:** municipal data can support useful amenity mapping, but national coverage requires a municipality-by-municipality source audit. Potability, opening hours, accessibility and maintenance status need their own verification.
+
+### 14.3 Libraries and mobile library services
+
+- **DGLAB / Rede Nacional de Bibliotecas Públicas (RNBP):** the official network page reports 494 municipal public libraries across 266 municipalities and 70 mobile libraries. It provides a map and lists in Excel/PDF. The page was updated 29 July 2024, so current totals and individual operating status need a fresh check. https://bibliotecas.dglab.gov.pt/pt/Bibliotecas/Paginas/default.aspx
+- **RNBP search service:** the government service allows search by name, type, municipality and district and returns location and contact information. Its service page was updated 19 October 2026. https://www.gov.pt/servicos/consultar-a-rede-nacional-de-bibliotecas-publicas
+- **Open statistical data:** DGLAB published RNBP statistical datasets for 2019–2024 on dados.gov.pt in April 2026. These are useful for service context but do not replace geocoded branch and mobile-stop locations. https://bibliotecas.dglab.gov.pt/pt/noticias/Paginas/RNBP-na-Plataforma-Dados-Abertos-Administracao-Publica.aspx
+
+**Assessment:** a national library directory exists and is a strong starting point. Mobile libraries require route, timetable and stop data from the responsible municipality; a static library point does not describe that service.
+
+### 14.4 Museums and cultural venues
+
+- **Cultural Heritage Geoportal:** the public geoportal provides georeferenced legally protected heritage in mainland Portugal, with links to inventory records. Its current geographic scope must be read layer by layer; do not assume every heritage or museum layer covers the autonomous regions. Public viewing does not itself grant bulk-reuse rights. https://www.patrimoniocultural.gov.pt/geoportal-do-patrimonio-cultural/
+- **Lisbon museums:** the municipal open-data catalogue provides a museums GeoJSON dataset under CC0. It is local and should be cross-checked against current opening, operator and visitor-access information. https://dados.cm-lisboa.pt/dataset/museus
+- **Património Cultural 360:** offers public discovery of museums, palaces, monuments and archaeological sites. High-resolution originals may be requested for research, technical or conservation purposes; this is not blanket permission to reuse imagery in CMR. https://360.patrimoniocultural.gov.pt/
+
+**Assessment:** combine the national heritage inventory with museum/operator directories and municipal datasets. Separate a legally protected asset from a visitor venue, and separate a venue's existence from current public opening.
+
+### 14.5 Walking, cycling, hiking and nature routes
+
+- **Turismo de Portugal SIGTUR Turismo de Natureza service:** exposes separate line layers for major walking routes, ecopistas and other walking routes; major cycling routes, EuroVelo, cycling ecopistas, other cycling routes; and BTT centres. It supports JSON, GeoJSON and PBF queries. This is a strong technical discovery source, but the service endpoint does not by itself establish the reuse licence, completeness, update cadence or operational status. https://geo.turismodeportugal.pt/server/rest/services/TDP/SIGTUR_TurismoNatureza/MapServer
+- **Layer metadata:** the major walking routes layer is polyline geometry and supports feature queries. This can provide route geometry for research, but route status, surface, accessibility, seasonal closures, waymarking and landowner permissions need separate validation. https://geo.turismodeportugal.pt/server/rest/services/TDP/SIGTUR_TurismoNatureza/MapServer/1
+- **Turismo de Portugal route standards:** its published characterisation guidance recommends fields such as start/end points, coordinates, distance, circular/linear type, difficulty, estimated duration, ascent/descent, maximum/minimum altitude, surface, bicycle type and recommended season. These are useful CMR schema candidates, not a licence for source content. https://business.turismodeportugal.pt/SiteCollectionDocuments/portuguese-trails/requisitos-caraterizacao-percursos.pdf
+- Route data must distinguish official certified routes, maintained municipal routes, EuroVelo sections, ecopistas, informal tracks and user-submitted routes. A line on a map does not prove a legal right of passage or that a path is currently open.
+
+**Assessment:** SIGTUR is a promising national discovery layer for walking and cycling. CMR still needs authoritative local verification, especially for temporary closures, land access, surface and safety.
+
+### 14.6 Police, courts and justice facilities
+
+- **PSP public-facing units:** the official “Onde estamos” directory provides unit names, addresses, postcodes, localities and contact details, with district filtering. It includes a mixture of public-facing stations and administrative/specialist units. CMR should include only facilities intended for public access or necessary public contact, not operationally sensitive units or tactical details. https://www.psp.pt/Pages/onde-estamos.aspx?lang=en
+- **Justice equipment map:** the Ministry of Justice's DGPJ map provides location discovery for courts, arbitration centres, prisons, justices of the peace, forensic medicine facilities and registry/notary services. It says location/contact information is updated regularly. Public visibility does not establish an open bulk-reuse licence. https://justicanomapa.justica.gov.pt/
+- A national, current, openly licensed point register for GNR posts, fire stations and ambulance bases was not established in this research pass. Official directories and local authority sources need to be cross-checked, with sensitive operational sites excluded.
+
+**Assessment:** official public directories exist for PSP and justice services. A documented public API, bulk export and reuse licence remain to be confirmed. Emergency response facility mapping remains a separate controlled workstream.
+
+### 14.7 Updated readiness decisions
+
+- **Promising and technically accessible:** DGLAB RNBP directory and lists; Turismo de Portugal walking/cycling GIS service; Lisbon CC0 public-toilet, water-point and museum datasets; PSP public directory; Justice equipment map.
+- **Public disclosure or commercial route, not open data:** CTT postal establishment and mailbox data; CTT geospatial address services.
+- **Local discovery only pending terms or validation:** Coimbra public-space facilities; Lisbon ArcGIS street-equipment service; municipal route and amenity datasets.
+- **Do not assume operational status:** mobile libraries, walking/cycling trails, toilets, drinking fountains, museums, police units and public buildings.
+- **Still unresolved:** nationwide open data for postal points, public toilets, drinking fountains, libraries including mobile stops, museums and cultural venues, sports/recreation facilities, GNR/fire/ambulance facilities and public Wi-Fi.
+
+### 14.8 Next verification tasks
+
+1. Inspect CTT's current public letter-box search/listing and determine whether a complete downloadable dataset is available under explicit reuse terms. If not, prepare a narrow request for a machine-readable feed and reuse conditions.
+2. Obtain the current DGLAB RNBP Excel lists, compare their coverage with the 494-library/70-mobile-library summary, and identify whether coordinates and mobile routes/stops are supplied.
+3. Inspect the SIGTUR walking/cycling layers, fields, coverage and metadata; compare with EuroVelo and municipal/regionally maintained route registers.
+4. Test the Lisbon CC0 toilets, water-points and museum datasets. Record feature IDs, source timestamps, opening/access status and accessibility attributes. Do not equate water-point presence with potable water.
+5. Resolve Coimbra's public-space dataset licence before reuse and inspect its data age.
+6. Determine whether PSP and Justice map records can be exported or queried in a permitted machine-readable format. Restrict CMR records to public-facing services.
+7. Identify authoritative GNR, fire-brigade and INEM facility directories, with an explicit public-disclosure review.
+8. Build a reusable municipal amenity checklist covering toilets, fountains, benches, shelters, playgrounds, lighting, public Wi-Fi, recycling points, kiosks and public buildings.
