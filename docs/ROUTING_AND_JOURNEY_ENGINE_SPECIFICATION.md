@@ -86,7 +86,8 @@ The route engine must evaluate toll rules before route scoring and cost comparis
 For Portugal, support at least:
 - General toll-free motorway sections, including the A25 across its entire length from 1 January 2026 and the legally designated sections of A4, A13/A13-1, A22, A23, A24 and A28.
 - The Alentejo exemption for qualifying residents and companies headquartered in the relevant NUTS III areas, on the statutory A2 and A6 sections.
-- Temporary heavy-vehicle toll suspensions on the A41, A19 São Jorge–Leiria Sul and A8 Leiria Sul–Pousos, while the statutory conditions remain in force.
+- Temporary toll suspensions for heavy vehicles in classes 3 and 4 on A19 São Jorge–Leiria Sul and A8 Leiria Sul–Pousos, while the statutory conditions remain in force.
+- The A41/CREP toll exemption from 15 September 2026 for heavy vehicles with at least three axles and a first-axle height of at least 1.1 metres, on the legally designated A41 sections.
 - Professional goods and passenger transport reductions on the exact sections and time windows specified by Ordinance 418/2023.
 
 The engine must distinguish residence from workplace, company registered office from worksite, vehicle toll class from statutory heavy-vehicle status, and device ownership from confirmed exemption enrolment. Unknown eligibility must not be treated as permission or a zero-cost journey.
