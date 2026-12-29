@@ -51,7 +51,7 @@ Depends on Portugal Coverage Plan, Territorial Data Inventory, Data Foundation, 
 
 Track the geographic and legal coverage of Portuguese toll rules independently from road-network geometry and tariff completeness.
 
-Coverage records must distinguish general toll-free sections, territorial resident/company exemptions, professional transport reductions, temporary vehicle-category suspensions and account-specific discounts. Report:
+Coverage records must distinguish general toll-free sections, territorial resident/company exemptions, active vehicle-category exemptions, temporary vehicle-category suspensions, motorcycle discounts, bridge payment/frequency discounts, historical professional transport reductions and account-specific discounts. Report:
 - Percentage of legally covered road sections with verified geometry.
 - Percentage of active rules with an authoritative current legal source.
 - Eligibility-area coverage and boundary-version date.
