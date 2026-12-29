@@ -1,38 +1,40 @@
 # AML Laptop-First Development and Storage Plan
 
-**Planning period:** 1 January to 30 September 2027  
-**Starting constraint:** approximately 20 GB of free space on the project owner's laptop SSD.  
+**Planning horizon:** rolling, with no fixed end date.  
+**Starting constraint:** the laptop is the primary development machine. Available SSD capacity must be measured before storage-sensitive work.  
 **Execution environment:** local laptop development. No dedicated home server is available or assumed.  
 **Repository:** https://github.com/ManuelCoimbra/coiman-roads
 
-This guide makes the current laptop capacity a planning constraint. It does not claim that 20 GB is enough for all AML data or all CMR products. The objective is to complete useful, validated development during the first nine months without requiring a new SSD, a home server, paid cloud storage or paid infrastructure.
+This guide defines a capacity-aware development process. It does not assume that a provisional free-space estimate will remain accurate or that a fixed storage budget will support a predetermined period. Reassess the plan whenever the operating system, partition layout, installed applications, project footprint or workload changes.
 
 ## 1. Capacity policy
 
-Treat the 20 GB as the total free space currently available on the laptop, not as 20 GB reserved exclusively for CMR.
+Do not treat any earlier free-space estimate or CMR footprint limit as a permanent budget. After operating-system or partition changes, measure the actual free SSD space and the current footprint of the repository, tools, dependencies and existing project data.
 
-- Keep at least 5 GB free as a laptop and operating-system safety reserve.
-- Set an initial maximum CMR working footprint of 15 GB, including project-specific datasets, temporary processing files, dependencies and generated outputs stored on the SSD.
-- Recheck actual free space before each large operation. The 15 GB is a ceiling, not a target to fill.
-- If unrelated laptop use reduces available space, reduce the CMR footprint. Never consume the 5 GB reserve to force a task through.
+- Preserve at least 5 GB of free SSD space as the current minimum safety reserve. Reassess this reserve if the operating system or measured workload requires more headroom.
+- Calculate the usable CMR budget from measured free space, minus the safety reserve and any capacity needed for normal operating-system and unrelated user activity.
+- Do not set a fixed CMR footprint ceiling until the current machine state and representative workload have been measured.
+- Recheck actual free space before each storage-intensive operation. A budget is a ceiling, not a target to fill.
+- If unrelated laptop use reduces available space, reduce or defer CMR work. Never consume the reserve to force a task through.
 - Stop or defer any operation whose estimated peak disk use would breach the reserve.
 - Do not assume the laptop's advertised SSD capacity equals available working capacity.
 
-### Initial 15 GB CMR planning envelope
+### Establishing the current capacity budget
 
-| Category | Provisional ceiling |
-| --- | ---: |
-| Raw AML source samples | 4 GB |
-| Accepted regional working data | 3 GB |
-| Temporary extraction and processing | 3 GB |
-| Project dependencies, builds and generated test outputs | 2 GB |
-| Repository checkout, fixtures and other project files | 2 GB |
-| Unallocated CMR contingency | 1 GB |
-| **Maximum CMR footprint** | **15 GB** |
-| **Laptop free-space reserve** | **5 GB** |
-| **Total initial free-space budget** | **20 GB** |
+Record the following after any operating-system removal, partition resize, storage upgrade or major change to installed applications:
 
-These are allocation limits for planning, not measured dataset sizes. Categories must be counted only once. For example, a temporary file moved into accepted regional storage must not be counted as two simultaneous retained copies after the temporary copy is removed. If dependencies or existing project files already occupy space, measure them and reduce other allocations.
+| Measurement | Required value |
+| --- | --- |
+| Total SSD capacity | GB |
+| Free SSD space | GB |
+| Operating system and installed applications | GB, where measurable |
+| CMR repository and tools | GB |
+| Existing CMR datasets and generated files | GB |
+| Other user data occupying the SSD | GB, where relevant |
+| Safety reserve | At least 5 GB |
+| Available CMR working capacity | Calculated from the measurements above |
+
+Do not estimate a multi-month or multi-year capacity horizon from one measurement. Recalculate the usable budget as actual storage use changes.
 
 ## 2. Development environment
 
@@ -62,19 +64,22 @@ Before downloading, extracting, importing, indexing, tiling, routing or exportin
 
 Never automatically delete source material, accepted datasets, user files, uncommitted changes or backups. Cleanup must identify exact paths, explain why each item is reproducible or disposable, and obtain approval before deletion.
 
-## 4. Nine-month work strategy
+## 4. Rolling development strategy
 
-### January 2027: establish the baseline
+Use these stages in dependency order. They are work stages, not calendar commitments. Reassess priorities and capacity after each meaningful checkpoint.
+
+### Stage A: establish the baseline
 
 - Audit the repository and current documentation.
 - Confirm the official AML administrative boundary source, version, licence and effective date.
 - Verify the 18-municipality scope and validate parish membership against the selected authoritative boundary release. Treat the often-cited 118 parishes as provisional until verified.
 - Inventory candidate data sources without bulk downloading them.
-- Measure the repository, development tools and existing project footprint.
-- Create small synthetic fixtures and one or more tiny representative samples only when justified.
+- Measure the operating system, development tools, repository and existing project footprint.
+- Re-measure free SSD space after any OS or partition changes before setting a CMR working budget.
+- Create small synthetic fixtures and tiny representative samples only when justified.
 - Establish a storage measurement log and a repeatable preflight checklist.
 
-### February to March 2027: build the regional data foundation
+### Stage B: build the regional data foundation
 
 - Define the AML data model and provenance manifest.
 - Implement or prototype bounded ingestion using synthetic data first.
@@ -83,15 +88,15 @@ Never automatically delete source material, accepted datasets, user files, uncom
 - Keep both banks of the Tagus and all 18 municipalities in the AML scope.
 - Preserve cross-boundary connections for continuity without expanding the AML administrative completion boundary.
 
-### April to May 2027: validate repeatable pipelines
+### Stage C: validate repeatable pipelines
 
-- Run incremental ingestion tests on small AML samples.
+- Run incremental ingestion tests on AML samples sized to fit the measured capacity budget.
 - Add automated validation and reproducible test fixtures.
 - Measure temporary peak space and generated outputs.
 - Remove redundant intermediate copies only after confirming the accepted output and reproducibility.
-- Expand samples only when the previous stage fits within the storage envelope.
+- Expand samples only when the previous stage fits within the current storage budget.
 
-### June to July 2027: regional product foundations
+### Stage D: develop approved regional product foundations
 
 - Work on approved Wiki and geographic foundation tasks.
 - Prepare Maps-related architecture and data validation only within the existing approval boundaries.
@@ -99,16 +104,15 @@ Never automatically delete source material, accepted datasets, user files, uncom
 - Benchmark selected search, map-tile or routing outputs only where their scope has been explicitly approved.
 - Keep each benchmark geographically bounded and record its storage cost.
 
-### August to September 2027: consolidate and recalibrate
+### Stage E: audit and recalibrate
 
 - Audit AML data provenance, coverage, quality and known gaps.
-- Re-run representative ingestion and validation benchmarks.
+- Re-run representative ingestion and validation benchmarks when the pipeline or data changes materially.
 - Measure retained source, canonical, derived and temporary storage separately.
 - Update the capacity estimate from measured results.
-- Produce a September storage and development review.
-- Decide whether local-only development remains viable for the next period. Any remote capacity, paid service or hardware proposal requires a separate owner decision.
+- Decide the next development scope from actual capacity, dependencies, quality and project priorities. Any remote capacity, paid service or hardware proposal requires a separate owner decision.
 
-The dates are planning windows, not guarantees of completion or release commitments. AML remains the first full regional completion target. A small sample, prototype or rendered map does not constitute regional completion.
+AML remains the first full regional completion target. A small sample, prototype or rendered map does not constitute regional completion. No stage has a fixed completion date, and completing a stage does not authorise a release.
 
 ## 5. Storage measurement log
 
@@ -159,8 +163,8 @@ At the start of each storage-sensitive session, Claude Code should:
 
 - Read `CLAUDE.md`, this guide, the [storage specification](../../STORAGE_BUDGET_AND_CAPACITY_PLANNING_SPECIFICATION.md), the [Portugal coverage plan](../../PORTUGAL_COVERAGE_PLAN.md), and only the task-specific data or architecture documents.
 - Confirm the repository is `https://github.com/ManuelCoimbra/coiman-roads`.
-- Treat the laptop as the only available development machine unless the owner explicitly updates this constraint.
-- Ask for or inspect the current free-space measurement before planning a disk-intensive operation.
+- Treat the laptop as the primary development machine unless the owner explicitly updates this constraint.
+- Ask for or inspect the current free-space measurement before planning a disk-intensive operation, especially after OS or partition changes.
 - State the estimated final and peak temporary storage before starting that operation.
 - Preserve at least 5 GB of free SSD space.
 - Keep the total CMR footprint within the 15 GB initial envelope, adjusting downward if unrelated laptop use grows.
@@ -174,11 +178,11 @@ At the start of each storage-sensitive session, Claude Code should:
 
 Use the following prompt when starting a storage-sensitive CMR task:
 
-> Work on Coiman Roads in https://github.com/ManuelCoimbra/coiman-roads. My only development machine is my laptop. I currently have approximately 20 GB of free SSD space and no dedicated home server. Follow the AML Laptop-First Development and Storage Plan. Preserve at least 5 GB of free SSD space and keep the CMR working footprint within the initial 15 GB envelope, reducing it if other laptop usage increases. Before any download, extraction, import, build or data transformation, inspect or ask me for current free space and estimate final plus peak temporary disk usage. Prefer synthetic fixtures, small AML-only samples, compressed inputs, incremental processing and reproducible pipelines. Do not download national datasets, start overlapping large jobs, delete files, move data to external services, create paid services or purchase hardware. Stop before any operation that could breach the reserve and propose a smaller approach. Keep the 18-municipality AML scope, verify the parish count against the current authoritative boundary dataset, and preserve the existing licensing, provenance, quality and approval gates. Report measured storage use and update the storage log.
+> Work on Coiman Roads in https://github.com/ManuelCoimbra/coiman-roads. My laptop is the primary development machine and no dedicated home server is assumed. Follow the AML Laptop-First Development and Storage Plan. First inspect current free SSD space and measure the existing CMR footprint. Preserve at least 5 GB of free SSD space, or a larger reserve if measurements show it is needed. Calculate the usable CMR budget from current measurements. Do not assume the previous 20 GB free-space estimate or 15 GB CMR footprint limit is still valid. Before any download, extraction, import, build or data transformation, inspect current free space and estimate final plus peak temporary disk usage. Prefer synthetic fixtures, small AML-only samples, compressed inputs, incremental processing and reproducible pipelines. Do not download national datasets, start overlapping large jobs, delete files, move data to external services, create paid services or purchase hardware. Stop before any operation that could breach the reserve and propose a smaller approach. Keep the 18-municipality AML scope, verify the parish count against the current authoritative boundary dataset, and preserve the existing licensing, provenance, quality and approval gates. Report measured storage use and update the storage log.
 
-## 9. Acceptance criteria for the first nine months
+## 9. Ongoing acceptance criteria
 
-The laptop-first plan is working if, by the end of September 2027:
+The laptop-first plan remains effective while:
 
 - CMR development has continued without requiring a new SSD or dedicated home server.
 - The repository remains free of large geographic datasets and generated artifacts.
@@ -187,6 +191,6 @@ The laptop-first plan is working if, by the end of September 2027:
 - Peak temporary storage has been measured for representative operations.
 - The storage log records source, accepted, derived and temporary sizes.
 - The 5 GB laptop reserve has been preserved during planned data operations.
-- The next capacity decision uses measured evidence rather than the provisional Portugal-wide estimate.
+- Capacity decisions use measured evidence rather than provisional estimates.
 
-These criteria assess the development process and data foundation. They do not authorise or imply completion of all AML product coverage, a public beta, paid infrastructure or any release.
+Review these criteria whenever storage use, the operating environment, data scope or processing workload changes materially. These criteria assess the development process and data foundation. They do not authorise or imply completion of all AML product coverage, a public beta, paid infrastructure or any release.
