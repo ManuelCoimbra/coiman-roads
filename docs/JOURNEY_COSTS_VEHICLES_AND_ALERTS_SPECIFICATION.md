@@ -354,16 +354,37 @@ This regime replaced the earlier temporary A41 suspension under Article 204 of L
 
 Source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-a-2026-1153967375
 
-### Professional goods and passenger transport reductions
+### Professional goods and passenger transport reductions: historical tariff regime
 
-Ordinance 418/2023 establishes a separate modulation regime for eligible class 2, 3 and 4 vehicles assigned to professional goods transport or public/contracted passenger transport on its listed motorway sections:
-- The underlying 65% reduction applies on the sections specified in the Ordinance.
-- An additional 40% discount applies on the resulting toll amount on weekdays from 20:00 to 07:59, and on Saturdays, Sundays and national public holidays.
-- The daytime weekday period from 08:00 to 19:59 receives no additional 40% discount.
-- An electronic toll device and the required transport activity documentation are mandatory.
-- The 40% discount is not a nationwide professional discount. It applies only to the legally listed sections and qualifying operations.
+Ordinance 418/2023 defined a modulation regime for eligible class 2, 3 and 4 vehicles assigned to qualifying professional goods or public/contracted passenger transport on its listed sections. It provided an underlying 65% reduction and an additional 40% discount on the resulting amount on weekdays from 20:00 to 07:59, Saturdays, Sundays and national public holidays. It required an electronic toll device and prescribed transport-activity documentation.
+
+The Ordinance's listed sections are covered by subsequent toll abolition measures under Law 37/2024 and its 2026 amendment. Do not calculate this as a current saving or apply it on a section where toll collection has been abolished. Retain the rule for historical journey reconstruction and recheck the legal scope if toll collection is reintroduced or the regulation is amended.
 
 Source: https://diariodarepublica.pt/dr/detalhe/portaria/418-2023-229857694
+
+### Motorcycle toll discount
+
+Via Verde class 5 motorcycles receive a 30% discount against the class 1 tariff on toll concessions across Portugal, except the Vasco da Gama Bridge. The discount requires a Via Verde identifier and applies only in automatic toll lanes, not manual lanes. Lusoponte separately confirms the 30% class 5 discount on automatic lanes at the 25 de Abril Bridge.
+
+Sources:
+- Via Verde motorcycle discount: https://www.viaverde.pt/particulares/apoio-ao-cliente/perguntas-frequentes/perguntas-frequentes?faqId=111&themeId=224
+- Manual-lane exclusion: https://www.viaverde.pt/particulares/apoio-ao-cliente/perguntas-frequentes/perguntas-frequentes?faqId=305&themeId=224
+- Lusoponte 25 de Abril motorcycle class: https://www.lusoponte.pt/25-de-abril/informacoes-gerais
+
+### Lusoponte bridge frequency and payment discounts
+
+Treat Lusoponte discounts as payment-product and crossing-frequency rules, not as residence-based exemptions.
+
+At the time of this review, the 25 de Abril Bridge schedule included ViaCard discounts of 10% for crossings 1–12, 70% for crossings 13–70 and 100% from crossing 71 in the same calendar month. ViaCard ECO offered 15%, 80% and 100% respectively. Via Verde offered 0%, 70% and 100% for the same crossing bands. Motorcycles receive the separate class 5 discount on automatic lanes.
+
+At the time of this review, the Vasco da Gama Bridge ViaCard schedule offered 5% on weekdays from 07:00 to 10:00, 10% on weekdays from 10:00 to 07:00, and 10% at weekends and on public holidays. ViaCard ECO offered 10%, 20% and 20% respectively. The motorcycle 30% Via Verde discount does not apply on this bridge.
+
+Retrieve and version the current concession schedule, vehicle class, payment product, crossing count and time band for each estimate. Do not assume that ViaCard, Via Verde or their discount rules are interchangeable.
+
+Sources:
+- Lusoponte 25 de Abril discounts: https://www.lusoponte.pt/25-de-abril/informacoes-gerais
+- Lusoponte Vasco da Gama discounts: https://www.lusoponte.pt/vasco-da-gama/informacoes-gerais
+- ViaCard product scope: https://www.lusoponte.pt/viacard
 
 ### Calculation and presentation rules
 
