@@ -1,10 +1,12 @@
 # Portugal Territorial Data Inventory
 
-This inventory is divided into focused files. Load only the relevant domain. Preserve source-readiness states, provider-correspondence states, licence checks, provenance and approval rules.
+This inventory is split into domain files. Load only the relevant area. Original section numbering is retained for traceability.
 
-- [Source register, coverage and governance](data/portugal/source-register-and-coverage.md)
+- [Source register and coverage](data/portugal/source-register-and-coverage.md)
 - [Territorial services and economy](data/portugal/territorial-services-and-economy.md)
-- [Transport, environment and infrastructure](data/portugal/transport-environment-and-infrastructure.md)
+- [Transport, environment and infrastructure](data/portugal/transport-environment-and-infrastructure.md), broad source overview
+- [Transport and public services](data/portugal/transport-and-public-services.md)
+- [Energy, environment and land](data/portugal/energy-environment-and-land.md)
 - [Legal rules, tolls and audio sources](data/portugal/legal-tolls-and-audio.md)
 
-The original section numbering is retained within the split documents for traceability. The split does not change source status or authorise data acquisition or provider contact.
+For detailed work, prefer the narrower domain files over the broad source overview. Preserve source-readiness states, provider-correspondence states, licence checks, provenance and approval rules. This split does not authorise data acquisition or provider contact.
