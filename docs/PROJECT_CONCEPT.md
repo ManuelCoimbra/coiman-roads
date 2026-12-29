@@ -66,3 +66,10 @@ These capabilities complement the shared geographical database, 3D infrastructur
 CMR Navigation may grow beyond route planning through an optional transport pass and ticket wallet, authorised travel booking, passenger-rights guidance, rural and island mobility, professional freight routing, mobility hubs, environmental journey comparisons, multi-person journey coordination, parking/charging reservations, cross-border travel intelligence and private journey-companion sharing.
 
 These are capabilities within the existing CMR product portfolio, not new top-level products. They extend existing fare comparison, public transport, shared route planning, parking and disruption intelligence. Detailed boundaries, data requirements and approval gates are defined in `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md`. All remain concept-stage proposals.
+## Expanded passenger, specialist and operational mobility capabilities
+
+CMR Navigation may also include airport and port journeys, passenger comfort information, stop/station quality profiles, end-to-end accessibility checks, roadside assistance, specialist private-vehicle routing, advanced EV journey intelligence, kerbside rules, event mobility, emergency support and a verified roadside services directory.
+
+The wider CMR ecosystem may provide a traveller-facing essential-services access explorer, a restricted network-operations workspace for authorised partners, public transport reliability analysis within the Mobility Observatory and infrastructure lifecycle history within Infrastructure Monitor. These are capabilities and views within the existing five-product portfolio, not new top-level products.
+
+All reuse the shared road, place, transport, vehicle, parking and disruption data. Detailed boundaries and approval requirements are defined in `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md`. All remain concept-stage.
