@@ -248,6 +248,8 @@ Do not imply that CMR controls traffic signals, barriers, vehicles, infrastructu
 
 ## 22. Urban Mobility and Essential-Services Explorer
 
+Use `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md` as the canonical source for destination categories and cross-sector data boundaries. Extend the explorer beyond transport-only points to public-facing healthcare, education, civic services, social support, shops, workplaces, parks, cultural venues, utilities at safe public levels and other essential destinations. Compare access without inferring personal eligibility, health status or socioeconomic characteristics.
+
 Extend the Mobility Observatory's aggregate analysis with a traveller-facing explorer for access to essential destinations.
 
 Allow users and planners to compare how areas connect to hospitals, health centres, schools, universities, workplaces, shops, public services, parks and other selected destinations by walking, cycling, public transport, driving and multimodal journeys.
