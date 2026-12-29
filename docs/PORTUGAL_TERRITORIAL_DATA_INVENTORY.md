@@ -94,7 +94,7 @@ For each domain and geography, record:
 - Confidence, verification method and responsible reviewer.
 - Whether public display, caching, redistribution and derivative use are allowed.
 
-Use source-assessment states consistently: not researched, source identified, licence unclear, access tested, coverage assessed, accepted for use, rejected, stale, incomplete and requires institutional clarification. These describe the evidence and dataset, not provider correspondence. Section 15 uses a separate workflow vocabulary for contact preparation and permission outcomes. Never convert an empty cell into a claim that no facility or feature exists.
+Use source-assessment states consistently: not researched, source identified, licence unclear, access tested, coverage assessed, accepted for use, rejected, stale, incomplete and requires institutional clarification. These describe the evidence and dataset, not provider correspondence. Mark a source accepted for use only after the exact intended CMR uses are covered by a valid licence or written permission and the required owner review is complete. Section 15 uses a separate workflow vocabulary for contact preparation and permission outcomes. Permission granted by a provider does not by itself approve ingestion or production integration. Never convert an empty cell into a claim that no facility or feature exists.
 
 ## 6. Entity validation and integration
 
