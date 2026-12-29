@@ -263,3 +263,21 @@ The optional passenger wallet must model the support separately from the fare pr
 For every product, verify issuer, operator coverage, modes, zones, route restrictions, passenger category, validity dates, activation and validation rules, transfer conditions, balance/journey count where authorised, source and freshness. Compare the user's existing valid products against the full planned journey before recommending a purchase. Show uncovered segments and required supplements. Never assume that a card or pass works across operators merely because the same physical support can store multiple products.
 
 Navegante is an initial example, not a universal model. Support other schemes such as Andante, CP cards and passes, and regional/island operator products through a flexible issuer/product model. Keep card ownership, discount eligibility and identity data minimal. Do not infer concession eligibility. Do not read, emulate, top up or validate physical cards without explicit technical authorisation and an approved integration. See `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md`.
+## Toll, payment and vehicle-access compatibility
+
+Journey costing and vehicle routing must consume the credential and permit records defined in docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md, section 37.
+
+For toll estimates, distinguish:
+- Via Verde electronic toll identifiers and the services included in the user's current subscription.
+- ViaCard prepaid discounts for the Lusoponte 25 de Abril and Vasco da Gama bridges. ViaCard is separate from Via Verde and does not provide general motorway toll interoperability.
+- CTT prepaid Via Verde identifiers and their toll-only service scope.
+- TollCard and EasyToll products for eligible foreign-registered vehicles, including their activation, fees, validity and Lusoponte exclusions.
+- Via Verde visitor products and recognised interoperable/EETS devices.
+
+Check the user's actual product, vehicle registration, vehicle class, road operator, bridge concession, country and eligible lane before treating a toll as covered. Show separately the gross toll, discount, account debit, administrative fee and any subscription cost when reliable tariffs exist. Do not assume a Via Verde identifier covers ViaCard discounts or vice versa.
+
+For vehicle routing, check applicable low-emission zones, restricted urban areas, resident/company/visitor access permits, parking entitlements, loading permissions and professional vehicle authorisations. Use the exact vehicle emissions class and legal vehicle category. Do not infer Euro class from fuel type or registration year when an authoritative record is available or required.
+
+Keep permit compatibility separate from route geometry and parking availability. A valid parking permit does not prove a space is available. A controlled-area access permit does not necessarily grant parking. Unknown credential status must be shown as unknown, never as permission.
+
+See docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md section 37 and docs/PARKING_SPECIFICATION.md.
