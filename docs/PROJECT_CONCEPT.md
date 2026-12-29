@@ -79,11 +79,11 @@ All reuse the shared road, place, transport, vehicle, parking and disruption dat
 
 ## Development sequence and map dependency
 
-CMR Wiki and the shared data foundation may be developed while the detailed Flags Revamp map is being completed. CMR Wiki must remain useful without CMR Maps through sourced articles, structured records, tables and basic locator maps.
+CMR Wiki and the shared data foundation can progress independently of Flags Revamp. CMR Maps will use an independent mapping architecture based on MapLibre renderers and the CMR Data Foundation. It will not port the FR Canvas renderer or depend on completion of the FR map.
 
-CMR Maps will be created by porting the completed FR map only after its scope, data model, geometry, editing, validation, performance, source rights and portability have been reviewed. The port must adapt to CMR's shared data foundation and must not make CMR dependent on FR-specific internal assumptions.
+FR remains a separate project. CMR may selectively reuse geographic source datasets, administrative boundaries, identifiers, research and interaction ideas after checking original-source provenance, accuracy, licence compatibility and suitability. Simplified or presentation-adjusted FR geometry must not be used as authoritative navigation geometry.
 
-CMR Navigation follows the validated CMR map and network data. This sequence allows the encyclopaedia and data research to progress without rushing or duplicating map engineering. See the roadmap and CMR Data Foundation specification.
+CMR Navigation follows validated CMR map topology and operational data. See the roadmap, Map Specification, CMR Data Foundation and Technology Stack and Frameworks.
 
 ## Advanced mobility systems
 
