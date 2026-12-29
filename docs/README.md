@@ -34,6 +34,12 @@ Use this index to find the canonical owner of each requirement. A document may r
 - [CMR Those Old Times](THOSE_OLD_TIMES_SPECIFICATION.md)
 - [Advanced Mobility Systems](ADVANCED_MOBILITY_SYSTEMS_SPECIFICATION.md)
 
+## Architecture and technology
+- [Technology Stack and Frameworks](TECHNOLOGY_STACK_AND_FRAMEWORKS.md)
+- [Platform Architecture and API Contracts](PLATFORM_ARCHITECTURE_AND_API_CONTRACTS_SPECIFICATION.md)
+- [CMR Data Foundation](CMR_DATA_FOUNDATION_SPECIFICATION.md)
+- [Data Standards](DATA_STANDARDS.md)
+
 ## Application foundations
 - [Routing and Journey Engine](ROUTING_AND_JOURNEY_ENGINE_SPECIFICATION.md)
 - [Search, Geocoding and Discovery](SEARCH_GEOCODING_AND_DISCOVERY_SPECIFICATION.md)
