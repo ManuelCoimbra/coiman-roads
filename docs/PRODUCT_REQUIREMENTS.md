@@ -163,11 +163,11 @@ Detailed scope, data boundaries, safety and approval requirements are in `docs/A
 
 ## Development dependencies and map-first constraint
 
-CMR Wiki and CMR Data Foundation can progress while the detailed Flags Revamp map is being completed. Wiki articles, structured records, source research and administrative geography must not depend on the detailed map renderer.
+CMR Wiki and CMR Data Foundation can progress independently of Flags Revamp. CMR Maps will be developed as an independent mapping system using the MapLibre renderer family and the CMR Data Foundation. It will not port the FR map renderer and will not wait for FR map completion.
 
-CMR Maps porting is gated on completion and documentation of the FR map, licence and source compatibility review, a CMR-specific porting plan and explicit project-owner approval. The port must use CMR canonical entity identifiers and data standards. CMR Navigation depends on validated CMR map topology and suitable operational data.
+FR remains a separate project. CMR may selectively reuse suitable source datasets, administrative geography, identifiers and research after validating original-source provenance, geometry accuracy, licence compatibility and intended use. Do not import FR's simplified presentation geometry as authoritative road or navigation geometry. CMR Navigation depends on validated CMR map topology and suitable operational data.
 
-See the roadmap and CMR Data Foundation specification.
+See the roadmap, Map Specification, CMR Data Foundation and Technology Stack and Frameworks.
 
 ## Advanced mobility systems
 
