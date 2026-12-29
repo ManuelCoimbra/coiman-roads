@@ -4,9 +4,9 @@
 
 ## Development strategy
 
-CMR work may begin on the Wiki and data foundation while the detailed Flags Revamp (FR) map is being completed. CMR Maps must wait for the FR map to reach its agreed completion and quality gates. The CMR port must then be reviewed and adapted to CMR's own data foundation.
+CMR Wiki, the data foundation and CMR Maps can be developed independently of Flags Revamp. CMR Maps will use an independent MapLibre-based architecture, the CMR Data Foundation and its own validated geographic data pipeline. It will not port the FR renderer or wait for FR map completion.
 
-This separates map-engineering work from encyclopaedia and data-research work. It avoids building a temporary detailed map that would later be discarded.
+FR remains a separate project. CMR may selectively reuse suitable original geographic datasets, administrative boundaries, identifiers and research after provenance, licence, accuracy and suitability checks. FR's simplified or presentation-adjusted geometry is not authoritative navigation data.
 
 ## Phase 0 — Governance and shared data foundation
 
@@ -15,14 +15,15 @@ This separates map-engineering work from encyclopaedia and data-research work. I
 - Define canonical entity identifiers, relationships, temporal states, evidence and geometry requirements for transport, places, public services, land use, environment, hazards and other approved territorial domains.
 - Establish source, licence, privacy, security and data-quality policies.
 - Define the cross-sector coverage matrix and safe public-data boundaries in the Territorial Context and Essential Services specification.
-- Compare architecture options without committing to a technology prematurely.
+- Establish the recommended technology baseline in `docs/TECHNOLOGY_STACK_AND_FRAMEWORKS.md`.
+- Validate the selected direction through bounded proofs of concept before production adoption.
 - Define approval gates, review responsibilities and contribution workflows.
 
 ## Phase 0.5 — Product foundations and release quality
 
 Before expanding implementation scope, complete the cross-product specifications for routing, search, UX, data ingestion, offline operation, accessibility, security, testing, operations and platform architecture. Complete the supporting specifications for Wiki governance, accounts, notifications, localisation, performance, support, MVP acceptance, documentation dependencies, coverage metrics and operational sustainability.
 
-This phase is a documentation, research and decision-readiness phase. It does not authorise implementation or change the existing map dependency. CMR Wiki and data research may continue independently. CMR Maps remains gated on completion and assessment of the FR map, source and licence review, a CMR-specific porting plan and explicit approval. CMR Navigation remains dependent on validated map topology and operational data.
+This phase is a documentation, research and decision-readiness phase. It does not authorise implementation. CMR Wiki, data research and independent CMR Maps architecture planning can proceed without waiting for FR. CMR Maps implementation still requires a separate owner-approved milestone, source and licence review, data strategy and acceptance plan. CMR Navigation remains dependent on validated map topology and operational data.
 
 Exit criteria:
 - The new specifications have been checked against existing canonical documents.
@@ -71,26 +72,23 @@ Exit criteria:
 - Keep historical and hypothetical infrastructure outside operational routing.
 - Prepare map-independent articles and timelines; map visualisation can be integrated later.
 
-## Phase 5 — Complete and assess the FR map
+## Phase 5 — Independent CMR Maps foundation
 
-- Continue detailed map development in the Flags Revamp project.
-- Complete the agreed FR map scope before starting the CMR map port.
-- Document its geometry, topology, rendering, editing, validation, performance and data dependencies.
-- Review source provenance, licence compatibility, maintainability and portability.
-- Define a CMR-specific porting plan and regression suite.
-- Obtain explicit project-owner approval to begin the port.
+- Approve a bounded CMR Maps implementation milestone separately from this roadmap.
+- Establish MapLibre-based web and native rendering proofs of concept.
+- Establish PostgreSQL/PostGIS schema, spatial indexing, coordinate-reference and temporal-data foundations.
+- Define the original-source geographic data pipeline, licence register and geometry validation workflow.
+- Evaluate vector-tile generation and delivery, offline packaging and map update mechanisms.
+- Validate road, pedestrian and cycling topology independently of rendering.
+- Reuse suitable FR source datasets or research only after provenance, licence, accuracy and suitability checks. Do not port the FR renderer.
 
-CMR Wiki and approved data-research work may continue during this phase. Do not divert FR work into premature CMR map integration.
+## Phase 6 — CMR Maps coverage and integration
 
-## Phase 6 — CMR Maps port and integration
-
-- Port the completed FR map into the CMR Maps product under an approved architecture.
-- Adapt it to CMR canonical identifiers, geometry standards, source provenance and temporal model.
-- Preserve the FR project independently; avoid tightly coupling the two repositories.
-- Validate rendering, editing, geometry accuracy, network topology, accessibility, performance and data import.
-- Integrate Wiki entity links and map deep links.
-- Add operational, historical and What If? layers with strict separation.
-- Do not treat the port as complete until acceptance tests pass.
+- Build and validate Portuguese administrative geography and transport networks from suitable original sources.
+- Expand roads, junctions, pedestrian and cycling networks, rail, public transport, facilities and territorial layers.
+- Integrate the shared map component into CMR Wiki and other approved products.
+- Validate rendering, editing, geometry accuracy, network topology, accessibility, offline operation and performance across supported platforms.
+- Preserve operational, historical, proposed and hypothetical layers as distinct data states.
 
 ## Phase 7 — Detailed Portugal mapping and data validation
 
@@ -146,15 +144,15 @@ CMR Wiki and approved data-research work may continue during this phase. Do not 
 ## Dependencies and non-negotiable sequencing
 
 - CMR Data Foundation precedes production data modelling across products.
-- CMR Wiki does not depend on CMR Maps and may progress while FR map work continues.
-- CMR Maps port depends on completion, documentation, licence review and approval of the FR map.
+- CMR Wiki does not depend on CMR Maps and may progress independently.
+- CMR Maps is an independent implementation and does not depend on FR map completion. Reuse of FR source data is conditional on provenance, licence, accuracy and suitability checks.
 - Detailed routing depends on validated CMR network topology and mode-specific quality thresholds.
 - Navigation launch depends on reliable map coverage, routing, operational data and safety review.
 - Historical and hypothetical infrastructure must remain separate from operational routing at every stage.
 
 ## Aviation data research and integration
 
-Aviation coverage is a cross-cutting research stream within the existing products. Research Portuguese aerodrome and heliport inventories, official aeronautical information, airport operators, passenger flight data, regional and island air links, airport ground access and source licences. This work does not change the FR map completion and CMR Maps port dependency. Do not begin flight-feed integrations, licensed indoor mapping or operational aviation functions without separate approval and safety review. See section 38 of the Additional Mobility Services specification.
+Aviation coverage is a cross-cutting research stream within the existing products. Research Portuguese aerodrome and heliport inventories, official aeronautical information, airport operators, passenger flight data, regional and island air links, airport ground access and source licences. This research does not create a dependency on Flags Revamp or authorise CMR Maps implementation. Do not begin flight-feed integrations, licensed indoor mapping or operational aviation functions without separate approval and safety review. See section 38 of the Additional Mobility Services specification.
 
 ## Whole-network and territorial context coverage
 
@@ -164,7 +162,7 @@ Alongside transport inventories, research public-facing places and the territori
 
 CMR coverage is not limited to road geometry or transport modes. Research and documentation should account for roads, railways, public transport, aviation, ports, ferries, walking, cycling, micromobility, parking and logistics, together with the territorial context: land use, buildings, essential services, utilities at safe public levels, environment, hazards, population, housing, employment, industry, agriculture, tourism, public spaces and planning. Each mode has separate authority, operating rules, geometry, access controls, data quality and implementation gates.
 
-For Portugal, establish linked coverage inventories for transport facilities, services, interchanges, public destinations and relevant territorial datasets across mainland Portugal, the Azores, Madeira and Porto Santo. Use the cross-sector coverage matrix in `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`. Prioritise door-to-door connectivity and essential services, including healthcare, education, employment, tourism, freight and emergency response. Research and documentation can proceed while the FR map is being completed. CMR Maps implementation remains subject to the existing FR completion and approval dependency.
+For Portugal, establish linked coverage inventories for transport facilities, services, interchanges, public destinations and relevant territorial datasets across mainland Portugal, the Azores, Madeira and Porto Santo. Use the cross-sector coverage matrix in `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`. Prioritise door-to-door connectivity and essential services, including healthcare, education, employment, tourism, freight and emergency response. Research, documentation and CMR Maps architecture work can proceed independently of FR. CMR Maps implementation remains subject to its own project-owner approval and source, licence and quality gates.
 
 ## Environmental and specialist mobility research integration
 
