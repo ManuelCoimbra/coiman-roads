@@ -1,0 +1,166 @@
+# Portugal Territorial Data Inventory
+
+**Status: Initial source inventory and research plan. This is not a complete national dataset catalogue, a verified facility register or approval to ingest data.**
+
+## 1. Purpose
+
+This document identifies candidate Portuguese sources for CMR's wider territorial coverage. It extends beyond roads and aviation to settlements, buildings, essential services, land use, environment, hazards, utilities, economy, culture and public planning.
+
+The initial scope is mainland Portugal, all nine Azores islands, Madeira and Porto Santo. Every source must be assessed separately for geographic coverage, spatial resolution, temporal coverage, licence, access method, update cadence, completeness and suitability.
+
+## 2. Source discovery and reuse rules
+
+Use the following catalogues as discovery infrastructure:
+- **DGT Open Data Centre:** https://cdd.dgterritorio.gov.pt/
+- **DGT OGC API:** https://ogcapi.dgterritorio.gov.pt/
+- **SNIG and the National Geographic Data Register:** https://snig.dgterritorio.gov.pt/
+- **dados.gov.pt:** https://dados.gov.pt/
+- **iGEO:** https://igeo.pt/
+- **INE:** https://www.ine.pt/
+
+DGT states that geographic information downloaded from its Open Data Centre is made available under CC BY 4.0, with attribution to DGT. Check the individual dataset record and terms before use. The DGT OGC API currently exposes selected collections, not necessarily every dataset in the catalogue.
+
+SNIG is a metadata catalogue, not a blanket open licence. It can contain open, restricted, licensed, public-sector and privately produced records. A WMS/WFS/OGC viewing endpoint does not by itself grant download, republication, caching or derivative-work rights.
+
+dados.gov.pt distinguishes open data from information that is merely publicly accessible. Public data is not automatically reusable. Record the licence and any conditions for each exact resource, not just the portal or publisher.
+
+## 3. Initial candidate source register
+
+| Domain | Candidate source or dataset | Current evidence and limitations | Initial CMR use |
+|---|---|---|---|
+| Administrative boundaries | DGT CAOP via Open Data Centre and OGC API | DGT identifies CAOP among available OGC API collections. Verify current version, geometry, effective date and island coverage. | Canonical administrative geometry and identifiers. |
+| Addresses and buildings | DGT, SNIG, INSPIRE high-value datasets; INE Census 2021 building tables | EU high-value geospatial themes include administrative units, geographical names, addresses, buildings and cadastral parcels. INE building tables are statistical aggregates, not an address or building-footprint register. | Discover address/building datasets. Keep statistical aggregates separate from individual building geometry. |
+| Land use | DGT COS2025 and SMOS | DGT published COS2025 in October 2026. COS is vector reference land-use mapping, with 0.5 ha minimum mapping unit and a 3 to 5 year update cycle. Verify exact geographic coverage and individual licence. | Land-use context and long-term territorial change. |
+| Annual land-cover context | DGT COSc | COSc is a 10 m raster product with annual updates. It describes the observed land cover for a particular year and is not a replacement for structural land-use COS. | Recent change/context layer, with year and classification caveats. |
+| Built-up areas | DGT Carta de Áreas Edificadas 2018 | The catalogue describes mainland Portugal coverage and categories for clusters of 10 or more residential buildings, dispersed/isolated areas and non-residential areas. The dataset record was updated in December 2026. | Settlement and built-up context, not a building-by-building footprint layer. |
+| Population and housing | INE Census 2021 and current statistical tables | Population and building tables are available with CC BY 4.0 in dados.gov.pt. Many are decennial and aggregated by statistical or administrative geography. | Dated statistical context. Do not present 2021 counts as live population. |
+| Healthcare | INE health-centre and hospital statistics; municipal facility datasets; official SNS/ULS directories | INE tables describe counts and service characteristics by geography, not necessarily exact facility locations. Lisbon and Águeda examples demonstrate local georeferenced records, but local datasets do not establish national completeness. | Facility discovery, identity, services and public access after validation. |
+| Education | DGEEC/INE statistics; TML georeferenced AML education equipment; municipal school datasets | National statistical tables may be aggregated. TML lists georeferenced education facilities for AML, but its dataset licence is unspecified. A Cascais school dataset is archived and should not be treated as current. | School register assembled from authoritative, current, reusable records. |
+| Social support | Carta Social and municipal social-network datasets | A Cascais Carta Social dataset is georeferenced and marked CC BY 4.0, but its data period is August 2022 to October 2023 and update information needs checking. It is not a national register. | Identify local social facilities and services, with dates and validation. |
+| Protected areas | DGT/SNIT SRUP Protected Areas; ICNF datasets | The SRUP record covers mainland Portugal and states that legal geometry may be updated frequently. Some ICNF datasets have unspecified licences. | Legal protection and land-use restrictions after exact licence and legal-status checks. |
+| Flood risk | APA/SNIAmb flood-risk and hazard services | Public records identify national flood-risk products and map services, but some metadata records show unspecified licences and incomplete metadata. | Historical/planning hazard context, never a live flood warning. |
+| Water environment | APA, SNIRH and SNIAMB monitoring networks | Monitoring-station data and water-quality information are discoverable through official portals. Check the resource-level licence, measurement method, station status and timestamp. | Water bodies, monitoring stations and environmental observations. |
+| Forests and wildfire context | ICNF REFLOA, protected-area and forest datasets; ANEPC public information | Some ICNF records have unspecified licences. Coverage and update cadence vary by dataset. | Public forest/land-management context and verified hazard information. |
+| Weather and climate | IPMA | Official observations, forecasts and warnings are relevant, but each product has its own access, reuse, attribution and freshness terms. | Weather context and operational alerts through authorised feeds. |
+| Energy and charging | DGEG, ERSE, REN, E-REDES, Mobi.E and charging operators | Public reports and coverage data must be separated from sensitive network topology and operator-only telemetry. Charging-point availability and tariffs need current operator evidence. | Public energy context, charging locations, service availability and confirmed disruptions. |
+| Water and sanitation utilities | ERSAR and local water/sanitation operators | Regulatory indicators, operator territories and public service notices may be available at different levels. Do not infer a property connection from a service-area polygon. | Service territories, public indicators and confirmed interruptions. |
+| Telecommunications | ANACOM and operator coverage publications | Coverage maps and statistics may be modelled or aggregated. Verify resolution, methodology, date and licence. | General connectivity context, never individual subscription or precise network infrastructure. |
+| Economy and employment | INE, Eurostat, IEFP, municipal open data and relevant public agencies | Often statistical or aggregated. Preserve reference period, classification and geographic unit. | Employment, activity and regional context. |
+| Agriculture and rural land | DGT, INE, IFAP, DGADR and agricultural authorities | Parcel-level data may be protected or restricted. Public statistics and broad land-use layers are preferable. | Rural economy and land-use context, without exposing personal landholder data. |
+| Tourism, culture and heritage | Turismo de Portugal, regional tourism bodies, DGPC, municipalities and public cultural institutions | Public directories and heritage records differ in licence, detail and update frequency. | Public destinations, heritage records, opening information and access routes. |
+| Public spaces and recreation | Municipal GIS, DGT, ICNF and public facility datasets | Municipal coverage and data models vary. Verify public access, seasonal restrictions and maintenance status. | Parks, beaches, sports facilities, trails and public spaces. |
+| Planning and public works | DGT/SNIT, municipal planning systems, public procurement and competent project authorities | Legal plans, draft plans, public consultations, permits and construction status are different evidence types. | Proposed, approved, funded, under-construction and completed states with dates. |
+| Aviation | NAV Portugal eAIP/eVFR, ANAC, ANA, SATA and DGT transport layers | The aviation plan documents eAIP copyright restrictions. Public access to a document does not authorise copying or redistribution. | Independently sourced facility register and verified service/access data. |
+| Maritime and ports | DGRM, port authorities, Docapesca, municipal and regional authorities | Distinguish commercial ports, fishing ports, marinas, ferry terminals, naval facilities and private access. Check exact licences and operational feeds. | Facility, service, access and intermodal records. |
+
+## 4. Important dataset distinctions
+
+### DGT COS and COSc
+
+COS is the structural land-use reference product. DGT describes COS as vector data, with a 0.5 ha minimum mapping unit and a 3 to 5 year update cycle. COSc is an annual 10 m raster land-cover product. It represents the observed cover in a given year and must not be interpreted as the legal or planned land use of a parcel.
+
+COS2025 was announced in October 2026. Verify the downloadable resource, licence, class schema, geographic extent and any changes to previous versions before importing it.
+
+### INE statistics versus facility locations
+
+INE tables can provide valuable counts, population, housing and service indicators by statistical geography. A count of hospitals or schools in a municipality does not identify their exact entrances, coordinates, opening status or services. CMR must not turn an aggregated count into a fabricated point map.
+
+### Local datasets versus national coverage
+
+A municipal dataset can be excellent evidence for that municipality. It does not establish national coverage. Preserve its exact spatial extent and publisher. Combine local sources only after entity matching, duplicate resolution, licence checks and freshness review.
+
+### Protected areas and hazards
+
+Legal protection boundaries, historical hazard zones, modelled susceptibility, forecasts, active warnings and observed incidents are different data types. Keep their legal and temporal meaning separate. A static flood-risk polygon must never be shown as proof of a current flood.
+
+## 5. Geographic completeness matrix
+
+Audit each domain independently across:
+- Mainland Portugal, by municipality and parish.
+- Azores, by island and municipality.
+- Madeira, including Porto Santo.
+- Urban, peri-urban, rural, remote, coastal, mountain and border areas.
+
+For each domain and geography, record:
+- Dataset and publisher.
+- Source identifier and exact resource URL.
+- Licence and attribution.
+- Geographic and temporal coverage.
+- Spatial resolution and coordinate reference system.
+- Publication date, effective date and retrieval date.
+- Update frequency and last successful refresh.
+- Completeness and known omissions.
+- Access method, format and technical constraints.
+- Confidence, verification method and responsible reviewer.
+- Whether public display, caching, redistribution and derivative use are allowed.
+
+Use explicit states: not researched, source identified, licence unclear, access tested, coverage assessed, accepted for use, rejected, stale, incomplete and requires institutional clarification. Never convert an empty cell into a claim that no facility or feature exists.
+
+## 6. Entity validation and integration
+
+Before importing a source:
+1. Read the metadata and the licence for the exact resource.
+2. Check the data dictionary, geometry type, coordinate system and temporal meaning.
+3. Compare geographic extent against the CMR coverage boundary.
+4. Identify whether the source describes a place, organisation, service, legal zone, statistical unit, observation or event.
+5. Match records against existing CMR entities using stable identifiers and reviewed matching rules.
+6. Keep conflicting records and their provenance. Do not overwrite an authoritative value with an unverified match.
+7. Validate public entrance and access separately from the facility's approximate centroid.
+8. Record the source version, import date, transformation and review history.
+9. Set a refresh schedule appropriate to the source, not a generic schedule for all datasets.
+10. Reject or quarantine records whose licence, provenance, accuracy or meaning cannot be established.
+
+## 7. Priority order
+
+1. **Foundation:** CAOP, settlement names, address/building source discovery, statistical boundaries and source metadata.
+2. **Essential services:** healthcare, education, social support, civic services, emergency-service public locations and accessibility.
+3. **Land and environment:** COS2025, COSc, built-up areas, terrain, water, protected areas and flood-risk layers.
+4. **Utilities:** public service territories, charging infrastructure, published coverage and confirmed service notices.
+5. **Economy and destinations:** employment, agriculture, industry, commerce, tourism, culture and recreation.
+6. **Planning and change:** public plans, consultations, works, proposed projects and verified completion.
+7. **Regional completion:** close gaps across islands, rural areas, border areas and smaller municipalities.
+
+Priorities do not imply that every dataset is already reusable or available for every region.
+
+## 8. Institutional contact triggers
+
+Do not contact organisations simply because they publish data through a portal. First exhaust available open datasets and document the precise gap.
+
+Potential future contacts include:
+- DGT for address/building resources, COS products, administrative geography, OGC access or reuse clarification.
+- INE and DGEEC for statistical definitions, geographic breakdowns and data interpretation.
+- SNS, ULS and health authorities for current facility identity, public entrances, service availability and accessibility.
+- Education authorities and municipalities for school locations, campuses, opening information and public access.
+- GEP/MTSSS and municipalities for social-service facility registers.
+- APA, ARH and SNIRH for environmental and water monitoring feeds or finer-resolution data.
+- ICNF and ANEPC for authorised public hazard, forest and civil-protection information.
+- IPMA for forecast, warning and observation feeds and their reuse conditions.
+- ERSAR, water operators, ERSE, DGEG, REN, E-REDES and energy operators for public service territories and confirmed outage notices.
+- ANACOM and telecommunications operators for public coverage data and methodology.
+- Turismo de Portugal, heritage bodies, port authorities, airports, universities and large campuses for facility-level information, indoor maps and service feeds.
+- NAV Portugal and other aviation rights holders where protected aeronautical material or derived data requires written permission.
+
+When a specific gap requires contact, prepare the organisation, department, dataset or permission requested, intended use, affected CMR products, redistribution needs, update expectations and exact questions. The project owner will send the request. Do not contact third parties or represent CMR without explicit instruction.
+
+## 9. Sources and verification references
+
+- DGT Open Data: https://www.dgterritorio.gov.pt/dados-abertos
+- DGT Open Data Centre: https://cdd.dgterritorio.gov.pt/
+- DGT OGC API: https://ogcapi.dgterritorio.gov.pt/
+- DGT SMOS: https://smos.dgterritorio.gov.pt/
+- DGT COS2025 announcement: https://www.dgterritorio.gov.pt/carta-de-uso-e-ocupacao-do-solo-2025-esta-disponivel
+- DGT COScid 2018-2025 announcement: https://www.dgterritorio.gov.pt/coscid-versao-2018-2025-ja-esta-disponivel
+- SNIG: https://snig.dgterritorio.gov.pt/
+- SNIG high-value datasets: https://snig.dgterritorio.gov.pt/conjuntos-de-dados-de-elevado-valor
+- dados.gov.pt open-data guidance: https://dados.gov.pt/pt/recursos/como-usar-o-portal/sobre-dados-abertos
+- INE: https://www.ine.pt/
+- APA/SNIAmb: https://sniamb.apambiente.pt/
+- SNIRH: https://snirh.apambiente.pt/
+- IPMA: https://www.ipma.pt/
+- ICNF: https://www.icnf.pt/
+- ANEPC: https://prociv.gov.pt/
+- ANACOM: https://www.anacom.pt/
+- ERSAR: https://www.ersar.pt/
+- Turismo de Portugal: https://www.turismodeportugal.pt/
+
+The source catalogue is a starting point. Each dataset must be checked at the exact resource level before CMR accepts it.
