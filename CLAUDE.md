@@ -39,7 +39,7 @@ Product areas: CMR Wiki, CMR Maps, CMR Navigation, CMR What If? and CMR Those Ol
 The first planned release covers mainland Portugal, all nine islands of the Azores, Madeira and Porto Santo. Plan administrative coverage for municipalities and parishes. Do not expand the first-release scope without explicit project-owner approval.
 
 ## Core architecture principle
-All five product areas should ultimately share a common, traceable road database with stable identifiers and relationships. Database technology, application stack and hosting architecture are not approved. Research and compare options before recommending a selection.
+All five product areas should ultimately share a common, traceable multimodal mobility database with stable identifiers and relationships. Roads remain central, but the model must support mode-specific networks, scheduled services, facilities, transfers, access rules and operational states for rail, public transport, aviation, maritime, walking, cycling, freight and other documented modes. Do not force every mode into a road graph. Database technology, application stack and hosting architecture are not approved. Research and compare options before recommending a selection.
 
 ## Critical implementation gates
 - CMR Wiki is the first product development priority.
@@ -76,7 +76,7 @@ Do not start production integrations, paid API use, news monitoring or backgroun
 Keep administrative boundaries, settlement footprints and statistical areas distinct. Population requires a reference year and source. Preserve historical boundary versions. Closed and abandoned infrastructure must not appear as operational.
 
 ## CMR Those Old Times historical integrity
-Follow docs/THOSE_OLD_TIMES_SPECIFICATION.md. Keep historical states dated and separate from the current road network. Distinguish documented evidence, reconstruction and uncertainty. Never infer that a historical route is a currently operational road. Do not use historical geometry for active routing. Treat overseas territories and Spain as separate research/geographic scopes, not automatic extensions of the initial Portugal release.
+Follow docs/THOSE_OLD_TIMES_SPECIFICATION.md. Keep historical states dated and separate from current operational networks and services across every mode. Distinguish documented evidence, reconstruction and uncertainty. Never infer that a historical route, station, port, airport or service is currently operational. Do not use historical geometry or schedules for active routing. Treat overseas territories and Spain as separate research/geographic scopes, not automatic extensions of the initial Portugal release.
 
 ## CMR What If? separation
 Keep proposed, cancelled, delayed, modified and unbuilt infrastructure separate from operational infrastructure. Label material as documented, reconstructed or hypothetical. Preserve sources, dates, confidence and unresolved questions. Never include unbuilt road segments in active routing or present hypothetical signs as officially installed.
