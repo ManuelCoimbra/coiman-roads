@@ -271,3 +271,9 @@ Emergency and evacuation planning may reuse disruption, climate and network data
 ## Aviation and airport disruption coverage
 
 Extend disruption intelligence to passenger-facing flight and airport events from authorised sources, including delays, cancellations, diversions, terminal or gate changes, airport closure, published runway or facility restrictions, baggage disruption and airport ground-access problems. Preserve airline, airport, authority, news and user-report provenance as separate evidence classes. Distinguish scheduled, predicted, confirmed and observed states. Recalculate the complete journey when a flight or its ground connection changes. Never turn aviation notices into pilot instructions or flight-safety assessments. See section 38 of the Additional Mobility Services specification.
+
+## Cross-mode disruption coverage
+
+The disruption model must cover the complete journey across roads, rail, metro, bus, coach, ferry, passenger aviation, walking and cycling connections. Include flight cancellations, delays, diversions, airport and terminal closures, ferry cancellations, port restrictions, missed intermodal connections and disruption to airport or port ground access when authorised sources provide the information.
+
+A disruption to one mode may make a connection in another mode infeasible. Recalculate the complete itinerary while distinguishing protected connections from separate-ticket self-transfers. Keep official operator status, authority notices, forecast impact, news reports, user reports and AI inference separate. Never infer that a flight or ferry is operating normally because no alert is available.
