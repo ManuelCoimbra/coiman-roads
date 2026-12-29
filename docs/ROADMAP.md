@@ -127,7 +127,7 @@ Milestone IDs are stable references and do not encode the revised target year. A
 | 28-20 | Q2 2028 | Maps | Decide whether the map prototype is ready for a bounded regional pilot in 2029. |
 | 28-21 | Q2 2028 | Portugal coverage | Publish an internal coverage gap assessment across mainland, Azores and Madeira, identifying domain and source limitations. |
 | 28-22 | Q2 2028 | Navigation research | Define routing engine evaluation criteria and representative test journeys. Do not start operational navigation without validated topology. |
-| 28-23 | Q2 2028 | Annual review | Re-estimate 2029 Maps and Navigation milestones from prototype evidence, not from the original calendar alone. |
+| 28-23 | Q2 2028 | Annual review | Re-estimate the 2028–2029 Maps and Navigation milestones from prototype evidence, not from the original calendar alone. |
 
 ### 2028–2029 — Expand Maps and validate Navigation
 
