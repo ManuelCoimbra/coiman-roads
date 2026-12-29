@@ -119,3 +119,11 @@ This specification is a design baseline for review. It is not a mandate to selec
 ## Aviation entity family
 
 Add aviation facilities to the shared entity model, including airports, aerodromes, airfields, heliports, helipads, seaplane facilities, runways, landing areas, terminals, taxiways, aprons, stands, operators, airlines and scheduled flight services. Use stable identifiers and typed relationships. A flight service is a scheduled multimodal connection between facilities, not a road-network edge or a geometric flight path. Preserve facility classification, access restrictions, certification status, operational periods and source provenance. Separate current, historical and proposed aviation assets. See section 38 of the Additional Mobility Services specification.
+
+## Multimodal services, transfers and network semantics
+
+The shared data foundation must model more than physically connected road segments. Support distinct network types for roads, rail, pedestrian paths, cycling, public transport, maritime routes, ferry services and scheduled passenger flights. Represent scheduled services as time-dependent connections between facilities, not as geometric road edges. A flight leg links an origin and destination aerodrome through a service record; it does not create a navigable surface path or public right of access.
+
+Use explicit transfer relationships between terminals, stations, stops, ferry berths, parking, pickup zones and public entrances. Transfer records need mode, direction, accessible path, minimum interchange time when officially published, CMR walking estimate, access restrictions, opening periods and source freshness. Preserve the difference between physical connectivity, scheduled service connectivity, ticket protection and a passenger's confirmed booking. Support freight and emergency-service relationships without exposing restricted operational details.
+
+The shared model must also connect transport facilities to administrative geography, settlements, hospitals, schools, employment areas, tourism destinations, logistics sites and essential services. Keep legal access, public access, operator permission and operational availability as separate properties.
