@@ -10,6 +10,11 @@
 5. Community contributions with traceable provenance and rights.
 
 ## Portugal research starting points
+
+## Cross-sector territorial source inventory
+
+Use `docs/PORTUGAL_TERRITORIAL_DATA_INVENTORY.md` as the working register for Portuguese datasets covering administrative geography, addresses, buildings, land use, population, housing, healthcare, education, social support, protected areas, flood risk, water, forests, weather, utilities, telecommunications, economy, agriculture, tourism, culture, public spaces and planning. It records source-level limitations and current evidence, including datasets that are only statistical aggregates, geographically limited, outdated or published with unclear licences. Do not treat portal presence as reuse permission.
+
 Investigate Infraestruturas de Portugal road-network datasets and infrastructure information; DGT LiDAR, terrain/surface models and orthophotos; the SNIG catalogue; official municipal and parish datasets; regional and island authorities; OpenStreetMap subject to ODbL compliance and independent validation; municipal parking datasets and operator feeds, including EMEL where applicable.
 
 These are research leads, not blanket approval to import every dataset. Confirm current coverage, version, licence, attribution and permitted derivative uses before adoption.
