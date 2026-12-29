@@ -160,3 +160,15 @@ Extend the current CMR Navigation and shared data requirements with airport/port
 Add public transport reliability analysis as a dedicated view within the existing Mobility Observatory. Add infrastructure lifecycle records as an extension of Infrastructure Monitor, with proposed/unbuilt assets remaining in What If? until verified operational. Reuse shared map, place, vehicle, disruption, parking and timetable entities. Do not create duplicate databases or new top-level CMR products.
 
 Detailed scope, data boundaries, safety and approval requirements are in `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md`. All are concept-stage proposals. Do not implement emergency dispatch, vehicle/infrastructure control, live occupancy, bookings, payments, location sharing or partner operations without authorised integrations and explicit project-owner approval.
+
+## Development dependencies and map-first constraint
+
+CMR Wiki and CMR Data Foundation can progress while the detailed Flags Revamp map is being completed. Wiki articles, structured records, source research and administrative geography must not depend on the detailed map renderer.
+
+CMR Maps porting is gated on completion and documentation of the FR map, licence and source compatibility review, a CMR-specific porting plan and explicit project-owner approval. The port must use CMR canonical entity identifiers and data standards. CMR Navigation depends on validated CMR map topology and suitable operational data.
+
+See the roadmap and CMR Data Foundation specification.
+
+## Advanced mobility systems
+
+The proposed Mobility Digital Twin, Network Change Intelligence, Climate and Network Resilience Atlas, Road Safety Observatory, Field Survey and Evidence Studio, Infrastructure Carbon and Circularity Ledger and Federated Mobility Data Exchange are documented in the Advanced Mobility Systems specification. They extend existing products and capabilities. They remain concept-stage and require separate research, validation and approval.
