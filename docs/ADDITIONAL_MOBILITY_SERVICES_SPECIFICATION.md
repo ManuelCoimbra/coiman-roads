@@ -799,3 +799,8 @@ Each benefit record must include:
 The toll credential model must distinguish device ownership from benefit eligibility. A valid electronic toll device does not itself establish entitlement to a regional or professional exemption. CMR may store a user's declared eligibility and verification status, but must not claim official approval unless the provider or competent authority confirms it.
 
 The Journey Costs specification owns calculation and price presentation. The Routing and Journey Engine applies verified rules to candidate routes. The Portugal Territorial Data Inventory maintains the legal and geographic source register. Do not create duplicate toll-account or eligibility databases.
+### 41.6 Scheduled 2027 correction for Moura and Barrancos
+
+The approved OE2027 amendment 2140C moves Moura and Barrancos from the A2 exemption area to the A6 exemption area, with the change scheduled for 1 January 2027. Until the final budget law and consolidated Article 203 are available in the Diário da República, CMR must mark this as approved and scheduled, not as an already active eligibility rule. Preserve the former boundary version for journeys before the effective date.
+
+Parliamentary amendment: https://app.parlamento.pt/webutils/docs/doc.pdf?Fich=92029537-54fd-48b9-8e5a-67e61385dcfe.pdf&Inline=true&path=6148523063484d364c793942556b356c6443397a6158526c63793959566b6c4a544556484c3039464c7a49794d6a63794d4449324d4449324d5441774f433951515338354d6a417a4e7a4a7a413d
