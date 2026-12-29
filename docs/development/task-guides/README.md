@@ -1,5 +1,7 @@
 # Claude Task Guides
 
+For model selection, reasoning effort, escalation and session handovers, see the [Claude Code model and effort workflow](../CLAUDE_CODE_MODEL_AND_EFFORT_WORKFLOW.md). This guide covers which project documents to load for a task.
+
 Use this file as a routing table. Do not load all documents listed here. Select the row that matches the current task and open only the listed canonical sources.
 
 | Task | Start with | Add only when relevant |
