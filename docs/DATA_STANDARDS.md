@@ -68,3 +68,11 @@ All CMR products must use canonical entity identifiers and a common evidence, ge
 CMR Wiki must remain usable without CMR Maps. The renderer is a consumer of approved geographic records, not the sole owner of infrastructure facts. CMR Maps must use the CMR Data Foundation when the completed FR map is ported. See the CMR Data Foundation specification for the proposed entity, identifier, temporal, geometry, evidence and interface model.
 
 Network Change Intelligence must not silently overwrite verified geometry. Automated change detection creates review candidates. Safety-critical topology, restrictions and accessibility links require human validation. Historical and hypothetical records remain outside operational routing.
+
+## Legal rule and project evidence integrity
+
+Represent road rules and restrictions with jurisdiction, competent authority, exact legal source, geographic scope, applicable road-user or vehicle classes, effective and expiry dates, exceptions, supersession history and last legal verification. Keep binding law, official orders, advisory guidance and CMR interpretation distinct. Never treat missing legal data as permission. Preserve the legal version applicable at the relevant date. Research applicable European exchange formats, including DATEX II and TN-ITS, without treating a data standard as a substitute for the authoritative legal instrument.
+
+For mobility datasets, assess coverage, feature and attribute completeness, positional accuracy, topology, freshness, source reliability, verification and licence status as separate quality dimensions. A single score must not conceal missing dimensions. Missing data is unknown, not confirmed absence. Automated validation creates review tasks and must not silently overwrite verified records.
+
+For projects and public works, preserve planned and actual dates, status history, source, responsible authority and documented changes. Distinguish proposed, approved, contracted, under construction, commissioned and operational states. Only verified operational assets may enter active routing.
