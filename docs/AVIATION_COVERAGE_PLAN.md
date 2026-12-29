@@ -25,6 +25,7 @@ This document is a research baseline. An entry in an aeronautical publication do
 
 Official starting points:
 - NAV Portugal AIS: https://ais.nav.pt/
+- NAV Portugal current eAIP downloads and amendment status: https://ais.nav.pt/eaip-downloads-en/
 - ANAC aerodromes and ultralight strips: https://www.anac.pt/VPT/GENERICO/AERODROMOSPISTASUL/Paginas/AerodromosePistasUL.aspx
 - ANAC aerodrome and heliport certification: https://www.anac.pt/vPT/Generico/AerodromosPistasUL/CertificacaodeAerodromoHeliporto/Paginas/Certificacaodeaerodromoheliporto.aspx
 - ANA: https://www.ana.pt/
@@ -65,7 +66,17 @@ For each CMR record, independently verify and separately store:
 
 A certification entry is not proof of scheduled passenger service. A published flight is not proof of a confirmed booking. A mapped facility is not proof of public access or landing permission.
 
-## 5. Inventory expansion beyond the eAIP index
+## 5. Open-data cross-checks and operator portfolios
+
+Use reusable geographic datasets to build an independent CMR inventory and cross-check facility coverage:
+- DGT's **Transport Networks of Mainland Portugal 1:200,000** dataset includes the railway network, road network, airports and maritime transport. The dataset was updated on 3 December 2026 and is published under CC BY 4.0. Its 1:200,000 scale is suitable for regional discovery and context, not detailed terminal, runway or approach mapping. Its metadata record reports missing temporal coverage and update-frequency fields. Verify the actual WMS/WFS or ATOM service, data version, completeness and geometry suitability before import.
+- DGT/SNIT's **SRUP Airports and Aerodromes** dataset covers aeronautical easements and public-law restrictions in mainland Portugal. Its metadata was updated on 6 March 2026 and identifies CC BY 4.0. The metadata record has missing resource links, documentation, temporal coverage and update frequency. Treat it as a discovery lead until the actual data service and current legal geometry are confirmed.
+- ANA's published airport portfolio lists ten Portuguese airports: Lisboa, Porto, Faro, Beja, Madeira, Porto Santo, Ponta Delgada, Santa Maria, Horta and Flores. This is ANA's own operating portfolio, not a complete list of Portuguese aerodromes or heliports.
+- ANAC publishes certification and approval responsibilities for aerodromes, heliports and ultralight strips, and a list of certified aerodrome flight-information service providers. Use these records to cross-check the authority and service status of individual facilities.
+
+Do not infer that a dataset's open licence covers unrelated AIP content, operator data, imagery, charts or airport plans. Record the licence and attribution separately for every source and every derived layer.
+
+## 6. Inventory expansion beyond the eAIP index
 
 The eAIP index is a starting point, not the complete CMR facility universe. Research and classify the following separately:
 - Approved ultralight strips and their current approval status.
