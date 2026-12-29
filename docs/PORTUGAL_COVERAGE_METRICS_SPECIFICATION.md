@@ -59,4 +59,4 @@ Coverage records must distinguish general toll-free sections, territorial reside
 - Effective-date, expiry and conditional-termination completeness.
 - Tariff and discount calculation validation status.
 
-Do not count an exemption as operationally supported merely because its law is documented. The required segment geometry, user/vehicle eligibility conditions, electronic-device enrolment process and current tariff logic must also be represented and tested. Keep mainland and regional coverage separate where relevant. Preserve historical snapshots when legal scope changes.
+Do not count an exemption as operationally supported merely because its law is documented. The required segment geometry, user/vehicle eligibility conditions, electronic-device enrolment process and current tariff logic must also be represented and tested. Track the A41/CREP heavy-vehicle exemption separately from the former temporary suspension, and track the A19/A8 classes 3 and 4 suspensions separately. Keep mainland and regional coverage separate where relevant. Preserve historical snapshots when legal scope changes.
