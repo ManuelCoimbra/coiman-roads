@@ -594,3 +594,11 @@ Navigation clients may expose safe controls for the user's authorised media serv
 Navigation guidance has priority over entertainment audio. Safety-critical manoeuvres, hazard alerts and emergency instructions must remain intelligible. Apply configurable ducking or pause behaviour where platform APIs permit. Never allow entertainment controls or visual browsing to distract a driver. Detailed browsing, queue management, event discovery and guide selection belong in parked or passenger contexts.
 
 Road-trip experiences may connect scenic routes with verified viewpoints, heritage places, local events and optional audio guides. Location-triggered playback must be opt-in, explain its trigger radius and behaviour, avoid repeated interruptions, and stop or defer when navigation or safety context requires. Offline audio is limited to content whose rights explicitly permit local storage and offline playback.
+
+## Journey wellbeing and health information while driving
+
+Navigation may connect to Journey Wellbeing for configurable break reminders, suitable rest-stop discovery, sensory preferences, passenger comfort, low-stress routing and optional journey recovery features. Health information while driving is owned by `docs/HEALTH_AND_MEDICAL_DEVICE_INTEGRATION_SPECIFICATION.md`.
+
+The proposed Driver Health Audio Bridge must use authorised source data, concise user-configured announcements and platform-supported audio focus or ducking. Source-originated urgent alerts must remain distinguishable from CMR reminders. Navigation, hazard and emergency audio retains priority. Do not assume a dedicated health dashboard is eligible for Android Auto, Android Automotive OS or CarPlay. Do not require visual interaction while moving.
+
+The two linked specifications own the detailed feature inventories, safety boundaries, evidence limitations and acceptance criteria.

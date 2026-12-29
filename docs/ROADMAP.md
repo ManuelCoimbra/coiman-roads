@@ -177,3 +177,11 @@ This work belongs within the existing environmental, infrastructure, navigation,
 Add the entertainment and audio experience as a cross-product capability, not a prerequisite for the core mapping or navigation engine. Early work is limited to the canonical data model, source and rights register, event discovery requirements, provider capability assessment and user-experience design. Later work may add authorised provider hand-off, original or licensed audio guides, radio directories and road-trip experiences after platform, accessibility, privacy and legal validation.
 
 Prioritise Portuguese event and cultural coverage using sources with clear reuse terms. Validate source coverage across mainland Portugal, the Azores and Madeira. Do not assume a national feed is complete. Streaming playback, paid provider APIs, content hosting, public performance, offline distribution and ticket transactions remain separate approval gates. Navigation safety and vehicle-platform restrictions apply throughout.
+
+## Journey wellbeing and health integration
+
+Add Journey Wellbeing as a cross-product capability spanning rest and fatigue preferences, passenger comfort, sensory accessibility, entertainment, attention management and journey continuity. Use `docs/JOURNEY_WELLBEING_EXPERIENCE_SPECIFICATION.md` as its canonical owner.
+
+Add Health and Medical Device Integration as a separate cross-product capability for authorised health data, chronic-condition support, medical-device notifications, medication organisation, mental wellbeing and the Driver Health Audio Bridge. Use `docs/HEALTH_AND_MEDICAL_DEVICE_INTEGRATION_SPECIFICATION.md` as its canonical owner.
+
+These capabilities may be researched and designed alongside the existing products. Initial technical feasibility should use synthetic health data and validate the audio bridge before any live medical-device integration. Manufacturer access, platform eligibility, privacy, security, accessibility, clinical and regulatory reviews are prerequisites for higher-risk work. Concept approval does not authorise production integrations, background collection or release.

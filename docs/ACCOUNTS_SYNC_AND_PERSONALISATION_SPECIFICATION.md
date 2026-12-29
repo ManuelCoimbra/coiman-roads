@@ -37,3 +37,9 @@ Personalise route and interface preferences only from explicit settings or permi
 ## 9. Dependencies
 
 Depends on Security and Privacy, Notifications, Offline, UX, Data Foundation and external credential governance. Identity provider, account architecture, retention and hosting decisions require separate approval.
+
+## Health profiles and permissions
+
+Health preferences and device connections must be separate from general account identity, saved journeys and vehicle profiles. Support local-only use where practical. Each connected source and data category requires a separate permission scope, clear purpose, review and revocation path.
+
+Health data synchronisation must be off by default and separately opt-in. Care-partner access must be explicit, scoped, time-limited where appropriate and revocable. Shared-device and passenger contexts must not expose one person's health data to another. See `docs/HEALTH_AND_MEDICAL_DEVICE_INTEGRATION_SPECIFICATION.md`.

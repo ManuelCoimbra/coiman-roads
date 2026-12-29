@@ -61,3 +61,11 @@ Periodically check internal links, duplicate headings, broken anchors, orphan do
 ## 7. Language policy
 
 Technical specifications and architecture decision records remain in English. Public project summaries should be maintained in English and European Portuguese. The selected programming languages, frameworks and platform responsibilities are owned by PLATFORM_ARCHITECTURE_AND_API_CONTRACTS_SPECIFICATION.md. Translation parity is a tracked quality requirement, not a reason to duplicate every technical specification.
+
+## Journey wellbeing and health integration ownership
+
+- `JOURNEY_WELLBEING_EXPERIENCE_SPECIFICATION.md` is the canonical owner for rest and fatigue preferences, passenger comfort, sensory experience, low-stress journeys, entertainment continuity, driver interaction quality and journey recovery.
+- `HEALTH_AND_MEDICAL_DEVICE_INTEGRATION_SPECIFICATION.md` is the canonical owner for health-device adapters, health observations, source provenance, diabetes and other chronic-condition integrations, medication organisation, mental wellbeing, care partners, health audio and medical/regulatory boundaries.
+- Navigation owns route execution and driver-safe interaction. Entertainment owns media-provider and content rights. Notifications owns delivery preferences and event handling. Security owns health-data privacy and consent controls. Accounts owns profile and synchronisation boundaries. Accessibility owns inclusive interaction requirements.
+- Do not duplicate health observation schemas or clinical boundaries in domain specifications. Link to the health specification.
+- Concept approval does not authorise implementation, production integrations, background collection, clinical claims, paid services or release.

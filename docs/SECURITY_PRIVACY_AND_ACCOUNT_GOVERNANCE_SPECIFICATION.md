@@ -55,3 +55,11 @@ No production release involving accounts or personal data without a documented t
 ## 11. Dependencies
 
 Applies across all CMR specifications. It complements, rather than replaces, source licensing, domain safety and data-governance rules.
+
+## Health and medical information
+
+Health observations, medical-device events, chronic-condition preferences and medication schedules are sensitive data. Apply granular source permissions, purpose limitation, local-first processing where practical, encryption, access controls, retention limits, export and deletion controls, and consent withdrawal.
+
+Do not synchronise health data by default. Keep health information separate from public Wiki, map and contribution records. Do not use it for advertising, unrelated profiling or sale. Protect lock-screen and shared-vehicle notifications. Review GDPR special-category data obligations and whether a Data Protection Impact Assessment is required before processing.
+
+Manufacturer credentials must never be embedded in client applications or stored as plain text. Prefer authorised APIs and platform health frameworks. Do not use undocumented interfaces as production dependencies. See `docs/HEALTH_AND_MEDICAL_DEVICE_INTEGRATION_SPECIFICATION.md`.

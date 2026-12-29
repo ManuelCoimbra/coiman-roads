@@ -125,3 +125,11 @@ O inventário de instalações de aviação em Portugal está em `docs/AVIATION_
 ## Contexto territorial e serviços essenciais
 
 A especificação transversal define a cobertura de uso do solo, edifícios, serviços essenciais, serviços de utilidade pública, ambiente, riscos, economia, turismo, habitação, espaços públicos e planeamento: [Contexto Territorial e Serviços Essenciais](docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md). O CMR limita-se à informação de interesse público e ao acesso aos lugares. Não publica dados pessoais nem detalhes sensíveis de infraestruturas críticas.
+
+## Bem-estar em viagem e integração de saúde
+
+O CMR prevê funcionalidades transversais de bem-estar em viagem, incluindo pausas, conforto dos passageiros, acessibilidade sensorial, gestão de áudio e continuidade da viagem. Prevê também uma capacidade separada para integrar dados e alertas de dispositivos médicos autorizados, com uma primeira avaliação centrada numa ponte de áudio de saúde e na monitorização da glicose.
+
+O CMR não substitui os ecrãs principais dos dispositivos médicos, não diagnostica doenças, não recomenda tratamentos e não altera as definições dos dispositivos. As integrações dependem de autorização das fontes, compatibilidade das plataformas e avaliações de privacidade, segurança e regulamentação.
+
+Consultar [Experiência de Bem-estar em Viagem](docs/JOURNEY_WELLBEING_EXPERIENCE_SPECIFICATION.md) e [Integração de Saúde e Dispositivos Médicos](docs/HEALTH_AND_MEDICAL_DEVICE_INTEGRATION_SPECIFICATION.md).
