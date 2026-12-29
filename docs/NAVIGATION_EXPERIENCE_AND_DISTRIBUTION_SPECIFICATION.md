@@ -566,3 +566,22 @@ Air routes are not road-network edges. CMR Navigation provides ground guidance t
 ## Territorial destination context
 
 Navigation destination records should use the canonical place, service, access, environment and opening-information model in `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`. Guide users to verified public entrances and access paths for essential services, public buildings, campuses, workplaces, tourism and recreation destinations. Do not infer access rights or personal eligibility.
+
+## Feature-level platform support for environmental and specialist mobility capabilities
+
+The platform model remains defined by this specification. The following matrix clarifies how the newly documented capability extensions should be exposed across existing CMR clients. “Car companion” means concise, driving-safe information only. Detailed analysis and editing must not be presented for interaction while driving.
+
+| Capability | Phone | Tablet | Car display | Web | Desktop |
+|---|---|---|---|---|---|
+| Air-quality exposure | Full | Full | Relevant route or destination alert | Full | Full |
+| Environmental-noise exposure | Full | Full | Optional route preference summary | Full | Full |
+| Pedestrian thermal comfort and shade | Full | Full | Relevant walking-transfer summary | Full | Full |
+| Drainage assets and flood impacts | Full | Full | Verified hazard and closure alerts | Full | Full |
+| Roadside vegetation management | Full | Full | Verified obstruction alerts | Full | Full |
+| School streets and school access | Full | Full | Active access restrictions | Full | Full |
+| Cycling-network quality | Full | Full | Relevant road-sharing context | Full | Full |
+| Shared micromobility operations | Full | Full | Nearby legal transfer or parking context | Full | Full |
+| Urban freight consolidation | Full | Full | Commercial routing and delivery access | Full | Full |
+| Ferry reliability | Full | Full | Sailing and connection status | Full | Full |
+
+“Full” describes the intended product capability on that form factor, not a promise that every source or function is available on every device. Source coverage, permissions, hardware capability, user role and operational context still apply. Android Auto, Android Automotive OS and Apple CarPlay must follow their respective platform interaction and distraction rules. Do not expose professional asset editing, complex map analysis or administrative workflows on a moving-vehicle display.
