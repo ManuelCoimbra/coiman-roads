@@ -765,15 +765,27 @@ Legal sources:
 - https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2024-875716621
 - https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096
 
-### 41.3 Temporary heavy-vehicle suspensions
+### 41.3 Temporary heavy-vehicle suspensions on A19 and A8
 
-Article 204 of Law 73-A/2025 suspends toll collection for heavy vehicles:
-- On the A41, until completion of the specified traffic study.
-- On the A19 between São Jorge and Leiria Sul, and on the A8 between Leiria Sul and Pousos, until completion of the study concerning traffic effects around the Batalha Monastery.
+Article 204 of Law 73-A/2025, clarified by Law 6/2026, suspends toll collection for heavy vehicles in toll classes 3 and 4 on:
+- A19 between São Jorge and Leiria Sul.
+- A8 between Leiria Sul and Pousos.
 
-These suspensions must retain their temporary legal status and conditional end event. Do not present them as permanent toll-free roads. Do not infer eligibility solely from a vehicle's displayed toll class; apply the statutory definition of heavy vehicle.
+The suspension remains conditional on completion of the study concerning traffic effects around the Batalha Monastery. It is not a general exemption for light vehicles or all sections of either motorway. Preserve the exact segment geometry, statutory vehicle classes, study status and conditional end event.
 
-Legal source: https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096
+Legal sources:
+- https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096
+- https://diariodarepublica.pt/dr/detalhe/lei/6-2026-1058701611
+
+### 41.4 A41/CREP heavy-vehicle toll exemption
+
+Decree-Law 155-A/2026 establishes a toll exemption on all sub-sections of the A41/IC24 CREP in the Freixieiro (A28/A41) to Ermida (A41/A42) and Ermida (A41/A42) to Picoto (IC2) sections.
+
+It applies to heavy vehicles with at least three axles and a height, measured vertically at the first axle, of at least 1.1 metres. It entered into force on 15 September 2026.
+
+This regime replaced the temporary A41 suspension under Article 204 of Law 73-A/2025. The earlier suspension ceased when Decree-Law 155-A/2026 entered into force. Keep the current exemption distinct from the former temporary suspension and from the separate VCI heavy-goods-vehicle circulation restriction.
+
+Legal source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-a-2026-1153967375
 
 ### 41.4 Professional transport reductions
 
