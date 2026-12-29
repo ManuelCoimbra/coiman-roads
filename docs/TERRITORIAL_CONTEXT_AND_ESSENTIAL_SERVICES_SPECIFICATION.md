@@ -186,7 +186,9 @@ Potential contact triggers in Portugal include:
 
 For each future contact, identify the organisation and responsible department, exact dataset or permission requested, intended CMR use, affected product, display or redistribution needs, update frequency, attribution, technical format and required licence or written authorisation.
 
-Do not send requests or represent CMR to third parties without the project owner's explicit instruction. No outreach is needed merely to keep researching public open datasets. When a specific gap makes contact necessary, prepare a concise explanation, contact route, specific questions and ready-to-send draft for the project owner to send.
+The operational correspondence register, status vocabulary, contact priorities and draft-approval sequence are maintained only in section 15 of `docs/PORTUGAL_TERRITORIAL_DATA_INVENTORY.md`. This specification defines the policy and contact triggers; it must not maintain a duplicate register.
+
+Do not send requests or represent CMR to third parties without the project owner's explicit instruction. No outreach is needed merely to keep researching public open datasets. When a specific gap makes contact necessary, prepare a concise explanation, contact route, specific questions and ready-to-send draft for the project owner to review and send. The owner may explicitly authorise another sender. No message is sent automatically.
 
 ## 19. Portugal coverage and international expansion
 
@@ -194,7 +196,10 @@ Initial scope remains mainland Portugal, all nine Azores islands, Madeira and Po
 
 ## 20. Relationship to other CMR documents
 
-This document owns the cross-sector territorial-context model. Domain-specific requirements remain in:
+This document owns the cross-sector territorial-context model and institutional-cooperation policy. Dataset-by-dataset findings and correspondence operations are owned by the Portugal Territorial Data Inventory. The research index links to those records and must not duplicate them. Domain-specific requirements remain in:
+- PORTUGAL_TERRITORIAL_DATA_INVENTORY for Portuguese dataset findings, source-readiness assessments, unresolved permissions and provider correspondence workflow.
+- RESEARCH_AND_DATA_SOURCES for concise research navigation and source categories.
+- PORTUGAL_COVERAGE_PLAN for geographic coverage goals and completeness criteria.
 - PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION for settlements, places and public transport.
 - MAP_SPECIFICATION for map geometry and visual representation.
 - CMR_DATA_FOUNDATION_SPECIFICATION for identities, relationships and temporal data.
