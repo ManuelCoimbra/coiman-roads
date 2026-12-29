@@ -22,3 +22,10 @@ Future parking discovery may rank options by availability, price, restrictions, 
 
 ## Data acquisition
 Investigate municipal, operator and sensor feeds. Lisbon EMEL datasets may be a useful initial research source for static regulated parking and on-street spaces, subject to current availability and licence review. Do not promise live occupancy without a dependable operational feed.
+## Kerbside and curbside rules
+
+Extend parking records to regulated kerbside segments and individual bays where supported. Include loading zones, short-stay parking, resident/permit areas, taxi ranks, TVDE pickup/drop-off, accessible bays, bus stops, cycle lanes, delivery areas, school drop-off zones and temporary restrictions.
+
+Each rule needs geometry, road side, permitted vehicle/user category, days and hours, maximum duration, payment or permit requirement, effective dates, source and verification. Keep static legal rules separate from live occupancy. An empty kerb is not evidence that parking is legal. Navigation must use the correct access side and must not advise enforcement evasion.
+
+Research municipal rules individually. Do not assume a rule or permit from one municipality applies elsewhere. Link curbside segments to the shared road and parking entities rather than creating a separate parking map.
