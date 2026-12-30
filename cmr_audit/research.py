@@ -43,15 +43,19 @@ def validate(data, profile=None):
     if profile is None:
         profile = profile_for_register(data)
     units = profile["administrative_units"]
-    categories = {item["id"]: item["name"] for item in profile["categories"]}
+    unit_field = profile.get("register_unit_field", "administrative_units")
+    source_unit_field = profile.get("source_unit_field", "administrative_units")
+    assessment_unit_field = profile.get("assessment_unit_field", "administrative_unit")
     unit_label = profile.get("administrative_unit_label", "administrative unit")
+    categories = {item["id"]: item["name"] for item in profile["categories"]}
     errors, warnings = [], []
     if data.get("schema_version") != 1:
         errors.append("schema_version must be 1.")
     if data.get("region") != profile.get("region"):
         errors.append(f"region must be {profile.get('region')}.")
-    if data.get("municipalities") != units:
-        errors.append(f"municipalities must match the canonical ordered list of {len(units)}.")
+    if data.get(unit_field) != units:
+        field_label = "municipalities" if unit_field == "municipalities" else unit_field
+        errors.append(f"{field_label} must match the canonical ordered list of {len(units)}.")
     cats = data.get("categories")
     if not isinstance(cats, list):
         errors.append("categories must be an array.")
@@ -72,7 +76,7 @@ def validate(data, profile=None):
         errors.append("assessments must be an array.")
         assessments = []
     by_id = {}
-    required = {"id", "title", "publisher", "url", "municipalities", "categories", "source_type", "checked_on"}
+    required = {"id", "title", "publisher", "url", source_unit_field, "categories", "source_type", "checked_on"}
     for index, source in enumerate(sources, 1):
         label = f"source[{index}]"
         if not isinstance(source, dict):
@@ -96,9 +100,9 @@ def validate(data, profile=None):
             errors.append(f"{label} title and publisher must not be empty.")
         if not isinstance(source["source_type"], str) or source["source_type"] not in SOURCE_TYPES:
             errors.append(f"{label}.source_type is invalid.")
-        ms, cs = source["municipalities"], source["categories"]
+        ms, cs = source[source_unit_field], source["categories"]
         if not isinstance(ms, list) or not ms or any(not isinstance(m, str) or (m not in units and m != "*") for m in ms):
-            errors.append(f"{label}.municipalities is invalid.")
+            errors.append(f"{label}.{source_unit_field} is invalid.")
         if not isinstance(cs, list) or not cs or any(not isinstance(c, str) or c not in categories for c in cs):
             errors.append(f"{label}.categories is invalid.")
         for field in DATES:
@@ -123,7 +127,7 @@ def validate(data, profile=None):
         status = source.get("operational_status", "unknown")
         if not isinstance(status, str) or status not in STATUSES:
             errors.append(f"{label}.operational_status is invalid.")
-    required_assessment = {"municipality", "category", "evidence", "source_ids", "reviewed_on", "search_scope"}
+    required_assessment = {assessment_unit_field, "category", "evidence", "source_ids", "reviewed_on", "search_scope"}
     seen = set()
     for index, assessment in enumerate(assessments, 1):
         label = f"assessment[{index}]"
@@ -134,7 +138,7 @@ def validate(data, profile=None):
         if missing:
             errors.append(f"{label} missing: {', '.join(sorted(missing))}.")
             continue
-        unit, category = assessment["municipality"], assessment["category"]
+        unit, category = assessment[assessment_unit_field], assessment["category"]
         if unit not in units:
             errors.append(f"{label} has unknown {unit_label}: {unit}.")
         if not isinstance(category, str) or category not in categories:
@@ -159,7 +163,7 @@ def validate(data, profile=None):
                 errors.append(f"{label} references unknown source: {source_id}.")
             elif isinstance(category, str) and category not in source.get("categories", []):
                 errors.append(f"{label} source {source_id} is not tagged for {category}.")
-            elif isinstance(unit, str) and unit not in source.get("municipalities", []) and "*" not in source.get("municipalities", []):
+            elif isinstance(unit, str) and unit not in source.get(source_unit_field, []) and "*" not in source.get(source_unit_field, []):
                 errors.append(f"{label} source {source_id} does not cover {unit}.")
         if not valid_date(assessment["reviewed_on"]):
             errors.append(f"{label}.reviewed_on must use YYYY-MM-DD.")
@@ -171,17 +175,19 @@ def validate(data, profile=None):
 
 def gaps(data, profile=None):
     profile = profile or profile_for_register(data)
-    done = {(item.get("municipality"), item.get("category")) for item in data.get("assessments", []) if isinstance(item, dict)}
+    unit_field = profile.get("assessment_unit_field", "administrative_unit")
+    done = {(item.get(unit_field), item.get("category")) for item in data.get("assessments", []) if isinstance(item, dict)}
     return [(unit, category["id"]) for unit in profile["administrative_units"] for category in profile["categories"] if (unit, category["id"]) not in done]
 
 def render_matrix(data, profile=None):
     profile = profile or profile_for_register(data)
     categories = {item["id"]: item["name"] for item in profile["categories"]}
-    lookup = {(item["municipality"], item["category"]): "/".join(item["evidence"]) for item in data.get("assessments", [])}
+    unit_field = profile.get("assessment_unit_field", "administrative_unit")
+    lookup = {(item[unit_field], item["category"]): "/".join(item["evidence"]) for item in data.get("assessments", [])}
     title = f"Generated {profile.get('region', 'Research')} Research Coverage Matrix"
     if profile.get("profile_id") == "aml":
         title = "Generated AML Research Coverage Matrix"
-    lines = ["# " + title, "", "Generated from the structured register. Draft output only. It does not replace the canonical evidence matrix.", "", "| Municipality | " + " | ".join(categories.values()) + " |", "|---|" + "|".join("---:" for _ in categories) + "|"]
+    lines = ["# " + title, "", "Generated from the structured register. Draft output only. It does not replace the canonical evidence matrix.", "", "| " + profile.get("administrative_unit_label", "Administrative unit").title() + " | " + " | ".join(categories.values()) + " |", "|---|" + "|".join("---:" for _ in categories) + "|"]
     for unit in profile["administrative_units"]:
         lines.append("| " + unit + " | " + " | ".join(lookup.get((unit, category), "Not assessed") for category in categories) + " |")
     lines += ["", "Evidence: R exact dataset record, S public GIS service/layer, P official portal/category evidence, H historical/planning/secondary evidence, - no category-specific evidence recorded after a documented search. Not assessed is not evidence of absence.", ""]
