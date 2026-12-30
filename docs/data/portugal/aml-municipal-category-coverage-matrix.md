@@ -129,13 +129,14 @@ Do not downgrade or upgrade a cell based only on a catalogue mirror, search snip
 
 The initial source-discovery passes for Priority A, B and C are complete. The next phase is category-led and comparative, not another round of municipality-level portal discovery.
 
-1. Select one category with the largest regional evidence gap. Public toilets, drinking-water points and waste/recycling now have AML-wide category audits. Continue with public Wi-Fi, benches/shelters or pedestrian accessibility.
-2. Compare that category across all 18 municipalities before selecting a municipality for deeper technical inspection.
-3. Apply the same source-search checklist, evidence threshold and metadata fields in every municipality. Use the existing municipal audits as baseline evidence, then verify gaps and conflicting records.
-4. Rotate the municipal order between category audits so the same municipality does not repeatedly receive the deepest attention.
-5. Compare playgrounds, parks, trees, public services, parking and emergency facilities in subsequent category passes.
-6. Reconcile municipal findings with national and AML-wide sources. The AML Região Inteligente partnership covers 14 municipalities, so record the four municipalities outside that partnership separately; do not assume a regional platform provides complete public datasets.
-7. Publish a dated coverage summary only when its denominator, evidence threshold and known gaps are explicit.
+1. The AML-wide audits now cover public toilets, drinking-water points, waste and recycling, public Wi-Fi, benches and shelters, pedestrian accessibility, and parking and mobility infrastructure. Do not repeat these category discovery passes. Use their audit documents as the evidence baseline.
+2. **Next category: emergency and safety facilities.** Compare all 18 municipalities using the same evidence thresholds. Start with the existing national GNR and ANEPC directories, INEM source research, Cascais defibrillator records, Oeiras civil-protection catalogue lead and municipal Priority A/B/C audits.
+3. Keep the scope to public-facing fire and rescue stations, PSP/GNR facilities, public defibrillators and emergency equipment, and public civil-protection facilities. Record healthcare facilities under the existing health/public-services domain unless a specific emergency-care distinction requires cross-reference.
+4. Separate fixed facility locations from staffing, vehicle deployment, response readiness, incident data and live availability. Do not infer operational capacity from a mapped point or publish sensitive operational details.
+5. After emergency and safety, compare trees and green infrastructure, play and recreation, and public services. Reassess the matrix after each category rather than committing to a rigid order.
+6. Compare every category across all 18 municipalities before selecting any municipality for deeper technical inspection. Rotate municipal emphasis and retain equivalent search effort.
+7. Reconcile municipal findings with national and AML-wide sources. The AML Região Inteligente partnership covers 14 municipalities; record the four municipalities outside that partnership separately and do not assume its platform provides complete public datasets.
+8. Publish dated coverage summaries only when the denominator, evidence threshold, source dates and known gaps are explicit.
 
 A source-rich portal may justify a technical follow-up, but it does not replace the equivalent category check in other municipalities.
 
