@@ -10,6 +10,7 @@ from .documentation import run_documentation_check
 from .context import ContextPlanError, build_context_plan, build_handover, render_handover
 from .requirements import TraceabilityError, load_manifest as load_requirements_manifest, trace as trace_requirements
 from .data_quality import DataQualityError, validate_files as validate_data_files
+from .source_validation import SourceValidationError, validate_source_files
 
 
 def main(argv=None):
@@ -68,6 +69,10 @@ def main(argv=None):
     data_validate.add_argument("--schema", required=True)
     data_validate.add_argument("--input", required=True)
     data_validate.add_argument("--format", choices=("text", "json"), default="text")
+    source_validate = data_commands.add_parser("validate-source", help="Validate a synthetic source-schema fixture")
+    source_validate.add_argument("--schema", required=True)
+    source_validate.add_argument("--input", required=True)
+    source_validate.add_argument("--format", choices=("text", "json"), default="text")
 
     args = parser.parse_args(argv)
     if args.toolkit == "research":
@@ -152,18 +157,26 @@ def main(argv=None):
             parser.error(str(exc))
     if args.toolkit == "data":
         try:
-            result = validate_data_files(args.schema, args.input)
-        except DataQualityError as exc:
+            if args.data_command == "validate-source":
+                result = validate_source_files(args.schema, args.input)
+            else:
+                result = validate_data_files(args.schema, args.input)
+        except (DataQualityError, SourceValidationError) as exc:
             parser.error(str(exc))
         if args.format == "json":
             print(render_json(result), end="")
         else:
             print("Dataset: " + str(result.summary.get("dataset_id")))
-            print("Features checked: " + str(result.summary.get("features", 0)))
+            print("Features checked: " + str(result.summary.get("features", result.summary.get("features_checked", 0))))
             print("Geometry types: " + str(result.summary.get("geometry_types", {})))
             for finding in result.findings:
                 print(f"{finding.severity.upper()}: {finding.code} [{finding.location}]: {finding.message}")
-            print(result.summary["geometry_validation"])
+            if "geometry_validation" in result.summary:
+                print(result.summary["geometry_validation"])
+            else:
+                print("Declared CRS: " + str(result.summary.get("declared_crs")))
+                print("Provenance records: " + ", ".join(result.summary.get("provenance_record_types", [])))
+                print("Structural validation only; source completeness and operational state are not certified.")
         return 1 if result.errors else 0
     if args.toolkit == "requirements":
         try:
