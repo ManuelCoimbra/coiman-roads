@@ -48,6 +48,57 @@ The national open-data catalogue exposes several Oeiras resources with explicit 
 
 The national catalogue's record update date is not necessarily the date when the source features were surveyed or last edited. Missing resource links, temporal coverage and update frequency must remain explicit metadata gaps.
 
+### 2.2.1 Resource-level metadata checks
+
+A focused check of the national catalogue confirms CC BY 4.0 for the following records, but also exposes gaps that prevent treating all of them as fully verified downloadable resources:
+
+| Dataset | Confirmed metadata | Unresolved technical evidence |
+|---|---|---|
+| [Equipamentos de Utilização Coletiva: Espaços Verdes e Recreio](https://dados.gov.pt/pt/datasets/equipamentos-de-utilizacao-coletiva-espacos-verdes-e-recreio) | CC BY 4.0; catalogue record updated 29 July 2026; includes public recreation areas, parks and gardens | National record leaves resource distributions, temporal coverage and update frequency blank; inspect the municipal catalogue's current download/WFS entry before acquisition |
+| [Espaços Verdes: Parques e Jardins](https://dados.gov.pt/pt/datasets/espacos-verdes-parques-e-jardins) | CC BY 4.0; record updated 19 October 2026; source description identifies PDM 2015 green-space typology, supplemented with orthophotos and 1:2,000 topographic cartography from 2016, homologated in 2018 | Resource distribution, feature-level survey date and update frequency are not supplied in the national record |
+| [Espaços de Jogo e Recreio](https://dados.gov.pt/pt/datasets/espacos-jogo-recreio) | CC BY 4.0; record updated 29 July 2026; areas classified for play, recreation and fitness | Resource distributions, temporal coverage and update frequency are blank |
+| [Quiosques](https://data.europa.eu/data/datasets/67a5e925a3ee7360b61cd5da) | Public access; GeoJSON distribution dated 30 November 2022 and a WFS distribution are listed | Accrual periodicity is unknown; inspect current feature currency and exact municipal licence statement before relying on the distribution |
+
+The national catalogue's "updated" date is the metadata record date, not necessarily the feature-data date. A catalogue-level CC BY 4.0 label supports reuse subject to its attribution terms, but does not fill missing schema, CRS, temporal coverage or update-frequency fields. Preserve these as unresolved until the actual distribution and metadata record are inspected.
+
+The Oeiras Interativa 2025 platform report describes 241 datasets, 954 published files and 76 interoperable WFS services. These are platform-wide figures, not proof that every listed dataset is spatial, downloadable or suitable for CMR.
+
+### 2.2.2 Additional transport, public-space and environmental datasets
+
+A broader catalogue review identifies further Oeiras datasets relevant to CMR. The national catalogue currently displays CC BY 4.0 for the records below. Several records have low metadata completeness and explicitly omit resource distributions, temporal coverage or update frequency. The file formats below are confirmed by the publisher catalogue index, which is a third-party mirror of the national catalogue. They are discovery evidence, not a substitute for checking each current municipal resource.
+
+| Dataset | Published subject and licence | Listed resource format | Main limitation and CMR use |
+|---|---|---|---|
+| [Mobilidade: Estações da CP](https://dados.gov.pt/pt/datasets/mobilidade-estacoes-da-cp) | Locations of CP railway stations on the Cascais and Sintra lines; CC BY 4.0 | WFS, GeoJSON | Station locations only; does not provide live services, timetables, accessibility or operational status |
+| [Mobilidade: Parquímetros](https://dados.gov.pt/pt/datasets/mobilidade-parquimetros) | Parking meters and tariffs; CC BY 4.0 | WFS, GeoJSON | Tariff validity, payment methods, restrictions and update cadence need verification before journey-cost use |
+| [Mobilidade: Praça de Táxis](https://dados.gov.pt/pt/datasets/mobilidade-praca-de-taxis) | Taxi ranks, shelter/bay presence and maximum capacity; CC BY 4.0 | WFS, GeoJSON | Does not establish current taxi availability or operating hours |
+| [Mobilidade: Vias Ferroviárias](https://dados.gov.pt/datasets/vias-ferroviarias) | Railway alignment geometry; publisher index lists WFS and GeoJSON | WFS, GeoJSON | Check exact licence, geometry date and whether it duplicates or differs from the national railway network source |
+| [Espaço público: Docas de estacionamento de bicicletas](https://dados.gov.pt/pt/datasets/espaco-publico-docas-de-estacionamento-de-bicicletas) | Bicycle parking locations and number of spaces; CC BY 4.0 | GeoJSON | No feature date or update frequency in national metadata |
+| [Espaço público: Estações de reparação de bicicletas](https://dados.gov.pt/pt/datasets/espaco-publico-estacoes-de-reparacao-de-bicicletas) | Bicycle repair-station locations; CC BY 4.0 | GeoJSON | European catalogue lists a GeoJSON distribution dated 21 May 2025; no update frequency or current operational status |
+| [Rede Viária: Ciclovias](https://dados.gov.pt/pt/datasets/rede-viaria-ciclovias) | Cycling routes and spaces, including existing and planned sections; CC BY 4.0 | WFS, GeoJSON | Existing and planned infrastructure must be represented separately. Do not route cyclists over planned sections |
+| [Biodiversidade: Património Arbóreo](https://dados.gov.pt/pt/datasets/biodiversidade-patrimonio-arboreo) | Municipal tree heritage; CC BY 4.0 | WFS | Catalogue record updated 25 November 2026, but survey date, feature freshness and service schema are not supplied in the national metadata |
+| [Equipamentos de Utilização Coletiva: Saúde](https://dados.gov.pt/pt/datasets/equipamentos-utilizacao-coletiva-saude) | Hospitals, primary-care facilities, pharmacies and other health facilities; CC BY 4.0 | WFS, GeoJSON, PDF | A facility directory is not a live service-status, appointment or emergency-capacity feed |
+| [Equipamentos de Utilização Coletiva: Proteção Civil e Segurança Pública](https://dados.gov.pt/pt/datasets/equipamentos-de-utilizacao-coletiva-protecao-civil-e-seguranca-publica) | Public-safety and civil-protection facilities; listed by the publisher index with WFS, GeoJSON and PDF distributions. Apply the national portal's CC BY 4.0 default only after checking that the individual record has no different licence | WFS, GeoJSON, PDF | Verify facility categories, public display restrictions, operational status and whether sensitive infrastructure is excluded |
+| [Equipamentos de Utilização Coletiva: Abastecimento e Consumo](https://dados.gov.pt/pt/datasets/equipamentos-de-utilizacao-coletiva-abastecimento-e-consumo) | Markets, fairs, shopping centres and other relevant facilities; CC BY 4.0 | WFS, GeoJSON, PDF | Catalogue describes categories, not necessarily opening hours, current tenants or service availability |
+
+The publisher index reports 181 datasets and 674 files for Câmara Municipal de Oeiras, with 83 WFS and 73 GeoJSON files in its 28 November 2026 snapshot. It reports 177 CC BY, three CC BY-SA and one CC0 dataset-level licence labels. These are counts from a third-party catalogue mirror of dados.gov.pt, not counts of CMR-ready datasets. The index lists only 100 of the 181 dataset records in its visible sample. Use it to discover candidates, then verify every selected record on the national and municipal source pages.
+
+The national portal's terms state that data uploaded by public bodies are published under CC BY 4.0 unless a different licence is specified. The individual dataset record remains the first check, especially where a record shows CC BY-SA or another exception. Preserve the licence statement and attribution instructions from the specific record.
+
+### 2.2.3 Roadworks and operational freshness
+
+The [Obras Municipais dataset](https://dados.gov.pt/pt/datasets/obras-municipais) is a particularly valuable Navigation candidate. Its description says that georeferenced works and road constraints are made available immediately in the GeoPortal's public-space module and that restrictions are also reported to Waze so drivers can be alerted to traffic closures in real time. The record carries CC BY 4.0 and lists GeoJSON and WFS distributions in the publisher catalogue index.
+
+This establishes a documented municipal operational workflow, not a guaranteed public real-time API for third-party applications. Before any Navigation integration, verify:
+- The current WFS/GeoJSON endpoint and whether it is public without credentials.
+- Feature attributes for affected road segments, restriction type, direction, start/end dates, status and source timestamp.
+- Whether completed works are retained and how historical versus active restrictions are distinguished.
+- Update latency, service availability, rate limits, pagination and outage behaviour.
+- Whether the municipal licence covers the actual service payload and any embedded third-party material.
+- Whether the Waze reporting workflow and municipal GeoPortal expose identical restriction states.
+
+Until those checks pass, treat this dataset as a high-priority source candidate, not an operational routing feed. Navigation must never infer that a road is open merely because no restriction feature is returned.
+
 ### 2.3 Suitability
 
 - **Wiki:** strong candidate for named facilities, green spaces, parks, public works and local context after record-level validation.
@@ -103,27 +154,40 @@ The Geoportal also advertises historic aerial comparisons from 1995 to 2023. Thi
 
 ## 4. Vila Franca de Xira
 
-### 4.1 Municipal GIS discovery
+### 4.1 Public municipal tree inventory
 
-- [SIG Mapa Interativo](https://sigvfx.cm-vfxira.pt/).
-- [Municipal Urbanism and Geographic Portal](https://www.cm-vfxira.pt/atendimento-ao-publico/urbanismo).
-- [Municipal Wi-Fi service](https://www.cm-vfxira.pt/wi-fi-internet-sem-fios).
+- [Municipal tree inventory page](https://www.cm-vfxira.pt/viver/ambiente/planos-e-gestao-municipal/plano-municipal-de-arborizacao-urbana-de-vila-franca-de-xira/inventario-municipal-de-arborizacao).
+- [Public inventory viewer](https://portalgeo.cm-vfxira.pt/portal/apps/experiencebuilder/experience/?id=17572b8b3a434b0ea5cb857be1be9f64&page=Parque-Arb%C3%B3reo).
 
-The municipal website links to a public interactive SIG map. Older municipal reporting described public consultation themes such as the PDM, tourist route, associations, green areas and environmental quality, while listing toponymy, municipal inspection, civil protection, road network and police numbering as editing themes. This distinction matters: an editing layer is not automatically a public dataset.
+The municipality's inventory page, updated **13 February 2026**, explicitly states that the georeferenced urban tree and palm inventory is available to the public through an online platform. It says the database includes:
+- Tree or palm identification ID.
+- Species.
+- Location.
+- Date of field survey.
+- Updates as changes occur in green infrastructure through the municipality's annual tree-asset management and planning.
 
-### 4.2 Strong 2025 evidence of municipal geospatial inventories
+This changes the earlier evidence classification. The inventory is not merely an internal ArcGIS Online dataset: public viewing is confirmed. The linked viewer is an Experience Builder application. Its underlying feature service, export formats, schema, CRS, query limits and resource-level reuse licence have not yet been confirmed. Public display and a municipal statement that the inventory is public do not, by themselves, establish an explicit open licence or unrestricted redistribution permission.
 
-The 2025 municipal management report records substantial recent GIS work:
+### 4.2 Reconcile inventory counts and reporting years
 
-- A municipality-wide survey of urban furniture and play/recreation spaces, covering all parishes.
-- A georeferenced integrated database for public spaces and equipment.
-- Most project information integrated into ArcGIS Online, used as the municipality's central GIS management platform.
-- A structured inventory of play/recreation spaces, with identification, geometry and detailed attributes.
-- An updated municipal tree inventory with a unique ID per tree and attributes for species, dimensions, phytosanitary and structural condition, and surrounding area.
-- **32,256 georeferenced urban trees** in the inventory.
-- **165 integrated play/recreation spaces**, approximately 33,968 m²: 88 playgrounds, 45 outdoor multi-sport spaces and 32 outdoor gyms.
+The municipal 2024 management report states that the completed inventory contained **32,258 georeferenced urban elements**:
+- 29,960 trees.
+- 1,389 palms.
+- 491 dry trees or palms.
+- 378 empty tree pits.
+- 240 stumps in tree pits.
 
-The same report records 31 green spaces/zones with individual irrigation monitoring, totalling 206,050 m². This is operational monitoring information and should not be treated as an open public inventory without permission and sensitivity review.
+The 2025 management report describes an updated inventory with **32,256 georeferenced elements**. It records that the inventory was updated in 2025 and that each element has an ID, with detailed species, dimensions, phytosanitary and structural condition, and surrounding-area attributes.
+
+These figures refer to different reporting snapshots. Do not silently combine them or present either as the current live viewer count. Preserve the 2024 composition and the 2025 updated total as separate dated observations until the viewer's live data and counting rules are inspected.
+
+The 2025 report also confirms:
+- A municipality-wide survey of urban furniture and play/recreation spaces across all parishes.
+- A georeferenced integrated management database, mostly integrated into the municipality's ArcGIS Online environment.
+- 165 integrated play/recreation spaces, approximately 33,968 m²: 88 playgrounds, 45 outdoor multi-sport spaces and 32 outdoor gyms.
+- 31 green spaces/zones with individual irrigation monitoring, totalling 206,050 m².
+
+Public availability of the tree inventory does not establish public access to these other operational datasets. The furniture, playground and irrigation records remain separate source candidates with access and licensing unresolved.
 
 ### 4.3 Public Wi-Fi
 
@@ -131,12 +195,13 @@ The municipal Wi-Fi page describes free wireless access in public spaces and bui
 
 ### 4.4 Suitability and limitations
 
-- **Wiki:** public parks, playgrounds, urban trees and Wi-Fi access points are strong candidate subjects once public access and current status are confirmed.
-- **Maps:** the 2025 inventories are potentially high-value datasets, but ArcGIS Online integration does not prove that the layers are publicly shared or licensed for reuse.
-- **Navigation:** furniture, playground and tree records may support pedestrian context only where they affect access. They are not a road network. Wi-Fi availability must not be used as a guarantee of connectivity.
-- **What If?:** urban-tree, green-space and irrigation inventories may support environmental and maintenance scenarios, subject to data-access and operational restrictions.
+- **Wiki:** tree species, location and survey date can support place and green-heritage entries, with care not to expose unnecessary operational or sensitive attributes.
+- **Maps:** the public tree viewer is a confirmed public discovery and viewing source. Machine-readable access, export, CRS and reuse rights remain unverified.
+- **Navigation:** tree records may support pedestrian context or shade analysis only after geometry and attributes are assessed. They are not a road network. Wi-Fi availability must not be used as a guarantee of connectivity.
+- **What If?:** tree species, dimensions and condition may support urban-canopy and maintenance scenarios once permitted attributes, temporal consistency and uncertainty are established.
+- **Other municipal inventories:** playgrounds, furniture and irrigation monitoring are documented in the 2025 report, but public distribution and reuse permission are not yet established.
 
-**Assessment:** The strongest recent municipal geospatial inventory evidence in this group. The 2025 report establishes that high-value data exists, but public sharing, service endpoints, export formats and reuse licences remain unresolved.
+**Assessment:** The municipal tree inventory has confirmed public access and a stated annual update process. This is a stronger position than previously recorded. Its explicit reuse licence and machine-readable service remain unresolved. The 2024 and 2025 totals must remain separate dated snapshots.
 
 ## 5. Sesimbra
 
