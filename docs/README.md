@@ -62,6 +62,8 @@ Open only the canonical files required for the task. Do not load every specifica
 
 ## Quality, operations and governance
 - [Documentation quality gates](development/DOCUMENTATION_QUALITY_GATES.md). Automated link, anchor, milestone-ID and context-budget checks.
+- [Shared audit toolkit architecture and delivery plan](development/SHARED_AUDIT_TOOLKIT_ARCHITECTURE_AND_DELIVERY_PLAN.md). Six-toolkit architecture, shared interfaces, implementation phases and acceptance criteria.
+- [Audit tooling task guide](development/AUDIT_TOOLING_TASK_GUIDE.md). Focused document routing for audit tooling work.
 - [Testing and quality assurance](TESTING_ACCEPTANCE_AND_QUALITY_ASSURANCE_SPECIFICATION.md)
 - [Performance and resource management](PERFORMANCE_AND_RESOURCE_MANAGEMENT_SPECIFICATION.md)
 - [Storage budget and capacity planning](STORAGE_BUDGET_AND_CAPACITY_PLANNING_SPECIFICATION.md)
