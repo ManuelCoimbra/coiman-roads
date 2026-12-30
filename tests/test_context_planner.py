@@ -189,6 +189,24 @@ class ContextPlannerTests(unittest.TestCase):
                     self.assertEqual(len(context.LINK.findall(cells[1])), 1,
                                      "Each route must start with exactly one canonical document.")
 
+    def test_task_guide_index_only_routes_to_supported_guide_files(self):
+        guide_index = ROOT / context.TASK_GUIDE_INDEX
+        guide_directory = (ROOT / context.GUIDE_DIRECTORY).resolve()
+        for line_number, line in enumerate(guide_index.read_text(encoding="utf-8").splitlines(), 1):
+            if not line.lstrip().startswith("|") or context.TABLE_SEPARATOR.match(line):
+                continue
+            cells = [part.strip() for part in line.strip().strip("|").split("|")]
+            if len(cells) < 2 or cells[0].casefold() == "task area":
+                continue
+            with self.subTest(line=line_number, task_area=cells[0]):
+                links = context.LINK.findall(cells[1])
+                self.assertEqual(len(links), 1, "Each task area must link to one focused guide.")
+                destination = links[0][1].strip().strip("<>")
+                target = (guide_index.parent / destination).resolve()
+                self.assertEqual(target.parent, guide_directory,
+                                 "The context planner only accepts guides in its canonical directory.")
+                self.assertTrue(target.is_file(), f"Missing focused guide: {target}")
+
     def test_cli_context_plan_uses_explicit_route_arguments(self):
         expected = AuditResult("context", "plan", {}, [], {"selected_characters": 12})
         with patch("cmr_audit.cli.build_context_plan", return_value=expected) as build, patch("builtins.print"):
