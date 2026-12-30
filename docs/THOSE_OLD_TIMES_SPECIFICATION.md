@@ -179,8 +179,8 @@ A historical feature should support:
 - Related current CMR entity ID, if one exists.
 - Valid-from and valid-to dates or date ranges.
 - Event dates and date precision.
-- Name and classification at the time.
 - Historical geometry and geometry confidence.
+- Name and classification at the time.
 - Source records and evidence class.
 - Editorial and validation history.
 
