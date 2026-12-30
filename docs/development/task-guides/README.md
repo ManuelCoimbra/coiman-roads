@@ -8,7 +8,7 @@ Start with the guide matching the task. Load another guide only when the work cr
 | Architecture, APIs, UX, search, offline, performance, operations, hosting or internationalisation | [Platform and Engineering](platform-and-engineering.md) |
 | Data models, provenance, Wiki research, historical research, toll law or aviation sources | [Data and Research](data-and-research.md) |
 | Maps, Navigation, public transport, toll costing, permits or aviation journeys | [Mobility and Transport](mobility-and-transport.md) |
-| Audit scripts, documentation checks, research registers, data validation or Claude context tooling | [Audit Tooling](../AUDIT_TOOLING_TASK_GUIDE.md) |
+| Audit scripts, documentation checks, research registers, data validation or Claude context tooling | [Audit Tooling](audit-tooling.md) |
 | Flags Revamp, wellbeing, health, entertainment or What If? | [Cross-Product Capabilities](cross-product-capabilities.md) |
 
 For model selection, effort, escalation and handovers, see [Claude Code Model and Effort Workflow](../CLAUDE_CODE_MODEL_AND_EFFORT_WORKFLOW.md). For reference-sensitive work and approval boundaries, follow the [Supervised Development Workflow](../../SUPERVISED_DEVELOPMENT_WORKFLOW.md).
