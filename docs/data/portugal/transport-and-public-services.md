@@ -84,6 +84,9 @@ Research checked on 30 December 2026.
 
 ### 14.2 Public toilets, drinking fountains and street amenities
 
+- **WiFi4EU access points:** ANACOM's WiFi4EU information pages publish selected municipal examples of funded public access points, including Montijo, Praia da Vitória and Santa Cruz das Flores. These examples show that public Wi-Fi locations can be researched through programme and municipal records, but the page is not a complete national hotspot register and does not establish that each access point remains active. Verify exact location, operator, SSID/service status, opening/access conditions and current operation with the responsible municipality. https://www.anacom.pt/render.jsp?categoryId=420063&tab=420064
+
+
 - **Lisbon public toilets:** the municipal open-data catalogue provides GeoJSON under CC0. Its catalogue was updated on 18 November 2026 and states a bimonthly update cadence. Verify the source layer's actual last data update, opening status, access restrictions, fees and accessibility before display. https://dados.cm-lisboa.pt/dataset/instalacoes-sanitarias
 - **Lisbon water points:** the municipal catalogue provides a CC0 dataset identifying water points by type, updated 18 November 2026, with a stated bimonthly cadence. A mapped water point is not proof that water is potable, currently flowing or publicly accessible. Store drinking-water confirmation separately. https://dados.cm-lisboa.pt/dataset/elementos-de-agua
 - **Coimbra public-space facilities:** the catalogue includes buildings, public toilets and kiosks in CSV and Shapefile formats, but the licence is unspecified and the dataset was last updated 22 October 2024. Treat it as a discovery lead until reuse permission and currentness are confirmed. https://dados.gov.pt/pt/datasets/edificacoes-em-espaco-publico/
