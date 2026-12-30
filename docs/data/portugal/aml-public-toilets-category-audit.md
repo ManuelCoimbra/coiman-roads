@@ -20,16 +20,17 @@ Do not count toilets reserved for staff, private premises or customers-only faci
 
 ## 2. Regional result
 
-The initial official-source pass found category-related evidence in **16 of 18 municipalities**, with different evidence strengths:
+The updated category pass now finds some form of public-toilet evidence in **all 18 municipalities**, with materially different evidence strengths:
 
 - One municipality has an exact public-toilet dataset record: Lisboa.
-- Eleven have official sources identifying existing public toilets or visitor-facing sanitary facilities.
+- Twelve have official sources identifying existing public toilets or visitor-facing sanitary facilities.
+- Three have historical official facility evidence whose current operational status is unresolved: Barreiro, Montijo and Vila Franca de Xira.
 - One has a conditional venue facility whose unrestricted public access is unverified: Loures.
 - One has a strategic policy reference calling for improved access, but no existing facility locations: Odivelas.
-- Two have historical official evidence whose current operational status is unresolved: Barreiro and Vila Franca de Xira.
-- No sufficiently specific public-toilet source was identified in the reviewed material for Montijo or Oeiras.
 
-These figures count municipalities with evidence, not facilities. They do not measure municipal coverage or prove that the two municipalities without identified sources lack public toilets.
+The twelve official facility-source municipalities include Oeiras, where a 2026 municipal procurement specification identifies fixed public toilets at three beaches. The three historical cases are not confirmation of current availability. The Odivelas strategy is policy evidence, not a facility record.
+
+These figures count municipalities with evidence, not facilities. They do not measure facility coverage, completeness or service quality.
 
 ## 3. Municipality-by-municipality findings
 
@@ -104,8 +105,9 @@ For all municipalities, the following remain incomplete:
 5. **Moita:** inspect the contract's technical annexes for public access hours and exact facility attributes; confirm whether Praia do Rosário remains operational.
 6. **Alcochete:** confirm public opening conditions and the detailed accessibility specification of the Samouco automatic unit.
 7. **Palmela:** establish the visitor access hours and accessibility of the Castelo toilets; keep the former Parque Venâncio Ribeiro da Costa facility excluded unless a new source proves a replacement.
-8. **Montijo and Oeiras:** continue official-source discovery through municipal parks, markets, beaches, waterfronts, public-service buildings and GIS metadata catalogues.
-9. **All 18 municipalities:** compare municipal records with national or community-maintained discovery sources only as secondary leads. Do not use those leads as proof of official status, current operation or reuse rights.
+8. **Montijo:** verify whether the facilities discussed in the 2024 Assembly minutes were repaired, reopened or replaced. Treat OSM points as leads and inspect their underlying objects and source history.
+9. **Oeiras:** verify the outcome of the 2026 procurement, confirm seasonal operation for the three specified beach facilities and resolve the Caxias installation history. Inspect the metadata catalogue only if an exact toilet resource is found.
+10. **All 18 municipalities:** compare municipal records with national or community-maintained discovery sources only as secondary leads. Do not use those leads as proof of official status, current operation or reuse rights.
 
 ## 7. Research and approval boundary
 
