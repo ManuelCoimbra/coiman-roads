@@ -7,6 +7,8 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 import cmr_audit.context as context
+from cmr_audit.cli import main
+from cmr_audit.models import AuditResult
 
 
 class ContextPlannerTests(unittest.TestCase):
@@ -93,6 +95,31 @@ class ContextPlannerTests(unittest.TestCase):
                 )
             self.assertEqual(len(result.errors), 1)
             self.assertEqual(result.errors[0].code, "context.required_document.missing")
+
+    def test_cli_context_plan_uses_explicit_route_arguments(self):
+        expected = AuditResult("context", "plan", {}, [], {"selected_characters": 12})
+        with patch("cmr_audit.cli.build_context_plan", return_value=expected) as build, patch("builtins.print"):
+            code = main([
+                "context", "plan", "--task", "Research AML",
+                "--guide", "data-and-research.md",
+                "--route", "AML public amenity category research",
+                "--format", "json",
+            ])
+        self.assertEqual(code, 0)
+        build.assert_called_once_with(
+            "Research AML", "data-and-research.md",
+            "AML public amenity category research", [],
+        )
+
+    def test_cli_context_handover_renders_markdown(self):
+        with patch("builtins.print") as output:
+            code = main([
+                "context", "handover", "--task", "Test planner",
+                "--status", "Ready", "--next", "Review PR",
+                "--changed", "cmr_audit/context.py",
+            ])
+        self.assertEqual(code, 0)
+        self.assertIn("Claude Code Handover", output.call_args.args[0])
 
     def test_handover_is_compact_and_does_not_claim_validation(self):
         result = context.build_handover(
