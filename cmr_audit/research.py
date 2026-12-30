@@ -13,7 +13,7 @@ EVIDENCE = {"R", "S", "P", "H", "-"}
 SOURCE_TYPES = {"dataset", "service", "portal", "document", "directory", "other"}
 LICENCES = {"open", "restricted", "unknown", "not_applicable"}
 STATUSES = {"active", "inactive", "seasonal", "planned", "unknown", "not_applicable"}
-DATES = {"checked_on", "metadata_updated", "feature_date_start", "feature_date_end", "valid_from", "valid_to"}
+DATES = {"checked_on", "metadata_updated", "document_date", "feature_date_start", "feature_date_end", "valid_from", "valid_to"}
 SLUG = re.compile(r"^[a-z0-9][a-z0-9._-]{1,63}$")
 
 class RegisterError(ValueError):
@@ -120,7 +120,7 @@ def validate(data, profile=None):
             warnings.append(f"{source_id}: open licence has no exact name.")
         if not source.get("resource_id"):
             warnings.append(f"{source_id}: exact resource/layer identifier missing.")
-        if not source.get("feature_date_start") and not source.get("feature_date_end"):
+        if source.get("source_type") in {"dataset", "service"} and not source.get("feature_date_start") and not source.get("feature_date_end"):
             warnings.append(f"{source_id}: feature date unknown.")
         if not source.get("crs"):
             warnings.append(f"{source_id}: CRS missing or not applicable.")

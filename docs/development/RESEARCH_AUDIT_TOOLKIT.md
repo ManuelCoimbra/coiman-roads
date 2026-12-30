@@ -8,13 +8,13 @@ The shared engine and CLI use Python's standard library. No third-party package 
 
 ## Register
 
-Start from [the AML register template](../../data/research/aml-register.template.json). Keep a working copy and submit reviewed changes with the relevant audit documentation.
+Start from [the AML register template](../../data/research/aml-register.template.json). Maintain one focused register per category. The first populated register is [emergency and safety](../../data/research/aml-emergency-safety-register.json). Add reviewed category records to their matching register and submit them with the relevant audit documentation.
 
 The register contains sources, one record per exact source, and assessments, one record per municipality and category. Canonical municipality and category lists must remain consistent.
 
 Required source fields: id, title, publisher, url, municipalities, categories, source_type and checked_on.
 
-Record exact resource/layer ID, licence name/version/URL, format, CRS, spatial coverage, feature dates, metadata date, operational state and validity dates whenever available. Unknown values stay unknown.
+Record exact resource/layer ID, licence name/version/URL, format, CRS, spatial coverage, feature dates, metadata update date, document date, operational state and validity dates whenever available. Unknown values stay unknown.
 
 Required assessment fields: municipality, category, evidence, source_ids, reviewed_on and search_scope. The evidence field is a list of one or more codes, such as [P, H], because a municipality/category can have multiple evidence types. The '-' code must appear alone.
 
@@ -44,11 +44,11 @@ python -m unittest discover -s tests -p "test_research_audit.py" -v
 
 The shared command supports stable JSON output with `--format json` and concise human-readable output by default. The four legacy wrapper scripts remain supported and retain their existing arguments and output behaviour during migration.
 
-The template intentionally contains no evidence. Coverage reports all 198 municipality/category pairs as unassessed. Existing narrative audits are not silently converted into structured records. Populate a working register only after extracting and checking each source and assessment.
+The template intentionally contains no evidence. Coverage reports all 198 municipality/category pairs as unassessed. The emergency and safety register contains 18 reviewed municipality/category assessments. Other existing narrative audits are not silently converted into structured records. Add them only after extracting and checking each source and assessment.
 
 ## Checks
 
-The validator checks canonical lists, unique IDs, required fields, HTTP(S) URLs, ISO dates, source types, licence states, operational states, municipality/category references and assessment-to-source consistency. Missing resource IDs, exact licence details, feature dates or CRS values produce warnings.
+The validator checks canonical lists, unique IDs, required fields, HTTP(S) URLs, ISO dates, source types, licence states, operational states, municipality/category references and assessment-to-source consistency. Missing resource IDs, exact licence details, feature dates on dataset/service records or CRS values produce warnings. Non-geospatial documents and directories do not require feature dates.
 
 The coverage command lists unassessed pairs. The matrix generator labels these cells Not assessed. The report summarises evidence codes, unassessed areas and metadata warnings.
 

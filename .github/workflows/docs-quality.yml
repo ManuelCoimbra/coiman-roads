@@ -78,3 +78,14 @@ jobs:
 
       - name: Validate empty research register template
         run: python scripts/validate_sources.py --register data/research/aml-register.template.json
+
+      - name: Validate emergency and safety research register
+        run: python scripts/validate_sources.py --register data/research/aml-emergency-safety-register.json
+
+      - name: Check emergency and safety coverage
+        run: python scripts/check_coverage.py --register data/research/aml-emergency-safety-register.json
+
+      - name: Generate draft emergency and safety matrix and report
+        run: |
+          python scripts/generate_matrix.py --register data/research/aml-emergency-safety-register.json --output /tmp/aml-emergency-safety-matrix.md
+          python scripts/generate_audit_report.py --register data/research/aml-emergency-safety-register.json --output /tmp/aml-emergency-safety-report.md

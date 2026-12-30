@@ -28,14 +28,14 @@ A cell can contain more than one code where evidence types differ. An asterisk m
 | Almada | P | — | R | H | P | — | P | — | P | R/H | — |
 | Amadora | P | — | P | P | P | P | P | P | P | H | — |
 | Barreiro | H | — | P | P | P | P | P | — | P | H | — |
-| Cascais | P | R | P | P | P | R* | R | — | P | R/H | R |
-| Lisboa | R | R* | R | P | P | — | — | — | P | R/H | — |
+| Cascais | P | R | P | P | P | R* | R | — | P | R/H | R/P |
+| Lisboa | R | R* | R | P | P | — | — | — | P | R/H | R/P/H |
 | Loures | P* | P | P | H | P | S | S | S | P | H | S |
 | Mafra | P | — | P | H | P | — | P | — | P | H | — |
 | Moita | P | — | P/H | H | P | — | H | — | P | H | — |
 | Montijo | H | — | P | — | P | S | P | S | P | S/H | — |
 | Odivelas | P | P | P | H | P | P | S | S | P | S/H | — |
-| Oeiras | P | — | R | — | H | R | R | R | P | R/H | R* |
+| Oeiras | P | — | R | — | H | R | R | R | P | R/H | P/H |
 | Palmela | P | H | P | H | P | — | P | — | P | S/H | — |
 | Seixal | P | P* | S | P | P | S | S | S | P | H | — |
 | Sesimbra | P | — | P | H | P | — | H | — | P | H | H |
@@ -70,7 +70,8 @@ A cell can contain more than one code where evidence types differ. An asterisk m
 - **Odivelas, water points (P):** municipal technical guidance covers drinking-fountain maintenance and water quality, but does not identify public locations or counts.
 - **Cascais, play/recreation (R*):** the record covers sports facilities. It does not establish a complete playground inventory.
 - **Oeiras, benches/shelters (R*):** the record concerns taxi ranks and shelter/bay attributes, not a general inventory of public benches or waiting shelters.
-- **Oeiras, emergency/safety (R*):** a civil-protection and public-safety dataset is listed in the publisher index. Its exact record licence and resource-level restrictions still require confirmation.
+- **Emergency and safety:** see the [AML Emergency and Safety Facilities Category Audit](aml-emergency-and-safety-category-audit.md). The exact Cascais DAE record is CC BY 4.0 and declares EPSG:4326, but its temporal coverage and update frequency are missing. Lisboa's CC0 fire-station dataset exposes GeoJSON, but its declared CRS is contradictory and feature freshness is unknown. The Lisboa emergency-terminal project remains a proposal marked in execution, not proof of installed DAE points.
+- **Oeiras, emergency/safety (P/H):** the previously recorded R* was based on a publisher-index lead. The exact record and a reusable resource were not independently verified, so it is retained as portal/history evidence rather than a confirmed dataset record.
 - **Vila Franca de Xira, public Wi-Fi (P):** municipal information links to access points on Google Maps and requires user registration. This is not an open hotspot dataset.
 - **Vila Franca de Xira, trees/green (S):** the official public tree-inventory viewer exposes tree information. Explicit reuse rights and a verified machine-readable export remain unresolved.
 - **Vila Franca de Xira, play/recreation (H):** municipal reporting documents playgrounds, sports spaces and outdoor gyms. Public dataset access and reuse rights remain unverified.
@@ -127,16 +128,15 @@ Do not downgrade or upgrade a cell based only on a catalogue mirror, search snip
 
 ## 6. Next research sequence
 
-The initial source-discovery passes for Priority A, B and C are complete. The next phase is category-led and comparative, not another round of municipality-level portal discovery.
+The initial source-discovery passes for Priority A, B and C are complete. Category-led comparisons are now complete for public toilets, drinking-water points, waste and recycling, public Wi-Fi, benches and shelters, pedestrian accessibility, parking and mobility infrastructure, and emergency and safety facilities.
 
-1. The AML-wide audits now cover public toilets, drinking-water points, waste and recycling, public Wi-Fi, benches and shelters, pedestrian accessibility, and parking and mobility infrastructure. Do not repeat these category discovery passes. Use their audit documents as the evidence baseline.
-2. **Next category: emergency and safety facilities.** Compare all 18 municipalities using the same evidence thresholds. Start with the existing national GNR and ANEPC directories, INEM source research, Cascais defibrillator records, Oeiras civil-protection catalogue lead and municipal Priority A/B/C audits.
-3. Keep the scope to public-facing fire and rescue stations, PSP/GNR facilities, public defibrillators and emergency equipment, and public civil-protection facilities. Record healthcare facilities under the existing health/public-services domain unless a specific emergency-care distinction requires cross-reference.
-4. Separate fixed facility locations from staffing, vehicle deployment, response readiness, incident data and live availability. Do not infer operational capacity from a mapped point or publish sensitive operational details.
-5. After emergency and safety, compare trees and green infrastructure, play and recreation, and public services. Reassess the matrix after each category rather than committing to a rigid order.
-6. Compare every category across all 18 municipalities before selecting any municipality for deeper technical inspection. Rotate municipal emphasis and retain equivalent search effort.
-7. Reconcile municipal findings with national and AML-wide sources. The AML Região Inteligente partnership covers 14 municipalities; record the four municipalities outside that partnership separately and do not assume its platform provides complete public datasets.
-8. Publish dated coverage summaries only when the denominator, evidence threshold, source dates and known gaps are explicit.
+1. Use the existing category audits as the evidence baseline. Do not repeat their discovery passes.
+2. **Next category: trees and green infrastructure.** Compare all 18 municipalities using the same evidence thresholds. Distinguish individual trees, tree inventories, green areas, parks, planting programmes and maintenance records.
+3. Keep play and recreation, followed by public services, as later category candidates. Reassess the matrix after each category.
+4. Keep emergency facilities separate from staffing, vehicle deployment, response readiness, incident data and live availability. Do not infer operational capacity from a mapped point or publish sensitive operational details.
+5. Compare every category across all 18 municipalities before selecting any municipality for deeper technical inspection. Rotate municipal emphasis and retain equivalent search effort.
+6. Reconcile municipal findings with national and AML-wide sources. The AML Região Inteligente partnership covers 14 municipalities; record the four municipalities outside that partnership separately and do not assume its platform provides complete public datasets.
+7. Publish dated coverage summaries only when the denominator, evidence threshold, source dates and known gaps are explicit.
 
 A source-rich portal may justify a technical follow-up, but it does not replace the equivalent category check in other municipalities.
 
