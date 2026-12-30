@@ -1,0 +1,1028 @@
+{
+  "schema_version": 1,
+  "region": "AML",
+  "municipalities": [
+    "Alcochete",
+    "Almada",
+    "Amadora",
+    "Barreiro",
+    "Cascais",
+    "Lisboa",
+    "Loures",
+    "Mafra",
+    "Moita",
+    "Montijo",
+    "Odivelas",
+    "Oeiras",
+    "Palmela",
+    "Seixal",
+    "Sesimbra",
+    "Setúbal",
+    "Sintra",
+    "Vila Franca de Xira"
+  ],
+  "categories": [
+    {
+      "id": "toilets",
+      "name": "Public toilets"
+    },
+    {
+      "id": "water_points",
+      "name": "Drinking-water points"
+    },
+    {
+      "id": "waste_recycling",
+      "name": "Waste and recycling"
+    },
+    {
+      "id": "public_wifi",
+      "name": "Public Wi-Fi"
+    },
+    {
+      "id": "benches_shelters",
+      "name": "Benches and shelters"
+    },
+    {
+      "id": "pedestrian_accessibility",
+      "name": "Pedestrian accessibility"
+    },
+    {
+      "id": "parking_mobility",
+      "name": "Parking and mobility"
+    },
+    {
+      "id": "emergency_safety",
+      "name": "Emergency and safety"
+    },
+    {
+      "id": "trees_green",
+      "name": "Trees and green infrastructure"
+    },
+    {
+      "id": "play_recreation",
+      "name": "Play and recreation"
+    },
+    {
+      "id": "public_services",
+      "name": "Public services"
+    }
+  ],
+  "sources": [
+    {
+      "id": "gnr-contact-directory",
+      "title": "GNR unit contacts directory",
+      "publisher": "Guarda Nacional Republicana",
+      "url": "https://www.gnr.pt/MVC_GNR/UnEnderecos",
+      "municipalities": [
+        "Alcochete",
+        "Almada",
+        "Barreiro",
+        "Cascais",
+        "Loures",
+        "Mafra",
+        "Moita",
+        "Montijo",
+        "Palmela",
+        "Seixal",
+        "Sesimbra",
+        "Setúbal",
+        "Sintra",
+        "Vila Franca de Xira"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "resource_id": "Official public directory of territorial posts and detachments",
+      "crs": "Not applicable; non-geospatial directory/document",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Public unit names and individual contact pages are available. No open reuse licence, bulk export or API terms were verified. Inclusion does not establish operational readiness."
+    },
+    {
+      "id": "psp-contact-directory",
+      "title": "PSP public unit contacts directory, Lisbon district",
+      "publisher": "Polícia de Segurança Pública",
+      "url": "https://www.psp.pt/Pages/onde-estamos.aspx?d=Lisboa",
+      "municipalities": [
+        "Amadora",
+        "Cascais",
+        "Lisboa",
+        "Loures",
+        "Oeiras",
+        "Odivelas",
+        "Sintra",
+        "Vila Franca de Xira"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "resource_id": "Official PSP public contact directory filtered to Lisbon district",
+      "crs": "Not applicable; non-geospatial directory/document",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Public addresses and contacts support discovery. This is not a licensed geospatial dataset or service-status feed."
+    },
+    {
+      "id": "anepc-credited-fire-brigades",
+      "title": "Bombeiros credenciados",
+      "publisher": "Autoridade Nacional de Emergência e Proteção Civil",
+      "url": "https://prociv.gov.pt/pt/seguranca-contra-incendio/consultas/bombeiros-credenciados/",
+      "municipalities": [
+        "Barreiro",
+        "Montijo",
+        "Setúbal"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "resource_id": "List of associations with personnel accredited for regular inspections of second-risk-category buildings",
+      "crs": "Not applicable; non-geospatial directory/document",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Specific accreditation list only. Not a complete register of fire stations, fire corps or operational capacity."
+    },
+    {
+      "id": "lisboa-fire-dataset",
+      "title": "Bombeiros",
+      "publisher": "Câmara Municipal de Lisboa",
+      "url": "https://dados.cm-lisboa.pt/dataset/bombeiros",
+      "municipalities": [
+        "Lisboa"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "dataset",
+      "checked_on": "2026-12-30",
+      "resource_id": "POISocorro ArcGIS FeatureServer layer 1; GeoJSON query endpoint linked from catalogue",
+      "crs": "Catalogue declares WGS84 (WKID:3857), internally contradictory",
+      "licence": {
+        "status": "open",
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "operational_status": "unknown",
+      "limitations": "Feature survey date and freshness are not stated. Catalogue CRS says WGS84 (WKID:3857), which is contradictory. A single request for the public GeoJSON feature collection was opened to verify the advertised resource format; no local file was saved or imported. Recheck CRS against authoritative service metadata before any use.",
+      "metadata_updated": "2026-11-17",
+      "format": "GeoJSON",
+      "resource_url": "https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/POISocorro/FeatureServer/1/query?f=geojson&outFields=*&where=1%3D1",
+      "access_method": "Single public ArcGIS REST GeoJSON endpoint preview"
+    },
+    {
+      "id": "cascais-dae-dataset",
+      "title": "Desfibrilhador",
+      "publisher": "Câmara Municipal de Cascais / GeoCascais",
+      "url": "https://dados.gov.pt/en/datasets/geocascais-desfibrilhador",
+      "municipalities": [
+        "Cascais"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "dataset",
+      "checked_on": "2026-12-30",
+      "resource_id": "Exact dados.gov.pt dataset record; no direct resource distribution exposed in inspected record",
+      "crs": "WGS84 / EPSG:4326",
+      "licence": {
+        "status": "open",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "operational_status": "unknown",
+      "limitations": "Metadata completeness 67%. Temporal coverage and update frequency are missing. Catalogue update date is not a feature survey date. Exact resource endpoint and current status remain unverified.",
+      "metadata_updated": "2026-12-29"
+    },
+    {
+      "id": "cascais-dae-network",
+      "title": "Rede concelhia de desfibrilhação automática externa",
+      "publisher": "Câmara Municipal de Cascais",
+      "url": "https://www.cascais.pt/projeto/rede-concelhia-de-desfibrilhacao-automatica-externa",
+      "municipalities": [
+        "Cascais"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "resource_id": "Municipal programme page with installed, licensing and planned sections",
+      "crs": "Not applicable; non-geospatial directory/document",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "The page separates installed devices from those awaiting licensing and planned devices. Vehicle-mounted units are not fixed public points. No verified export/API or per-device last-checked date."
+    },
+    {
+      "id": "almada-dae-programme",
+      "title": "Desfibrilhador Automático Externo (DAE)",
+      "publisher": "Câmara Municipal de Almada",
+      "url": "https://www.cm-almada.pt/viver/protecao-civil/desfibrilhador-automatico-externo-dae",
+      "municipalities": [
+        "Almada"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "resource_id": "Municipal DAE page identifying six fixed public DAE points",
+      "crs": "Not applicable; non-geospatial directory/document",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "The page identifies six fixed public DAE points, plus two vehicle-mounted devices and one internal municipal-yard device. Only the six fixed public points are candidates for a public point layer. Public access hours, current device-level status, exact coordinates and an exportable resource remain unverified."
+    },
+    {
+      "id": "amadora-dae-project",
+      "title": "Autarquia implementa cabines de Desfibrilhação Automática Externa pela cidade",
+      "publisher": "Câmara Municipal da Amadora",
+      "url": "https://cm-amadora.pt/pt/municipio/6054-autarquia-implementa-cabines-de-desfibrilhacao-automatica-externa-pela-cidade.html",
+      "municipalities": [
+        "Amadora"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "resource_id": "Municipal project announcement identifying nine intended public locations",
+      "crs": "Not applicable; non-geospatial directory/document",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "The municipal page says implementation is underway and identifies nine public-street devices, with Paços do Concelho already installed. It does not confirm that the remaining devices were commissioned or remain available. No current device-level register was found.",
+      "document_year": 2022
+    },
+    {
+      "id": "amadora-pmepc-2026",
+      "title": "Plano Municipal de Emergência de Proteção Civil da Amadora, consultation draft",
+      "publisher": "Câmara Municipal da Amadora",
+      "url": "https://www.cm-amadora.pt/images/MUNICIPIO/CONSULTAS_PUBLICAS/2026/PLANO_MUN_EMER_PC/plano_mun_emergencia_pc_consulta_publica.pdf",
+      "municipalities": [
+        "Amadora"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "resource_id": "Public consultation draft of the municipal emergency plan, 2026",
+      "crs": "Not applicable; non-geospatial directory/document",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Consultation ended 21 December 2026. This is not proof of final approval. Do not extract or publish reserved resource inventories, contact lists, staffing or operational deployments.",
+      "document_date": "2026-11-06"
+    },
+    {
+      "id": "alcochete-emergency-contacts",
+      "title": "Proteção Civil and emergency contacts",
+      "publisher": "Câmara Municipal de Alcochete",
+      "url": "https://www.cm-alcochete.pt/Detalhe/protecao-civil",
+      "municipalities": [
+        "Alcochete"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "resource_id": "Municipal page listing SMPC, Bombeiros Voluntários de Alcochete and GNR",
+      "crs": "Not applicable; non-geospatial directory/document",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Contact information is not a geospatial inventory or licence to reuse coordinates."
+    },
+    {
+      "id": "barreiro-emergency-contacts",
+      "title": "Contactos e Links Úteis, Proteção Civil",
+      "publisher": "Câmara Municipal do Barreiro",
+      "url": "https://www.cm-barreiro.pt/municipio/protecao-civil/contactos-e-links-uteis/",
+      "municipalities": [
+        "Barreiro"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "resource_id": "Municipal emergency page listing two fire associations, PSP and GNR Santo António",
+      "crs": "Not applicable; non-geospatial directory/document",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Public contact discovery only. It does not confirm response availability or provide a reusable point dataset.",
+      "metadata_updated": "2026-03-17"
+    },
+    {
+      "id": "loures-fire-directory",
+      "title": "Bombeiros",
+      "publisher": "Câmara Municipal de Loures",
+      "url": "https://www.cm-loures.pt/artigo.aspx?displayid=318",
+      "municipalities": [
+        "Loures"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "resource_id": "Municipal directory of fire associations in Bucelas, Camarate, Fanhões, Loures, Moscavide-Portela, Sacavém and Zambujal",
+      "crs": "Not applicable; non-geospatial directory/document",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Public addresses and contacts are listed. No geospatial export, licence or per-station operational status is provided."
+    },
+    {
+      "id": "mafra-fire-directory",
+      "title": "Bombeiros",
+      "publisher": "Câmara Municipal de Mafra",
+      "url": "https://www.cm-mafra.pt/pages/848",
+      "municipalities": [
+        "Mafra"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "resource_id": "Municipal directory of fire corps in Mafra, Ericeira and Malveira",
+      "crs": "Not applicable; non-geospatial directory/document",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "The directory lists three corps and contact pages. It is not a geospatial dataset or live operational feed."
+    },
+    {
+      "id": "moita-fire-history",
+      "title": "Former fire-station premises, municipal meeting record",
+      "publisher": "Câmara Municipal da Moita",
+      "url": "https://www.cm-moita.pt/cmmoita/uploads/document/file/1761/Delibera__es_da_Reuni_o_de_C_mara_de_7_de_novembro_de_2017.pdf",
+      "municipalities": [
+        "Moita"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "resource_id": "Municipal record describing the former station and 2007 inauguration of the replacement station",
+      "crs": "Not applicable; non-geospatial directory/document",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Historical evidence only. The former barracks were acquired by the Ministry in 2009 and must not be mapped as active. A current exact public station point was not independently verified.",
+      "document_date": "2017-11-07"
+    },
+    {
+      "id": "odivelas-fire-corps",
+      "title": "Municipal support to Odivelas volunteer fire associations",
+      "publisher": "Câmara Municipal de Odivelas",
+      "url": "https://www.cm-odivelas.pt/cmodivelas/uploads/document/file/11310/boletim_municipal_das_deliberacoes_e_decisoes_n_o_7_de_2025.pdf",
+      "municipalities": [
+        "Odivelas"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "resource_id": "Municipal bulletin recording agreements with Bombeiros Voluntários de Caneças and Odivelas; 2024 plan also identifies Pontinha",
+      "crs": "Not applicable; non-geospatial directory/document",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Public administrative evidence of associations. Reserved resource inventories and contact appendices are not used as source data. No open geospatial resource found.",
+      "metadata_updated": "2025-03-01"
+    },
+    {
+      "id": "oeiras-emergency-plan",
+      "title": "Plano Municipal de Emergência de Proteção Civil de Oeiras",
+      "publisher": "Câmara Municipal de Oeiras",
+      "url": "https://oeirasinterativa.oeiras.pt/dadosabertos/dataset/ab96d8f9-80c0-47d3-af58-7ce1290e74c9/resource/6025fb3f-94a4-42b6-8f16-182209dbe562/download/20180510_planomunicipalemergenciaprotecaocivil_pmepco.pdf",
+      "municipalities": [
+        "Oeiras"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "resource_id": "2018 municipal emergency plan; historical fire-station and civil-protection references",
+      "crs": "Not applicable; non-geospatial directory/document",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Historical evidence. It does not establish current station operation or current public geospatial data. A publisher-index lead for a civil-protection/public-safety dataset was not independently verified as an exact reusable resource; do not treat it as R.",
+      "document_date": "2018-05-10"
+    },
+    {
+      "id": "palmela-fire-plan",
+      "title": "Intermunicipal forest-fire operational plan",
+      "publisher": "Câmara Municipal de Palmela",
+      "url": "https://www.cm-palmela.pt/cmpalmela/uploads/writer_file/document/23986/pidfci_programaoperacionalmunicipal.pdf",
+      "municipalities": [
+        "Palmela"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "resource_id": "Plan identifies volunteer corps in Palmela, Águas de Moura and Pinhal Novo",
+      "crs": "Not applicable; non-geospatial directory/document",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Supports named fire associations and territorial prevention roles. Not a complete current geospatial station inventory or measure of readiness."
+    },
+    {
+      "id": "seixal-fire-corps",
+      "title": "Associação Humanitária de Bombeiros Mistos de Amora",
+      "publisher": "Câmara Municipal do Seixal",
+      "url": "https://www.cm-seixal.pt/associacao/associacao-humanitaria-de-bombeiros-mistos-de-amora",
+      "municipalities": [
+        "Seixal"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "resource_id": "Municipal association profile with public address; municipal sources also identify the Seixal mixed fire brigade",
+      "crs": "Not applicable; non-geospatial directory/document",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Public association address is useful for discovery. The emergency-plan resource inventory and contact list are reserved. Eight earthquake meeting points are not fire stations."
+    },
+    {
+      "id": "sesimbra-protection-civil",
+      "title": "Proteção Civil",
+      "publisher": "Câmara Municipal de Sesimbra",
+      "url": "https://www.sesimbra.pt/viver/protecao-civil",
+      "municipalities": [
+        "Sesimbra"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "portal",
+      "checked_on": "2026-12-30",
+      "resource_id": "Municipal protection-civil page; states the emergency plan is in preparation",
+      "crs": "Not applicable; non-geospatial directory/document",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Confirms municipal protection-civil service but says the plan is in preparation. An older 2019 plan exists; its status and facility list are not current verification."
+    },
+    {
+      "id": "setubal-fire-contacts",
+      "title": "Contactos de urgência",
+      "publisher": "Município de Setúbal",
+      "url": "https://www.mun-setubal.pt/contactos-urgencias/",
+      "municipalities": [
+        "Setúbal"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "resource_id": "Municipal contacts for Sapadores, Bombeiros Voluntários and municipal civil protection",
+      "crs": "Not applicable; non-geospatial directory/document",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Contact discovery only. The separate CMOS page states 24/7 operation at the Sapadores station; this is not a public walk-in point."
+    },
+    {
+      "id": "sintra-fire-corps",
+      "title": "Sintra support to volunteer fire corps, 29 September 2026",
+      "publisher": "Câmara Municipal de Sintra",
+      "url": "https://cm-sintra.pt/noticias/institucional/sintra-reforca-apoio-aos-bombeiros-voluntarios",
+      "municipalities": [
+        "Sintra"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "resource_id": "Municipal announcement confirms support to nine volunteer fire corps",
+      "crs": "Not applicable; non-geospatial directory/document",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Confirms nine corps but does not provide a verified complete address list or reusable geospatial resource.",
+      "metadata_updated": "2026-09-29"
+    },
+    {
+      "id": "vfx-fire-directory",
+      "title": "Bombeiros",
+      "publisher": "Município de Vila Franca de Xira",
+      "url": "https://www.cm-vfxira.pt/municipio/camara-municipal/protecao-civil/bombeiros",
+      "municipalities": [
+        "Vila Franca de Xira"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "resource_id": "Municipal directory of six volunteer fire associations and public addresses",
+      "crs": "Not applicable; non-geospatial directory/document",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Public station addresses are listed. No open geospatial export, explicit reuse licence or per-station current status was established."
+    },
+    {
+      "id": "lisboa-emergency-terminals",
+      "title": "Emergency terminals, Participatory Budget 2021",
+      "publisher": "Lisboa Participa / Câmara Municipal de Lisboa",
+      "url": "https://www.lisboaparticipa.pt/pt/op/projetos/projetos-2021/terminais-de-emergencia",
+      "municipalities": [
+        "Lisboa"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "resource_id": "Project proposed 17 emergency terminals with DAE and first-aid equipment",
+      "crs": "Not applicable; non-geospatial directory/document",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "The page labels the project in execution but does not prove all terminals were installed, commissioned or remain available. Do not map proposed locations as active.",
+      "document_year": 2021
+    },
+    {
+      "id": "inem-dae-register-secondary",
+      "title": "Secondary report on INEM PNDAE licensed programmes list",
+      "publisher": "Vizinhos",
+      "url": "https://www.vizinhos.org/propostas/relatorio-propostas-acessibilidade-desfibrilhadores",
+      "municipalities": [
+        "Lisboa"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "resource_id": "Secondary report says INEM list updated 19 August 2026 and contains entity, establishment, type and locality",
+      "crs": "Not applicable; non-geospatial directory/document",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "The primary INEM file and reuse terms were not independently verified. The reported list does not contain addresses or coordinates. Discovery lead only."
+    },
+    {
+      "id": "seixal-assembly-points",
+      "title": "Eight public earthquake meeting points",
+      "publisher": "Câmara Municipal do Seixal",
+      "url": "https://www.cm-seixal.pt/noticia/em-caso-de-sismo-sabe-o-que-deve-fazer",
+      "municipalities": [
+        "Seixal"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "resource_id": "Municipal public list of eight designated earthquake assembly points",
+      "crs": "Not applicable; non-geospatial directory/document",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "These are public assembly locations, not staffed emergency facilities. Use only the designated point semantics and the source's date; do not infer response coverage.",
+      "document_date": "2024-04-10"
+    },
+    {
+      "id": "setubal-cmos",
+      "title": "Centro Municipal de Operações de Socorro",
+      "publisher": "Município de Setúbal",
+      "url": "https://www.mun-setubal.pt/atividade-municipal/prociv/cmos/",
+      "municipalities": [
+        "Setúbal"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "resource_id": "Municipal page describes the 24/7 operations centre at the Sapadores station",
+      "crs": "Not applicable; non-geospatial directory/document",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Dispatch and coordination facility, not a public walk-in point or live public availability feed."
+    },
+    {
+      "id": "vfx-emergency-plan",
+      "title": "Planning and emergency plans",
+      "publisher": "Município de Vila Franca de Xira",
+      "url": "https://www.cm-vfxira.pt/municipio/camara-municipal/protecao-civil/planeamento-e-planos-de-emergencia",
+      "municipalities": [
+        "Vila Franca de Xira"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "resource_id": "Municipal page records approval of the emergency plan on 28 September 2023",
+      "crs": "Not applicable; non-geospatial directory/document",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Plan contents may include reserved operational inventories and contacts. Do not extract or publish restricted annexes.",
+      "document_date": "2023-09-28"
+    },
+    {
+      "id": "oeiras-seismic-risk-study",
+      "title": "Seismic and tsunami risk assessment",
+      "publisher": "Câmara Municipal de Oeiras",
+      "url": "https://oeirasinterativa.oeiras.pt/dadosabertos/dataset/6979ed67-c710-426b-a7b2-d739a4c55ddb/resource/09e11fef-452b-4b06-a15d-644434f5e185/download/_20210415_estudoriscosismicotsunami_relatoriofinal.pdf",
+      "municipalities": [
+        "Oeiras"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "resource_id": "2021 risk study names fire-station and PSP facility types for building-risk assessment",
+      "crs": "Not applicable; non-geospatial directory/document",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Historical study. The facility list is not a current geospatial register or operational status source.",
+      "document_date": "2021-04-15"
+    },
+    {
+      "id": "cascais-fire-service-guide",
+      "title": "Municipal service guide, fire and police contacts",
+      "publisher": "Câmara Municipal de Cascais",
+      "url": "https://www.cm-cascais.pt/sites/default/files/anexos/gerais/new/guia_de_servicos_cmcbaixa_resolucao.pdf",
+      "municipalities": [
+        "Cascais"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "resource_id": "Municipal service guide with fire associations and PSP/GNR contact addresses",
+      "crs": "Not applicable; non-geospatial directory/document",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "The guide is dated and should be used as discovery evidence only; current addresses and operational status require confirmation.",
+      "document_year": 2024
+    },
+    {
+      "id": "almada-fire-corps",
+      "title": "Bombeiros received municipal medals and distinctions",
+      "publisher": "Câmara Municipal de Almada",
+      "url": "https://www.cm-almada.pt/bombeiros-receberam-medalhas-e-insignias-municipais",
+      "municipalities": [
+        "Almada"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "resource_id": "Municipal source identifies volunteer fire corps in Almada, Cacilhas and Trafaria",
+      "crs": "Not applicable; non-geospatial directory/document",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Source dated 2019. It confirms corps existence at that time, not current station status or geospatial reuse rights."
+    },
+    {
+      "id": "odivelas-pmepc-2024",
+      "title": "Plano Municipal de Emergência de Proteção Civil de Odivelas, version 1.1",
+      "publisher": "Câmara Municipal de Odivelas",
+      "url": "https://www.cm-odivelas.pt/cmodivelas/uploads/writer_file/document/5958/pmepc_de_odivelas_2024_consulta_publica.pdf",
+      "municipalities": [
+        "Odivelas"
+      ],
+      "categories": [
+        "emergency_safety"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "resource_id": "Public consultation plan version 1.1; Table 7 identifies public protection agents and health units",
+      "crs": "Not applicable; PDF",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Public consultation version. Use only its public identification of agencies. Do not extract or republish reserved resource inventories, sensitive contacts or operational deployment details.",
+      "document_year": 2024
+    }
+  ],
+  "assessments": [
+    {
+      "municipality": "Alcochete",
+      "category": "emergency_safety",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "gnr-contact-directory",
+        "alcochete-emergency-contacts"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Balanced official-source comparison across public-facing fire and rescue stations, PSP/GNR facilities, DAE and municipal civil protection. Municipal contact pages, national PSP/GNR directories and current or dated official records were checked. Vehicle deployment, staffing, response capability and reserved emergency-plan inventories were excluded."
+    },
+    {
+      "municipality": "Almada",
+      "category": "emergency_safety",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "gnr-contact-directory",
+        "almada-dae-programme",
+        "almada-fire-corps"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Balanced official-source comparison across public-facing fire and rescue stations, PSP/GNR facilities, DAE and municipal civil protection. Municipal contact pages, national PSP/GNR directories and current or dated official records were checked. Vehicle deployment, staffing, response capability and reserved emergency-plan inventories were excluded."
+    },
+    {
+      "municipality": "Amadora",
+      "category": "emergency_safety",
+      "evidence": [
+        "P",
+        "H"
+      ],
+      "source_ids": [
+        "psp-contact-directory",
+        "amadora-dae-project",
+        "amadora-pmepc-2026"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Balanced official-source comparison across public-facing fire and rescue stations, PSP/GNR facilities, DAE and municipal civil protection. Municipal contact pages, national PSP/GNR directories and current or dated official records were checked. Vehicle deployment, staffing, response capability and reserved emergency-plan inventories were excluded."
+    },
+    {
+      "municipality": "Barreiro",
+      "category": "emergency_safety",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "gnr-contact-directory",
+        "anepc-credited-fire-brigades",
+        "barreiro-emergency-contacts"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Balanced official-source comparison across public-facing fire and rescue stations, PSP/GNR facilities, DAE and municipal civil protection. Municipal contact pages, national PSP/GNR directories and current or dated official records were checked. Vehicle deployment, staffing, response capability and reserved emergency-plan inventories were excluded."
+    },
+    {
+      "municipality": "Cascais",
+      "category": "emergency_safety",
+      "evidence": [
+        "R",
+        "P"
+      ],
+      "source_ids": [
+        "gnr-contact-directory",
+        "psp-contact-directory",
+        "cascais-dae-dataset",
+        "cascais-dae-network",
+        "cascais-fire-service-guide"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Balanced official-source comparison across public-facing fire and rescue stations, PSP/GNR facilities, DAE and municipal civil protection. Municipal contact pages, national PSP/GNR directories and current or dated official records were checked. Vehicle deployment, staffing, response capability and reserved emergency-plan inventories were excluded."
+    },
+    {
+      "municipality": "Lisboa",
+      "category": "emergency_safety",
+      "evidence": [
+        "R",
+        "P",
+        "H"
+      ],
+      "source_ids": [
+        "psp-contact-directory",
+        "lisboa-fire-dataset",
+        "lisboa-emergency-terminals",
+        "inem-dae-register-secondary"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Balanced official-source comparison across public-facing fire and rescue stations, PSP/GNR facilities, DAE and municipal civil protection. Municipal contact pages, national PSP/GNR directories and current or dated official records were checked. Vehicle deployment, staffing, response capability and reserved emergency-plan inventories were excluded."
+    },
+    {
+      "municipality": "Loures",
+      "category": "emergency_safety",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "gnr-contact-directory",
+        "psp-contact-directory",
+        "loures-fire-directory"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Balanced official-source comparison across public-facing fire and rescue stations, PSP/GNR facilities, DAE and municipal civil protection. Municipal contact pages, national PSP/GNR directories and current or dated official records were checked. Vehicle deployment, staffing, response capability and reserved emergency-plan inventories were excluded."
+    },
+    {
+      "municipality": "Mafra",
+      "category": "emergency_safety",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "gnr-contact-directory",
+        "mafra-fire-directory"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Balanced official-source comparison across public-facing fire and rescue stations, PSP/GNR facilities, DAE and municipal civil protection. Municipal contact pages, national PSP/GNR directories and current or dated official records were checked. Vehicle deployment, staffing, response capability and reserved emergency-plan inventories were excluded."
+    },
+    {
+      "municipality": "Moita",
+      "category": "emergency_safety",
+      "evidence": [
+        "P",
+        "H"
+      ],
+      "source_ids": [
+        "gnr-contact-directory",
+        "moita-fire-history"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Balanced official-source comparison across public-facing fire and rescue stations, PSP/GNR facilities, DAE and municipal civil protection. Municipal contact pages, national PSP/GNR directories and current or dated official records were checked. Vehicle deployment, staffing, response capability and reserved emergency-plan inventories were excluded."
+    },
+    {
+      "municipality": "Montijo",
+      "category": "emergency_safety",
+      "evidence": [
+        "P",
+        "H"
+      ],
+      "source_ids": [
+        "gnr-contact-directory",
+        "anepc-credited-fire-brigades"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Balanced official-source comparison across public-facing fire and rescue stations, PSP/GNR facilities, DAE and municipal civil protection. Municipal contact pages, national PSP/GNR directories and current or dated official records were checked. Vehicle deployment, staffing, response capability and reserved emergency-plan inventories were excluded."
+    },
+    {
+      "municipality": "Odivelas",
+      "category": "emergency_safety",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "psp-contact-directory",
+        "odivelas-fire-corps",
+        "odivelas-pmepc-2024"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Balanced official-source comparison across public-facing fire and rescue stations, PSP/GNR facilities, DAE and municipal civil protection. Municipal contact pages, national PSP/GNR directories and current or dated official records were checked. Vehicle deployment, staffing, response capability and reserved emergency-plan inventories were excluded."
+    },
+    {
+      "municipality": "Oeiras",
+      "category": "emergency_safety",
+      "evidence": [
+        "P",
+        "H"
+      ],
+      "source_ids": [
+        "psp-contact-directory",
+        "oeiras-emergency-plan",
+        "oeiras-seismic-risk-study"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Balanced official-source comparison across public-facing fire and rescue stations, PSP/GNR facilities, DAE and municipal civil protection. Municipal contact pages, national PSP/GNR directories and current or dated official records were checked. Vehicle deployment, staffing, response capability and reserved emergency-plan inventories were excluded."
+    },
+    {
+      "municipality": "Palmela",
+      "category": "emergency_safety",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "gnr-contact-directory",
+        "palmela-fire-plan"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Balanced official-source comparison across public-facing fire and rescue stations, PSP/GNR facilities, DAE and municipal civil protection. Municipal contact pages, national PSP/GNR directories and current or dated official records were checked. Vehicle deployment, staffing, response capability and reserved emergency-plan inventories were excluded."
+    },
+    {
+      "municipality": "Seixal",
+      "category": "emergency_safety",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "gnr-contact-directory",
+        "seixal-fire-corps",
+        "seixal-assembly-points"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Balanced official-source comparison across public-facing fire and rescue stations, PSP/GNR facilities, DAE and municipal civil protection. Municipal contact pages, national PSP/GNR directories and current or dated official records were checked. Vehicle deployment, staffing, response capability and reserved emergency-plan inventories were excluded."
+    },
+    {
+      "municipality": "Sesimbra",
+      "category": "emergency_safety",
+      "evidence": [
+        "P",
+        "H"
+      ],
+      "source_ids": [
+        "gnr-contact-directory",
+        "sesimbra-protection-civil"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Balanced official-source comparison across public-facing fire and rescue stations, PSP/GNR facilities, DAE and municipal civil protection. Municipal contact pages, national PSP/GNR directories and current or dated official records were checked. Vehicle deployment, staffing, response capability and reserved emergency-plan inventories were excluded."
+    },
+    {
+      "municipality": "Setúbal",
+      "category": "emergency_safety",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "gnr-contact-directory",
+        "anepc-credited-fire-brigades",
+        "setubal-fire-contacts",
+        "setubal-cmos"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Balanced official-source comparison across public-facing fire and rescue stations, PSP/GNR facilities, DAE and municipal civil protection. Municipal contact pages, national PSP/GNR directories and current or dated official records were checked. Vehicle deployment, staffing, response capability and reserved emergency-plan inventories were excluded."
+    },
+    {
+      "municipality": "Sintra",
+      "category": "emergency_safety",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "gnr-contact-directory",
+        "psp-contact-directory",
+        "sintra-fire-corps"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Balanced official-source comparison across public-facing fire and rescue stations, PSP/GNR facilities, DAE and municipal civil protection. Municipal contact pages, national PSP/GNR directories and current or dated official records were checked. Vehicle deployment, staffing, response capability and reserved emergency-plan inventories were excluded."
+    },
+    {
+      "municipality": "Vila Franca de Xira",
+      "category": "emergency_safety",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "gnr-contact-directory",
+        "psp-contact-directory",
+        "vfx-fire-directory",
+        "vfx-emergency-plan"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Balanced official-source comparison across public-facing fire and rescue stations, PSP/GNR facilities, DAE and municipal civil protection. Municipal contact pages, national PSP/GNR directories and current or dated official records were checked. Vehicle deployment, staffing, response capability and reserved emergency-plan inventories were excluded."
+    }
+  ]
+}

@@ -85,4 +85,39 @@ class ResearchCliCompatibilityTests(unittest.TestCase):
    self.assertIn("Register has validation errors",result.stderr)
    self.assertFalse(output.exists())
 
+
+class ResearchMetadataDateTests(unittest.TestCase):
+    def make_source(self, source_type, **extra):
+        source = {
+            "id": "test-source", "title": "Test", "publisher": "Publisher",
+            "url": "https://example.org/source", "municipalities": ["Lisboa"],
+            "categories": ["toilets"], "source_type": source_type,
+            "checked_on": "2026-12-30",
+            "licence": {"status": "not_applicable"},
+            "resource_id": "record-1", "crs": "not_applicable",
+            "operational_status": "not_applicable",
+        }
+        source.update(extra)
+        return source
+
+    def test_non_geospatial_document_does_not_require_feature_date(self):
+        data = reg()
+        data["sources"] = [self.make_source("document", document_date="2026-12-01")]
+        errors, warnings = validate(data)
+        self.assertEqual(errors, [])
+        self.assertFalse(any("feature date unknown" in warning for warning in warnings))
+
+    def test_geospatial_dataset_without_feature_date_warns(self):
+        data = reg()
+        data["sources"] = [self.make_source("dataset")]
+        errors, warnings = validate(data)
+        self.assertEqual(errors, [])
+        self.assertTrue(any("feature date unknown" in warning for warning in warnings))
+
+    def test_invalid_document_date_is_rejected(self):
+        data = reg()
+        data["sources"] = [self.make_source("document", document_date="2026-19-40")]
+        errors, _ = validate(data)
+        self.assertTrue(any("document_date must use YYYY-MM-DD" in error for error in errors))
+
 if __name__=="__main__": unittest.main()
