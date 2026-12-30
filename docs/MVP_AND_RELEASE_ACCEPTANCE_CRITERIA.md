@@ -10,7 +10,7 @@ Prevent CMR's long-term scope from obscuring the minimum evidence required for a
 
 Assess CMR Wiki, CMR Maps, CMR Navigation, CMR What If? and Those Old Times as independently gated release tracks, with shared foundation gates. A track may be useful before the other tracks are complete. Those Old Times remains a dedicated experience within CMR, not a fifth product area. What If? and Those Old Times retain strict separation from operational routing.
 
-A CMR-wide launch is not required before individual products can enter alpha, pilot or beta. Each product and each geographic coverage increment must have a separately defined scope and acceptance decision. A beta in one area or product does not imply that other products, regions, modes or datasets are ready.
+A CMR-wide launch is not required before individual products can enter alpha, pilot or beta. Each release track and each geographic coverage increment must have a separately defined scope and acceptance decision. A beta in one track or area does not imply that other tracks, regions, modes or datasets are ready.
 
 ## 3. Shared foundation gate
 
