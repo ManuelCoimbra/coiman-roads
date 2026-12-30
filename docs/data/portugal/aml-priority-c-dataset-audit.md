@@ -145,6 +145,8 @@ The works description supports the existence of a public GeoPortal presentation 
 
 The publisher catalogue index lists WFS and/or GeoJSON distributions for the selected roadworks, cycling, railway, parking, taxi, health, civil-protection, tree and public-space datasets. This confirms declared distribution formats in the catalogue mirror. It does not expose a verified current service URL, feature type name, schema, CRS, service version, pagination behaviour or query limit for each resource.
 
+A fresh inspection of the publisher index on 30 December 2026 confirmed the exact entries: [Obras Municipais](https://datafromgov.com/countries/pt/publishers/camara-municipal-de-oeiras) is listed as `geojson, wfs` at lines 350–352, and [Rede Viária: Ciclovias](https://datafromgov.com/countries/pt/publishers/camara-municipal-de-oeiras) is listed as `geojson, wfs` at lines 422–424. The index identifies itself as a mirror of dados.gov.pt and its visible snapshot is dated 28 November 2026. This strengthens the evidence that both vector distribution types are declared in the harvested national catalogue. It still does not expose the underlying resource URLs, so it does not verify a live GeoJSON download or WFS endpoint. The national records' metadata-quality panels continue to flag resource distributions as missing. Keep the distinction between a declared format in the catalogue mirror and a directly inspected, accessible resource.
+
 For CMR, distinguish:
 - **WMS/WMTS:** map-image visualisation services. Useful for visual context, not a substitute for feature-level data.
 - **WFS:** feature access and, where enabled, vector-data download. Verify supported versions, operations, output formats, paging and filters.
