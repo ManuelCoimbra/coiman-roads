@@ -45,3 +45,8 @@ Generate one bounded sign or junction example at a time. Present assumptions and
 ## Public destination context
 
 Road-signage research should recognise destinations beyond transport interchanges, including hospitals, health centres, schools, universities, civic services, industrial areas, tourist attractions, heritage sites, parks, beaches and public facilities. Record only what the sign actually identifies, including wording, symbol, direction, distance and observation date. Do not infer a facility entrance, public access or service availability from a destination sign. The wider place and destination model is defined in `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`.
+
+
+## Historical map integration
+
+Historical signage records may be displayed in CMR Those Old Times when their former installation location and relevant period are supported by evidence. Preserve the distinction between the location where a sign was installed, the current location of a surviving artefact, and the location from which a photograph was taken. Store positional accuracy, orientation, approach direction, associated road or junction, installation/removal dates or ranges, date precision, source and confidence where known. Do not place an unlocated sign on the map by visual guesswork. Date-filtered map display must respect the sign's evidence-backed validity interval. Historical reconstructions must be visually distinct from surviving originals and contemporary photographs. See [Those Old Times](THOSE_OLD_TIMES_SPECIFICATION.md) and [Basemaps and Historical Imagery](MAP_BASEMAPS_AND_HISTORICAL_IMAGERY_SPECIFICATION.md).
