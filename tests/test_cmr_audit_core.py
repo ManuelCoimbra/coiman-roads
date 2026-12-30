@@ -51,7 +51,7 @@ class SharedAuditCoreTests(unittest.TestCase):
         }
         with tempfile.TemporaryDirectory() as tmp:
             Path(tmp, "test.json").write_text(json.dumps(profile), encoding="utf-8")
-            with patch.object(cmr_audit, "PROFILE_DIR", Path(tmp)):
+            with patch.object(profiles, "PROFILE_DIR", Path(tmp)):
                 with self.assertRaises(cmr_audit.ProfileError):
                     cmr_audit.load_profile("test")
 
