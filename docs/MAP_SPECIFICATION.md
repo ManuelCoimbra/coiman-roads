@@ -9,6 +9,7 @@ This is the canonical entry point for CMR Maps requirements. Load only the child
 - [Core Geography and Transport](MAP_CORE_GEOGRAPHY_AND_TRANSPORT_SPECIFICATION.md). Map architecture, MapLibre integration, road and lane geometry, junctions, 3D infrastructure, street-level transport features, pedestrian infrastructure, parking, topology, quality and Wiki map embedding.
 - [Specialist and Territorial Layers](MAP_SPECIALIST_AND_TERRITORIAL_LAYERS_SPECIFICATION.md). Petrol stations and forecourts, aviation facilities and landside access, territorial context, whole-network mode layers, drainage, vegetation, cycling quality, timed access and environmental exposure.
 - [Cartography, Themes and Accessibility](MAP_CARTOGRAPHY_THEMES_AND_ACCESSIBILITY_SPECIFICATION.md). Light and dark themes, AMOLED presentation, overlays, theme selection, cartographic consistency, contrast and validation.
+- [Basemaps and Historical Imagery](MAP_BASEMAPS_AND_HISTORICAL_IMAGERY_SPECIFICATION.md). Standard and satellite basemaps, imagery-source governance, dated historical aerial/satellite imagery, timeline controls, date comparison and integration with Those Old Times.
 
 ## Implementation boundary
 
