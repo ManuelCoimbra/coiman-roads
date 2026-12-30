@@ -50,36 +50,22 @@ The entries below identify official or municipal discovery routes. A listed port
 | Sintra | [GeoSintra public map services](https://sig.cm-sintra.pt/MuniSIG/REST/sites/Dados_abertos__GeoSintra/map); [SIG viewer](https://cm-sintra.pt/sintra/espaco-publico/plano-diretor-municipal/visualizador-sig) | Service inspected. Public map-service directory identifies a “Dados abertos - GeoSintra” site and planning/territorial layers. | Inspect individual amenity datasets and confirm licence, export, update frequency and coverage. |
 | Vila Franca de Xira | [SIG Mapa Interativo](https://www.cm-vfxira.pt/atendimento-ao-publico/urbanismo/portal-geografico) | Portal identified through the official municipal website. | Verify current viewer, public layers, query/export methods, dataset metadata and reuse terms. |
 
-## 4. First detailed audit priorities
+## 4. Detailed audit status
 
-Prioritise exact dataset assessment in this order. This is a research order, not a claim that the listed municipalities have complete or production-ready data.
+The first five Priority A municipalities have a dedicated dataset-level audit in [AML Priority A: Municipal Dataset-Level Audit](aml-priority-a-dataset-audit.md). That document owns the detailed records and supersedes the earlier research order for these municipalities.
 
-### Priority A: inspect exact datasets first
+Current findings:
+- **Lisboa:** public toilets and water features have individual CC0 dataset records and GeoJSON resources. The toilets record contains a CRS metadata inconsistency, and the underlying data freshness is not established.
+- **Cascais:** drinking fountains, sports equipment, health facilities and defibrillators have individual Creative Commons Attribution records, WGS84 metadata and multiple resource formats. Resource update dates and exact licence versions need confirmation.
+- **Almada:** public parking and cemetery records identify WFS/WMS service routes and 2021 record dates. Resource-level reuse licences remain unresolved.
+- **Loures:** the public equipment ArcGIS service exposes 12 facility layers, query formats and EPSG:3763. No licence was found in the inspected service metadata.
+- **Seixal:** the municipal ArcGIS service exposes public facilities, parks, waste, trees and a municipal Wi-Fi layer. Tree-layer metadata states 2024; service-level reuse rights remain unresolved.
 
-1. **Lisboa:** public toilets and water features. CC0 and GeoJSON are recorded at dataset level. Confirm the source-layer dates and operational attributes.
-2. **Cascais:** drinking fountains, public equipment, health facilities, defibrillators, sports and cycling. The fountain record has a verified CC BY licence and multiple formats. Assess each other dataset separately.
-3. **Almada:** hygiene, green spaces, public equipment, mobility and infrastructure. The catalogue and some WFS/WMS routes are visible.
-4. **Loures:** public equipment layers, particularly health, safety, civil protection, green spaces, social support and administration.
-5. **Seixal:** public services, parks, waste, trees, cycling and play areas. Trace the public viewer to underlying data resources.
+Do not treat technical access as permission to acquire or reuse data. Do not treat portal metadata dates as proof of source-data freshness. Read the dedicated audit before continuing these five municipalities.
 
-### Priority B: inspect municipal GIS services
-
-6. **Odivelas:** base geography and candidate amenities, parking, hydrants, trees and pedestrian infrastructure.
-7. **Palmela:** roads, hydrography, buildings, addresses and public equipment.
-8. **Mafra:** open-data catalogue, GeoMafra and SMOT layers. Record the portal's development status.
-9. **Sintra:** GeoSintra public services and municipal planning layers.
-10. **Barreiro:** new geoportal and its equipment/territorial layers.
-11. **Montijo:** ArcGIS service directory and municipal layers.
-12. **Alcochete:** cartography, location plans and municipal equipment.
-
-### Priority C: complete discovery and access checks
-
-13. **Oeiras:** Oeiras Interativa.
-14. **Amadora:** municipal SIG.
-15. **Vila Franca de Xira:** SIG Mapa Interativo.
-16. **Sesimbra:** geoSesimbra, including confirmation that the HTTP endpoint remains current.
-17. **Setúbal:** City Platform geoportal.
-18. **Moita:** identify the current municipal GIS or open-data entry point.
+The remaining AML municipalities retain the discovery order below:
+- **Priority B:** Odivelas, Palmela, Mafra, Sintra, Barreiro, Montijo and Alcochete.
+- **Priority C:** Oeiras, Amadora, Vila Franca de Xira, Sesimbra, Setúbal and Moita.
 
 The order may change when a high-value dataset, clear open licence or authoritative regional source is discovered.
 
@@ -155,11 +141,11 @@ Create one assessment record per exact dataset or service layer, not one record 
 
 ## 8. Next research sequence
 
-1. Complete Priority A dataset-level assessments, beginning with Lisbon toilets/water and Cascais fountains.
-2. Trace the underlying resources for Almada, Loures and Seixal and record exact rights and technical access.
+1. Read [AML Priority A: Municipal Dataset-Level Audit](aml-priority-a-dataset-audit.md) for the detailed findings from Lisboa, Cascais, Almada, Loures and Seixal.
+2. Resolve the specific CRS, source freshness, licence, schema and operational-status questions listed in that audit.
 3. Complete Priority B GIS service inventories and inspect layer metadata without bulk acquisition.
 4. Resolve the Priority C discovery gaps and verify current portal endpoints.
-5. Build an 18-municipality category coverage matrix using the states in section 5.
+5. Build an 18-municipality category coverage matrix using the evidence states in section 5.
 6. Compare municipal coverage with national and regional sources already recorded in the Portugal source register.
 7. Record conflicts, missing datasets and negative search results with search scope and date.
 8. Only after the documentation identifies a valuable, reusable source should a separate task define any acquisition or provider-contact request.
