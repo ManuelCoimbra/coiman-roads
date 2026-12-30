@@ -6,7 +6,7 @@ This file contains 50 detailed tasks across 5 parent milestones. It is part of t
 
 | ID | Task | Completion evidence |
 |---|---|---|
-| CMR-0211 | **Define coverage units.** Choose the geographic and subject units used to measure | A coverage schema defines units and inclusion rules. |
+| CMR-0211 | **Define coverage units.** Choose the geographic and subject units used to measure coverage. | A coverage schema defines units and inclusion rules. |
 | CMR-0212 | **Build geographic inventory.** List the relevant mainland, island, regional, municipal and local coverage units | The inventory includes identifiers and boundary/source references. |
 | CMR-0213 | **Map source availability.** Record which authoritative sources cover each unit and domain | Coverage matrix distinguishes available, partial, missing and restricted data. |
 | CMR-0214 | **Measure completeness.** Calculate required-field and feature coverage using a documented denominator. | Coverage metrics can be reproduced from the dataset snapshot. |
