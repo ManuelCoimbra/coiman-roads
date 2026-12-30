@@ -36,15 +36,15 @@ This file contains 50 detailed tasks across 5 parent milestones. It is part of t
 
 | ID | Task | Completion evidence |
 |---|---|---|
-| CMR-0231 | **Set the decision boundary.** Write the decisions included in, the decisions excluded and the person who can approve each one. | A reviewed scope note lists inclusions, exclusions and approval authority. |
-| CMR-0232 | **Record assumptions.** List technical, legal, staffing, source and timing assumptions affecting | An assumption register assigns an owner and review date to every material assumption. |
+| CMR-0231 | **Set the decision boundary.** Write down the decisions within scope, those outside scope, and the person authorised to approve each one. | A reviewed scope note lists inclusions, exclusions and approval authority. |
+| CMR-0232 | **Record assumptions.** List technical, legal, staffing, source and timing assumptions that affect this work. | An assumption register assigns an owner and review date to every material assumption. |
 | CMR-0233 | **Map dependencies.** Identify upstream inputs, downstream consumers and blocking dependencies | A dependency map names each dependency and its current status. |
 | CMR-0234 | **Define risks.** Assess failure modes, likelihood, impact, detection and mitigation | A risk entry exists for each material failure mode, with an owner and trigger. |
 | CMR-0235 | **Define decisions.** Prepare the options, evidence and decision criteria required to progress | A decision record documents the selected option or explicitly records that no decision was made. |
 | CMR-0236 | **Break down work.** Split into reviewable tasks with owners, estimates and prerequisites. | A task breakdown has measurable outputs and no hidden cross-team dependency. |
 | CMR-0237 | **Review capacity.** Estimate the available development and review capacity needed | The estimate states assumptions, tool limits, contingency and competing work. |
-| CMR-0238 | **Run a checkpoint.** Compare actual progress on with the target window and record variances. | A dated checkpoint report explains completed, blocked and deferred work. |
-| CMR-0239 | **Resolve blockers.** Assign actions for the blockers affecting, or formally defer the dependent scope. | Every blocker has an owner, next action and review date. |
+| CMR-0238 | **Run a checkpoint.** Compare actual progress with the target window and record variances. | A dated checkpoint report explains completed, blocked and deferred work. |
+| CMR-0239 | **Resolve blockers.** Assign actions for blockers affecting the work, or formally defer the dependent scope. | Every blocker has an owner, next action and review date. |
 | CMR-0240 | **Approve the next stage.** Present the evidence and request the specific next-stage decision. | A recorded approval or rejection exists; no approval is inferred from task completion. |
 
 ## Parent 27-25
