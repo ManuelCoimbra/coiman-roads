@@ -48,7 +48,7 @@ These specifications extend existing products and capabilities. They do not crea
 
 ## Mobility and specialist domains
 
-Detailed mobility capabilities are maintained in the [Additional Mobility Services index](ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md). This includes station wayfinding, credentials and permits, aviation, roadside assets, specialist transport, freight and advanced mobility systems.
+Detailed mobility capabilities are maintained in the [Additional Mobility Services index](ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md), with a [Mobility Domain index](domains/mobility/README.md) for focused capability files. This includes station wayfinding, credentials and permits, aviation, roadside assets, specialist transport, freight and advanced mobility systems. The [Portugal Aviation Coverage Plan](AVIATION_COVERAGE_PLAN.md) owns the country-specific aerodrome inventory, source and access checks.
 
 Portugal-specific legal rules, operator capabilities, fares, tolls and source discoveries belong in the relevant files under the [Portugal data inventory](PORTUGAL_TERRITORIAL_DATA_INVENTORY.md) and docs/data/portugal/. Do not copy changing legal or provider details into this index.
 
