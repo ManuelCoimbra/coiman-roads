@@ -28,7 +28,7 @@ Open only the canonical files required for the task. Do not load every specifica
 
 ## Product areas
 - **Wiki:** [Editorial and content governance](WIKI_EDITORIAL_AND_CONTENT_GOVERNANCE_SPECIFICATION.md)
-- **Maps:** [Map specification](MAP_SPECIFICATION.md), [road signage](ROAD_SIGNAGE_SPECIFICATION.md), [parking](PARKING_SPECIFICATION.md)
+- **Maps:** [Map specification](MAP_SPECIFICATION.md), [basemaps and historical imagery](MAP_BASEMAPS_AND_HISTORICAL_IMAGERY_SPECIFICATION.md), [road signage](ROAD_SIGNAGE_SPECIFICATION.md), [parking](PARKING_SPECIFICATION.md)
 - **Navigation:** [Navigation index](products/navigation/README.md), [routing and journey engine](ROUTING_AND_JOURNEY_ENGINE_SPECIFICATION.md), [journey costs and vehicles](JOURNEY_COSTS_VEHICLES_AND_ALERTS_SPECIFICATION.md), [live disruptions](LIVE_DISRUPTION_INTELLIGENCE_SPECIFICATION.md)
 - **What If?:** [What If? specification](WHAT_IF_SPECIFICATION.md)
 - **Historical experience:** [Those Old Times](THOSE_OLD_TIMES_SPECIFICATION.md). This is a dedicated historical experience, not a fifth standalone product.
