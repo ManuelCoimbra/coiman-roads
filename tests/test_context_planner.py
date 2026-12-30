@@ -62,7 +62,7 @@ class ContextPlannerTests(unittest.TestCase):
         )
         self.assertEqual(result.errors, [])
         paths = {item["path"] for item in result.summary["required_documents"]}
-        self.assertIn("data/portugal/aml-municipal-category-coverage-matrix.md", paths)
+        self.assertIn("docs/data/portugal/aml-municipal-category-coverage-matrix.md", paths)
         self.assertGreater(result.summary["selected_characters"], 0)
 
     def test_optional_document_is_loaded_only_when_explicitly_selected(self):
