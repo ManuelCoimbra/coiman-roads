@@ -24,7 +24,7 @@ A cell can contain more than one code where evidence types differ. An asterisk m
 
 | Municipality | Toilets | Water points | Waste / recycling | Public Wi-Fi | Benches / shelters | Play / recreation | Public services | Trees / green | Pedestrian | Parking / mobility | Emergency / safety |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Alcochete | — | — | P | — | — | P | P | P | — | — | — |
+| Alcochete | — | — | P | — | — | P | P | — | — | — | — |
 | Almada | — | — | — | — | — | — | P | — | — | R | — |
 | Amadora | — | — | P | — | — | P | P | P | P | — | — |
 | Barreiro | — | — | — | — | — | P | P | — | — | — | — |
