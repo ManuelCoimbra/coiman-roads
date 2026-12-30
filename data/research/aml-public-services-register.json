@@ -215,11 +215,12 @@
       "checked_on": "2026-12-30",
       "licence": {
         "status": "open",
-        "name": "Creative Commons Attribution (version not specified)"
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
       },
       "operational_status": "unknown",
-      "limitations": "Exact municipal health-facility dataset record with GeoPackage, Shapefile, DXF, KML, CSV, JSON and GeoJSON resources; WGS84 EPSG:4326 and Creative Commons Attribution declaration. The dataset may include different facility/provider types; public ownership, current operation, completeness and exact licence version require field-level verification.",
-      "resource_id": "GeoCascais Equipamentos Saúde dataset",
+      "limitations": "GeoJSON resource last updated 2026-12-30, size 17.2 KiB, datastore inactive and views available. CC BY 4.0 is identified by the linked Open Definition entry. Exact dataset-specific attribution, feature survey date, completeness and current operation remain unverified. The dataset may mix public and non-public provider types.",
+      "resource_id": "GeoJSON resource 1f32f448-7ea4-4d16-a64b-9e4eb4fffa12",
       "crs": "WGS84 / EPSG:4326 as declared"
     },
     {
