@@ -249,5 +249,17 @@ def validate_source_document(data, schema):
 
 
 def validate_source_files(schema_path, input_path):
-    return validate_source_document(_read_json(input_path, "input source document"),
-                                    load_source_schema(schema_path))
+    root = Path(__file__).resolve().parent.parent
+    allowed_schema = (root / "config/audit/schemas/lisboa-source-schemas.v1.json").resolve()
+    allowed_fixtures = (root / "tests/fixtures/lisboa_sources").resolve()
+    try:
+        selected_schema = Path(schema_path).resolve(strict=True)
+        selected_input = Path(input_path).resolve(strict=True)
+    except FileNotFoundError as exc:
+        raise SourceValidationError(f"Prototype input not found: {exc.filename}") from exc
+    if selected_schema != allowed_schema:
+        raise SourceValidationError("The prototype accepts only its versioned Lisboa source schema.")
+    if not selected_input.is_relative_to(allowed_fixtures):
+        raise SourceValidationError("Input must resolve inside tests/fixtures/lisboa_sources; external files are outside this prototype scope.")
+    return validate_source_document(_read_json(selected_input, "input source document"),
+                                    load_source_schema(selected_schema))
