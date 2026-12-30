@@ -70,7 +70,7 @@ This file contains 50 detailed tasks across 5 parent milestones. It is part of t
 | CMR-0482 | **Identify authoritative publishers.** List competent authorities, operators, standards bodies and primary documents | A source register ranks primary sources and records retrieval dates. |
 | CMR-0483 | **Collect source evidence.** Gather permitted public documentation and representative samples | Each evidence item has a publisher, date, URL and relevance note. |
 | CMR-0484 | **Compare requirements.** Compare legal, technical, operational and geographic requirements affecting | A comparison matrix identifies agreement, conflict and missing evidence. |
-| CMR-0485 | **Record uncertainties.** List unresolved questions, unavailable data and assumptions in | Every uncertainty has an impact assessment and next research action. |
+| CMR-0485 | **Record uncertainties.** List unresolved questions, unavailable data and assumptions | Every uncertainty has an impact assessment and next research action. |
 | CMR-0486 | **Assess feasibility.** Evaluate technical feasibility, data access, costs, maintenance and operational ownership | A feasibility note explains viable and non-viable options. |
 | CMR-0487 | **Consult domain expertise.** Identify qualified reviewers needed to validate, without implying their participation. | A review plan lists expertise required and questions to resolve. |
 | CMR-0488 | **Create a bounded test plan.** Define a representative non-production test, using synthetic or authorised material. | The plan includes inputs, expected outcomes and stop conditions. |
