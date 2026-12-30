@@ -63,7 +63,7 @@ def validate_source_document(data, schema):
 
     schema_id = data.get("source_schema_id")
     definitions = {item["id"]: item for item in schema["schemas"]}
-    definition = definitions.get(schema_id)
+    definition = definitions.get(schema_id) if isinstance(schema_id, str) else None
     if definition is None:
         findings.append(_finding("source.schema.id.unknown", "error",
             f"Unknown source schema ID: {schema_id}.", "source_schema_id"))
@@ -97,7 +97,8 @@ def validate_source_document(data, schema):
         elif record_id in record_ids:
             findings.append(_finding("source.provenance.id.duplicate", "error",
                 f"Duplicate provenance record ID: {record_id}.", location))
-        record_ids.add(record_id)
+        else:
+            record_ids.add(record_id)
         record_type = record.get("record_type")
         if record_type not in schema.get("source_record_types", []):
             findings.append(_finding("source.provenance.type.invalid", "error",
@@ -119,6 +120,10 @@ def validate_source_document(data, schema):
             if crs not in schema.get("allowed_crs", []):
                 findings.append(_finding("source.crs.invalid", "error",
                     f"Unsupported or missing CRS declaration: {crs}.", location + ".metadata.crs"))
+            geometry_type = metadata.get("geometry_type")
+            if geometry_type != schema.get("geometry_type", "Point"):
+                findings.append(_finding("source.geometry.type.invalid", "error",
+                    "Service-layer geometry type does not match the source schema.", location + ".metadata.geometry_type"))
             edit_date = metadata.get("service_data_edit_date")
             if edit_date is not None and not _valid_date(edit_date):
                 findings.append(_finding("source.service_edit_date.invalid", "error",
@@ -176,7 +181,8 @@ def validate_source_document(data, schema):
         elif feature_id in seen_ids:
             findings.append(_finding("source.feature.id.duplicate", "warning",
                 f"Duplicate feature ID: {feature_id}. Identity semantics are not inferred.", location))
-        seen_ids.add(feature_id)
+        else:
+            seen_ids.add(feature_id)
         geometry = feature.get("geometry")
         if not isinstance(geometry, dict) or geometry.get("type") != schema.get("geometry_type", "Point"):
             findings.append(_finding("source.geometry.type.invalid", "error",
