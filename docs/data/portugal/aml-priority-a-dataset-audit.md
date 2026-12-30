@@ -105,7 +105,7 @@ The municipal portal identifies Câmara Municipal de Cascais as publisher and Ge
 - CRS: WGS84 (EPSG:4326).
 - Listed resources: GeoPackage, Shapefile, DXF, KML, GeoJSON, JSON and CSV.
 - Source: GeoCascais.
-- Dataset version and underlying last-update date: not populated in the inspected record.
+- Dataset version: not populated. GeoJSON resource last updated 30 December 2026; this is not a feature survey date.
 
 **Assessment:** useful for discovery of mapped defibrillator locations. This is safety-relevant information. CMR must not imply that a device is present, accessible, maintained, functional or available at a particular time without current validation by a responsible source. It must not be presented as a substitute for emergency-service guidance.
 
