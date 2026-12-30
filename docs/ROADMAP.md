@@ -95,7 +95,7 @@ The accelerated dates assume sustained but variable high-intensity solo developm
 
 ## Delivery phases
 
-The dated delivery plan above is the schedule authority. The detailed milestone register contains task-level work, dependencies and completion evidence. These phase labels provide orientation only; they do not create additional release commitments.
+The release timeline in this roadmap and parent target windows in the period indexes are the schedule authority. The detailed milestone register contains task-level work and completion evidence. These phase labels provide orientation only; they do not create additional release commitments.
 
 | Phase | Focus | Main requirement owners |
 |---|---|---|
