@@ -2,7 +2,7 @@
 
 **Planning horizon:** rolling, with no fixed end date.  
 **Starting constraint:** the laptop is the primary development machine. Available SSD capacity must be measured before storage-sensitive work.  
-**Execution environment:** local laptop development. No dedicated home server is available or assumed.  
+**Execution environment:** laptop-first local development. A separate NAS is under conditional evaluation for a possible July 2027 purchase; it is not assumed to be available.  
 **Repository:** https://github.com/ManuelCoimbra/coiman-roads
 
 This guide defines a capacity-aware development process. It does not assume that a provisional free-space estimate will remain accurate or that a fixed storage budget will support a predetermined period. Reassess the plan whenever the operating system, partition layout, installed applications, project footprint or workload changes.
@@ -38,8 +38,8 @@ Do not estimate a multi-month or multi-year capacity horizon from one measuremen
 
 ## 2. Development environment
 
-- Use the laptop as the primary development and validation machine.
-- Do not make a dedicated home server a prerequisite.
+- Use the currently available laptop as the primary development and validation machine. After the planned June 2027 laptop purchase, the existing laptop may become primarily dedicated to CMR.
+- A NAS may be considered separately under the [Home NAS, Remote Administration and Community Hosting Plan](HOME_NAS_REMOTE_ADMINISTRATION_AND_COMMUNITY_HOSTING_PLAN.md). Do not assume it has been purchased, configured or approved for data storage.
 - Keep the CMR Git repository limited to source code, specifications, small synthetic fixtures and lightweight manifests.
 - Do not commit geographic extracts, imagery, database dumps, routing graphs, generated tiles, caches or build outputs.
 - Keep datasets outside the repository in a clearly separated local working directory.
@@ -146,7 +146,7 @@ These are conservative operating thresholds for this laptop constraint. Recalibr
 
 ## 7. Remote and external storage
 
-No remote server, cloud bucket, paid storage, paid dataset, hosting subscription or hardware purchase is assumed in this plan.
+No remote server, cloud bucket, paid storage, paid dataset, hosting subscription or hardware purchase is currently available or authorised by this plan. A possible residential NAS is evaluated separately in the [Home NAS plan](HOME_NAS_REMOTE_ADMINISTRATION_AND_COMMUNITY_HOSTING_PLAN.md).
 
 If a task cannot fit locally:
 1. Reduce the geographic extent or resolution where that preserves the task's acceptance criteria.
@@ -155,7 +155,7 @@ If a task cannot fit locally:
 4. Prepare a capacity and cost proposal only if the task remains blocked.
 5. Obtain explicit owner approval before creating accounts, uploading project or personal data, contacting providers, using paid services or purchasing hardware.
 
-A remote environment must have a documented owner, access controls, licence review, cost limits, backup and data deletion policy. Do not upload personal or restricted data as a workaround for local storage limits.
+Any remote environment must have a documented owner, access controls, licence review, cost limits, backup and data deletion policy. A residential NAS must also meet the remote administration, unattended operation and community-isolation requirements in the linked Home NAS plan. Do not upload personal or restricted data as a workaround for local storage limits.
 
 ## 8. Claude Code session instructions
 
