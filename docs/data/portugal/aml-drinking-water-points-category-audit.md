@@ -35,8 +35,8 @@ The priority labels reflect the original municipal discovery batches. They do no
 
 ### 4.1 Reusable geospatial data
 
-- **Cascais** has the strongest exact municipal dataset: CC Attribution declared, WGS84 and GeoJSON, GeoPackage, CSV and other formats. Exact licence version, attribution text, feature dates and operational-state semantics remain to verify.
-- **Lisboa** has a CC0 municipal water-feature dataset and public evidence of a georeferenced drinking-fountain network. The generic water-feature dataset must be reconciled with the actual drinking-fountain features and their fields.
+- **Cascais** has the strongest exact municipal dataset: the linked Open Definition entry identifies CC BY 4.0 for data, with WGS84 and GeoJSON, GeoPackage, CSV and other formats. Dataset-specific attribution wording, feature dates and operational-state semantics remain to verify.
+- **Lisboa** has a CC0 municipal water-feature dataset and public evidence of a georeferenced drinking-fountain network. Its GeoJSON resource metadata reports an unknown data-update date, 14 September 2016 metadata date, inactive datastore and unconfirmed source-file completeness. The ArcGIS water-elements layer was edited on 28 December 2026, but the layer mixes fountains, taps, wells, lakes and other water structures. The generic dataset must be reconciled with actual drinking-fountain features and potability evidence.
 - **Vila Franca de Xira** has an official georeferenced water-structures inventory with individual records and coordinates. It mixes active fountains, historic structures and other water features; potability and reuse rights remain unresolved.
 - No other reviewed municipality established a public drinking-fountain dataset or reusable GIS service with confirmed resource-level rights.
 
@@ -80,8 +80,8 @@ Do not infer potability from the words bebedouro, fonte, fontanário or chafariz
 
 ## 7. Next verification sequence
 
-1. **Cascais:** confirm exact licence version and attribution, inspect the current GeoJSON/GeoPackage schema, feature dates, fountain types and operational-state fields.
-2. **Lisboa:** resolve the municipal water-feature dataset against the georeferenced drinking-fountain network; identify potable features, accessibility attributes, feature dates and any status fields.
+1. **Cascais:** confirm dataset-specific attribution wording, inspect the current GeoJSON/GeoPackage schema, feature dates, fountain types and operational-state fields.
+2. **Lisboa:** reconcile the stale/incomplete GeoJSON resource metadata with the ArcGIS layer metadata and georeferenced drinking-fountain evidence; identify potable features, accessibility attributes, feature dates and any status fields. Do not query or import features without separate approval.
 3. **Vila Franca de Xira:** classify the official water-structures inventory into active public drinking points, non-potable or unverified sources, animal facilities and historic features. Confirm reuse rights.
 4. **Loures and Amadora:** verify whether the older counts and named installations remain current, distinguish school-only equipment from public facilities and identify any public GIS records.
 5. **Setúbal:** verify delivery and exact locations of the ten planned installations, starting with the Praça do Bocage unit.
