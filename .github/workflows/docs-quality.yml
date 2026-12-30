@@ -111,3 +111,14 @@ jobs:
         run: |
           python scripts/generate_matrix.py --register data/research/aml-play-recreation-register.json --output /tmp/aml-play-recreation-matrix.md
           python scripts/generate_audit_report.py --register data/research/aml-play-recreation-register.json --output /tmp/aml-play-recreation-report.md
+
+      - name: Validate public services research register
+        run: python scripts/validate_sources.py --register data/research/aml-public-services-register.json
+
+      - name: Check public services coverage
+        run: python scripts/check_coverage.py --register data/research/aml-public-services-register.json
+
+      - name: Generate draft public services matrix and report
+        run: |
+          python scripts/generate_matrix.py --register data/research/aml-public-services-register.json --output /tmp/aml-public-services-matrix.md
+          python scripts/generate_audit_report.py --register data/research/aml-public-services-register.json --output /tmp/aml-public-services-report.md
