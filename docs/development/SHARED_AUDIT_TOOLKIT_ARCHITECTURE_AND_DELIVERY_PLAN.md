@@ -28,19 +28,10 @@ Use one Python package-style command entry point, with focused modules and share
 Proposed layout:
 
 ```text
+cmr_audit/
+  __init__.py                # shared core contracts and current research module
+  __main__.py                 # python -m cmr_audit entry point
 scripts/
-  cmr_audit/
-    __main__.py
-    cli.py
-    config.py
-    reporting.py
-    models/
-    documentation/
-    research/
-    data_quality/
-    mobility/
-    requirements/
-    context/
   check_docs.py
   research_audit.py          # temporary compatibility layer
 tests/
@@ -260,8 +251,12 @@ Implement in dependency order. Each phase is a separate bounded task with its ow
 ### Phase 1 — Shared core and research generalisation
 - Introduce the shared CLI/core and migrate research logic behind it.
 - Replace AML-only constants with versioned profiles.
-- Preserve the AML template and evidence meanings through migration.
+- Define profile-owned administrative-unit and category fields so new regions do not require engine edits.
+- Preserve the AML template, 18 × 11 coverage and evidence meanings through migration.
 - Keep old commands operational until parity is proven.
+- Provide deterministic JSON output and shared finding/result contracts.
+- Add a second synthetic profile test to prove the engine is not coupled to AML.
+- Keep all operations read-only by default and retain the standard-library dependency baseline.
 
 ### Phase 2 — Documentation Integrity integration
 - Expose existing documentation checks through the shared CLI without duplicating implementation.
@@ -337,3 +332,8 @@ Track:
 - Maintenance effort per toolkit.
 
 Do not optimise for number of scripts, checks, reports or commits. Keep a toolkit only when it reduces measurable work or improves verification quality without weakening human control.
+
+
+## Phase 1 implementation note
+
+The Phase 1 branch introduces the first shared implementation under the repository-root `cmr_audit` package so the documented `python -m cmr_audit` invocation works without a custom `PYTHONPATH`. The current shared core owns profile loading, common finding/result structures, deterministic JSON serialization and the research CLI. The AML profile explicitly maps the existing `municipalities` and `municipality` register fields. Generic profiles can instead declare `administrative_units` and `administrative_unit`. The four legacy wrappers remain compatibility entry points until a later reviewed change.
