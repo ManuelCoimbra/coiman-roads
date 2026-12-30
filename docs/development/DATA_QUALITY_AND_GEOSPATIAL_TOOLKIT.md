@@ -34,3 +34,21 @@ python -m cmr_audit data validate --schema config/audit/schemas/geospatial-featu
 This is structural validation, not a GIS engine. It does not transform coordinates, calculate positional accuracy, validate polygon self-intersections, test topology or network connectivity, infer legal access, establish geographic truth or certify reuse rights. No positional-quality thresholds are defined. Unknown metadata remains unknown.
 
 The tool does not download, import, transform, cache or publish external datasets. It does not modify input files. Third-party geospatial libraries remain outside this phase until separately evaluated and approved.
+
+## Lisboa source-schema prototype
+
+The approved synthetic-only prototype extends the shared data CLI with a separate source-schema validator. It reuses `AuditResult`, `Finding` and deterministic JSON reporting without changing the existing generic GeoJSON collection contract.
+
+Run a fixture from the repository root:
+
+```bash
+python -m cmr_audit data validate-source --schema config/audit/schemas/lisboa-source-schemas.v1.json --input tests/fixtures/lisboa_sources/lisboa-fire-stations.valid.json --format json
+```
+
+The versioned schema defines four source families: general sanitary facilities, automatic sanitary facilities, playgrounds and fire stations. Four valid fixtures and eight focused invalid/advisory fixtures cover required fields, duplicate identifiers, point geometry, finite coordinates, date syntax, missing/conflicting CRS and unexpected properties.
+
+The validator requires separate catalogue-dataset, catalogue-resource and service-layer provenance records. It preserves service edit dates separately from feature survey dates. Unknown values remain unknown. EPSG:3857 coordinates are retained without geographic range checks or coordinate transformation. Duplicate feature identifiers are warnings because identity semantics have not been established. Unexpected properties are retained and reported as warnings.
+
+The command is deliberately confined to the versioned Lisboa schema and files resolving inside `tests/fixtures/lisboa_sources/`. It does not write files, open network connections, access live services or accept external input paths. The fixtures contain invented identifiers, attributes, dates and coordinates only.
+
+This prototype validates structure and metadata representation. It does not establish source identity, reuse rights, feature freshness, completeness, public access, accessibility, facility condition, safety or operational status. Any real-data validation requires a separate proposal and approval.

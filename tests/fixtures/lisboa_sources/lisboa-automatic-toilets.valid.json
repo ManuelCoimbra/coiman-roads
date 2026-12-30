@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "dataset_id": "synthetic-lisboa-automatic-toilets",
+  "source_schema_id": "lisboa-automatic-toilets",
+  "declared_crs": "EPSG:3857",
+  "source_records": [
+    {
+      "record_id": "catalogue-dataset-lisboa-automatic-toilets",
+      "record_type": "catalogue_dataset",
+      "source_ref": "urn:cmr:synthetic:catalogue-dataset:lisboa-automatic-toilets",
+      "metadata": {
+        "licence_declaration": "not_asserted",
+        "metadata_date": "unknown"
+      }
+    },
+    {
+      "record_id": "catalogue-resource-lisboa-automatic-toilets",
+      "record_type": "catalogue_resource",
+      "source_ref": "urn:cmr:synthetic:catalogue-resource:lisboa-automatic-toilets",
+      "metadata": {
+        "resource_state": "unknown",
+        "data_update_date": "unknown"
+      }
+    },
+    {
+      "record_id": "service-layer-lisboa-automatic-toilets",
+      "record_type": "service_layer",
+      "source_ref": "urn:cmr:synthetic:service-layer:lisboa-automatic-toilets",
+      "metadata": {
+        "crs": "EPSG:3857",
+        "geometry_type": "Point",
+        "service_data_edit_date": "2026-09-21",
+        "feature_survey_date": null
+      }
+    }
+  ],
+  "features": [
+    {
+      "id": "synthetic-feature-001",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1016000,
+          4695000
+        ]
+      },
+      "properties": {
+        "COD_SIG": "SYN-AUT-001",
+        "IDTIPO": "SYN-TYPE-01",
+        "MORADA": "Rua Sintética 2",
+        "DESIGNACAO": "Instalação fictícia"
+      }
+    }
+  ]
+}

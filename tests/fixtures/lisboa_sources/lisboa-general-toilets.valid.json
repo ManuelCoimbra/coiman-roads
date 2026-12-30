@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "dataset_id": "synthetic-lisboa-general-toilets",
+  "source_schema_id": "lisboa-general-toilets",
+  "declared_crs": "unknown",
+  "source_records": [
+    {
+      "record_id": "catalogue-dataset-lisboa-general-toilets",
+      "record_type": "catalogue_dataset",
+      "source_ref": "urn:cmr:synthetic:catalogue-dataset:lisboa-general-toilets",
+      "metadata": {
+        "licence_declaration": "not_asserted",
+        "metadata_date": "unknown"
+      }
+    },
+    {
+      "record_id": "catalogue-resource-lisboa-general-toilets",
+      "record_type": "catalogue_resource",
+      "source_ref": "urn:cmr:synthetic:catalogue-resource:lisboa-general-toilets",
+      "metadata": {
+        "resource_state": "unknown",
+        "data_update_date": "unknown"
+      }
+    },
+    {
+      "record_id": "service-layer-lisboa-general-toilets",
+      "record_type": "service_layer",
+      "source_ref": "urn:cmr:synthetic:service-layer:lisboa-general-toilets",
+      "metadata": {
+        "crs": "unknown",
+        "geometry_type": "Point",
+        "service_data_edit_date": null,
+        "feature_survey_date": null
+      }
+    }
+  ],
+  "features": [
+    {
+      "id": "synthetic-feature-001",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.1,
+          38.7
+        ]
+      },
+      "properties": {
+        "COD_SIG": "SYN-TOI-001",
+        "MORADA": "Rua Sintética 1",
+        "FREGUESIA": "Freguesia Sintética",
+        "PROPRIETARIO": "Entidade fictícia",
+        "ESTADO_CONSERVACAO": "Estado fictício",
+        "SE_ANNO_CAD_DATA": "2026-01-15"
+      }
+    }
+  ]
+}

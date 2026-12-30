@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "profile_id": "lisboa-municipal-point-sources-v1",
+  "description": "Synthetic-only schemas for four Lisboa municipal point-layer source families. No live source records or URLs are included.",
+  "geometry_type": "Point",
+  "source_record_types": [
+    "catalogue_dataset",
+    "catalogue_resource",
+    "service_layer"
+  ],
+  "schemas": [
+    {
+      "id": "lisboa-general-toilets",
+      "label": "General sanitary facilities",
+      "required_properties": [
+        "COD_SIG",
+        "MORADA",
+        "FREGUESIA",
+        "PROPRIETARIO",
+        "ESTADO_CONSERVACAO",
+        "SE_ANNO_CAD_DATA"
+      ],
+      "date_fields": [
+        "SE_ANNO_CAD_DATA"
+      ],
+      "crs_policy": "unknown_allowed"
+    },
+    {
+      "id": "lisboa-automatic-toilets",
+      "label": "Automatic sanitary facilities",
+      "required_properties": [
+        "COD_SIG",
+        "IDTIPO",
+        "MORADA",
+        "DESIGNACAO"
+      ],
+      "date_fields": [],
+      "crs_policy": "epsg3857"
+    },
+    {
+      "id": "lisboa-playgrounds",
+      "label": "Playgrounds",
+      "required_properties": [
+        "COD_SIG",
+        "IDTIPO",
+        "MORADA",
+        "DESIGNACAO",
+        "DTM_ADD",
+        "DTM_UPD",
+        "GESTAO",
+        "SERVICO_CML"
+      ],
+      "date_fields": [
+        "DTM_ADD",
+        "DTM_UPD"
+      ],
+      "crs_policy": "epsg3857"
+    },
+    {
+      "id": "lisboa-fire-stations",
+      "label": "Fire stations",
+      "required_properties": [
+        "COD_SIG",
+        "CODIGO",
+        "NOME",
+        "MORADA",
+        "FREGUESIA",
+        "TELEFONES",
+        "CODIGO_POS",
+        "TIPO"
+      ],
+      "date_fields": [],
+      "crs_policy": "epsg3857"
+    }
+  ],
+  "allowed_crs": [
+    "EPSG:3857",
+    "OGC:CRS84",
+    "unknown"
+  ],
+  "limitations": [
+    "Synthetic fixtures only. No live service or feature access.",
+    "Structural validation only. No coordinate transformation or positional-accuracy certification.",
+    "Service edit dates are not feature survey dates.",
+    "Unknown CRS and feature survey dates remain unknown.",
+    "Catalogue dataset, catalogue resource and service-layer provenance records remain separate.",
+    "No completeness, public-access, accessibility, facility-condition or operational-status inference."
+  ]
+}
