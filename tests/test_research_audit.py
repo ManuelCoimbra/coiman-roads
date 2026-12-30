@@ -18,7 +18,8 @@ class Tests(unittest.TestCase):
   d=reg(); d["assessments"]=[{"municipality":"Lisboa","category":"toilets","evidence":["R"],"source_ids":[],"reviewed_on":"2026-12-30","search_scope":"Official record inspected."}]
   self.assertTrue(any("positive evidence requires" in e for e in validate(d)[0]))
  def test_multiple_evidence_codes_are_preserved(self):
-  d=reg(); d["assessments"]=[{"municipality":"Lisboa","category":"toilets","evidence":["P","H"],"source_ids":[],"reviewed_on":"2026-12-30","search_scope":"Municipal sources and dated reports reviewed."}]
+  d=reg(); d["sources"]=[{"id":"lisboa-toilets","title":"Toilets","publisher":"Lisboa","url":"https://example.org/data","municipalities":["Lisboa"],"categories":["toilets"],"source_type":"dataset","checked_on":"2026-12-30","licence":{"status":"open","name":"CC0"},"resource_id":"layer-1","crs":"EPSG:4326","feature_date_start":"2026-01-01"}]
+  d["assessments"]=[{"municipality":"Lisboa","category":"toilets","evidence":["P","H"],"source_ids":["lisboa-toilets"],"reviewed_on":"2026-12-30","search_scope":"Municipal sources and dated reports reviewed."}]
   self.assertEqual(validate(d)[0],[]); self.assertIn("| P/H |",render_matrix(d))
  def test_malformed_evidence_type_is_rejected_without_crashing(self):
   d=reg(); d["assessments"]=[{"municipality":"Lisboa","category":"toilets","evidence":{},"source_ids":[],"reviewed_on":"2026-12-30","search_scope":"Search performed."}]
