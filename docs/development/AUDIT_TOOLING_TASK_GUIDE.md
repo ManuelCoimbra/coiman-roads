@@ -6,6 +6,7 @@ Use the [Shared Audit Toolkit Architecture and Delivery Plan](SHARED_AUDIT_TOOLK
 |---|---|---|
 | Markdown structure, links, anchors or documentation consistency | Existing `scripts/check_docs.py` and [Documentation Quality Gates](DOCUMENTATION_QUALITY_GATES.md) | Shared audit architecture for proposed extensions |
 | Structured source research or AML coverage | [Research Audit Toolkit](RESEARCH_AUDIT_TOOLKIT.md) | Relevant research profile and category evidence |
+| Phase 0 compatibility baseline or Phase 1 research migration | [Phase 0 Compatibility Baseline](AUDIT_TOOLKIT_PHASE_0_COMPATIBILITY_BASELINE.md) | Shared architecture and only the relevant phase/module details |
 | Shared audit framework or toolkit implementation | [Shared Audit Toolkit Architecture](SHARED_AUDIT_TOOLKIT_ARCHITECTURE_AND_DELIVERY_PLAN.md) | Only the phase and module being implemented |
 | Claude task routing, context plans or handovers | [Claude Task Guides](task-guides/README.md) | Shared audit architecture, context module phase |
 | Data or geospatial validation | [Data Foundation](../CMR_DATA_FOUNDATION_SPECIFICATION.md) | Relevant data schema and approved synthetic fixtures |

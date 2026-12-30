@@ -1,4 +1,4 @@
-import copy,sys,unittest
+import copy, json, subprocess, sys, tempfile, unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
 from research_audit import CATEGORIES,MUNICIPALITIES,gaps,render_matrix,validate
@@ -26,4 +26,63 @@ class Tests(unittest.TestCase):
   self.assertTrue(validate(d)[0])
  def test_matrix_marks_unassessed(self):
   text=render_matrix(reg()); self.assertIn("Not assessed",text); self.assertIn("Emergency and safety",text)
+
+ROOT = Path(__file__).resolve().parents[1]
+TEMPLATE = ROOT / "data" / "research" / "aml-register.template.json"
+
+class ResearchCliCompatibilityTests(unittest.TestCase):
+ def run_script(self, script, *args):
+  return subprocess.run([sys.executable, str(ROOT / "scripts" / script), *map(str,args)],
+                        cwd=ROOT, capture_output=True, text=True, check=False)
+
+ def test_validate_wrapper_preserves_empty_register_summary(self):
+  result=self.run_script("validate_sources.py","--register",TEMPLATE)
+  self.assertEqual(result.returncode,0,result.stderr)
+  self.assertIn("Sources: 0; assessments: 0; errors: 0; warnings: 0",result.stdout)
+
+ def test_coverage_wrapper_reports_all_198_pairs(self):
+  result=self.run_script("check_coverage.py","--register",TEMPLATE)
+  self.assertEqual(result.returncode,0,result.stderr)
+  self.assertIn("Unassessed pairs: 198 / 198",result.stdout)
+  self.assertIn("Alcochete\ttoilets",result.stdout)
+
+ def test_matrix_wrapper_writes_draft_matrix(self):
+  with tempfile.TemporaryDirectory() as tmp:
+   output=Path(tmp)/"matrix.md"
+   result=self.run_script("generate_matrix.py","--register",TEMPLATE,"--output",output)
+   self.assertEqual(result.returncode,0,result.stderr)
+   content=output.read_text(encoding="utf-8")
+   self.assertIn("# Generated AML Research Coverage Matrix",content)
+   self.assertIn("Not assessed",content)
+   self.assertIn("Emergency and safety",content)
+
+ def test_report_wrapper_writes_198_pair_report(self):
+  with tempfile.TemporaryDirectory() as tmp:
+   output=Path(tmp)/"report.md"
+   result=self.run_script("generate_audit_report.py","--register",TEMPLATE,"--output",output)
+   self.assertEqual(result.returncode,0,result.stderr)
+   content=output.read_text(encoding="utf-8")
+   self.assertIn("# AML Research Audit Report",content)
+   self.assertIn("- Assessments: 0 / 198",content)
+   self.assertIn("- Unassessed pairs: 198",content)
+
+ def test_invalid_json_returns_nonzero_without_traceback(self):
+  with tempfile.TemporaryDirectory() as tmp:
+   invalid=Path(tmp)/"invalid.json"
+   invalid.write_text("{invalid",encoding="utf-8")
+   result=self.run_script("validate_sources.py","--register",invalid)
+   self.assertEqual(result.returncode,1)
+   self.assertIn("ERROR: Invalid JSON",result.stderr)
+   self.assertNotIn("Traceback",result.stderr)
+
+ def test_invalid_register_blocks_derived_outputs(self):
+  with tempfile.TemporaryDirectory() as tmp:
+   invalid=Path(tmp)/"invalid.json"
+   invalid.write_text(json.dumps({"schema_version":1}),encoding="utf-8")
+   output=Path(tmp)/"matrix.md"
+   result=self.run_script("generate_matrix.py","--register",invalid,"--output",output)
+   self.assertEqual(result.returncode,1)
+   self.assertIn("Register has validation errors",result.stderr)
+   self.assertFalse(output.exists())
+
 if __name__=="__main__": unittest.main()
