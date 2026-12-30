@@ -28,16 +28,19 @@ The municipality describes public toilets at Parque Marechal Carmona. The offici
 - Source: [Câmara Municipal de Cascais, Parque Marechal Carmona](https://www.cascais.pt/camara-residentes-visitantes/destaque/parque-marechal-carmona-tem-novo-espaco-multiusos-inauguracao).
 
 
-### Lisboa — Exact dataset record identified
+### Lisboa — Two exact dataset records identified
 
-Lisboa has a dedicated dataset named **Instalações Sanitárias** in the municipal open-data portal. The Priority A audit identifies a GeoJSON resource and a declared CC0 licence. The dataset metadata has a CRS inconsistency: it labels WKID 3857 as WGS84. The actual resource geometry and CRS must be inspected before use.
+Lisboa has two separate public-toilet catalogue records:
 
-- Evidence: exact municipal dataset record and GeoJSON resource.
-- Licence: CC0 declared on the dataset record. Confirm the resource-level rights and attribution details before any use.
-- Metadata update and stated cadence: the municipal catalogue reports a metadata update on 18 November 2026 and a bimonthly update cadence. Neither proves when each toilet feature was last surveyed or whether it is operating.
+1. **Instalações Sanitárias:** a GeoJSON resource with a declared CC0 licence. The catalogue reports a metadata update on 18 November 2026 and a bimonthly metadata cadence. Its CRS field labels WKID 3857 as WGS84, which is internally inconsistent. The actual GeoJSON geometry CRS and feature freshness remain unresolved.
+2. **Instalações Sanitárias Públicas Automáticas:** a separate GeoJSON resource with a declared CC0 licence. Its resource metadata reports an unknown data-update date, metadata last updated on 25 August 2016, `datastore active: false` and `datastore contains all records: false`. Treat this as a stale or incomplete candidate until the current source service and feature set are independently verified.
+
+- Evidence: two exact municipal dataset records and GeoJSON resource references.
+- Licence: CC0 is declared on both catalogue records. Preserve each record and resource identifier when assessing reuse.
+- Neither catalogue metadata update date nor stated cadence proves when each toilet feature was last surveyed or whether it is operating.
 - Opening hours, fees, accessible facilities and public access restrictions: require feature-level and independent verification.
-- Technical status: exact dataset record identified; CRS and feature freshness unresolved.
-- Source: [Lisboa Aberta, Instalações Sanitárias](https://dados.cm-lisboa.pt/dataset/instalacoes-sanitarias).
+- Technical status: two records identified; actual geometry CRS, automatic-toilet resource completeness and feature freshness unresolved.
+- Sources: [Instalações Sanitárias](https://dados.cm-lisboa.pt/dataset/instalacoes-sanitarias); [Instalações Sanitárias Públicas Automáticas](https://dados.cm-lisboa.pt/dataset/instalacoes-sanitarias-publicas-automaticas); [automatic-toilet resource metadata](https://dados.cm-lisboa.pt/dataset/instalacoes-sanitarias-publicas-automaticas/resource/bdada6e1-2862-4bc6-95da-7e704c9f25b6).
 
 
 ### Loures — Conditional public-venue facility identified
@@ -54,7 +57,7 @@ A municipal notice dated 24 March 2023 describes the concession at Parque Urbano
 
 ### Seixal — Multiple public facilities confirmed by the municipality
 
-The minutes of the municipal council meeting of 21 October 2026 record the Vice-President's statement that public toilets existed in several public spaces, specifically the Amora waterfront, Parque do Serrado, Quinta de Marialva, Paio Pires and different waterfront and bathing areas. The statement says some facilities are self-cleaning and free to use. The same discussion recognises a need to assess further installations and maintain existing facilities.
+The minutes of the municipal council meeting of 21 October 2026 record the Vice-President's statement that public toilets existed in several public spaces, specifically the Amora waterfront, Parque do Serrado, Quinta de Marialva, Paio Pires and different waterfront and bathing areas. The statement says some facilities are self-cleaning and free to use. The same discussion recognises a need to assess further installations and maintain existing facilities. The minutes also record an earlier intervention arguing that public sanitary facilities were insufficient in the municipality. Read these statements together: they confirm the existence of facilities in named areas while recording a separate concern about distribution and sufficiency. They do not establish a complete or evenly distributed network.
 
 - Evidence: official municipal council minutes, 21 October 2026.
 - Locations: Amora waterfront; Parque do Serrado; Quinta de Marialva; Paio Pires; other waterfront and bathing areas not individually named.

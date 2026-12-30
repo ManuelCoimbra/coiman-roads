@@ -22,13 +22,13 @@ Do not count toilets reserved for staff, private premises or customers-only faci
 
 The updated category pass now finds some form of public-toilet evidence in **all 18 municipalities**, with materially different evidence strengths:
 
-- One municipality has an exact public-toilet dataset record: Lisboa.
-- Twelve have official sources identifying existing public toilets or visitor-facing sanitary facilities.
+- One municipality has exact public-toilet dataset records: Lisboa. Two separate catalogue records were identified, one for general public sanitary facilities and one for automatic public toilets. The automatic-toilet resource has unresolved freshness and datastore limitations.
+- Twelve other municipalities have official sources identifying existing public toilets or visitor-facing sanitary facilities.
 - Three have historical official facility evidence whose current operational status is unresolved: Barreiro, Montijo and Vila Franca de Xira.
 - One has a conditional venue facility whose unrestricted public access is unverified: Loures.
 - One has a strategic policy reference calling for improved access, but no existing facility locations: Odivelas.
 
-The twelve official facility-source municipalities include Oeiras, where a 2026 municipal procurement specification identifies fixed public toilets at three beaches. The three historical cases are not confirmation of current availability. The Odivelas strategy is policy evidence, not a facility record.
+The twelve other official facility-source municipalities include Oeiras, where a 2026 municipal procurement specification identifies fixed public toilets at three beaches. Lisboa is counted separately because its evidence is recorded as dataset records. The three historical cases are not confirmation of current availability. The Odivelas strategy is policy evidence, not a facility record.
 
 These figures count municipalities with evidence, not facilities. They do not measure facility coverage, completeness or service quality.
 
@@ -46,7 +46,12 @@ The labels reflect the original discovery batches only. They are not municipal r
 
 ### 4.1 Dataset readiness
 
-Lisboa is the only municipality in this pass with an exact public-toilet dataset record. Its declared CC0 status and GeoJSON resource make it a strong candidate for a later technical audit, but the CRS contradiction and feature freshness remain unresolved.
+Lisboa is the only municipality in this pass with exact public-toilet dataset records. Two separate records are now identified:
+
+- **Instalações Sanitárias:** declared CC0, with a GeoJSON resource. The catalogue reports a metadata update on 18 November 2026 and a bimonthly metadata cadence. Its CRS field says WGS84 (WKID 3857), which is internally inconsistent because WKID 3857 identifies Web Mercator. The actual GeoJSON geometry CRS and feature freshness remain unresolved. [Municipal dataset record](https://dados.cm-lisboa.pt/dataset/instalacoes-sanitarias).
+- **Instalações Sanitárias Públicas Automáticas:** declared CC0, with a GeoJSON resource URL. The resource metadata reports an unknown data-update date, metadata last updated on 25 August 2016, `datastore active: false` and `datastore contains all records: false`. Treat it as a stale or incomplete candidate until the source service and current feature set are independently checked. [Municipal dataset record](https://dados.cm-lisboa.pt/dataset/instalacoes-sanitarias-publicas-automaticas) and [resource metadata](https://dados.cm-lisboa.pt/dataset/instalacoes-sanitarias-publicas-automaticas/resource/bdada6e1-2862-4bc6-95da-7e704c9f25b6).
+
+Both records are municipal catalogue evidence, not proof of current facility operation or complete city coverage. The declared CC0 status should be retained with its exact record and resource provenance.
 
 No other municipality's reviewed source established a public-toilet dataset or machine-readable service with verified resource-level reuse rights. Municipal web pages, council minutes, contracts and visitor guides are valuable facility-discovery evidence. They are not reusable geospatial datasets by themselves.
 
@@ -75,7 +80,7 @@ Seasonal and venue restrictions matter:
 
 ### 4.4 Missing regional evidence
 
-The reviewed public-source pass did not identify an exact municipal facility inventory or public-toilet dataset for Montijo or Oeiras. This is a discovery gap, not evidence of non-existence.
+The reviewed public-source pass did not identify a reusable geospatial facility inventory or public-toilet dataset with verified resource-level reuse rights for Montijo or Oeiras. Official facility evidence does exist in both municipalities: Montijo has a 2024 municipal Assembly record describing facilities in Parque Municipal, while Oeiras has a 2026 procurement specification for fixed beach facilities. These are discovery evidence, not complete inventories or live operational feeds.
 
 For all municipalities, the following remain incomplete:
 - Coordinates and unique facility identifiers.
