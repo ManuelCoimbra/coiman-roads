@@ -21,7 +21,7 @@ This file contains 50 detailed tasks across 5 parent milestones. It is part of t
 
 | ID | Task | Completion evidence |
 |---|---|---|
-| CMR-0921 | **Define coverage units.** Choose the geographic and subject units used to measure | A coverage schema defines units and inclusion rules. |
+| CMR-0921 | **Define coverage units.** Choose the geographic and subject units used to measure coverage. | A coverage schema defines units and inclusion rules. |
 | CMR-0922 | **Build geographic inventory.** List the relevant mainland, island, regional, municipal and local coverage units | The inventory includes identifiers and boundary/source references. |
 | CMR-0923 | **Map source availability.** Record which authoritative sources cover each unit and domain | Coverage matrix distinguishes available, partial, missing and restricted data. |
 | CMR-0924 | **Measure completeness.** Calculate required-field and feature coverage using a documented denominator. | Coverage metrics can be reproduced from the dataset snapshot. |
@@ -45,7 +45,7 @@ This file contains 50 detailed tasks across 5 parent milestones. It is part of t
 | CMR-0937 | **Test failure and revocation.** Test timeouts, rate limits, stale responses, revoked consent and provider outages | The consumer degrades safely and stops access when permission is revoked. |
 | CMR-0938 | **Audit privacy and security.** Review minimisation, retention, encryption, logging and access boundaries | The review records controls and any unresolved high-risk issue. |
 | CMR-0939 | **Validate end-to-end behaviour.** Test the complete producer-to-consumer path with traceable sample records. | End-to-end tests confirm identity, timestamps, provenance and expected errors. |
-| CMR-0940 | **Approve operational use.** Assess provider stability, support, incident ownership and rollback before is used operationally. | A dated approval explicitly defines the allowed production scope. |
+| CMR-0940 | **Approve operational use.** Assess provider stability, support, incident ownership and rollback before the capability is used operationally. | A dated approval explicitly defines the allowed production scope. |
 
 ## Parent 31-04
 
