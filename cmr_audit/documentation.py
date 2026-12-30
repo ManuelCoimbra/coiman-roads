@@ -114,7 +114,7 @@ def check_conflict_candidates() -> AuditResult:
                 continue
             if in_fence or len(line.strip()) < 55 or not NORMATIVE.search(line):
                 continue
-            if re.search(r"\\bthis file contains\\b", line, re.I):
+            if re.search(r"\bthis file contains\b", line, re.I):
                 continue
             if re.search(r"CMR-\d{4}", line):
                 continue
