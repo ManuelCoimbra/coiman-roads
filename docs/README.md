@@ -64,7 +64,7 @@ Open only the canonical files required for the task. Do not load every specifica
 - [Documentation quality gates](development/DOCUMENTATION_QUALITY_GATES.md). Automated link, anchor, milestone-ID and context-budget checks.
 - [Research audit toolkit](development/RESEARCH_AUDIT_TOOLKIT.md). Structured source metadata, evidence registers and regional coverage validation.
 - [Shared audit toolkit architecture and delivery plan](development/SHARED_AUDIT_TOOLKIT_ARCHITECTURE_AND_DELIVERY_PLAN.md). Six-toolkit architecture, shared interfaces, implementation phases and acceptance criteria.
-- [Audit tooling task guide](development/AUDIT_TOOLING_TASK_GUIDE.md). Focused document routing for audit tooling work.
+- [Audit tooling task guide](development/task-guides/audit-tooling.md). Focused document routing for audit tooling work.
 - [Audit toolkit Phase 0 compatibility baseline](development/AUDIT_TOOLKIT_PHASE_0_COMPATIBILITY_BASELINE.md). Current research CLI contract, ownership map, regression coverage and Phase 1 migration risks.
 - [Claude Context and Workflow Toolkit](development/CLAUDE_CONTEXT_AND_WORKFLOW_TOOLKIT.md). Read-only task context plans, optional dependency selection, character counts and compact handovers.
 - [Requirements and Delivery Toolkit](development/REQUIREMENTS_AND_DELIVERY_TOOLKIT.md). Read-only traceability between existing milestone tasks, requirements, designs, tests and completion evidence.
