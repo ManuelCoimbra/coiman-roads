@@ -7,7 +7,7 @@ This index routes research to the focused domain files. Load only the files need
 - [Source register and coverage](data/portugal/source-register-and-coverage.md)
 - [AML municipal source inventory and assessment method](data/portugal/aml-municipal-source-inventory.md), 18-municipality source discovery and reusable dataset assessment
 - [AML Priority A municipal dataset-level audit](data/portugal/aml-priority-a-dataset-audit.md), exact resource assessments for Lisboa, Cascais, Almada, Loures and Seixal
-- [AML Priority B municipal dataset-level audit](data/portugal/aml-priority-b-dataset-audit.md), GIS layer and source-governance findings for Odivelas and Palmela
+- [AML Priority B municipal dataset-level audit](data/portugal/aml-priority-b-dataset-audit.md), source and GIS findings for all seven Priority B municipalities
 - [Territorial services and economy](data/portugal/territorial-services-and-economy.md)
 
 ## Transport and infrastructure
