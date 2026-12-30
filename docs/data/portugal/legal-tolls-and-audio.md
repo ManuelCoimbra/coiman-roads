@@ -47,15 +47,13 @@ This regime replaced the temporary A41 toll suspension established by Article 20
 
 ### 23.5 Professional goods and passenger transport reductions
 
-### 23.4 Professional goods and passenger transport reductions
-
 - **Ordinance 418/2023:** https://diariodarepublica.pt/dr/detalhe/portaria/418-2023-229857694
 
 The Ordinance defines reductions for eligible class 2, 3 and 4 vehicles assigned to qualifying professional goods transport or public/contracted passenger transport on its specified motorway sections. The underlying reduction is 65% on the sections identified in the Ordinance. An additional 40% discount applies to the resulting toll amount on weekdays from 20:00 to 07:59, Saturdays, Sundays and national public holidays. No additional 40% discount applies on weekdays from 08:00 to 19:59. An electronic toll device and prescribed proof of the qualifying transport activity are required.
 
 This was a route- and time-limited professional regime, not a general discount for every company vehicle or motorway. The sections listed in the Ordinance were subsequently covered by toll abolition measures under Law 37/2024 and its 2026 amendment. Do not treat the 65% and 40% reductions as current savings on toll-free sections. Retain the Ordinance for historical legal reconstruction and recheck its scope if toll collection is reintroduced or the regulation changes.
 
-### 23.5 Motorcycle toll discount
+### 23.6 Motorcycle toll discount
 
 - **Via Verde motorcycle discount:** https://www.viaverde.pt/particulares/apoio-ao-cliente/perguntas-frequentes/perguntas-frequentes?faqId=111&themeId=224
 - **Manual-lane exclusion:** https://www.viaverde.pt/particulares/apoio-ao-cliente/perguntas-frequentes/perguntas-frequentes?faqId=305&themeId=224
@@ -63,7 +61,7 @@ This was a route- and time-limited professional regime, not a general discount f
 
 Via Verde class 5 motorcycles receive a 30% discount against the class 1 tariff on toll concessions across Portugal, except the Vasco da Gama Bridge. The discount requires a Via Verde identifier and is valid only in automatic toll lanes. Lusoponte confirms the 30% class 5 discount on automatic lanes at the 25 de Abril Bridge. Do not apply it to manual lanes or the Vasco da Gama Bridge.
 
-### 23.6 Lusoponte bridge frequency and payment discounts
+### 23.7 Lusoponte bridge frequency and payment discounts
 
 - **25 de Abril Bridge:** https://www.lusoponte.pt/25-de-abril/informacoes-gerais
 - **Vasco da Gama Bridge:** https://www.lusoponte.pt/vasco-da-gama/informacoes-gerais
@@ -73,7 +71,7 @@ Lusoponte offers payment-product discounts that depend on bridge, payment method
 
 At the time of this review, the Vasco da Gama Bridge ViaCard schedule offered 5% on weekdays from 07:00 to 10:00, 10% on weekdays from 10:00 to 07:00, and 10% at weekends and on public holidays. ViaCard ECO offered 10%, 20% and 20% respectively. These are account/payment-product discounts, not resident or employer-area exemptions. Recheck the concession's current tariff and terms before calculation.
 
-### 23.7 Data and legal-maintenance requirements
+### 23.8 Data and legal-maintenance requirements
 
 For every toll rule, retain the legal act and article, consolidated version, publication and effective dates, exact segment geometry, direction where relevant, vehicle and user eligibility, evidence requirements, time/calendar conditions, calculation order, renewal and termination conditions, source authority and last verification.
 
@@ -87,14 +85,14 @@ Maintain separate states for:
 Do not confuse a lower tariff, a conditional suspension, an exemption requiring enrolment and a toll-free road. Do not infer entitlement from a user's workplace, employer location, vehicle registration location or electronic toll device alone.
 
 No complete nationwide register of all individual toll benefits should be assumed to exist. Coverage must be established from current legislation, official concession data and toll-provider procedures. Monitor annual budget laws and amendments because territorial boundaries, road sections and benefit periods can change.
-### 23.8 Scheduled territorial correction for Moura and Barrancos from 2027
+### 23.9 Scheduled territorial correction for Moura and Barrancos from 2027
 
 - **Approved OE2027 amendment 2140C, Article 135-A:** https://app.parlamento.pt/webutils/docs/doc.pdf?Fich=92029537-54fd-48b9-8e5a-67e61385dcfe.pdf&Inline=true&path=6148523063484d364c793942556b356c6443397a6158526c63793959566b6c4a544556484c3039464c7a49774d6a63794d4449324d5441774f433951515338354d6a41794f54557a4e7930314e475a6c4c545134596a6b744f475531595330324e3255324d544d344e57526a5a6d55756347526d
 - **Presidential promulgation of OE2027, 23 December 2026:** https://www.presidencia.pt/atualidade/toda-a-atualidade/2026/12/presidente-da-republica-promulga-lei-do-orcamento-do-estado-para-2027-e-requer-a-fiscalizacao-sucessiva-de-normas-ao-tribunal-constitucional/
 
 The approved budget amendment moves the municipalities of Moura and Barrancos into the A6 eligibility area and excludes them from the A2 eligibility area. The change is scheduled to take effect with OE2027 on 1 January 2027. Until the final law and consolidated Article 203 are available in the Diário da República, retain this as an approved, scheduled legal change and do not activate it in a live eligibility decision. Preserve the pre-2027 boundary version for historical journeys.
 
-### 23.9 Rejected proposal for a broader Leiria toll exemption
+### 23.10 Rejected proposal for a broader Leiria toll exemption
 
 - **Official parliamentary proposal 1013C, Article 134-A:** https://app.parlamento.pt/webutils/docs/doc.pdf?Inline=true&fich=Dossier+de+Acompanhamento+Plen%C3%A1rio+-+24-11-2026.pdf&path=vMiDfZKMCzHBmnLlKHWoNQuCmIDwIK2SAIOXbmOPjtrCmLxErDgmUbEjxbL6PiQzeF4kqZFdxoc%2F9GgdfB9aHRMU4EC0VSaVgjUl0bqH%2FqKkmyB8gK637BaR2ofc3mppUOZvaebSGxdZMWW%2BeuNPSLbmTH9p5TQQpSpzbz1f26ZwxA0we3tLIhp%2BnGwlhdpYTE7qUe3MXux9KThLaPbkr8XpGV7VeeCmHHpzay1Q%2BdB4gqoW9h1BJSf52xzZ2AgYQlTqyL%2BxgmoI43ED%2Fh%2FnKzdi8VKVSYeS0lQyPPBOyX6eKZ%2BgaPrttU9fxvxWKnfDyyJ564PkcP9q8XzIxWOLt13Q9e%2BHfPaTBVxlM7HEXDEe0txaR2qHkdig9pm03FD%2FhvevAUIPqsR6tb%2Bu59ZnY6it9TgnCTFNfKIZw9AZBw4wRfFVi8LCIVporSVAVJ9z#page=63
 

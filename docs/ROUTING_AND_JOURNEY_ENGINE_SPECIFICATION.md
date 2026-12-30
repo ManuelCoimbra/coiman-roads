@@ -81,24 +81,12 @@ Evaluate OGC API - Routes for interoperable route requests and exchange, GTFS Sc
 - https://gtfs.org/documentation/realtime/reference/
 ## 13. Legally versioned toll eligibility and route costing
 
-The route engine must evaluate toll rules before route scoring and cost comparison. It must consume the canonical benefit, vehicle, credential and tariff records from Journey Costs and Additional Mobility Services.
+The route engine must evaluate toll rules before route scoring and cost comparison. The canonical Portuguese legal source register is [section 23 of the Portugal Territorial Data Inventory](data/portugal/legal-tolls-and-audio.md#23-portuguese-toll-exemptions-reductions-and-temporary-suspensions). Journey Costs owns the calculation and presentation model. This specification owns route feasibility and application. Neither consumer should maintain a separate copy of statutory rule text, eligibility boundaries or tariff schedules.
 
-For Portugal, support at least:
-- General toll-free motorway sections, including the A25 across its entire length from 1 January 2026 and the legally designated sections of A4, A13/A13-1, A22, A23, A24 and A28.
-- The Alentejo exemption for qualifying residents and companies headquartered in the relevant NUTS III areas, on the statutory A2 and A6 sections.
-- Temporary toll suspensions for heavy vehicles in classes 3 and 4 on A19 São Jorge–Leiria Sul and A8 Leiria Sul–Pousos, while the statutory conditions remain in force.
-- The A41/CREP toll exemption from 15 September 2026 for heavy vehicles with at least three axles and a first-axle height of at least 1.1 metres, on the legally designated A41 sections.
-- The Via Verde class 5 motorcycle discount, with its automatic-lane and concession exclusions.
-- Lusoponte bridge discounts based on payment product, vehicle class, crossing frequency and time band.
-- Retain the Ordinance 418/2023 professional transport reduction as historical legal context, but do not calculate it as a current saving on sections made toll-free by subsequent legislation.
+For every candidate route, intersect its ordered road segments with the applicable rule geometry and evaluate the journey's travel date and time, direction, vehicle class, person or organisation eligibility, credential and enrolment state, required evidence, effective period and any conditional termination event.
 
-The engine must distinguish residence from workplace, company registered office from worksite, vehicle toll class from statutory heavy-vehicle status, and device ownership from confirmed exemption enrolment. Unknown eligibility must not be treated as permission or a zero-cost journey.
+Keep rule families distinct, including general toll abolition, territorial residence or registered-office exemptions, professional transport reductions, temporary vehicle-category suspensions, vehicle-class discounts and payment-product or crossing-frequency discounts. Apply only rules that match the affected segment and journey context. Follow the legally prescribed calculation order. Do not stack benefits unless the authoritative rule explicitly permits it.
 
-For each candidate route, calculate the standard toll and the applicable legal benefit separately. Apply rules only to intersecting road segments and the relevant travel date/time. Show the final estimated toll and the source, effective date and verification status. Where eligibility is unverified, retain the standard-cost route estimate and label the possible benefit as unconfirmed.
+Calculate the standard toll and each applicable benefit separately. Preserve the final estimated charge, rule identifiers and versions, source, effective date and verification status. Unknown eligibility must not be treated as permission or as a zero-cost journey. If eligibility or evidence is unverified, retain the standard-cost scenario and label the possible benefit as unconfirmed.
 
-Re-evaluate legal rules against their effective dates when planning future journeys. A conditional suspension must carry its statutory termination event and must not remain active after that event without renewed legal confirmation. Keep historical legal versions so saved journey estimates can be reproduced against the rules in force on the original travel date.
-
-See docs/JOURNEY_COSTS_VEHICLES_AND_ALERTS_SPECIFICATION.md, docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md and docs/PORTUGAL_TERRITORIAL_DATA_INVENTORY.md.
-### Scheduled 2027 territorial rule change
-
-The approved OE2027 amendment 2140C schedules a change to the Alentejo toll-exemption boundaries from 1 January 2027: Moura and Barrancos move from the A2 eligibility area to the A6 eligibility area. Activate the changed boundary only after verifying the final published law and effective date. Use the pre-change rule for journeys before that date and retain both legal versions.
+Preserve historical rule versions so saved journey estimates can be reproduced for their original travel dates. Future-effective or conditional rules remain inactive until the canonical source register confirms their legal status and effective date.

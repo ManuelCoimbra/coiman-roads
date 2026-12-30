@@ -8,7 +8,7 @@ CMR has four product areas: Wiki, Maps, Navigation and What If?. Shared foundati
 ## Context loading
 Read [Claude Task Guides](docs/development/task-guides/README.md) first. Follow the smallest relevant reading path. Do not load the root README, full documentation index, unrelated specifications, all inventories or all milestone periods by default.
 
-Use canonical owners. Follow dependencies only when the task crosses them. Indexes guide navigation; they do not replace requirements. Open only the relevant inventory domain and milestone period.
+Use canonical owners. Follow dependencies only when the task crosses them. Indexes guide navigation; they do not replace requirements. Open only the relevant inventory domain, milestone period and parent section.
 
 ## Non-negotiable rules
 - Preserve provenance, licences, attribution and redistribution restrictions. Public availability is not reuse permission.

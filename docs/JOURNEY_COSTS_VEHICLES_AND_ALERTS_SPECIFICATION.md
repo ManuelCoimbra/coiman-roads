@@ -265,7 +265,7 @@ For every product, verify issuer, operator coverage, modes, zones, route restric
 Navegante is an initial example, not a universal model. Support other schemes such as Andante, CP cards and passes, and regional/island operator products through a flexible issuer/product model. Keep card ownership, discount eligibility and identity data minimal. Do not infer concession eligibility. Do not read, emulate, top up or validate physical cards without explicit technical authorisation and an approved integration. See `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md`.
 ## 17. Toll, payment and vehicle-access compatibility
 
-Journey costing and vehicle routing must consume the credential and permit records defined in docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md, section 37.
+Journey costing and vehicle routing must consume the credential and permit records defined in [Mobility Accounts, Credentials and Permits](domains/mobility/mobility-04-37-mobility-accounts-credentials-permits-and-vehicle-ac.md#37-mobility-accounts-credentials-permits-and-vehicle-access).
 
 For toll estimates, distinguish:
 - Via Verde electronic toll identifiers and the services included in the user's current subscription.
@@ -280,11 +280,11 @@ For vehicle routing, check applicable low-emission zones, restricted urban areas
 
 Keep permit compatibility separate from route geometry and parking availability. A valid parking permit does not prove a space is available. A controlled-area access permit does not necessarily grant parking. Unknown credential status must be shown as unknown, never as permission.
 
-See docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md section 37 and docs/PARKING_SPECIFICATION.md.
+See [Mobility Accounts, Credentials and Permits](domains/mobility/mobility-04-37-mobility-accounts-credentials-permits-and-vehicle-ac.md#37-mobility-accounts-credentials-permits-and-vehicle-access) and docs/PARKING_SPECIFICATION.md.
 
 ## 18. Airport and aviation journey costs
 
-Extend full-journey cost comparison to include flight fares and fees only when a current provider quote or authorised fare source exists. Separate airfare, baggage, seat selection, airport transfers, parking, rental vehicles, tolls, public transport and other charges. Distinguish an indicative fare from a live quote and a confirmed booking. Include regional and inter-island flights in multimodal comparisons where schedules and fares are reliable. Never estimate an unavailable airfare as zero. See section 38 of the Additional Mobility Services specification.
+Extend full-journey cost comparison to include flight fares and fees only when a current provider quote or authorised fare source exists. Separate airfare, baggage, seat selection, airport transfers, parking, rental vehicles, tolls, public transport and other charges. Distinguish an indicative fare from a live quote and a confirmed booking. Include regional and inter-island flights in multimodal comparisons where schedules and fares are reliable. Never estimate an unavailable airfare as zero. See [Aviation, Aerodromes and Air Mobility Intelligence](domains/mobility/mobility-05-38-aviation-aerodromes-and-air-mobility-intelligence.md#38-aviation-aerodromes-and-air-mobility-intelligence).
 
 ## 19. Full multimodal cost comparison
 
@@ -295,115 +295,14 @@ Never estimate an unavailable airfare or ferry fare as zero. Do not imply that a
 ## 20. Journey costs and essential destinations
 
 Journey planning may target healthcare, education, employment, civic services, shopping, tourism, recreation, public events and other essential destinations. Where relevant, include verified parking tariffs, access charges, public transport fares, tolls, charging/fuel costs and booking fees. Do not estimate service eligibility, appointment cost or benefits unless an authorised source provides the applicable information. Link destination records and territorial context through the canonical specification in `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`.
-## 21. Portugal toll exemptions, reductions and suspensions
+## 21. Portugal toll benefits and legal rule consumption
 
-The toll-cost engine must apply Portuguese toll benefits as legally versioned rules attached to exact road segments, vehicle categories, users or organisations, credentials and effective periods. Do not model all benefits as a generic discount.
+The authoritative Portuguese legal source register is [section 23, Portuguese Toll Rules](data/portugal/legal-tolls-and-audio.md#23-portuguese-toll-exemptions-reductions-and-temporary-suspensions). It owns the legislation, exact affected road sections, eligibility conditions, effective dates, conditional expiry events and source references. Update legal evidence there after verifying the current published law and official provider terms. Do not duplicate statutory summaries or tariff values in this specification.
 
-### Alentejo residence and company-headquarters exemption
+The Journey Costs engine consumes the versioned legal rules and calculates their effect on a complete journey. For each affected segment, retain the rule identifier and version, travel date and time, segment geometry, direction, vehicle class, user or organisation eligibility, credential and enrolment state, required evidence, standard tariff, benefit calculation, residual charge, fees and verification status.
 
-Under Article 203 of Law 73-A/2025 and Ordinance 131/2026/1, eligible natural persons must have their residence in the relevant area. Eligible legal persons must have their registered office there. Employment in Alentejo, without qualifying residence or company headquarters, does not establish eligibility.
+Support distinct rule families for general toll abolition, territorial residence or registered-office exemptions, professional transport reductions, temporary vehicle-category suspensions, vehicle-class discounts and payment-product or crossing-frequency discounts. Apply rules only to eligible segments and periods, in the legally prescribed order. Do not stack benefits unless the source law or concession terms explicitly allow it.
 
-- A6: between the A2/A6/A13 junction and Caia. The eligible area is Alto Alentejo and Alentejo Central (NUTS III).
-- A2: between the A2/A6/A13 junction and Almodôvar. The eligible area is Baixo Alentejo and Alentejo Litoral (NUTS III).
-- The exemption requires enrolment in an electronic toll service, association of the on-board device with the exemption and vehicle registration evidence.
-- The exemption takes effect from the application date and lasts one year. Supporting documents must be resubmitted annually in advance of expiry.
-- Eligible vehicles must use electronic toll lanes on the relevant sections.
+If eligibility or evidence is unknown, mark the benefit as unverified and retain the standard-cost scenario. Show the normal tariff, applicable benefit and final estimated charge separately. Preserve historical rule versions so saved journey estimates can be reproduced for their original travel dates.
 
-Sources:
-- Law 73-A/2025, Article 203: https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096
-- Ordinance 131/2026/1: https://diariodarepublica.pt/dr/detalhe/portaria/131-2026-1078137066
-
-### General toll abolition
-
-Law 37/2024, as amended by Law 73-A/2025 with effect from 1 January 2026, removes toll charges on legally designated sections of:
-- A4, Transmontana and Marão Tunnel.
-- A13 and A13-1, Pinhal Interior.
-- A22, Algarve.
-- A23, Beira Interior.
-- A24, Interior Norte.
-- A25, across its entire length from 1 January 2026.
-- A28, between Esposende and Antas, and between Neiva and Darque.
-
-The legal scope must be represented by the exact affected sections and effective dates. Do not infer that every concession section of a named motorway is toll-free unless the current legal text confirms it.
-
-Sources:
-- Law 37/2024, consolidated version: https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2024-875716621
-- Law 73-A/2025, Article 258: https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096
-
-### Temporary heavy-vehicle toll suspensions on A19 and A8
-
-Article 204 of Law 73-A/2025, clarified by Law 6/2026, suspends toll collection for heavy vehicles in toll classes 3 and 4 on:
-- A19, between São Jorge and Leiria Sul (A8/A19 junction).
-- A8, between Leiria Sul and Pousos.
-
-The suspension remains conditional on completion of the study concerning traffic effects around the Batalha Monastery. It is not a general exemption for light vehicles or all journeys on the A8 and A19. Store the statutory class definition, exact segment geometry, study status and conditional end event.
-
-Sources:
-- Law 73-A/2025, Article 204: https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096
-- Law 6/2026: https://diariodarepublica.pt/dr/detalhe/lei/6-2026-1058701611
-
-### A41/CREP heavy-vehicle toll exemption
-
-Decree-Law 155-A/2026 establishes an exemption on all sub-sections of the A41/IC24 CREP in the following sections:
-- Freixieiro (A28/A41) to Ermida (A41/A42).
-- Ermida (A41/A42) to Picoto (IC2).
-
-The exemption applies to heavy vehicles with at least three axles and a height, measured vertically at the first axle, of at least 1.1 metres. It entered into force on 15 September 2026.
-
-This regime replaced the earlier temporary A41 suspension under Article 204 of Law 73-A/2025, which ceased when Decree-Law 155-A/2026 entered into force. Do not retain the old suspension as a current rule or restrict the new exemption to the former suspension's eligibility wording.
-
-Source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-a-2026-1153967375
-
-### Professional goods and passenger transport reductions: historical tariff regime
-
-Ordinance 418/2023 defined a modulation regime for eligible class 2, 3 and 4 vehicles assigned to qualifying professional goods or public/contracted passenger transport on its listed sections. It provided an underlying 65% reduction and an additional 40% discount on the resulting amount on weekdays from 20:00 to 07:59, Saturdays, Sundays and national public holidays. It required an electronic toll device and prescribed transport-activity documentation.
-
-The Ordinance's listed sections are covered by subsequent toll abolition measures under Law 37/2024 and its 2026 amendment. Do not calculate this as a current saving or apply it on a section where toll collection has been abolished. Retain the rule for historical journey reconstruction and recheck the legal scope if toll collection is reintroduced or the regulation is amended.
-
-Source: https://diariodarepublica.pt/dr/detalhe/portaria/418-2023-229857694
-
-### Motorcycle toll discount
-
-Via Verde class 5 motorcycles receive a 30% discount against the class 1 tariff on toll concessions across Portugal, except the Vasco da Gama Bridge. The discount requires a Via Verde identifier and applies only in automatic toll lanes, not manual lanes. Lusoponte separately confirms the 30% class 5 discount on automatic lanes at the 25 de Abril Bridge.
-
-Sources:
-- Via Verde motorcycle discount: https://www.viaverde.pt/particulares/apoio-ao-cliente/perguntas-frequentes/perguntas-frequentes?faqId=111&themeId=224
-- Manual-lane exclusion: https://www.viaverde.pt/particulares/apoio-ao-cliente/perguntas-frequentes/perguntas-frequentes?faqId=305&themeId=224
-- Lusoponte 25 de Abril motorcycle class: https://www.lusoponte.pt/25-de-abril/informacoes-gerais
-
-### Lusoponte bridge frequency and payment discounts
-
-Treat Lusoponte discounts as payment-product and crossing-frequency rules, not as residence-based exemptions.
-
-At the time of this review, the 25 de Abril Bridge schedule included ViaCard discounts of 10% for crossings 1–12, 70% for crossings 13–70 and 100% from crossing 71 in the same calendar month. ViaCard ECO offered 15%, 80% and 100% respectively. Via Verde offered 0%, 70% and 100% for the same crossing bands. Motorcycles receive the separate class 5 discount on automatic lanes.
-
-At the time of this review, the Vasco da Gama Bridge ViaCard schedule offered 5% on weekdays from 07:00 to 10:00, 10% on weekdays from 10:00 to 07:00, and 10% at weekends and on public holidays. ViaCard ECO offered 10%, 20% and 20% respectively. The motorcycle 30% Via Verde discount does not apply on this bridge.
-
-Retrieve and version the current concession schedule, vehicle class, payment product, crossing count and time band for each estimate. Do not assume that ViaCard, Via Verde or their discount rules are interchangeable.
-
-Sources:
-- Lusoponte 25 de Abril discounts: https://www.lusoponte.pt/25-de-abril/informacoes-gerais
-- Lusoponte Vasco da Gama discounts: https://www.lusoponte.pt/vasco-da-gama/informacoes-gerais
-- ViaCard product scope: https://www.lusoponte.pt/viacard
-
-### Calculation and presentation rules
-
-For every toll segment, retain:
-- Gross tariff and vehicle class.
-- Legal rule identifier, source and version.
-- Segment geometry and direction where relevant.
-- Eligibility basis: residence, registered office, vehicle category, professional activity, general abolition or another verified legal basis.
-- Required evidence, electronic device and enrolment state.
-- Effective-from and effective-until dates, including conditional expiry events.
-- Time window, calendar and public-holiday rules.
-- Exemption or reduction amount, residual charge and applicable fees.
-- Verification status and last legal review.
-
-Show the normal tariff, each applicable reduction or exemption, and the final estimated charge separately. Apply compatible rules in the legally prescribed order. Do not stack benefits unless the law explicitly permits it. If the user's eligibility, registration or evidence is unknown, show the benefit as unverified and calculate a separate standard-cost scenario. Never assume that living, working or owning a vehicle in a region is sufficient without the exact statutory condition.
-
-The legal source register and territorial boundaries are maintained in docs/PORTUGAL_TERRITORIAL_DATA_INVENTORY.md. The routing engine must consume these rules before route scoring.
-### Scheduled 2027 territorial amendment
-
-The approved OE2027 amendment 2140C moves Moura and Barrancos from the A2 resident/company exemption area to the A6 area, scheduled from 1 January 2027. Keep this as a future-effective rule until the final law and consolidated Article 203 are published and verified in the Diário da República. Journey estimates dated before the effective date must use the earlier territorial rule.
-
-Parliamentary amendment: https://app.parlamento.pt/webutils/docs/doc.pdf?Fich=92029537-54fd-48b9-8e5a-67e61385dcfe.pdf&Inline=true&path=6148523063484d364c793942556b356c6443397a6158526c63793959566b6c4a544556484c3039464c7a49774d6a63794d4449324d5441774f433951515338354d6a41794f54557a4e7930314e475a6c4c545134596a6b744f475531595330324e3255324d544d344e57526a5a6d55756347526d
+The Routing and Journey Engine must consume the same canonical rule records before route scoring. This specification owns journey-cost calculation and presentation, not the underlying legal source register.

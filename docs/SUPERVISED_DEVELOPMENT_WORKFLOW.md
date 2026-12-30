@@ -9,7 +9,7 @@ Use an iterative owner-reviewed process wherever factual, legal, visual, geograp
 1. Identify one bounded task and its acceptance criteria.
 2. Gather permitted sources and record dates and licences.
 3. Separate confirmed facts, assumptions and unknowns.
-4. Produce a small first implementation or visual example.
+4. If the implementation scope is already approved, produce a small, bounded and reversible implementation or visual example. Otherwise, prepare a proposal, annotated analysis or non-executable example only.
 5. Present sources, assumptions and unresolved issues to the project owner.
 6. Apply corrections without discarding review history.
 7. Ask for explicit approval before treating the result as an authoritative reference.

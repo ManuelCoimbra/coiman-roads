@@ -93,7 +93,7 @@ Reuse stable identifiers, source records, temporal history, geometry and verific
 
 ## Aviation infrastructure and regional connectivity analysis
 
-Where source coverage and licences permit, the Mobility Digital Twin, Mobility Observatory, Climate and Network Resilience Atlas, Infrastructure Monitor and Mobility Dependency Analysis may include aerodromes, heliports, airport ground access, regional air links and island connectivity. Analyse public-service connectivity, resilience, accessibility, infrastructure lifecycle and dependencies without exposing sensitive operations or inferring flight safety. Keep passenger flight schedules separate from operational airspace and aircraft movement data. See section 38 of the Additional Mobility Services specification.
+Where source coverage and licences permit, the Mobility Digital Twin, Mobility Observatory, Climate and Network Resilience Atlas, Infrastructure Monitor and Mobility Dependency Analysis may include aerodromes, heliports, airport ground access, regional air links and island connectivity. Analyse public-service connectivity, resilience, accessibility, infrastructure lifecycle and dependencies without exposing sensitive operations or inferring flight safety. Keep passenger flight schedules separate from operational airspace and aircraft movement data. See [Aviation, Aerodromes and Air Mobility Intelligence](domains/mobility/mobility-05-38-aviation-aerodromes-and-air-mobility-intelligence.md#38-aviation-aerodromes-and-air-mobility-intelligence).
 
 ## Whole-system mobility and territorial analysis: cross-sector scope
 

@@ -1,12 +1,30 @@
 # Portugal Territorial Data Inventory
 
-This inventory is split into domain files. Load only the relevant area. Original section numbering is retained for traceability.
+This index routes research to the focused domain files. Load only the files needed for the current task. Original section numbering is retained for traceability.
+
+## Source governance and territorial coverage
 
 - [Source register and coverage](data/portugal/source-register-and-coverage.md)
 - [Territorial services and economy](data/portugal/territorial-services-and-economy.md)
+
+## Transport and infrastructure
+
 - [Transport, environment and infrastructure](data/portugal/transport-environment-and-infrastructure.md), broad source overview
 - [Transport and public services](data/portugal/transport-and-public-services.md)
-- [Energy, environment and land](data/portugal/energy-environment-and-land.md)
-- [Legal rules, tolls and audio sources](data/portugal/legal-tolls-and-audio.md)
+- [Specialist mobility and environmental exposure, section 22](data/portugal/specialist-mobility-and-environmental-exposure.md#22-environmental-exposure-roadside-assets-and-specialist-mobility)
 
-For detailed work, prefer the narrower domain files over the broad source overview. Preserve source-readiness states, provider-correspondence states, licence checks, provenance and approval rules. This split does not authorise data acquisition or provider contact.
+## Energy, land and environment
+
+- [Energy, environment and land](data/portugal/energy-environment-and-land.md)
+- [Energy access and protected areas](data/portugal/energy-access-and-protected-areas.md)
+- [Water, land and environmental exposure](data/portugal/water-land-and-environmental-exposure.md)
+- [Water, land and tourism](data/portugal/water-land-and-tourism.md)
+
+## Legal rules, tolls and culture
+
+- [Legal rules and tolls, section 23](data/portugal/legal-tolls-and-audio.md#23-portuguese-toll-exemptions-reductions-and-temporary-suspensions)
+- [Entertainment, cultural events and audio sources, section 24](data/portugal/legal-tolls-and-audio.md#24-entertainment-cultural-events-and-audio-sources)
+
+## Use and approval rules
+
+Preserve source readiness, provider-correspondence state, licence checks, provenance, publication and effective dates, verification status and known limitations. Prefer the narrowest domain file. Do not duplicate source records in this index. This documentation does not authorise data acquisition, automated collection, provider contact, redistribution or production use.

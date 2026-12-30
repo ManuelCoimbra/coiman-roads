@@ -118,7 +118,7 @@ Extend the entity model to include public buildings, addresses, service location
 
 ## Aviation entity family
 
-Add aviation facilities to the shared entity model, including airports, aerodromes, airfields, heliports, helipads, seaplane facilities, runways, landing areas, terminals, taxiways, aprons, stands, operators, airlines and scheduled flight services. Use stable identifiers and typed relationships. A flight service is a scheduled multimodal connection between facilities, not a road-network edge or a geometric flight path. Preserve facility classification, access restrictions, certification status, operational periods and source provenance. Separate current, historical and proposed aviation assets. See section 38 of the Additional Mobility Services specification.
+Add aviation facilities to the shared entity model, including airports, aerodromes, airfields, heliports, helipads, seaplane facilities, runways, landing areas, terminals, taxiways, aprons, stands, operators, airlines and scheduled flight services. Use stable identifiers and typed relationships. A flight service is a scheduled multimodal connection between facilities, not a road-network edge or a geometric flight path. Preserve facility classification, access restrictions, certification status, operational periods and source provenance. Separate current, historical and proposed aviation assets. See [Aviation, Aerodromes and Air Mobility Intelligence](domains/mobility/mobility-05-38-aviation-aerodromes-and-air-mobility-intelligence.md#38-aviation-aerodromes-and-air-mobility-intelligence).
 
 ## Multimodal services, transfers and network semantics
 

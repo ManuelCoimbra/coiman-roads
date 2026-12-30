@@ -73,7 +73,7 @@ These are capabilities within the existing CMR product portfolio, not new top-le
 
 CMR Navigation may also include airport and port journeys, passenger comfort information, stop/station quality profiles, end-to-end accessibility checks, roadside assistance, specialist private-vehicle routing, advanced EV journey intelligence, kerbside rules, event mobility, emergency support and a verified roadside services directory.
 
-The wider CMR ecosystem may provide a traveller-facing essential-services access explorer, a restricted network-operations workspace for authorised partners, public transport reliability analysis within the Mobility Observatory and infrastructure lifecycle history within Infrastructure Monitor. These are capabilities and views within the existing five-product portfolio, not new top-level products.
+The wider CMR ecosystem may provide a traveller-facing essential-services access explorer, a restricted network-operations workspace for authorised partners, public transport reliability analysis within the Mobility Observatory and infrastructure lifecycle history within Infrastructure Monitor. These are capabilities and views within the four existing product areas and shared platform foundations, not new top-level products.
 
 All reuse the shared road, place, transport, vehicle, parking and disruption data. Detailed boundaries and approval requirements are defined in `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md`. All are approved concepts at requirements level. Implementation, provider access, licensing, privacy, security, safety, operational ownership and cost still require their own reviews and approval.
 

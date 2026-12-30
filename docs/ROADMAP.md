@@ -60,136 +60,21 @@ Do not turn an estimated window into a release deadline. Reassess the estimates 
 
 ## Detailed dated delivery plan
 
-The 100 parent milestones in this summary are decomposed into **1,000 individually numbered sub-milestones** in [the detailed milestone register](DETAILED_MILESTONE_REGISTER.md). The companion register assigns each sub-milestone a parent ID, inherited target window, workstream, actionable task and completion evidence. Use the register for execution tracking and this roadmap for strategic sequencing, release forecasts and approval gates.
+The strategic release forecasts, sequencing, critical path and recurring review controls are owned by this roadmap. The 100 parent milestones are maintained in seven period-specific indexes under [the detailed milestone register](DETAILED_MILESTONE_REGISTER.md). Each period index owns its parent IDs, target windows, workstreams and expected outcomes, and links directly to the relevant task section. The 1,000 detailed tasks retain their original IDs, actions and completion evidence.
 
-This section turns the strategic phases into a working sequence of reviewable milestones. It is intentionally more detailed than the release summary above. Dates are ambitious planning windows based on a project start of 1 January 2027 at 13:00 WET and the demonstrated project delivery pace. They must be revised when actual capacity, research findings, source access, implementation approval or test results differ from the assumptions.
+Load only the period index and parent task section relevant to the current work. Do not load all milestone periods or every task group by default.
 
-Milestone IDs are stable references and do not encode the revised target year. A milestone means that its stated evidence or deliverable is ready for review. It does not automatically mean that implementation, data acquisition, external integration, public testing or release is authorised. Work may be moved, split, repeated or dropped through an owner-reviewed roadmap update. Where a month is shown, use the final week as the review point rather than treating it as a guaranteed completion date.
+## Parent milestone schedule
 
-### 2027 — Establish foundations and launch the first bounded Wiki beta
+- [2027 first half](planning/milestones/2027-H1.md)
+- [2027 second half](planning/milestones/2027-H2.md)
+- [2028 first half](planning/milestones/2028-H1.md)
+- [2028 second half](planning/milestones/2028-H2.md)
+- [2028–2029](planning/milestones/2028-2029.md)
+- [2029–2030](planning/milestones/2029-2030.md)
+- [2030 onward](planning/milestones/2030-onwards.md)
 
-| ID | Target window | Workstream | Milestone and expected evidence |
-|---|---|---|---|
-| 27-01 | 1 Jan 2027, 13:00 WET | Project governance | Start active project work. Confirm the working repository, project board, decision log, risk register and first-quarter priorities. |
-| 27-02 | January 2027 | Scope and governance | Reconcile the four product areas and shared platform foundations, current specifications and approval boundaries. Record unresolved product-boundary decisions. |
-| 27-03 | January 2027 | Planning | Break the first quarter into small tasks. Establish a monthly review record and a baseline estimate register. |
-| 27-04 | January 2027 | Data foundation | Review canonical entity types, identifiers, relationships, provenance, temporal validity and geometry requirements. Produce a gap list rather than duplicating existing specifications. |
-| 27-05 | January 2027 | Data governance | Define the first source evaluation template: publisher, authority, licence, coverage, update frequency, format, quality and permitted use. |
-| 27-06 | January–February 2027 | Architecture | Review the approved technology baseline and identify decisions that still need prototypes or architecture decision records. |
-| 27-07 | February 2027 | Data foundation | Define a small canonical data slice for the first Wiki pilot, including entities, references, revisions and correction states. |
-| 27-08 | February 2027 | Wiki | Define the first article families, article relationships, source display and editorial review workflow. |
-| 27-09 | February 2027 | Quality | Define minimum automated checks for schema validity, broken references, duplicate identifiers, missing provenance and invalid dates. |
-| 27-10 | February 2027 | Architecture | Review the first architecture decisions and record accepted alternatives, unresolved risks and validation tasks. |
-| 27-11 | March 2027 | Wiki | Approve a bounded pilot content scope, chosen for source quality and manageable review effort rather than nominal national completeness. |
-| 27-12 | March 2027 | Release planning | Complete the first-quarter review. Re-estimate Wiki alpha, Maps research and shared-foundation work from actual progress. |
-| 27-13 | March 2027 | Wiki | Prototype article rendering, navigation, references, revision history and correction states. |
-| 27-14 | March 2027 | Search | Define and test the first Wiki search experience against the approved article and entity types. |
-| 27-15 | March 2027 | Data ingestion | Prototype a repeatable import and validation path for one authorised source. Retain source and transformation provenance. |
-| 27-16 | April 2027 | Wiki | Implement or refine the bounded article workflow after explicit implementation approval. |
-| 27-17 | April 2027 | Accessibility | Test article reading, navigation, search and correction flows with keyboard, screen reader and text scaling. |
-| 27-18 | April 2027 | Security and privacy | Review the pilot's data flows, account assumptions, public contribution boundaries and abuse risks. |
-| 27-19 | April 2027 | Wiki alpha | Run an internal alpha review using a small reviewed dataset. Record functional defects, content defects and missing workflows separately. |
-| 27-20 | May 2027 | Wiki alpha | Confirm whether the Wiki alpha gate is met. If not, carry forward blocking work and revise the pilot window. |
-| 27-21 | May 2027 | Wiki pilot | Prepare a limited pilot plan with participant scope, content scope, geographic boundaries, feedback route and rollback plan. |
-| 27-22 | May 2027 | Portugal coverage | Establish the initial coverage matrix by municipality, parish, settlement and content domain. Include mainland, Azores and Madeira as separate coverage dimensions. |
-| 27-23 | June 2027 | Wiki pilot | Run the limited pilot only after explicit approval. Track source corrections, usability findings, reliability and support effort. |
-| 27-24 | June 2027 | Editorial governance | Review contributor permissions, moderation, correction handling, source disputes and revision auditability. |
-| 27-25 | June 2027 | Wiki pilot | Close or extend the pilot based on evidence. Publish an internal findings report and prioritised remediation list. |
-| 27-26 | June 2027 | Maps research | Complete a source and licence shortlist for a representative Portuguese mapping test area. No production import is implied. |
-| 27-27 | July 2027 | Wiki beta readiness | Review public-beta scope, support arrangements, accessibility, privacy, security, source rights, backups and rollback. |
-| 27-28 | July 2027 | Maps architecture | Prepare a CMR Maps architecture validation plan covering MapLibre, PostGIS, ingestion, tile lifecycle, rendering and offline behaviour. |
-| 27-29 | August 2027 | Wiki release | Decide whether the Wiki is ready for a first public beta. If gates pass and approval is granted, publish a bounded beta with explicit coverage. |
-| 27-30 | August 2027 | Wiki release | Publish version notes, known limitations, source coverage, correction process and feedback channel for any approved beta. |
-| 27-31 | September 2027 | Annual review | Review the first year's delivery, actual available development time, source reliability, costs, unresolved risks and 2028 estimates. |
-| 27-32 | September 2027 | Maps gate | Decide whether the Maps implementation gate has enough evidence for a bounded prototype in 2028. This is a separate approval decision. |
-
-### 2027–2028 — Mature Wiki and bring Maps into regional testing
-
-| ID | Target window | Workstream | Milestone and expected evidence |
-|---|---|---|---|
-| 28-01 | Q3 2027 | Wiki | Address public-beta findings, improve source correction and moderation workflows, and publish incremental validated updates where appropriate. |
-| 28-02 | Q3 2027 | Coverage | Add coverage reporting by geography, entity family, source freshness and verification state. |
-| 28-03 | Q3 2027 | Data foundation | Validate versioning and change handling for boundaries, roads, facilities and other time-dependent entities. |
-| 28-04 | Q3 2027 | Maps | Complete the Maps architecture and data-source review, including FR reuse checks and representative benchmarks. |
-| 28-05 | Q3 2027 | Release review | Reassess the Wiki stable-release window using editorial quality, operational workload and coverage evidence. |
-| 28-06 | Q4 2027 | Wiki | Expand article coverage to additional municipalities and parishes where reliable sources and review capacity exist. |
-| 28-07 | Q4 2027 | Wiki | Improve multilingual structure and PT-PT editorial consistency without weakening source attribution. |
-| 28-08 | Q4 2027 | Maps | If separately approved, build a non-production map prototype for a bounded test area using authorised data. |
-| 28-09 | Q4 2027 | Maps | Validate PostGIS schema, geometry ingestion, coordinate reference handling, topology checks and MapLibre rendering. |
-| 28-10 | Q4 2027 | Maps | Test the approved light and dark map themes, including OLED/AMOLED and LCD displays, contrast and semantic layer distinctions. |
-| 28-11 | Q4 2027 | Offline | Prototype offline map packaging and measure storage, update and recovery behaviour for the test area. |
-| 28-12 | Q4 2027 | Quality | Define measurable map accuracy, topology, rendering, performance and offline acceptance thresholds. |
-| 28-13 | Q1 2028 | Wiki | Expand content and correction workflows based on measured source and editorial capacity. |
-| 28-14 | Q1 2028 | Maps | Validate road and pedestrian connectivity, grade separation, access restrictions and temporal changes in the prototype area. |
-| 28-15 | Q1 2028 | Maps | Test search-to-map and Wiki-to-map entity linking, including missing and ambiguous geometry. |
-| 28-16 | Q1 2028 | Maps | Complete a controlled internal alpha review if the prototype meets its internal test criteria. |
-| 28-17 | Q1 2028 | Public transport | Complete the operator capability register for the first priority operators, recording static and real-time data availability separately. |
-| 28-18 | Q1 2028 | Mobility data | Validate timetable, prediction, disruption, fare and accessibility data models against available authorised samples. |
-| 28-19 | Q2 2028 | Wiki | Conduct a stable-release readiness review. Stable release remains conditional on all Wiki gates and owner approval. |
-| 28-20 | Q2 2028 | Maps | Decide whether the map prototype is ready for a bounded regional pilot in 2029. |
-| 28-21 | Q2 2028 | Portugal coverage | Publish an internal coverage gap assessment across mainland, Azores and Madeira, identifying domain and source limitations. |
-| 28-22 | Q2 2028 | Navigation research | Define routing engine evaluation criteria and representative test journeys. Do not start operational navigation without validated topology. |
-| 28-23 | Q2 2028 | Annual review | Re-estimate the 2028–2029 Maps and Navigation milestones from prototype evidence, not from the original calendar alone. |
-
-### 2028–2029 — Expand Maps and validate Navigation
-
-| ID | Target window | Workstream | Milestone and expected evidence |
-|---|---|---|---|
-| 29-01 | Q3 2028 | Maps | Prepare the first regional beta scope, including supported layers, excluded areas, known geometry gaps and update policy. |
-| 29-02 | Q3 2028 | Maps | Validate the regional data pipeline from source acquisition through review, tile publication and rollback. |
-| 29-03 | Q3 2028 | Maps | Run performance and resilience tests on dense urban, rural, coastal and island samples. |
-| 29-04 | Q3 2028 | Navigation | Benchmark candidate routing engines using the same representative network and route test cases. |
-| 29-05 | Q3 2028 | Navigation | Define road access, vehicle restriction, toll, turn, direction and route feasibility test suites. |
-| 29-06 | Q4 2028 | Maps | Begin a limited regional pilot only after explicit approval and all map pilot gates pass. |
-| 29-07 | Q4 2028 | Maps | Collect and resolve pilot reports, geometry defects, rendering issues and data freshness problems. |
-| 29-08 | Q4 2028 | Navigation | Build routing simulations over validated network subsets, using synthetic or approved reference journeys. |
-| 29-09 | Q4 2028 | Navigation | Validate route feasibility before optimisation, including restrictions, vehicle profiles, toll rules and access windows. |
-| 29-10 | Q4 2028 | Data operations | Establish repeatable update, rollback, provenance and stale-data handling for regional map datasets. |
-| 29-11 | Q1 2029 | Maps | Consider regional beta expansion to additional areas only where the same quality gates pass. |
-| 29-12 | Q1 2029 | Navigation | Test junction complexity, roundabouts, motorway interchanges, lane guidance availability and map-matching confidence. |
-| 29-13 | Q1 2029 | Navigation | Test disruption and rerouting simulations, including closures, diversions, stale traffic and unavailable feeds. |
-| 29-14 | Q1 2029 | Navigation | Validate toll and journey-cost calculations against dated legal rules and vehicle classes. |
-| 29-15 | Q2 2029 | Maps | Conduct a regional beta quality review and publish accurate coverage and limitation reporting. |
-| 29-16 | Q2 2029 | Navigation | Decide whether a restricted internal navigation alpha is justified by topology, legal data and simulation results. |
-| 29-17 | Q2 2029 | Wiki | Review national content coverage, editorial backlog and source sustainability. |
-| 29-18 | Q2 2029 | Integration | Validate cross-links between Wiki entities, map features, saved places and route destinations. |
-| 29-19 | Q2 2029 | Annual review | Reassess stable-release and public-beta estimates. Record which regions, modes and capabilities remain excluded. |
-
-### 2029–2030 — Mature core products and expand controlled Navigation testing
-
-| ID | Target window | Workstream | Milestone and expected evidence |
-|---|---|---|---|
-| 30-01 | Q3 2029 | Maps | Expand validated regional coverage and improve update automation without weakening review controls. |
-| 30-02 | Q3 2029 | Maps | Complete a stable-release assessment for the supported map scope. A national-complete claim is prohibited unless coverage evidence supports it. |
-| 30-03 | Q3 2029 | Navigation | Complete the first full navigation simulation suite for the supported road network and vehicle profiles. |
-| 30-04 | Q3 2029 | Navigation | Validate offline navigation, GPS degradation, map-matching recovery and route recalculation behaviour. |
-| 30-05 | Q4 2029 | Navigation | Complete driver interaction, audio arbitration, accessibility and parked-versus-driving mode reviews. |
-| 30-06 | Q4 2029 | Navigation | Validate traffic, closures, roadworks, weather and public transport feeds for source authority, freshness and operational status. |
-| 30-07 | Q4 2029 | Navigation | Complete independent safety and legal review of the proposed closed-beta scope. |
-| 30-08 | Q4 2029 | Navigation | Decide whether to begin a controlled closed beta. No real-world testing starts without explicit approval and safety gates. |
-| 30-09 | Q1 2030 | Navigation | If approved, run a small closed beta restricted to validated routes, modes, vehicle profiles and geographic areas. |
-| 30-10 | Q1 2030 | Navigation | Monitor route errors, missed manoeuvres, false restrictions, stale data, rerouting behaviour and incident reports. |
-| 30-11 | Q1 2030 | Wellbeing | Validate non-clinical Journey Wellbeing features independently of medical-device integrations. |
-| 30-12 | Q1 2030 | Health integration | Continue synthetic-data feasibility and platform eligibility work. Live medical integrations remain separately gated. |
-| 30-13 | Q2 2030 | Navigation | Review closed-beta evidence and resolve blocking defects before considering wider access. |
-| 30-14 | Q2 2030 | Integration | Test Wiki, Maps and Navigation hand-offs, account boundaries, saved places and shared preferences. |
-| 30-15 | Q2 2030 | Operations | Review monitoring, incident response, backups, restore, release rollback, support capacity and operating costs. |
-| 30-16 | Q2 2030 | Portugal coverage | Publish a product-by-product coverage and maturity report for mainland Portugal, the Azores and Madeira. |
-| 30-17 | Q2 2030 | Annual review | Decide whether any product qualifies for stable release or public beta expansion. Record explicit owner decisions. |
-
-### 2030 and later — Consolidation, wider coverage and conditional international work
-
-| ID | Target window | Workstream | Milestone and expected evidence |
-|---|---|---|---|
-| 31-01 | H2 2030 | Portugal platform | Consolidate the stable capabilities of Wiki and Maps and any Navigation scope that has passed release acceptance. |
-| 31-02 | H2 2030 | Portugal coverage | Prioritise remaining regional and island gaps using measured user value, source quality and maintenance cost. |
-| 31-03 | H2 2030 | Mobility services | Expand public transport, parking, toll, charging and roadside-service coverage only where authorised data and operational ownership exist. |
-| 31-04 | H2 2030 | Advanced systems | Select small, evidence-based pilots from the already documented advanced mobility systems. Each pilot needs a separate scope and approval. |
-| 31-05 | H1 2031 | Navigation | Consider public beta expansion only if closed-beta evidence, support capacity, legal review and safety acceptance justify it. |
-| 31-06 | H1 2031 | Portugal platform | Review the maturity of the integrated Portugal experience. Do not equate integration with complete geographic or data coverage. |
-| 31-07 | H1 2031 | International research | Begin or continue Spain research only after the Portugal review confirms that doing so will not undermine core coverage and maintenance. |
-| 31-08 | H1 2031 | International readiness | Establish Spain-specific authorities, source licences, road rules, transport operators, languages and cross-border requirements before any implementation proposal. |
-| 31-09 | 2032 onward | International expansion | Evaluate each additional country independently. No country receives a release date until its source, legal, language, data and support requirements are assessed. |
+Parent target windows are estimates inherited by their detailed tasks. They are review points, not guaranteed completion dates. Parent IDs remain stable when target windows change. A milestone means its stated evidence or deliverable is ready for review. It does not authorise implementation, data acquisition, external integration, public testing or release. Work may be moved, split, repeated or dropped through an owner-reviewed roadmap update.
 
 ### Recurring monthly and quarterly control points
 
@@ -241,7 +126,7 @@ Research, documentation and architecture evaluation may proceed where their depe
 
 ## Aviation data research and integration
 
-Aviation coverage is a cross-cutting research stream within the existing products. Research Portuguese aerodrome and heliport inventories, official aeronautical information, airport operators, passenger flight data, regional and island air links, airport ground access and source licences. This research can proceed independently of CMR Maps implementation. Map use of aviation datasets still requires source, licence, geometry and safety review. Do not begin flight-feed integrations, licensed indoor mapping or operational aviation functions without separate approval and safety review. See section 38 of the Additional Mobility Services specification.
+Aviation coverage is a cross-cutting research stream within the existing products. Research Portuguese aerodrome and heliport inventories, official aeronautical information, airport operators, passenger flight data, regional and island air links, airport ground access and source licences. This research can proceed independently of CMR Maps implementation. Map use of aviation datasets still requires source, licence, geometry and safety review. Do not begin flight-feed integrations, licensed indoor mapping or operational aviation functions without separate approval and safety review. See [section 38, Aviation and Aerodrome Intelligence](domains/mobility/mobility-05-38-aviation-aerodromes-and-air-mobility-intelligence.md#38-aviation-aerodromes-and-air-mobility-intelligence).
 
 ## Whole-network, territorial and intermodal coverage
 
@@ -255,7 +140,7 @@ Each transport mode has its own authority, operating rules, geometry, access con
 
 Integrate the ten recently reviewed research areas into their existing owners rather than creating new standalone systems: air quality, transport noise, pedestrian thermal comfort and shade, drainage and flooding, roadside vegetation, school streets, cycling-network quality, shared micromobility, urban freight consolidation and ferry reliability.
 
-This work belongs within the existing environmental, infrastructure, navigation, public-transport reliability, freight and territorial-context phases. Research and documentation may proceed independently of CMR Maps implementation. Any map integration remains subject to data-foundation, licence, validation and project-owner approval gates. Consult section 22 of the Portugal Territorial Data Inventory for the source register. Do not treat research inclusion as approval for automated collection, paid feeds, partner integration or production deployment.
+This work belongs within the existing environmental, infrastructure, navigation, public-transport reliability, freight and territorial-context phases. Research and documentation may proceed independently of CMR Maps implementation. Any map integration remains subject to data-foundation, licence, validation and project-owner approval gates. Consult [section 22, Environmental Exposure and Specialist Mobility](data/portugal/specialist-mobility-and-environmental-exposure.md#22-environmental-exposure-roadside-assets-and-specialist-mobility) for the source register. Do not treat research inclusion as approval for automated collection, paid feeds, partner integration or production deployment.
 
 
 ## Entertainment, culture and audio discovery
