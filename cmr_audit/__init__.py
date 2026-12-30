@@ -10,7 +10,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 __version__ = "0.1.0"
-PROFILE_DIR = Path(__file__).resolve().parents[1] / "config" / "audit" / "profiles"
+PROFILE_DIR = Path(__file__).resolve().parent.parent / "config" / "audit" / "profiles"
 PROFILE_ID = re.compile(r"^[a-z0-9][a-z0-9_-]{1,31}$")
 EVIDENCE = {"R", "S", "P", "H", "-"}
 SOURCE_TYPES = {"dataset", "service", "portal", "document", "directory", "other"}
