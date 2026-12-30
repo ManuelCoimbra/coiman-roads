@@ -25,7 +25,7 @@ This file contains 50 detailed tasks across 5 parent milestones. It is part of t
 | CMR-0062 | **Set acceptance criteria.** Define measurable functional, quality, privacy, security and operational criteria | Every criterion has a test or evidence source and pass threshold. |
 | CMR-0063 | **Prepare test data.** Prepare synthetic or explicitly authorised data, avoiding unapproved personal or medical data. | Test-data provenance and permitted use are recorded. |
 | CMR-0064 | **Complete functional checks.** Run the agreed functional test suite | Results identify software version, environment, passed tests and failures. |
-| CMR-0065 | **Complete non-functional checks.** Run performance, accessibility, security, reliability and recovery checks relevant to | Reports include thresholds, measured results and unresolved exceptions. |
+| CMR-0065 | **Complete non-functional checks.** Run performance, accessibility, security, reliability and recovery checks | Reports include thresholds, measured results and unresolved exceptions. |
 | CMR-0066 | **Review user-facing limitations.** Write the known limitations, coverage gaps, freshness and unsupported scenarios | Limitations are visible, specific and consistent with actual test evidence. |
 | CMR-0067 | **Prepare operations.** Check monitoring, backups, restore, support ownership, incident handling and rollback | An operational readiness checklist is complete with named owners. |
 | CMR-0068 | **Conduct release review.** Present test results, risk status and unresolved defects | A recorded release review gives a go, defer or reject recommendation. |
@@ -55,10 +55,10 @@ This file contains 50 detailed tasks across 5 parent milestones. It is part of t
 | CMR-0082 | **Create representative fixtures.** Prepare normal, boundary, malformed and regression examples | Fixtures are versioned and traceable to acceptance criteria. |
 | CMR-0083 | **Automate structural checks.** Add or specify repeatable schema, identifier, link and invariant checks | Automated results are reproducible and fail on seeded defects. |
 | CMR-0084 | **Test failure handling.** Exercise missing, stale, contradictory and unavailable inputs affecting | Each failure mode produces a documented safe and understandable state. |
-| CMR-0085 | **Measure performance.** Measure latency, throughput, memory, storage or processing cost relevant to | Benchmarks include hardware, dataset size and repeatable commands. |
+| CMR-0085 | **Measure performance.** Measure latency, throughput, memory, storage or processing cost | Benchmarks include hardware, dataset size and repeatable commands. |
 | CMR-0086 | **Review accessibility.** Evaluate keyboard, screen reader, contrast, text scaling and interaction requirements | Findings map to applicable accessibility criteria and severity. |
 | CMR-0087 | **Review privacy and security.** Threat-model data flows, permissions, retention, access and abuse risks | A review records mitigations and unresolved risks. |
-| CMR-0088 | **Run regression suite.** Re-run the relevant regression set after changes to | No known release-blocking regression remains unexplained. |
+| CMR-0088 | **Run regression suite.** Re-run the relevant regression set after changes | No known release-blocking regression remains unexplained. |
 | CMR-0089 | **Triage defects.** Classify defects by severity, scope, reproducibility and owner | Each blocker has a disposition and retest evidence. |
 | CMR-0090 | **Record quality decision.** Summarise measured quality and residual limitations | A reviewer can reproduce the decision from linked evidence. |
 
