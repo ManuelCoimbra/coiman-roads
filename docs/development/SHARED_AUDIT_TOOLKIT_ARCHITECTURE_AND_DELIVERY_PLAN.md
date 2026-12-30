@@ -341,6 +341,10 @@ Do not optimise for number of scripts, checks, reports or commits. Keep a toolki
 The Phase 1 branch introduces the first shared implementation under the repository-root `cmr_audit` package so the documented `python -m cmr_audit` invocation works without a custom `PYTHONPATH`. The current shared core owns profile loading, common finding/result structures, deterministic JSON serialization and the research CLI. The AML profile explicitly maps the existing `municipalities` and `municipality` register fields. Generic profiles can instead declare `administrative_units` and `administrative_unit`. The four legacy wrappers remain compatibility entry points until a later reviewed change.
 
 
+## Phase 3 implementation note
+
+The Phase 3 context module consumes one explicitly selected row from an existing focused task guide. The user supplies the guide filename and exact Task-column label; the module does not infer a task category or create a competing router. It always includes CLAUDE.md, the task-guide index, the selected guide and local Markdown links in the row's Start with cell. Add when needed links remain excluded unless selected explicitly. The planner reports file existence, reasons, exclusions and Unicode character counts. Token estimates remain null until calibrated against observed Claude Code usage. A compact handover renderer accepts caller-supplied task state and writes only to standard output. Both commands are read-only and use synthetic tests.
+
 ## Phase 2 implementation note
 
 The documentation module wraps `scripts/check_docs.py` as a subprocess and translates its annotations into shared findings. It does not fork or duplicate the existing Markdown rules. Canonical index obligations are limited to the explicit entries in `config/audit/documentation-ownership.json`. The advisory conflict scan compares exact normative lines after numeric-value normalisation and reports candidate pairs only. It does not decide which statement is authoritative, modify documents or approve requirements.
