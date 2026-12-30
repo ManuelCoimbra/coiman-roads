@@ -8,6 +8,8 @@ on:
       - "*.md"
       - "scripts/check_docs.py"
       - "scripts/research_audit.py"
+      - "cmr_audit/**"
+      - "config/audit/**"
       - "scripts/validate_sources.py"
       - "scripts/check_coverage.py"
       - "scripts/generate_matrix.py"
@@ -70,7 +72,7 @@ jobs:
         run: python scripts/check_docs.py --all
 
       - name: Run research toolkit tests
-        run: python -m unittest discover -s tests -p "test_research_audit.py" -v
+        run: python -m unittest discover -s tests -p "test_*.py" -v
 
       - name: Validate empty research register template
         run: python scripts/validate_sources.py --register data/research/aml-register.template.json
