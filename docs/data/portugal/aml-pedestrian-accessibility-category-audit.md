@@ -37,30 +37,30 @@ Source: [TML accessibility and transport plan, diagnostic report A3 (February 20
 
 The report reproduces a PMMUS Phase 1 / Appendix B count of pedestrian crossings at assessed public-transport interfaces. The three columns below are counts in that interface sample, not municipality-wide infrastructure totals.
 
-| Municipality | Crossings in sample | With lowered kerbs | With tactile paving |
-|---|---:|---:|---:|
-| Alcochete | 3 | 3 | 0 |
-| Almada | 1 | 3 | 2 |
-| Amadora | 8 | 7 | 0 |
-| Barreiro | 5 | 4 | 2 |
-| Cascais | 6 | 5 | 2 |
-| Lisboa | 0 | 0 | 0 |
-| Loures | 13 | 8 | 3 |
-| Mafra | 5 | 3 | 1 |
-| Moita | 1 | 1 | 1 |
-| Montijo | 4 | 4 | 3 |
-| Odivelas | 6 | 6 | 3 |
-| Oeiras | 7 | 7 | 0 |
-| Palmela | 1 | 1 | 0 |
-| Seixal | 3 | 3 | 1 |
-| Sesimbra | 3 | 2 | 0 |
-| Setúbal | 6 | 6 | 2 |
-| Sintra | 8 | 7 | 3 |
-| Vila Franca de Xira | 5 | 5 | 0 |
+| Municipality | Stops surveyed | Stops with wheelchair access | Stops with nearby crossings | Stops with lowered kerbs | Stops with tactile paving |
+|---|---:|---:|---:|---:|---:|
+| Alcochete | 4 | 75.0% | 3 | 3 | 0 |
+| Almada | 4 | 75.0% | 1 | 3 | 2 |
+| Amadora | 9 | 66.7% | 8 | 7 | 0 |
+| Barreiro | 5 | 80.0% | 5 | 4 | 2 |
+| Cascais | 6 | 83.3% | 6 | 5 | 2 |
+| Lisboa | 1 | 100.0% | 0 | 0 | 0 |
+| Loures | 17 | 41.2% | 13 | 8 | 3 |
+| Mafra | 10 | 30.0% | 5 | 3 | 1 |
+| Moita | 2 | 100.0% | 1 | 1 | 1 |
+| Montijo | 4 | 0.0% | 4 | 4 | 3 |
+| Odivelas | 6 | 83.3% | 6 | 6 | 3 |
+| Oeiras | 7 | 85.7% | 7 | 7 | 0 |
+| Palmela | 3 | 33.3% | 1 | 1 | 0 |
+| Seixal | 5 | 80.0% | 3 | 3 | 1 |
+| Sesimbra | 3 | 66.7% | 3 | 2 | 0 |
+| Setúbal | 9 | 66.7% | 6 | 6 | 2 |
+| Sintra | 9 | 66.7% | 8 | 7 | 3 |
+| Vila Franca de Xira | 6 | 100.0% | 5 | 5 | 0 |
 
-The Lisboa zeroes mean no crossings were recorded in this particular interface sample, not that Lisboa has no crossings. The source and sample definition must be retained whenever these counts are reused.
+The counts in the last three columns refer to the number of surveyed stops with the relevant feature in the surrounding area. They are not counts of individual crossings or kerb ramps. The stop sample sizes differ by municipality and total 110. Lisboa's one surveyed stop had no nearby crossing; this does not mean Lisboa has no crossings. The wheelchair-accessibility percentages are also sample results, not municipality-wide accessibility rates. The report states that 63.6% of the 110 surveyed stops allowed wheelchair access. It separately records that 89.1% had a pavement route to the stop, while 12 stops lacked pavement access. Preserve these definitions and sample limits whenever the figures are reused.
 
-Source: TML diagnostic report A3, Figure 8.2, citing PMMUS Phase 1 diagnostic report, Appendix B, reproduced around page 133.
+Source: TML diagnostic report A3, Figures 8.1, 8.2 and 8.4, citing PMMUS Phase 1 diagnostic report, Appendix B.
 
 ### TML intervention guidance
 
