@@ -2,11 +2,15 @@
 
 This document owns quota-aware session planning, temporary usage periods, normal-capacity fallback, evaluation and workflow maintenance. Use the [workflow index](CLAUDE_CODE_MODEL_AND_EFFORT_WORKFLOW.md) to select other development-process guidance.
 
-## 8. Usage and session planning
+<a id="8-usage-and-session-planning"></a>
+
+## Usage and session planning
 
 Claude Code usage limits vary by subscription, model, effort, context size, feature use and provider policy. Check the live account indicators rather than relying on remembered quota amounts.
 
-### 8.1 Temporary doubled-limit period: 29 December 2026 to 4 January 2027
+<a id="81-temporary-doubled-limit-period-29-december-2026-to-4-january-2027"></a>
+
+### Temporary doubled-limit period: 29 December 2026 to 4 January 2027
 
 The project owner reports that both the five-hour usage limit and the weekly usage limit are temporarily doubled until 4 January 2027. Anthropic's published holiday promotion describes up to twice the usage on eligible paid plans from 21 December 2026 until 3 January 2027 at 4 p.m. Pacific Time. That published end time corresponds to 4 January 2027 at 00:00 in Portugal (WET).
 
@@ -27,7 +31,9 @@ During this temporary period:
 
 The objective is to use the temporary capacity to move more approved work into validated states, not to maximise token consumption, commit count or unfinished parallel activity.
 
-### 8.2 Normal-capacity fallback from 4 January 2027
+<a id="82-normal-capacity-fallback-from-4-january-2027"></a>
+
+### Normal-capacity fallback from 4 January 2027
 
 At the end of the temporary period, return to the ordinary quota-aware workflow without pausing CMR development.
 
@@ -42,7 +48,9 @@ At the end of the temporary period, return to the ordinary quota-aware workflow 
 9. When a quota limit is reached, preserve the current state and resume after reset. Do not silently downgrade a complex task or abandon validation.
 10. Re-estimate the schedule after observing at least two normal weekly cycles.
 
-### 8.3 Persistent scheduling rules
+<a id="83-persistent-scheduling-rules"></a>
+
+### Persistent scheduling rules
 
 - Prioritise high-risk blockers and work that unlocks other tasks.
 - Use Haiku for suitable repetitive work to preserve stronger models for tasks that need them.
@@ -56,7 +64,9 @@ At the end of the temporary period, return to the ordinary quota-aware workflow 
 
 A weekly or session budget may guide prioritisation, but it must not override correctness, safety, testing or approval requirements.
 
-## 9. Evaluation and calibration
+<a id="9-evaluation-and-calibration"></a>
+
+## Evaluation and calibration
 
 Review model assignments periodically using actual CMR tasks.
 
@@ -76,7 +86,9 @@ Prefer validated outcomes over raw output volume, commit count or apparent speed
 
 Change the model matrix only when repeated evidence supports the change. Reassess after significant model updates because capability and effort behaviour may change.
 
-## 12. Maintenance
+<a id="12-maintenance"></a>
+
+## Maintenance
 
 Review this document when:
 - The temporary holiday usage promotion ends on 4 January 2027 and the normal-capacity fallback becomes active.

@@ -2,8 +2,11 @@
 
 | Task | Start with | Add when needed |
 |---|---|---|
-| Data model, ingestion, quality or provenance | [Data Foundation](../../CMR_DATA_FOUNDATION_SPECIFICATION.md) or [Data Standards](../../DATA_STANDARDS.md) | Ingestion lifecycle and relevant source/domain specification |
-| Wiki content, research or place names | [Wiki Editorial Governance](../../WIKI_EDITORIAL_AND_CONTENT_GOVERNANCE_SPECIFICATION.md) or [Research and Data Sources](../../RESEARCH_AND_DATA_SOURCES.md) | Data standards, Internationalisation, territorial inventory |
+| Data model or entity relationships | [Data Foundation](../../CMR_DATA_FOUNDATION_SPECIFICATION.md) | Data Standards, relevant domain specification and API contracts |
+| Data standards, provenance or validation | [Data Standards](../../DATA_STANDARDS.md) | Data Foundation, ingestion lifecycle and relevant source/domain specification |
+| Data ingestion or lifecycle | [Data Ingestion and Lifecycle](../../DATA_INGESTION_AND_LIFECYCLE_SPECIFICATION.md) | Data Foundation, Data Standards and relevant source/domain specification |
+| Wiki content, editorial research or place names | [Wiki Editorial Governance](../../WIKI_EDITORIAL_AND_CONTENT_GOVERNANCE_SPECIFICATION.md) | Research and Data Sources, Data Standards, Internationalisation and territorial inventory |
+| Research methods, evidence or source discovery | [Research and Data Sources](../../RESEARCH_AND_DATA_SOURCES.md) | Research Methods, Data Standards and the relevant domain inventory |
 | Historical or literary research | [Those Old Times](../../THOSE_OLD_TIMES_SPECIFICATION.md) | Research methods and Wiki editorial governance |
 | Portuguese toll legislation or source research | [Portugal legal/toll source register](../../data/portugal/legal-tolls-and-audio.md#23-portuguese-toll-exemptions-reductions-and-temporary-suspensions) | Use primary legal sources and effective dates. Add costing, credentials or routing ownership only when needed. |
 | AML public amenity category research | [AML category coverage matrix](../../data/portugal/aml-municipal-category-coverage-matrix.md) | Open only the relevant category audit and matching municipal findings. Do not load every municipal file. |

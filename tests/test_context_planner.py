@@ -174,6 +174,21 @@ class ContextPlannerTests(unittest.TestCase):
             self.assertEqual(len(result.errors), 1)
             self.assertEqual(result.errors[0].code, "context.required_document.missing")
 
+    def test_every_task_route_has_one_canonical_start_document(self):
+        guide_dir = ROOT / context.GUIDE_DIRECTORY
+        for guide in sorted(guide_dir.glob("*.md")):
+            if guide.name == "README.md":
+                continue
+            for line_number, line in enumerate(guide.read_text(encoding="utf-8").splitlines(), 1):
+                if not line.lstrip().startswith("|") or context.TABLE_SEPARATOR.match(line):
+                    continue
+                cells = [part.strip() for part in line.strip().strip("|").split("|")]
+                if len(cells) < 3 or cells[0].casefold() == "task":
+                    continue
+                with self.subTest(guide=guide.name, line=line_number, task=cells[0]):
+                    self.assertEqual(len(context.LINK.findall(cells[1])), 1,
+                                     "Each route must start with exactly one canonical document.")
+
     def test_cli_context_plan_uses_explicit_route_arguments(self):
         expected = AuditResult("context", "plan", {}, [], {"selected_characters": 12})
         with patch("cmr_audit.cli.build_context_plan", return_value=expected) as build, patch("builtins.print"):
