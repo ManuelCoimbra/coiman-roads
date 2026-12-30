@@ -12,7 +12,7 @@ TASK_GUIDE_INDEX = "docs/development/task-guides/README.md"
 GUIDE_DIRECTORY = "docs/development/task-guides"
 LINK = re.compile(r"\[([^\]]+)\]\((<[^>]+>|[^)]+)\)")
 TABLE_SEPARATOR = re.compile(r"^\s*\|?\s*:?-{3,}")
-FENCE = re.compile(r"^\s*(~{3,})")
+FENCE = re.compile(r"^\s*(?:\x60{3,}|~{3,})")
 
 class ContextPlanError(ValueError):
     """Raised when a requested route cannot be resolved safely."""
