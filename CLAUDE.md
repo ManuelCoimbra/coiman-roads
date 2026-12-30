@@ -33,7 +33,7 @@ Large inventories and milestone registers are reference material. Open only the 
 - Before downloads, extraction, imports, builds or data transformations, check available space and estimate final plus peak temporary usage.
 - Prefer synthetic fixtures, small regional samples, compressed inputs and incremental processing. Do not download national datasets for routine local development.
 - Never delete user files, source datasets, accepted data, backups or uncommitted changes automatically.
-- Do not assume the proposed NAS, cloud storage, paid services or new hardware are available or authorised. Follow the Home NAS plan for its evaluation. Obtain explicit approval before purchase, deployment, external storage, uploads, community access or spending.
+- Do not assume the proposed NAS, cloud storage, paid services or new hardware are available or authorised. Follow [Home NAS, Remote Administration and Community Hosting Plan](docs/development/HOME_NAS_REMOTE_ADMINISTRATION_AND_COMMUNITY_HOSTING_PLAN.md) for its evaluation. Obtain explicit approval before purchase, deployment, external storage, uploads, community access or spending.
 
 ## Approval authority
 Concept approval is not implementation approval. Obtain separate explicit approval before implementation, data acquisition, provider contact, external integrations, paid services, public pilots, legal claims or releases. Roadmap dates are estimates, not commitments or release authorisation.
