@@ -129,7 +129,7 @@ Navigation must use current service alerts and sufficiently fresh predictions wh
 
 See docs/LIVE_DISRUPTION_INTELLIGENCE_SPECIFICATION.md for source hierarchy, user reports, incident lifecycle, route impact, recurring journeys, privacy and consent requirements.
 
-## 6. Portugal operator research matrix
+## Portugal operator research matrix
 
 Research each operator individually. Initial candidates include CP, Fertagus, Carris Metropolitana/TML, Carris, Metropolitano de Lisboa, Metro do Porto, STCP, UNIR, Transtejo Soflusa, Transportes Colectivos do Barreiro, Metro Transportes do Sul, regional and island operators in the Azores and Madeira, and other municipal, intermunicipal and private operators.
 

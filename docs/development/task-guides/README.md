@@ -1,34 +1,31 @@
 # Claude Task Guides
 
-For model selection, reasoning effort, escalation and session handovers, see the [Claude Code model and effort workflow](../CLAUDE_CODE_MODEL_AND_EFFORT_WORKFLOW.md). This guide covers which project documents to load for a task.
+Read only the matching task row. Open optional documents only when the work crosses that boundary. Do not load the full documentation index for a focused task.
 
-Use this file as a routing table. Do not load all documents listed here. Select the row that matches the current task and open only the listed canonical sources.
+For Claude model selection, effort, escalation and handovers, see [Claude Code model and effort workflow](../CLAUDE_CODE_MODEL_AND_EFFORT_WORKFLOW.md).
 
-| Task | Start with | Add only when relevant |
+| Task | Start with | Add when needed |
 |---|---|---|
-| Project scope or product boundaries | [Project concept](../../PROJECT_CONCEPT.md) | [Product requirements](../../PRODUCT_REQUIREMENTS.md), [release criteria](../../MVP_AND_RELEASE_ACCEPTANCE_CRITERIA.md) |
-| Strategic planning | [Roadmap](../../ROADMAP.md) | [Milestone index](../../DETAILED_MILESTONE_REGISTER.md), then one period file under planning/milestones/ |
-| AML laptop-first development | [AML Laptop-First Development and Storage Plan](../AML_LAPTOP_FIRST_DEVELOPMENT_AND_STORAGE_PLAN.md) | [Storage capacity specification](../../STORAGE_BUDGET_AND_CAPACITY_PLANNING_SPECIFICATION.md), [Portugal coverage plan](../../PORTUGAL_COVERAGE_PLAN.md), then only the task-specific data and architecture documents |
-| NAS procurement, remote administration or community storage | [Home NAS, Remote Administration and Community Hosting Plan](../HOME_NAS_REMOTE_ADMINISTRATION_AND_COMMUNITY_HOSTING_PLAN.md) | [Storage capacity specification](../../STORAGE_BUDGET_AND_CAPACITY_PLANNING_SPECIFICATION.md), operations, security/privacy and cost specifications as needed |
-| Architecture decision | [Platform architecture](../../PLATFORM_ARCHITECTURE_AND_API_CONTRACTS_SPECIFICATION.md) | [Technology stack](../../TECHNOLOGY_STACK_AND_FRAMEWORKS.md), [data foundation](../../CMR_DATA_FOUNDATION_SPECIFICATION.md) |
-| Data model or ingestion | [Data foundation](../../CMR_DATA_FOUNDATION_SPECIFICATION.md) | [Data standards](../../DATA_STANDARDS.md), [ingestion lifecycle](../../DATA_INGESTION_AND_LIFECYCLE_SPECIFICATION.md) |
-| Wiki content | [Editorial governance](../../WIKI_EDITORIAL_AND_CONTENT_GOVERNANCE_SPECIFICATION.md) | Data standards, accessibility |
-| Map rendering or geographic layers | [Map specification](../../MAP_SPECIFICATION.md) | Data foundation, technology stack, relevant territorial inventory |
-| Signage or parking | [Road signage](../../ROAD_SIGNAGE_SPECIFICATION.md) or [parking](../../PARKING_SPECIFICATION.md) | Map specification, supervised workflow |
-| Routing or navigation UX | [Navigation index](../../products/navigation/README.md) | [Routing engine](../../ROUTING_AND_JOURNEY_ENGINE_SPECIFICATION.md), costs, disruption, offline and notifications as needed |
-| Public transport | [Places and public transport](../../PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md) | Relevant transport inventory and data standards |
-| Portugal data research | [Data index](../../data/README.md) | Only the matching file under data/portugal/ |
-| Tolls, permits or vehicle access | [Mobility domain index](../../domains/mobility/README.md) | Journey costs, legal/tolls inventory and relevant vehicle rules |
-| Aviation | [Aviation coverage plan](../../AVIATION_COVERAGE_PLAN.md) | Mobility aviation part and Portugal aviation inventory |
-| Health or wellbeing | Health or wellbeing specification | Security/privacy, notifications, accessibility |
-| Historical or hypothetical infrastructure | Those Old Times or What If? specification | Map and data provenance rules |
-| Security, privacy or accounts | Matching security, account or notification specification | Health specification only for health-data processing |
-| Quality or release | Testing and acceptance criteria | Performance, operations and MVP gates |
+| Scope, product boundaries or release criteria | [Project Concept](../../PROJECT_CONCEPT.md) | [Product Requirements](../../PRODUCT_REQUIREMENTS.md), [MVP criteria](../../MVP_AND_RELEASE_ACCEPTANCE_CRITERIA.md) |
+| Schedule or delivery task | [Roadmap](../../ROADMAP.md) | [Milestone index](../../DETAILED_MILESTONE_REGISTER.md), then one relevant period file |
+| AML or Portugal regional work | [Portugal Coverage Plan](../../PORTUGAL_COVERAGE_PLAN.md) | [AML laptop-first plan](../AML_LAPTOP_FIRST_DEVELOPMENT_AND_STORAGE_PLAN.md), matching inventory, data foundation and ingestion |
+| Storage, NAS or remote operations | [AML laptop-first plan](../AML_LAPTOP_FIRST_DEVELOPMENT_AND_STORAGE_PLAN.md) or [NAS plan](../HOME_NAS_REMOTE_ADMINISTRATION_AND_COMMUNITY_HOSTING_PLAN.md) | Storage, operations, security/privacy and cost specifications |
+| Architecture, APIs or technology | [Platform Architecture](../../PLATFORM_ARCHITECTURE_AND_API_CONTRACTS_SPECIFICATION.md) or [Technology Stack](../../TECHNOLOGY_STACK_AND_FRAMEWORKS.md) | Relevant domain and data contracts |
+| Data model, ingestion, quality or provenance | [Data Foundation](../../CMR_DATA_FOUNDATION_SPECIFICATION.md) or [Data Standards](../../DATA_STANDARDS.md) | Ingestion lifecycle and relevant source/domain specification |
+| Wiki content, research or place names | [Wiki Editorial Governance](../../WIKI_EDITORIAL_AND_CONTENT_GOVERNANCE_SPECIFICATION.md) or [Research and Data Sources](../../RESEARCH_AND_DATA_SOURCES.md) | Data standards, Internationalisation, territorial inventory |
+| Historical or literary research | [Those Old Times](../../THOSE_OLD_TIMES_SPECIFICATION.md) | Research methods and Wiki editorial governance |
+| Maps, signage or parking | [Map Specification](../../MAP_SPECIFICATION.md), [Road Signage](../../ROAD_SIGNAGE_SPECIFICATION.md) or [Parking](../../PARKING_SPECIFICATION.md) | Data foundation, technology baseline and matching inventory |
+| Navigation, routing or journey costs | [Navigation index](../../products/navigation/README.md) | Routing, Journey Costs, Live Disruption, offline and notifications |
+| Public transport or passenger wayfinding | [Places and Public Transport](../../PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md) | Matching operator inventory, data standards and disruption |
+| Tolls, permits or vehicle access | [Journey Costs and Vehicles](../../JOURNEY_COSTS_VEHICLES_AND_ALERTS_SPECIFICATION.md) | Mobility domain index and current legal/toll inventory |
+| Aviation | [Aviation Coverage Plan](../../AVIATION_COVERAGE_PLAN.md) | Aviation mobility specification and Portugal inventory |
+| Wellbeing, health or medical devices | [Journey Wellbeing](../../JOURNEY_WELLBEING_EXPERIENCE_SPECIFICATION.md) or [Health Integration](../../HEALTH_AND_MEDICAL_DEVICE_INTEGRATION_SPECIFICATION.md) | Security/privacy, notifications, accessibility and platform constraints |
+| Entertainment, events or audio | [Entertainment and Audio](../../ENTERTAINMENT_AND_AUDIO_EXPERIENCE_SPECIFICATION.md) | Research inventory, platform rules and Navigation audio priority |
+| What If?, security or accounts | Matching [What If?](../../WHAT_IF_SPECIFICATION.md), security, account or notification specification | Data provenance; Health only when handling health data |
+| Testing or release readiness | [Testing and Quality Assurance](../../TESTING_ACCEPTANCE_AND_QUALITY_ASSURANCE_SPECIFICATION.md) | Performance, operations and MVP acceptance gates |
 
-## Rules for document changes
-- Keep one canonical owner for each requirement.
-- Replace duplicated detail with a link to the canonical owner.
-- When moving or splitting a document, update all links and this routing table.
-- Keep indexes short. Do not copy entire requirements into an index.
-- Preserve original requirement wording and approval status when reorganising.
-- A document split is structural only. It does not change product scope or grant implementation authority.
+## Change rules
+- Keep one canonical owner for each requirement. Link to it instead of copying detail.
+- Keep indexes and task guides short. Update affected links when documents move or split.
+- Preserve requirement meaning, approval status, legal conditions and safety constraints.
+- Structural changes do not change product scope or authorise implementation.

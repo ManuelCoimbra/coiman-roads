@@ -173,20 +173,9 @@ Separate App Store listings or bundle IDs should be considered only if there is 
 The project owner must approve the final Android and iOS distribution matrix before release engineering begins.
 
 
-## 7. Portable CMR Maps inside CMR Wiki
+## 7. Shared CMR Maps capability inside Wiki
 
-CMR Maps should be designed as a reusable map capability that can also appear inside CMR Wiki.
-
-The Wiki may embed a map view for an article, place, road, station, junction, historical subject or infrastructure feature. The embedded view should:
-- Reuse the same map component, styles, data sources and stable entity IDs.
-- Open at the relevant location, extent, layer and selected feature.
-- Support a compact embedded mode and a full map mode.
-- Link map features to their Wiki articles and Wiki articles back to map features.
-- Respect visibility, attribution, source licensing and data-quality labels.
-- Preserve the distinction between operational, historical, proposed and hypothetical layers.
-- Allow users to open the full CMR Maps experience without losing the selected context.
-
-Do not build a second independent map database or fork the map implementation for Wiki. The map should be portable as a shared module or service, while each product controls its own presentation and permissions.
+CMR Navigation and CMR Wiki consume the shared map capability owned by CMR Maps. The canonical requirements for reusable Wiki embeds, shared components, styles, data, stable entity IDs, contextual deep links and layer separation are maintained in the [CMR Maps specification](../../MAP_SPECIFICATION.md). Navigation must consume the same canonical map data and must not create a separate renderer or map database.
 
 
 ## 8. Approval gates

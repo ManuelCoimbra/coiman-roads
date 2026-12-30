@@ -39,44 +39,19 @@ These are research leads and an example of a place-to-work relationship, not fin
 
 Do not assume that *Amor de Perdição* is the source of the Azeitão reference. It is a separate work by Camilo Castelo Branco, and its relevance to any particular place must be established from the text and edition rather than inferred from memory.
 
-## Portugal research starting points
+## Portugal research sources and inventories
 
-## Cross-sector territorial source inventory
+Use the focused inventories as the authoritative working records. This document defines research methods, source assessment and evidence rules; it is not a second copy of every provider register.
 
-Use `docs/PORTUGAL_TERRITORIAL_DATA_INVENTORY.md` as the working register for Portuguese datasets covering administrative geography, addresses, buildings, land use, population, housing, healthcare, education, social support, protected areas, flood risk, water, forests, weather, utilities, telecommunications, economy, agriculture, tourism, culture, public spaces and planning. It records source-level limitations and current evidence, including datasets that are only statistical aggregates, geographically limited, outdated or published with unclear licences. Do not treat portal presence as reuse permission.
+- [Portugal territorial inventory](PORTUGAL_TERRITORIAL_DATA_INVENTORY.md) and [focused domain files](data/README.md): geographic, administrative, transport, public-service, environmental, economic and cultural datasets.
+- [Places and public transport](PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md): settlements, operators, schedules, passenger facilities and wayfinding.
+- [Journey costs, vehicles and alerts](JOURNEY_COSTS_VEHICLES_AND_ALERTS_SPECIFICATION.md): tariffs, vehicle data, tolls and cost-source requirements.
+- [Aviation coverage plan](AVIATION_COVERAGE_PLAN.md): aerodromes, aviation facilities and authoritative source workflow.
+- [Territorial context](TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md): essential services, land use, environment, hazards and safe public information.
+- [Live disruption intelligence](LIVE_DISRUPTION_INTELLIGENCE_SPECIFICATION.md): authorised operational sources, incident states and freshness.
 
-Investigate Infraestruturas de Portugal road-network datasets and infrastructure information; DGT LiDAR, terrain/surface models and orthophotos; the SNIG catalogue; official municipal and parish datasets; regional and island authorities; OpenStreetMap subject to ODbL compliance and independent validation; municipal parking datasets and operator feeds, including EMEL where applicable.
+Start with competent public authorities and service operators. For each resource, verify the exact dataset or endpoint, geographic and temporal coverage, licence, attribution, permitted collection and reuse, update cadence, known gaps and last verification. Portal presence or public visibility does not grant reuse permission. Treat these links as research routes, not blanket approval to download, contact providers or integrate services.
 
-These are research leads, not blanket approval to import every dataset. Confirm current coverage, version, licence, attribution and permitted derivative uses before adoption.
-
-## Administrative, settlement and statistical sources
-Investigate official DGT, INE, CAOP, regional and municipal sources for administrative boundaries, settlement names, population, area and historical boundary changes. Record the statistical unit and reference year for every population figure. Keep settlement footprints distinct from administrative polygons.
-
-## Public transport sources
-Investigate official operator and authority feeds first, including CP, Fertagus, TML/Carris Metropolitana, Carris, Metropolitano de Lisboa, Metro do Porto, STCP, UNIR, Transtejo Soflusa and regional or island operators. Check the Portuguese National Access Point (NAP), STePP, official GTFS Schedule feeds, GTFS Realtime, NeTEx, SIRI, APIs and operator live-information pages. Verify current URLs, coverage, update cadence, licence, service validity and permitted use. A published timetable does not prove real-time availability.
-
-## Journey cost and vehicle data sources
-
-Initial Portugal research leads:
-- **Fuel:** DGEG fuel-price publications and authorised station-level data. Keep national averages separate from individual station prices and record the publication date.
-- **Electric charging:** Mobi.E explains that the charging total can include the CEME energy tariff, charging-point operator tariff, network access tariff, taxes and service-provider fees. Charging prices can vary by kWh, minute and session. Verify the actual tariff at each charging point and its effective time. See https://www.mobie.pt/utilizadores-de-veiculos-eletricos.
-- **Public transport fares:** use current official operator tariff tables and validity rules. Examples include CARRIS 2026 fares and CP Lisboa urban fare tables. See https://www.carris.pt/en/discover/prices-table-2026/ and https://www.cp.pt/info/documents/d/cp/precos-comboios-urbanos-lisboa-2.
-- **Parking:** investigate municipal datasets such as the regulated on-street parking zones dataset on dados.gov.pt, which includes tariff areas, parking types and charged hours. See https://dados.gov.pt/pt/datasets/parkingzone.
-- **Tolls:** use official concessionaire tariffs/calculators and confirm vehicle class, entry/exit, payment method and effective date.
-- **Taxi/TVDE:** use authorised provider APIs or published tariff structures, where available and permitted. Treat dynamic quotes as time-sensitive estimates.
-
-These are research leads, not a guarantee of API availability or reuse rights. Verify licence, update cadence, geographic coverage and terms before integration.
-
-## Live road and public transport disruption sources
-
-Research official operational sources for current and planned incidents, not only static infrastructure data. Initial Portugal leads include Infraestruturas de Portugal traffic-control and road-alert services, motorway concessionaires, GNR, PSP, ANEPC, municipal authorities, CP service warnings and real-time information, Fertagus notices and authorised live-information services, TML/Carris Metropolitana open data and alerts, Carris, Metropolitano de Lisboa, Metro do Porto, STCP, Transtejo Soflusa and other regional operators.
-
-Evaluate official GTFS Realtime, NeTEx, SIRI, APIs, RSS/Atom feeds, open-data portals and National Access Point datasets. Check the actual availability of Trip Updates, Vehicle Positions and Service Alerts separately. Static timetables do not establish live status. Research relevant news sources only where feeds, licences or terms permit automated monitoring and retention.
-
-For every source, record authority, coverage, format, licence, permitted collection and reuse, publication and retrieval timestamps, update cadence, freshness limits, known gaps, reliability and last verification date. Prefer official current information. Preserve conflicting evidence and never silently promote an AI inference or single unverified user report to a confirmed incident.
-
-User reports are a supplementary source. Define consent, moderation, provenance, corroboration, abuse prevention and retention before accepting them at scale. Personal recurring-journey alerts require a separate privacy and security assessment.
- 
 ## Historical, cultural and field research methods
 
 Use several independent methods where a claim matters. Select methods to fit the question; do not create a separate large dossier for every method.
@@ -134,35 +109,11 @@ Research one road or bounded road section at a time. A dossier may cover geometr
 ## Evidence discipline
 Do not fill gaps by guessing. Preserve conflicting sources, record why a source was selected and distinguish verified facts from inference. Recheck time-sensitive datasets before use. For literary references, distinguish what a work says from independently verified historical or geographic facts.
 
-## Aviation and aerodrome sources
+## Specialist source inventories
 
-Portugal research starting points:
-- ANAC: aerodrome and heliport certification, approvals, ultralight strips, regulated operators and aeronautical restrictions. https://www.anac.pt/
-- NAV Portugal AIS: eAIP, AIP amendments and supplements, AIC, eVFR, aeronautical charts, aerodrome information and briefing services. https://ais.nav.pt/
-- ANA Aeroportos de Portugal and regional/local airport operators: passenger terminals, facilities, ground access, parking and airport services. https://www.ana.pt/
-- EASA: European aerodrome regulatory requirements. https://www.easa.europa.eu/
-- EUROCONTROL European AIS Database: aeronautical information framework and access subject to service terms. https://www.eurocontrol.int/service/european-ais-database
+Use the [Aviation Coverage Plan](AVIATION_COVERAGE_PLAN.md) for aviation authorities, aerodrome inventories, aeronautical information sources, permissions and verification workflow. Use the [Territorial Context specification](TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md) and Portugal inventory for essential services, utilities, environment and hazards. Use the [Additional Mobility Services specification](ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md) for cross-modal source requirements.
 
-Do not assume public availability grants redistribution rights. Record the licence, terms, update cycle, effective date, API availability, attribution requirements and permitted use for every aviation dataset. Separate passenger information from operational aeronautical information. See section 38 of the Additional Mobility Services specification.
-
-## Territorial and essential-service research
-
-Build a Portugal source register beyond transport. Investigate DGT, CAOP, SNIG and municipal GIS for boundaries, land use and planning; INE and Eurostat for population, housing and economic statistics; APA and SNIRH for water and environmental information; IPMA for weather and climate; ICNF and civil-protection authorities for forests, protected areas and hazards; ERSAR and water operators for public water and sanitation information; ERSE, DGEG, REN and E-REDES for energy context; ANACOM for public telecommunications coverage; SNS, education authorities and municipalities for essential destinations; Turismo de Portugal and heritage authorities for tourism and culture. Check each dataset's licence, resolution, update cadence, geographic coverage, API terms and personal-data restrictions. These are research leads, not blanket permission to reuse. See `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`.
-
-## Whole-network mobility research
-
-Research each transport mode through its competent authorities and operators. In addition to road and public transport sources, assess official aviation, maritime, port, ferry, rail, walking, cycling, freight and accessibility datasets. For each dataset record geographic and temporal coverage, entity types, identifiers, update cadence, licence, attribution, permitted derivative use, API terms, data gaps and responsible publisher. Do not assume that a national portal contains complete regional or island coverage.
-
-The Portuguese aviation facility baseline is documented in `docs/AVIATION_COVERAGE_PLAN.md`. Its aerodrome and heliport index is a research starting point and must be reconciled with current ANAC, NAV Portugal AIS and operator records before user-facing publication.
-
-NAV Portugal's eAIP and eVFR publications are authoritative aeronautical information sources, but they are copyrighted publications. The current eAIP download page identifies AIRAC 008-2026 as effective 26 November 2026 and states that copying or redistribution requires prior agreement. Do not copy AIP facility tables, aeronautical charts, airport plans or detailed entries into CMR's public repository without written permission or an applicable licence. Use the publications for controlled research and validation, and obtain independently reusable facility data from ANAC, DGT/SNIT or operators where available. See `docs/AVIATION_COVERAGE_PLAN.md` for the inventory workflow.
-
-Additional Portuguese cross-checks:
-- **DGT, Transport Networks of Mainland Portugal 1:200,000:** includes road, railway, airport and maritime transport layers. Published under CC BY 4.0 and updated 3 December 2026. Use for regional discovery and context, not detailed aerodrome mapping. Metadata does not state temporal coverage or update frequency. https://dados.gov.pt/pt/datasets/redes-de-transporte-de-portugal-continental-1-200-000
-- **DGT/SNIT, SRUP Airports and Aerodromes:** aeronautical easements and public-law restrictions for mainland Portugal. Published under CC BY 4.0, metadata updated 6 March 2026. Resource links, documentation, temporal coverage and update frequency are missing from the metadata record. Confirm the actual service and current legal geometry before use. https://dados.gov.pt/pt/datasets/srup-aeroportos-e-aerodromos/
-- **ANA airport portfolio:** ANA states that it manages ten airports in Portugal, including the Beja civil terminal and airports in mainland Portugal, the Azores and Madeira. Use the operator's current airport pages to verify services and access. https://www.ana.pt/pt/institucional/a-ana/sobre-a-ana
-- **ANAC certified aerodrome flight-information service providers:** use the current ANAC list to cross-check the operators and status of aerodromes offering AFIS. https://www.anac.pt/vPT/OrganizacoeseEmpresas/PrestadoresServicosNavegacaoAerea/CertificacaoPrestadorServicosInformacaoVooAerodromo/Paginas/CertificacaodePrestadordeServicosdeInformacaodeVoodeAerodromo.aspx
-
+Do not duplicate detailed provider findings here. Preserve source-specific licensing, update-cycle, geographic-coverage and redistribution restrictions in the canonical inventory. In particular, do not redistribute protected AIP/eAIP publications, aeronautical charts or airport plans without permission.
 
 ## Portugal source register and detailed findings
 

@@ -96,6 +96,10 @@ Represent confirmed fixed red-light enforcement locations only when lawful sourc
 
 Street-level objects should connect to the shared road, pedestrian, cycle, rail and place databases through stable identifiers. CMR Navigation may use verified objects for routing, crossing decisions, transfer guidance and access instructions. Historical, proposed and hypothetical objects remain separately classified and must not silently enter the current operational network.
 
+### Wiki embedding and shared map components
+
+CMR Maps must be reusable inside CMR Wiki as a shared map capability. Wiki articles may embed compact or full map views for places, roads, stations, junctions, historical subjects and infrastructure. Embeds reuse the same map component, styles, data sources and stable entity IDs. Open at the relevant location, extent, layer and selected feature; link map features and Wiki articles in both directions; preserve attribution, licensing, quality labels and the separation between operational, historical, proposed and hypothetical layers. Users must be able to open the full Maps experience without losing context. Do not create a second map database or a Wiki-specific renderer.
+
 ## Petrol stations and forecourt mapping
 
 Represent petrol stations as structured sites with a public-road connection and, where verified, an internal forecourt network. Do not model a station only as a point when detailed navigation is required.
