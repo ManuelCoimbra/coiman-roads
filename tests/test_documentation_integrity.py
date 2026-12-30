@@ -63,6 +63,17 @@ class DocumentationIntegrityTests(unittest.TestCase):
             self.assertIn("one.md:1", result.findings[0].location)
             self.assertIn("two.md:1", result.findings[0].location)
 
+
+    def test_conflict_scan_ignores_milestone_count_boilerplate(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            first, second = root / "one.md", root / "two.md"
+            first.write_text("This file contains 50 detailed tasks across 5 parent milestones. The period index owns each parent title. Read only the required parent section.\\n", encoding="utf-8")
+            second.write_text("This file contains 10 detailed tasks across 1 parent milestones. The period index owns each parent title. Read only the required parent section.\\n", encoding="utf-8")
+            with patch.object(documentation, "ROOT", root), patch.object(documentation, "_markdown_files", return_value=[first, second]):
+                result = documentation.check_conflict_candidates()
+            self.assertEqual(result.findings, [])
+
     def test_markdown_adapter_preserves_existing_checker_arguments_and_results(self):
         completed = Mock(returncode=1, stdout="::error file=docs/a.md,line=7::Broken link\nMarkdown files checked: 1\nTask definitions found: 1000\nErrors: 1\nWarnings: 0\n", stderr="")
         with patch.object(documentation, "ROOT", Path("/repo")), patch.object(documentation.subprocess, "run", return_value=completed) as run:
