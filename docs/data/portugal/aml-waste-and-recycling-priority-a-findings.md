@@ -7,7 +7,7 @@
 
 - **Evidence:** R. The municipal [Ecoponto dataset](https://dados.cm-lisboa.pt/dataset/ecoponto) declares CC0 and lists GeoJSON. Metadata updated 18 November 2026; stated bimonthly cadence.
 - **Source:** [Lisboa Geodados recycling layer](https://geodados-cml.hub.arcgis.com/datasets/CML::amb-reciclagem-1/explore?layer=2).
-- **Limitations:** CRS says WGS84 with WKID 3857, an internal contradiction. Actual resource CRS and feature date remain unknown. Metadata update is not feature freshness. No complete all-waste container inventory or operational status was established.
+- **Limitations:** Catalogue CRS label “WGS84 (WKID:3857)” denotes the WGS84 datum with Web Mercator projection. ArcGIS layer metadata confirms spatial reference 102100 (3857); the GeoJSON export format is listed. Feature survey dates and completeness remain unknown. Metadata update is not feature freshness. No complete all-waste container inventory or operational status was established.
 - **Next check:** exact GeoJSON metadata, geometry CRS, feature fields, accepted streams, feature dates and source completeness. Acquisition requires separate approval.
 
 ## Cascais
