@@ -8,9 +8,11 @@ from .reporting import render_json
 from .models import AuditResult, Finding
 from .documentation import run_documentation_check
 from .context import ContextPlanError, build_context_plan, build_handover, render_handover
+from .requirements import TraceabilityError, load_manifest as load_requirements_manifest, trace as trace_requirements
+
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(prog="python -m cmr_audit", description="CMR shared audit toolkit")
+    parser = argparse.ArgumentParser(prog="python -m cmr_audit", description="CMR shared audit toolkits")
     parser.add_argument("--version", action="version", version=__version__)
     sub = parser.add_subparsers(dest="toolkit", required=True)
     research = sub.add_parser("research", help="Research register and coverage checks")
@@ -34,10 +36,10 @@ def main(argv=None):
     context = sub.add_parser("context", help="Claude Code context planning and handovers")
     context_commands = context.add_subparsers(dest="context_command", required=True)
     plan = context_commands.add_parser("plan", help="Build a read-only context plan from an existing task-guide route")
-    plan.add_argument("--task", required=True, help="Task objective or identifier")
-    plan.add_argument("--guide", required=True, help="Task-guide filename inside docs/development/task-guides")
-    plan.add_argument("--route", required=True, help="Exact Task-column label from the selected guide")
-    plan.add_argument("--include-optional", action="append", default=[], help="Optional linked Markdown path to include; repeat as needed")
+    plan.add_argument("--task", required=True)
+    plan.add_argument("--guide", required=True)
+    plan.add_argument("--route", required=True)
+    plan.add_argument("--include-optional", action="append", default=[])
     plan.add_argument("--format", choices=("text", "json"), default="text")
     handover = context_commands.add_parser("handover", help="Render a compact handover from supplied task state")
     handover.add_argument("--task", required=True)
@@ -52,6 +54,13 @@ def main(argv=None):
     handover.add_argument("--approval-required", action="append", default=[])
     handover.add_argument("--format", choices=("text", "json"), default="text")
 
+    requirements = sub.add_parser("requirements", help="Requirement and milestone traceability")
+    requirement_commands = requirements.add_subparsers(dest="requirements_command", required=True)
+    trace = requirement_commands.add_parser("trace", help="Check task, requirement, design, test and evidence links")
+    trace.add_argument("--manifest", required=True, help="Path to a version 1 traceability register")
+    trace.add_argument("--scope", required=True, help="Parent ID, task ID or 'all'")
+    trace.add_argument("--format", choices=("text", "json"), default="text")
+
     args = parser.parse_args(argv)
     if args.toolkit == "research":
         if args.format == "text":
@@ -63,10 +72,8 @@ def main(argv=None):
             data = load(args.register)
             profile = profile_for_register(data, args.profile)
         except (RegisterError, ProfileError) as exc:
-            result = AuditResult(
-                "research", args.command, {"profile": args.profile},
-                [Finding("research.input.invalid", "error", str(exc), finding_id="research-input-invalid-0001")],
-            )
+            result = AuditResult("research", args.command, {"profile": args.profile},
+                [Finding("research.input.invalid", "error", str(exc), finding_id="research-input-invalid-0001")])
             print(render_json(result), end="")
             return 1
         result = audit(data, profile, args.command)
@@ -126,8 +133,8 @@ def main(argv=None):
                         print(f"{finding.severity.upper()}: {finding.code} [{finding.location}]: {finding.message}")
                 return 1 if result.errors else 0
             result = build_handover(args.task, args.status, args.next_action, args.scope,
-                                    args.changed, args.tested, args.unresolved,
-                                    args.canonical_read, args.decision, args.approval_required)
+                args.changed, args.tested, args.unresolved, args.canonical_read,
+                args.decision, args.approval_required)
             if args.format == "json":
                 print(render_json(result), end="")
             else:
@@ -135,4 +142,21 @@ def main(argv=None):
             return 0
         except ContextPlanError as exc:
             parser.error(str(exc))
+    if args.toolkit == "requirements":
+        try:
+            data = load_requirements_manifest(args.manifest)
+            result = trace_requirements(data, args.scope)
+        except TraceabilityError as exc:
+            parser.error(str(exc))
+        if args.format == "json":
+            print(render_json(result), end="")
+        else:
+            print("Scope: " + result.summary["scope"])
+            print("Records checked: " + str(result.summary["records_checked"]))
+            print("Status counts: " + ", ".join(f"{key}={value}" for key, value in result.summary["status_counts"].items()))
+            print("Reference counts: " + ", ".join(f"{key}={value}" for key, value in result.summary["reference_counts"].items()))
+            for finding in result.findings:
+                print(f"{finding.severity.upper()}: {finding.code} [{finding.location}]: {finding.message}")
+            print(result.summary["completion_authority"])
+        return 1 if result.errors else 0
     return 2

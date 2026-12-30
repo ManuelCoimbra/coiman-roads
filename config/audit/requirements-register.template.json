@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "description": "Empty traceability register. Add only task mappings reviewed against canonical CMR documentation.",
+  "records": []
+}
