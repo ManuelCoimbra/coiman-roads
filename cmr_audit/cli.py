@@ -3,7 +3,7 @@ import argparse
 import sys
 from . import __version__
 from .profiles import ProfileError, profile_for_register
-from .research import RegisterError, audit, load, main as research_main
+from .research import RegisterError, audit, gaps, load, main as research_main
 from .reporting import render_json
 
 def main(argv=None):
@@ -37,7 +37,7 @@ def main(argv=None):
             print(render_json(result), end="")
             return 1
         if args.command == "coverage":
-            result.summary["unassessed"] = [{"administrative_unit": unit, "category": category} for unit, category in __import__("cmr_audit.research", fromlist=["gaps"]).gaps(data, profile)]
+            result.summary["unassessed"] = [{"administrative_unit": unit, "category": category} for unit, category in gaps(data, profile)]
         elif args.command in {"matrix", "report"}:
             from pathlib import Path
             from .research import render_matrix, render_report
