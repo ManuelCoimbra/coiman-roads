@@ -38,7 +38,7 @@ The checker currently enforces these maximum sizes:
 | `docs/README.md` | 12,000 characters |
 | Detailed milestone register index | 4,000 characters |
 
-These are guardrails for entry-point documents, not targets for every specification. The task-guide limit accommodates the current router size and should be tightened after its focused-guide restructuring is integrated. Child specifications should be split when that improves task-specific loading without fragmenting coherent requirements.
+These are guardrails for entry-point documents, not targets for every specification. The 3,000-character task-guide budget reflects the compact router and should remain in place while it fulfils that role. Reassess the budget only when its routing responsibilities materially change. Child specifications should be split when that improves task-specific loading without fragmenting coherent requirements.
 
 ## GitHub Actions
 
