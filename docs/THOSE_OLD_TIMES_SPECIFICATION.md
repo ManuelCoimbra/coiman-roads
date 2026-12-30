@@ -11,7 +11,7 @@ It combines three connected experiences:
 - A historical map that displays the network and infrastructure for a selected date or period.
 - A curated timeline of important events, projects, changes and milestones.
 
-The experience should work as a dedicated fifth CMR product while linking to CMR Wiki, CMR Maps and CMR What If? through stable entity identifiers.
+The experience should work as a dedicated historical experience within the CMR ecosystem, linking to CMR Wiki, CMR Maps and CMR What If? through stable entity identifiers.
 
 ## 2. Historical scope and chronology
 
@@ -48,6 +48,7 @@ Historical articles should cover:
 - Abandoned, replaced or converted infrastructure.
 - Historical maps, milestones, photographs and documents.
 - Events that changed the road network.
+- Literary and cultural works that mention, depict or are associated with real places, routes, landscapes and infrastructure.
 
 Each article should support:
 - A concise overview.
@@ -60,8 +61,33 @@ Each article should support:
 - Sources, citations, licence and rights information.
 - Evidence quality, unresolved questions and editorial review state.
 - Images and maps with captions, dates, provenance and permitted reuse terms.
+- Bibliographic references to relevant literary and cultural works, including the cited edition and exact passage location.
+- Short, rights-reviewed quotations or attributed paraphrases, with a clear explanation of the work's relationship to the place.
 
 Articles must distinguish contemporary evidence from later interpretation. An approximate date must never be displayed as an exact date.
+
+### 3.1 Literary and cultural evidence
+
+Literary works can provide valuable evidence of how a place was named, imagined, experienced or represented in a particular period. They are primary sources for what the work says, but are not automatically reliable evidence for every historical or geographic claim within the narrative.
+
+For each literary reference:
+- Verify the author, title, publication date and edition.
+- Record publisher, year, ISBN or catalogue identifier where available.
+- Record page, chapter or other passage location in that exact edition.
+- Identify the real place or CMR entity and describe the relationship.
+- Distinguish direct geographical mention, fictional setting, historical representation, author biography and later cultural association.
+- Preserve the original language and wording of a quotation. Translations must identify the translator and edition.
+- Check copyright and quotation rights before public display. Do not assume that a digitised or freely accessible text is in the public domain.
+- Keep quotations short and use paraphrase when the exact wording is not essential.
+- Corroborate historical claims with archival, archaeological, official or scholarly sources where appropriate.
+
+A literary work can be linked to multiple geographic entities. CMR may offer a curated literary route when several verified references form a meaningful journey, but must not invent an author's itinerary or imply that fictional characters travelled through real places.
+
+Example for research validation, not a finished Wiki article:
+- **Work:** *Memorial do Convento*, José Saramago, first published in 1982.
+- **Mafra:** the novel's central historical setting, built around the royal promise and construction of the Franciscan convent. A short passage in the opening chapter refers to “um convento de franciscanos na vila de Mafra”. Verify the exact page against the edition cited before publication.
+- **Azeitão:** the novel refers to the king recovering in “naqueles felizes campos de Azeitão”. A source citing the 27th Caminho edition (1998) gives page 113. Confirm the bibliographic details and passage against the exact copy used by CMR before publication.
+- These references demonstrate two distinct place relationships in the same novel. They do not prove every narrative detail as historical fact.
 
 ## 4. Historical map
 
@@ -153,8 +179,8 @@ A historical feature should support:
 - Related current CMR entity ID, if one exists.
 - Valid-from and valid-to dates or date ranges.
 - Event dates and date precision.
-- Historical geometry and geometry confidence.
 - Name and classification at the time.
+- Historical geometry and geometry confidence.
 - Source records and evidence class.
 - Editorial and validation history.
 
@@ -178,9 +204,9 @@ Use explicit evidence labels:
 
 Record source title, creator or authority, publication date, source date, archive or repository, licence or rights status, access date and relevant page or reference.
 
-Prioritise archives, legislation, historical maps, public works records, archaeological research, academic publications, museums, municipal archives and contemporary photographs. User contributions may identify leads but require review.
+Prioritise archives, legislation, historical maps, public works records, archaeological research, academic publications, museums, municipal archives and contemporary photographs. Literary and cultural works are an additional source category for place representation and historical context. Record the exact edition and passage location, and corroborate factual claims independently where needed. User contributions may identify leads but require review.
 
-Do not invent missing roads, dates, signage or historical details. Do not treat modern map imagery as evidence for historical geometry. Check reuse rights before reproducing maps, photographs or documents.
+Do not invent missing roads, dates, signage or historical details. Do not treat modern map imagery as evidence for historical geometry. Check reuse rights before reproducing maps, photographs, book extracts or documents.
 
 ## 9. Geographic expansion
 
