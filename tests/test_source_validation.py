@@ -85,6 +85,17 @@ class LisboaSourceValidationTests(unittest.TestCase):
             ["catalogue_dataset", "catalogue_resource", "service_layer"],
         )
 
+    def test_multiple_service_publications_remain_separate_and_advisory(self):
+        result = validate_source_document(
+            self.load_fixture("lisboa-playgrounds.valid.json"), self.schema
+        )
+        self.assertTrue(any(
+            item.code == "source.provenance.service_layer.multiple"
+            for item in result.warnings
+        ))
+        self.assertEqual(len(result.summary["service_metadata"]), 2)
+        self.assertEqual(result.summary["service_metadata"][1]["crs"], "unknown")
+
     def test_duplicate_feature_ids_remain_advisory(self):
         result = validate_source_document(
             self.load_fixture("duplicate-feature-id.invalid.json"), self.schema
