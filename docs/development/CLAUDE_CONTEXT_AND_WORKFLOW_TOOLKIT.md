@@ -26,7 +26,7 @@ The planner always includes:
 
 Links in Add when needed remain optional. Add one only when the task crosses that dependency:
 
-    python -m cmr_audit context plan --task "Validate AML source evidence" --guide data-and-research.md --route "AML structured source validation or report generation" --include-optional docs/development/RESEARCH_AUDIT_TOOLKIT.md
+    python -m cmr_audit context plan --task "Compare AML municipality coverage" --guide data-and-research.md --route "AML municipal source comparison and amenity coverage" --include-optional docs/data/portugal/aml-municipal-source-inventory.md
 
 Use --format json for machine-readable output. Required missing files are errors. Selected optional missing files are warnings. Unselected optional files are not read.
 
