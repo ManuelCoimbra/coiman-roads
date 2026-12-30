@@ -155,13 +155,16 @@ The initial source-discovery passes for Priority A, B and C are complete and cov
 1. Use the [18-municipality category coverage matrix](aml-municipal-category-coverage-matrix.md) to select a category with substantial geographic gaps.
 2. Compare that same category across all 18 municipalities using the existing Priority A, B and C audits as the starting evidence.
 3. For each municipality, check the same official source types and record search scope, date, exact resource, licence, feature date, spatial coverage, format, CRS, schema, access limits and operational status.
-4. Public toilets, drinking-water points, waste/recycling, public Wi-Fi and benches/shelters now have balanced 18-municipality category audits. Prioritise pedestrian accessibility next.
-5. Rotate municipal checks within each category. Do not conduct another municipality-only deep dive simply because its portal is easier to inspect.
-6. Promote a source to resource-level technical audit only when an exact record or service is found. Resolve source-specific CRS, freshness, licence, schema and operational-status questions there.
-7. Keep unresolved Priority A technical issues and Priority C portal questions as targeted follow-ups. Revisit Oeiras roadworks and cycling endpoints only when a cross-municipality comparison or a specific Navigation requirement makes them relevant. PR #42 records the current endpoint verification limits; its manual browser inspection remains outstanding and is not a prerequisite for the wider AML category audit.
-8. Compare municipal evidence with national and regional sources, including the AML Região Inteligente platform, without assuming its 14-municipality partnership provides complete public datasets.
-9. Record negative searches, conflicts, missing data and denominator limitations. Never interpret a missing source as proof that a facility does not exist.
-10. Define any dataset acquisition, provider contact or integration as a separate task with its own approval and technical gates.
+4. Balanced 18-municipality category audits are complete for public toilets, drinking-water points, waste/recycling, public Wi-Fi, benches/shelters, pedestrian accessibility and parking/mobility infrastructure. Use the [category matrix](aml-municipal-category-coverage-matrix.md) to track the current sequence; do not repeat these discovery passes.
+5. The next category is emergency and safety facilities. Start from national GNR and ANEPC directories, INEM source research, Cascais defibrillator records, the Oeiras civil-protection catalogue lead and municipal Priority A/B/C audits. Verify whether each source is public-facing, current, geospatial and reusable before assigning a stronger evidence state.
+6. Keep fixed facilities separate from live deployments, staffing, vehicle availability, response times, incident records and operational readiness. Do not infer emergency capacity from a mapped location or publish sensitive operational details. Cross-reference hospitals and ordinary healthcare facilities to the existing health/public-services domain rather than duplicating their records.
+7. After emergency and safety, assess trees/green infrastructure, play/recreation and public services. Reassess the matrix after each category; do not treat this order as a commitment to implementation.
+8. Rotate municipal checks within each category. Do not conduct another municipality-only deep dive simply because its portal is easier to inspect.
+9. Promote a source to resource-level technical audit only when an exact record or service is found. Resolve source-specific CRS, freshness, licence, schema and operational-status questions there.
+10. Keep unresolved Priority A technical issues and Priority C portal questions as targeted follow-ups. Revisit Oeiras roadworks and cycling endpoints only when a cross-municipality comparison or a specific Navigation requirement makes them relevant. PR #42 records the current endpoint verification limits; its manual browser inspection remains outstanding and is not a prerequisite for the wider AML category audit.
+11. Compare municipal evidence with national and regional sources, including the AML Região Inteligente platform, without assuming its 14-municipality partnership provides complete public datasets.
+12. Record negative searches, conflicts, missing data and denominator limitations. Never interpret a missing source as proof that a facility does not exist.
+13. Define any dataset acquisition, provider contact or integration as a separate task with its own approval and technical gates.
 
 ## 9. Approval boundary
 
