@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "description": "Explicit canonical documents that must be discoverable from the repository documentation index.",
+  "canonical_documents": [
+    {
+      "canonical_path": "docs/development/DOCUMENTATION_QUALITY_GATES.md",
+      "index_path": "docs/README.md"
+    },
+    {
+      "canonical_path": "docs/development/SHARED_AUDIT_TOOLKIT_ARCHITECTURE_AND_DELIVERY_PLAN.md",
+      "index_path": "docs/README.md"
+    },
+    {
+      "canonical_path": "docs/development/AUDIT_TOOLING_TASK_GUIDE.md",
+      "index_path": "docs/README.md"
+    },
+    {
+      "canonical_path": "docs/development/AUDIT_TOOLKIT_PHASE_0_COMPATIBILITY_BASELINE.md",
+      "index_path": "docs/README.md"
+    },
+    {
+      "canonical_path": "docs/development/RESEARCH_AUDIT_TOOLKIT.md",
+      "index_path": "docs/README.md"
+    }
+  ]
+}
