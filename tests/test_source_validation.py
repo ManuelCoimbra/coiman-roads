@@ -183,6 +183,19 @@ class LisboaSourceValidationTests(unittest.TestCase):
         with self.assertRaises(SourceValidationError):
             validate_source_files(SCHEMA_PATH, Path(__file__))
 
+    def test_cli_text_output_reports_crs_and_provenance(self):
+        fixture_path = FIXTURES / "lisboa-fire-stations.valid.json"
+        with patch("builtins.print") as output:
+            code = main([
+                "data", "validate-source", "--schema", str(SCHEMA_PATH),
+                "--input", str(fixture_path),
+            ])
+        rendered = "\n".join(str(call.args[0]) for call in output.call_args_list)
+        self.assertEqual(code, 0)
+        self.assertIn("Declared CRS: EPSG:3857", rendered)
+        self.assertIn("catalogue_dataset", rendered)
+        self.assertNotIn("Geometry types: {}", rendered)
+
     def test_cli_returns_nonzero_for_invalid_fixture(self):
         fixture_path = FIXTURES / "conflicting-crs.invalid.json"
         with patch("builtins.print"):
