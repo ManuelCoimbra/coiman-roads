@@ -20,7 +20,7 @@ Preserve observable behaviour while the AML-specific research toolkit moves behi
 | Markdown integrity | `scripts/check_docs.py` | Links, anchors, milestone task IDs and selected context checks | Remain the single implementation owner; expose through shared CLI later without duplication |
 | Research usage and evidence rules | `docs/development/RESEARCH_AUDIT_TOOLKIT.md` | User-facing commands, register fields, evidence meanings and boundaries | Keep as the focused research guide |
 | Shared architecture and phase order | `docs/development/SHARED_AUDIT_TOOLKIT_ARCHITECTURE_AND_DELIVERY_PLAN.md` | Shared module ownership, interfaces, gates and acceptance criteria | Canonical architecture owner |
-| Audit task routing | `docs/development/AUDIT_TOOLING_TASK_GUIDE.md` | Selective document loading | Route Phase 0 and Phase 1 tasks here |
+| Audit task routing | `docs/development/task-guides/audit-tooling.md` | Selective document loading | Route Phase 0 and Phase 1 tasks here |
 | CI integration | `.github/workflows/docs-quality.yml` | Changed Markdown checks, research tests and empty-template validation | Preserve current checks; add shared-core checks only with the relevant implementation |
 
 ## Existing command contract
