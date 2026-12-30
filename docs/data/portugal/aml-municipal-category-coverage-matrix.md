@@ -105,12 +105,17 @@ Do not downgrade or upgrade a cell based only on a catalogue mirror, search snip
 
 ## 6. Next research sequence
 
-1. Complete baseline category checks for Priority A municipalities, focusing on categories currently unrepresented or supported only by generic portal evidence.
-2. Rotate through Priority B and Priority C municipalities using the same category checklist. Avoid another Oeiras-only sequence.
-3. Compare public toilets, drinking fountains, waste/recycling, public Wi-Fi, benches/shelters and pedestrian accessibility across all 18 municipalities.
-4. Compare playgrounds, parks, trees, public services, parking and emergency facilities using equivalent definitions and source dates.
-5. Reconcile municipal findings with national and AML-wide sources. The AML Região Inteligente partnership covers 14 municipalities, so record the four municipalities outside that partnership separately; do not assume a regional platform provides complete public datasets.
-6. Publish a dated coverage summary only when its denominator, evidence threshold and known gaps are explicit.
+The initial source-discovery passes for Priority A, B and C are complete. The next phase is category-led and comparative, not another round of municipality-level portal discovery.
+
+1. Select one category with the largest regional evidence gap. Start with public toilets, drinking fountains, waste/recycling, public Wi-Fi, benches/shelters or pedestrian accessibility.
+2. Compare that category across all 18 municipalities before selecting a municipality for deeper technical inspection.
+3. Apply the same source-search checklist, evidence threshold and metadata fields in every municipality. Use the existing municipal audits as baseline evidence, then verify gaps and conflicting records.
+4. Rotate the municipal order between category audits so the same municipality does not repeatedly receive the deepest attention.
+5. Compare playgrounds, parks, trees, public services, parking and emergency facilities in subsequent category passes.
+6. Reconcile municipal findings with national and AML-wide sources. The AML Região Inteligente partnership covers 14 municipalities, so record the four municipalities outside that partnership separately; do not assume a regional platform provides complete public datasets.
+7. Publish a dated coverage summary only when its denominator, evidence threshold and known gaps are explicit.
+
+A source-rich portal may justify a technical follow-up, but it does not replace the equivalent category check in other municipalities.
 
 ## 7. Source and approval boundaries
 
