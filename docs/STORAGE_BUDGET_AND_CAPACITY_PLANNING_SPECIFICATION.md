@@ -56,11 +56,13 @@ Provisional guidance:
 - Allow temporary processing to be paused, moved or cleaned safely.
 - Provide documented setup profiles for code-only work, small sample data, one-region work and full data engineering.
 - Detect low disk space before downloads, extraction, database imports and tile generation. Estimate peak temporary space before starting.
-- Never delete source material, user work or uncommitted changes automatically to free space.
+- Never delete source material, user work or uncommitted changes automatically.
 
 ### 4.2 Shared development and data-processing storage
 
 Use shared or remote processing only when a task exceeds local capacity or benefits materially from centralised data. Keep raw, intermediate and accepted outputs in separate lifecycle areas.
+
+A possible owner-managed residential NAS is covered by the [Home NAS, Remote Administration and Community Hosting Plan](development/HOME_NAS_REMOTE_ADMINISTRATION_AND_COMMUNITY_HOSTING_PLAN.md). It remains a conditional proposal, not an available service or an approved production environment. Its capacity, remote access, security, backups, household suitability and community isolation must pass separate review before use.
 
 Do not create permanent duplicate copies of every intermediate stage. Use reproducible pipelines, temporary workspaces and explicit retention policies. Shared storage must have access control, cost visibility, integrity checks and a documented owner.
 
@@ -98,35 +100,21 @@ Packages must declare geographic extent, included layers, modes, dataset version
 
 - Prefer incremental updates and content-addressed deduplication where appropriate.
 - Compress transfer and archival formats without degrading authoritative source data.
-- Use spatial and temporal partitioning for large datasets.
-- Generate map tiles, search indexes and routing graphs on demand or in controlled regional batches where practical.
 - Retain only the intermediate outputs needed for reproducibility, audit or recovery.
-- Apply cache size limits, expiry rules and user-visible cache controls.
-- Keep raw source snapshots only when licence, privacy, retention and project policy permit.
-- Separate authoritative geometry from display simplification and generated tiles.
-- Avoid storing multiple equivalent copies across products. Shared canonical data should serve multiple products through versioned interfaces.
-- Keep historical versions only to the level justified by legal, editorial, analytical and recovery needs.
-- Track storage growth by dataset, region, version, product and environment.
+- Use explicit retention periods for logs, caches, temporary data and historical snapshots.
+- Separate high-churn working storage from stable canonical datasets.
+- Track storage growth and forecast exhaustion before capacity becomes critical.
+- Make dataset deletion and replacement auditable and reversible where practical.
 
-## 7. Repository and version-control policy
+## 7. Repository and data separation
 
 Git repositories must contain source code, specifications, small test fixtures and lightweight metadata. Large data assets must use a separately approved storage mechanism.
 
-Do not put national map extracts, imagery collections, generated tiles, routing graphs, database dumps, build outputs, caches or routine backups into ordinary Git history. Git LFS is not an automatic solution: assess repository limits, bandwidth, retention, access and long-term cost before approval.
-
 Every external dataset must have a manifest recording source, licence, version/date, geographic extent, checksum, size, processing recipe and storage location. Store the manifest in version control when it contains no secrets or restricted information.
-
-## 8. Low-budget development policy
 
 The project must remain viable without purchasing a new SSD or other storage hardware.
 
-Prioritise:
-1. Code, documentation, tests and synthetic fixtures.
-2. Small representative extracts for the feature currently being developed.
-3. One-region or one-island datasets for geographic validation.
-4. Reproducible scripts that can rebuild derived outputs when required.
-5. Remote or shared capacity only for tasks that cannot reasonably run locally and only after cost and access review.
-6. National bulk processing after the data model, pipeline and storage requirements have been benchmarked.
+## 8. Capacity acquisition and approval
 
 Use existing available storage first. Clean only reproducible build caches and temporary files after confirming they are safe to remove. An external HDD may be considered later for cold archives if suitable and affordable; it is not a substitute for a tested independent backup. No purchase is required by this specification.
 
@@ -134,7 +122,7 @@ Use existing available storage first. Clean only reproducible build caches and t
 
 The **Área Metropolitana de Lisboa (AML)** is the first target for a fully completed CMR region. It is the initial end-to-end regional benchmark before geographic expansion to the rest of Portugal.
 
-Use the current official AML boundary and administrative membership. The AML currently comprises 18 municipalities and 118 parishes, split between Grande Lisboa and the Península de Setúbal. The official municipality list and boundary reference are maintained by the [Área Metropolitana de Lisboa](https://www.aml.pt/municipios/). Record the boundary dataset, version, licence and effective date used by CMR.
+Use the current official AML boundary and administrative membership. The AML comprises 18 municipalities. The parish count and membership must be calculated from the selected authoritative boundary release before being used as a coverage denominator. The often-cited 118-parish count remains provisional until verified. The official municipality list and boundary reference are maintained by the [Área Metropolitana de Lisboa](https://www.aml.pt/municipios/). Record the boundary dataset, version, licence and effective date used by CMR.
 
 Regional-first storage rules:
 - Process and retain only the AML datasets required for the current approved workstream.
@@ -166,38 +154,45 @@ Block or pause jobs safely when capacity is insufficient. Do not leave partially
 Before committing to hardware or hosting capacity:
 1. Select representative urban, rural, island and cross-region samples.
 2. Record compressed and uncompressed source sizes.
-3. Measure import expansion in PostgreSQL/PostGIS.
-4. Measure routing graph, search index and tile generation sizes.
-5. Measure peak temporary disk use during full and incremental updates.
-6. Measure offline package sizes by region and selected content.
-7. Measure historical-version and backup growth under a proposed retention policy.
-8. Repeat on the supported low-end development profile.
-9. Publish methodology, date, dataset versions and results.
-10. Revise this specification using measured values.
+3. Measure canonical database size and index overhead.
+4. Measure derived tile, search and routing output sizes.
+5. Measure peak temporary processing usage.
+6. Measure backup and restore footprint.
+7. Estimate growth from update cadence and retention.
+8. Record CPU, memory, storage throughput and processing duration.
+9. Compare local and remote execution only where remote use is approved.
+10. Publish a capacity report with assumptions and uncertainty.
 
-A national estimate must not be extrapolated from one dense urban area alone. Include rural areas, islands, coastlines and mountainous terrain.
+Do not use a single dataset or a single urban area as a national storage multiplier. Capacity forecasts must account for source variation, geometry detail, resolution, retention, licensing, derived products and backup policy.
 
-## 12. Procurement and spending gates
+## 12. Storage ownership and lifecycle
 
-No hardware purchase, cloud storage subscription, paid dataset, hosting commitment or provider integration is authorised by this specification.
+Every storage location must have:
+- A named owner and administrative contact.
+- A documented purpose and permitted data classification.
+- Access-control and authentication policy.
+- Capacity quota and alert thresholds.
+- Retention, deletion and recovery policy.
+- Backup and restore responsibilities.
+- Cost and power visibility where applicable.
 
-A future proposal must include:
-- The measured capacity shortfall and why selective local work is insufficient.
-- Required performance and reliability characteristics.
-- Purchase and recurring costs, including backup and replacement costs.
-- Free, existing-hardware, lower-cost and open-source alternatives.
-- Data portability and exit plan.
-- Security, privacy, licence and operational ownership.
-- Approval from the project owner before any spending or account commitment.
+Storage must not be shared with external users until access separation, privacy, legal, operational and recovery requirements have been reviewed and explicitly approved.
 
-## 13. Dependencies
+## 13. Approval boundaries
 
-This specification complements:
-- [Performance and Resource Management](PERFORMANCE_AND_RESOURCE_MANAGEMENT_SPECIFICATION.md)
-- [Offline and Resilience](OFFLINE_AND_RESILIENCE_SPECIFICATION.md)
-- [Data Foundation](CMR_DATA_FOUNDATION_SPECIFICATION.md)
-- [Data Ingestion and Lifecycle](DATA_INGESTION_AND_LIFECYCLE_SPECIFICATION.md)
+This specification defines planning and validation requirements. It does not authorise:
+- Purchase of hardware or storage media.
+- Paid hosting, cloud subscriptions or datasets.
+- Bulk data acquisition or redistribution.
+- Uploading private, restricted or personal data to external providers.
+- Public hosting or third-party access.
+- Production deployment or release.
+
+Each requires separate explicit approval.
+
+## Related specifications
 - [Operations and Service Reliability](OPERATIONS_AND_SERVICE_RELIABILITY_SPECIFICATION.md)
+- [Security, Privacy and Account Governance](SECURITY_PRIVACY_AND_ACCOUNT_GOVERNANCE_SPECIFICATION.md)
 - [Operational Cost and Sustainability](OPERATIONAL_COST_AND_SUSTAINABILITY_SPECIFICATION.md)
 
 The documents remain authoritative for their respective domains. This specification owns storage capacity estimation, allocation, efficiency, monitoring and procurement gates.

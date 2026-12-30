@@ -26,13 +26,14 @@ Large inventories and milestone registers are reference material. Open only the 
 - Technology selection and documentation approval do not authorise implementation.
 
 ## Laptop-first storage constraint
-- The current development setup uses the project owner's laptop, with approximately 20 GB of free SSD space and no dedicated home server.
-- Follow [AML Laptop-First Development and Storage Plan](docs/development/AML_LAPTOP_FIRST_DEVELOPMENT_AND_STORAGE_PLAN.md) for storage-sensitive work during January–September 2027.
-- Preserve at least 5 GB of free SSD space. Keep the initial CMR working footprint within 15 GB, and reduce it if unrelated laptop usage grows.
+- The laptop remains the primary development and validation machine. A residential NAS is a conditional proposal for July 2027, not an available or approved resource.
+- Follow [AML Laptop-First Development and Storage Plan](docs/development/AML_LAPTOP_FIRST_DEVELOPMENT_AND_STORAGE_PLAN.md) for storage-sensitive work. The plan uses rolling stages and has no fixed end date.
+- Measure actual free SSD space and the existing CMR footprint after OS, partition or major software changes. Do not assume the previous 20 GB free-space estimate or 15 GB CMR footprint limit remains valid.
+- Preserve at least 5 GB of free SSD space, or a larger measured reserve if required. Calculate the usable CMR budget from current measurements rather than applying a fixed footprint ceiling.
 - Before downloads, extraction, imports, builds or data transformations, check available space and estimate final plus peak temporary usage.
 - Prefer synthetic fixtures, small regional samples, compressed inputs and incremental processing. Do not download national datasets for routine local development.
 - Never delete user files, source datasets, accepted data, backups or uncommitted changes automatically.
-- Do not assume a server, cloud storage, paid service or new hardware is available or authorised. Obtain explicit approval before external storage, uploads or spending.
+- Do not assume the proposed NAS, cloud storage, paid services or new hardware are available or authorised. Follow [Home NAS, Remote Administration and Community Hosting Plan](docs/development/HOME_NAS_REMOTE_ADMINISTRATION_AND_COMMUNITY_HOSTING_PLAN.md) for its evaluation. Obtain explicit approval before purchase, deployment, external storage, uploads, community access or spending.
 
 ## Approval authority
 Concept approval is not implementation approval. Obtain separate explicit approval before implementation, data acquisition, provider contact, external integrations, paid services, public pilots, legal claims or releases. Roadmap dates are estimates, not commitments or release authorisation.

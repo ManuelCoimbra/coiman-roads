@@ -9,7 +9,7 @@ The first planned release covers mainland Portugal, all nine islands of the Azor
 
 The **Área Metropolitana de Lisboa (AML)** is CMR's first priority for full regional completion. It is the first region intended to pass the end-to-end regional coverage and quality acceptance process, and the first regional benchmark for the data pipelines, maps, routing, offline packages and cross-product workflows.
 
-Use the official AML administrative scope, currently comprising these 18 municipalities and 118 parishes:
+Use the official AML administrative scope, comprising these 18 municipalities:
 - Alcochete
 - Almada
 - Amadora
@@ -29,7 +29,7 @@ Use the official AML administrative scope, currently comprising these 18 municip
 - Sintra
 - Vila Franca de Xira
 
-The AML's official municipality list is published at https://www.aml.pt/municipios/. The region includes Grande Lisboa and the Península de Setúbal, on both sides of the Tagus estuary. Use the authoritative boundary dataset and record its version, licence and effective date. The 118-parish count and membership must be checked against the selected current administrative-boundary release before being used as a coverage denominator.
+The AML's official municipality list is published at https://www.aml.pt/municipios/. The region includes Grande Lisboa and the Península de Setúbal, on both sides of the Tagus estuary. Use the authoritative boundary dataset and record its version, licence and effective date. The often-cited 118-parish count and parish membership are provisional until checked against the selected current administrative-boundary release. Do not use that count as a coverage denominator before verification.
 
 Regional completion is measured across municipalities, parishes, settlements, road and transport networks, public-facing destinations, historical content and applicable territorial domains. Track Wiki, Maps, Navigation and What If? readiness independently. A region is not complete merely because its map renders or its Wiki has many articles. Navigation coverage requires its stricter topology, access, legal, operational-data, freshness and safety criteria. Publish unavailable or provisional capabilities honestly.
 
