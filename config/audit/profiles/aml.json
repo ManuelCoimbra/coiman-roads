@@ -68,5 +68,8 @@
       "id": "public_services",
       "name": "Public services"
     }
-  ]
+  ],
+  "register_unit_field": "municipalities",
+  "source_unit_field": "municipalities",
+  "assessment_unit_field": "municipality"
 }
