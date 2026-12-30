@@ -36,6 +36,7 @@ This repository uses selective documentation loading. Start here, then open only
 ## Mobility domain
 - [Mobility domain index](domains/mobility/README.md)
 - [Additional mobility services index](ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md)
+- [Advanced mobility systems](ADVANCED_MOBILITY_SYSTEMS_SPECIFICATION.md)
 
 ## Shared capabilities
 - [UX and design system](APPLICATION_UX_AND_DESIGN_SYSTEM_SPECIFICATION.md)
