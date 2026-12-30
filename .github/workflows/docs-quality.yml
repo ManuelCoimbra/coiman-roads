@@ -100,3 +100,14 @@ jobs:
         run: |
           python scripts/generate_matrix.py --register data/research/aml-trees-green-infrastructure-register.json --output /tmp/aml-trees-green-infrastructure-matrix.md
           python scripts/generate_audit_report.py --register data/research/aml-trees-green-infrastructure-register.json --output /tmp/aml-trees-green-infrastructure-report.md
+
+      - name: Validate play and recreation research register
+        run: python scripts/validate_sources.py --register data/research/aml-play-recreation-register.json
+
+      - name: Check play and recreation coverage
+        run: python scripts/check_coverage.py --register data/research/aml-play-recreation-register.json
+
+      - name: Generate draft play and recreation matrix and report
+        run: |
+          python scripts/generate_matrix.py --register data/research/aml-play-recreation-register.json --output /tmp/aml-play-recreation-matrix.md
+          python scripts/generate_audit_report.py --register data/research/aml-play-recreation-register.json --output /tmp/aml-play-recreation-report.md
