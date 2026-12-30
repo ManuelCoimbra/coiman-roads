@@ -5,6 +5,7 @@ This index routes research to the focused domain files. Load only the files need
 ## Source governance and territorial coverage
 
 - [Source register and coverage](data/portugal/source-register-and-coverage.md)
+- [AML municipal source inventory and assessment method](data/portugal/aml-municipal-source-inventory.md), 18-municipality source discovery and reusable dataset assessment
 - [Territorial services and economy](data/portugal/territorial-services-and-economy.md)
 
 ## Transport and infrastructure

@@ -6,6 +6,7 @@ Start with [data standards](../DATA_STANDARDS.md), [data ingestion and lifecycle
 
 ### Source register and coverage
 - [Source register and coverage](portugal/source-register-and-coverage.md)
+- [AML municipal source inventory and assessment method](portugal/aml-municipal-source-inventory.md)
 - [Territorial services and economy](portugal/territorial-services-and-economy.md)
 
 ### Transport and public services
