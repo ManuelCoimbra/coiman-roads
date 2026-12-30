@@ -2,7 +2,7 @@
 
 | Task | Start with | Add when needed |
 |---|---|---|
-| Maps, signage or parking | [Map Specification](../../MAP_SPECIFICATION.md), [Road Signage](../../ROAD_SIGNAGE_SPECIFICATION.md) or [Parking](../../PARKING_SPECIFICATION.md) | Data Foundation, technology baseline and matching inventory |
+| Maps, basemaps, satellite/historical imagery, signage or parking | [Map Specification](../../MAP_SPECIFICATION.md), [Basemaps and Historical Imagery](../../MAP_BASEMAPS_AND_HISTORICAL_IMAGERY_SPECIFICATION.md), [Road Signage](../../ROAD_SIGNAGE_SPECIFICATION.md) or [Parking](../../PARKING_SPECIFICATION.md) | Data Foundation, technology baseline and matching inventory |
 | Navigation, routing or journey costs | [Navigation index](../../products/navigation/README.md) | [Routing and Journey Engine](../../ROUTING_AND_JOURNEY_ENGINE_SPECIFICATION.md), [Journey Costs index](../../JOURNEY_COSTS_VEHICLES_AND_ALERTS_SPECIFICATION.md), [Offline and Resilience](../../OFFLINE_AND_RESILIENCE_SPECIFICATION.md), Notifications |
 | Public transport or passenger wayfinding | [Places and Public Transport](../../PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md) | [Public transport service data](../../PUBLIC_TRANSPORT_SERVICE_DATA_AND_DISRUPTION_SPECIFICATION.md), [Station and Passenger Wayfinding](../../STATION_AND_PASSENGER_WAYFINDING_SPECIFICATION.md), matching operator inventory |
 | Toll calculation, fare comparison or vehicle access costing | [Toll and Vehicle Access Costing](../../TOLL_AND_VEHICLE_ACCESS_COSTING_SPECIFICATION.md) | [Journey Cost Engine](../../JOURNEY_COST_ENGINE_SPECIFICATION.md), legal source register for the applicable rule, and Routing only for route application |
