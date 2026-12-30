@@ -11,7 +11,7 @@ The ecosystem covers road, rail, public transport, aviation, maritime, walking, 
 ## Product boundaries
 
 - **Wiki:** source-backed encyclopaedia of transport infrastructure, services, settlements, places, history and public-facing territorial context. Canonical requirements: [Wiki editorial governance](WIKI_EDITORIAL_AND_CONTENT_GOVERNANCE_SPECIFICATION.md), [Places and public transport](PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md), [Territorial context](TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md).
-- **Maps:** independent geographic product built on the shared data foundation. Canonical requirements: [Map specification](MAP_SPECIFICATION.md), [Data Foundation](CMR_DATA_FOUNDATION_SPECIFICATION.md) and [Technology Stack](TECHNOLOGY_STACK_AND_FRAMEWORKS.md). Implementation requires separate approval.
+- **Maps:** independent geographic product built on the shared data foundation and reusable inside Wiki through shared embedded map components. Canonical requirements: [Map specification](MAP_SPECIFICATION.md), [Data Foundation](CMR_DATA_FOUNDATION_SPECIFICATION.md) and [Technology Stack](TECHNOLOGY_STACK_AND_FRAMEWORKS.md). Implementation requires separate approval.
 - **Navigation:** multimodal journey planning and guidance based on validated networks, applicable legal rules and sufficiently fresh operational information. Canonical requirements: [Navigation index](products/navigation/README.md), [Routing](ROUTING_AND_JOURNEY_ENGINE_SPECIFICATION.md), [Journey costs, vehicles and alerts](JOURNEY_COSTS_VEHICLES_AND_ALERTS_SPECIFICATION.md), [Live disruption intelligence](LIVE_DISRUPTION_INTELLIGENCE_SPECIFICATION.md).
 - **What If?:** clearly labelled analysis of proposed, cancelled, delayed, modified or hypothetical infrastructure. It must remain separate from operational routing. Canonical requirements: [What If? specification](WHAT_IF_SPECIFICATION.md).
 - **Those Old Times:** historical experience covering dated transport networks, places, events, signage and territorial change. Canonical requirements: [Those Old Times specification](THOSE_OLD_TIMES_SPECIFICATION.md).
@@ -33,6 +33,18 @@ The ecosystem covers road, rail, public transport, aviation, maritime, walking, 
 | Journey comfort and fatigue support | [Journey Wellbeing](JOURNEY_WELLBEING_EXPERIENCE_SPECIFICATION.md) |
 | Authorised health observations and device boundaries | [Health Integration](HEALTH_AND_MEDICAL_DEVICE_INTEGRATION_SPECIFICATION.md) |
 | Events, culture and audio | [Entertainment and Audio](ENTERTAINMENT_AND_AUDIO_EXPERIENCE_SPECIFICATION.md) |
+
+## Navigation capability catalogue
+
+The [Navigation documentation index](products/navigation/README.md) routes to focused specifications for the core experience, distribution, petrol stations and pump guidance, advanced navigation, travel memory, voice guidance and map presentation. The [Routing and Journey Engine](ROUTING_AND_JOURNEY_ENGINE_SPECIFICATION.md) owns route feasibility and shared journey calculations. The [Journey Costs, Vehicles and Alerts specification](JOURNEY_COSTS_VEHICLES_AND_ALERTS_SPECIFICATION.md) owns cost, vehicle and alert requirements. Load only the relevant part.
+
+## Advanced and cross-product systems
+
+- [Advanced Mobility Systems](ADVANCED_MOBILITY_SYSTEMS_SPECIFICATION.md) owns the Mobility Digital Twin, Network Change Intelligence, Climate and Network Resilience Atlas, Road Safety Observatory, Field Survey and Evidence Studio, Infrastructure Carbon and Circularity Ledger, and Federated Mobility Data Exchange.
+- [Additional Mobility Services](ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md) owns passenger, specialist transport, access, credential, roadside and operational extensions.
+- [Territorial Context and Essential Services](TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md) owns the cross-sector place, service, environment and territorial model.
+
+These specifications extend existing products and capabilities. They do not create extra standalone CMR products or authorise implementation.
 
 ## Mobility and specialist domains
 
