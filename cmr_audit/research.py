@@ -208,15 +208,15 @@ def render_report(data, warnings, profile=None):
         lines.append(f"| {name} | " + " | ".join(str(counts[category][code]) for code in ["R", "S", "P", "H", "-"]) + f" | {sum(1 for _, item in missing if item == category)} |")
     lines += ["", "## Unassessed pairs", ""] + [f"- {unit}: {categories[category]}" for unit, category in missing]
     if not missing:
-        lines.append("All municipality/category pairs have an assessment.")
+        lines.append("All administrative-unit/category pairs have an assessment.")
     lines += ["", "## Metadata warnings", ""] + ([f"- {warning}" for warning in warnings] or ["No metadata warnings."])
     lines += ["", "## Interpretation", "", "Evidence codes describe recorded evidence type. They do not certify truth, completeness, current operation, legal reuse or product readiness. An unassessed pair is not evidence of absence.", ""]
     return "\n".join(lines)
 
 def audit(data, profile, command):
     errors, warnings = validate(data, profile)
-    findings = [Finding("research.register.invalid", "error", message) for message in errors]
-    findings += [Finding("research.metadata.incomplete", "warning", message) for message in warnings]
+    findings = [Finding("research.register.invalid", "error", message, finding_id=f"research-register-error-{index:04d}") for index, message in enumerate(errors, 1)]
+    findings += [Finding("research.metadata.incomplete", "warning", message, finding_id=f"research-metadata-warning-{index:04d}") for index, message in enumerate(warnings, 1)]
     total = len(profile["administrative_units"]) * len(profile["categories"])
     return AuditResult("research", command, {"profile": profile["profile_id"], "region": profile["region"], "administrative_units": len(profile["administrative_units"]), "categories": len(profile["categories"]), "coverage_pairs": total}, findings, {"sources": len(data.get("sources", [])), "assessments": len(data.get("assessments", [])), "unassessed_pairs": len(gaps(data, profile))})
 
