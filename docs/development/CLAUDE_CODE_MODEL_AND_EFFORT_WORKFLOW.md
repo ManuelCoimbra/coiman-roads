@@ -172,8 +172,9 @@ Do not ask a model to implement an ambiguous task simply because a stronger mode
 ### Step 2. Load only relevant context
 
 1. Start with `CLAUDE.md`.
-2. Use `docs/README.md` and the task-specific reading guide.
-3. Read the canonical specification that owns the requirement.
+2. Use the task-specific reading guide to select the canonical specification.
+3. Open `docs/README.md` only when repository-wide discovery or ownership lookup is needed.
+4. Read the canonical specification that owns the requirement.
 4. Follow only the dependencies needed for the task.
 5. Inspect the current implementation and tests before proposing code changes.
 6. Record assumptions and unknowns.
@@ -406,8 +407,8 @@ This workflow does not authorise any AI capability in CMR itself. It only govern
 ## 11. Relationship to other documentation
 
 - [Claude Code project instructions](../../CLAUDE.md) define repository-wide rules and selective context loading.
-- [Documentation index](../README.md) is the canonical documentation entry point.
-- [Task-specific reading guide](task-guides/README.md) identifies which project specifications to load.
+- [Task-specific reading guide](task-guides/README.md) is the default Claude Code document router.
+- [Documentation index](../README.md) is the repository-wide catalogue, not a mandatory task context file.
 - [Supervised Development Workflow](../../SUPERVISED_DEVELOPMENT_WORKFLOW.md) governs reference-sensitive work and approval.
 - Future CMR runtime model-management requirements, if approved, must remain separate from this development workflow.
 
