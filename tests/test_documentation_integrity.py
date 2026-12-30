@@ -74,7 +74,7 @@ class DocumentationIntegrityTests(unittest.TestCase):
         self.assertIn("origin/main", run.call_args.args[0])
 
     def test_shared_cli_registers_documentation_command(self):
-        with patch("cmr_audit.cli.run_documentation_check") as run, patch("builtins.print"):
+        with patch("cmr_audit.cli.run_documentation_check") as run, patch("cmr_audit.cli.render_json", return_value="{}\\n"), patch("builtins.print"):
             run.return_value = (Mock(findings=[], summary={"ownership_entries": 5, "conflict_candidates": 0}), "", 0)
             code = main(["documentation", "check", "--format", "json"])
         self.assertEqual(code, 0)
