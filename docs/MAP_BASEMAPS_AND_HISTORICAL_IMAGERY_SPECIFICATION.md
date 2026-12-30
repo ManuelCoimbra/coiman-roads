@@ -45,7 +45,9 @@ Before using an imagery provider or dataset, record and review:
 - Cloud or third-party processing and any data transfer implications.
 - Known gaps, cloud cover, seasonal limitations, image seams and positional distortions.
 
-Publicly viewable imagery is not automatically reusable. Google Earth, Google Maps and Street View imagery must not be scraped, copied, cached, traced or used to create derivative CMR geographic data unless the applicable terms explicitly permit the exact activity. The similarity to Google Earth's historical imagery interaction is a product-experience reference, not permission to use Google's imagery or services.
+Publicly viewable imagery is not automatically reusable. Google Maps Platform content accessed by a customer whose billing account address is in the EEA is governed by the [Google Maps Platform EEA Terms of Service](https://cloud.google.com/terms/maps-platform/eea), subject to the stated legacy-integration exception. Section 3.3.2 prohibits scraping and caching except where service-specific terms permit it, and prohibits creating content from Google Maps Content. Its examples expressly include tracing or digitising roads and buildings from the Maps JavaScript API Satellite basemap or Street View imagery. These terms were checked on 30 December 2026 and may change.
+
+Do not assume that the Google Maps Platform EEA terms automatically govern every standalone Google Earth product or third-party imagery collection. Assess the exact product, agreement, imagery source and intended operation separately. Until that review is complete, CMR must not scrape, copy, cache, trace or derive CMR geographic data from Google imagery. The similarity to Google Earth's historical imagery interaction is a product-experience reference, not permission to use Google's imagery or services.
 
 Prefer authoritative public-sector or appropriately licensed sources where coverage, quality and rights meet the use case. Do not assume that a public portal, WMS, WMTS, XYZ tile endpoint or downloadable image grants caching, offline or derivative rights.
 

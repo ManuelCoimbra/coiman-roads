@@ -14,7 +14,7 @@ A municipal notice from October 2019 states that the municipality and SIMAS inst
 - Rua de São José, behind AFID.
 - Avenida Conde Castro Guimarães.
 
-A later municipal page describes nine additional municipal dog parks equipped with drinking fountains for dogs and their companions. A 2026 parks-renewal notice also includes installation of inclusive drinking fountains in the renewal works at Atalaia, Neudel and Parque Aventura.
+A later municipal page says nine new dog parks opened on 3 May, in addition to two already existing parks. It states that the nine new parks have drinking fountains for dogs and their companions. The source does not establish that every older park has the same equipment. A 2026 parks-renewal notice also includes installation of inclusive drinking fountains in the renewal works at Atalaia, Neudel and Parque Aventura.
 
 - Evidence: official municipal facility announcements and current works programme.
 - Water quality, exact asset coordinates, live operational status and maintenance dates: not established.
@@ -69,7 +69,7 @@ The first phase plans ten fountains in high-use public locations, with possible 
 
 ## Vila Franca de Xira — Official inventory of water structures
 
-The municipality publishes an **Inventário de Estruturas de Água** with georeferenced records and individual pages for fountains, drinking fountains, wells, pumps and historic water structures. The catalogue exposes coordinates for listed objects.
+The municipality publishes an **Inventário de Estruturas de Água** with georeferenced records and individual pages for fountains, drinking fountains, wells, pumps and historic water structures. The catalogue exposes coordinates for listed objects. The inventory page was updated on 7 October 2026. That page-level update does not establish the survey date or current condition of every listed feature.
 
 Examples include:
 
