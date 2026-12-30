@@ -7,8 +7,8 @@ This file contains 10 detailed tasks across 1 parent milestones. It is part of t
 | ID | Task | Completion evidence |
 |---|---|---|
 | CMR-0311 | **Define geographic extent.** Specify the test area, boundary, scale range, feature classes and excluded geography | A versioned extent and feature-scope file is reviewed. |
-| CMR-0312 | **Audit geographic sources.** Inventory road, boundary, address, building and place sources relevant to | Source records include licence, positional accuracy, update frequency and coverage. |
-| CMR-0313 | **Check geometry integrity.** Profile coordinate reference systems, invalid shapes, duplicate features and positional anomalies in | A reproducible geometry report quantifies defects and rejected features. |
+| CMR-0312 | **Audit geographic sources.** Inventory road, boundary, address, building and place sources | Source records include licence, positional accuracy, update frequency and coverage. |
+| CMR-0313 | **Check geometry integrity.** Profile coordinate reference systems, invalid shapes, duplicate features and positional anomalies | A reproducible geometry report quantifies defects and rejected features. |
 | CMR-0314 | **Model spatial relationships.** Define identifiers, topology, grade separation, direction, access and temporal validity | Representative entities and relationships pass schema and topology checks. |
 | CMR-0315 | **Prototype map presentation.** Prototype MapLibre rendering, labels, symbols, layer order and interaction | A bounded prototype renders the sample data at agreed scales and devices. |
 | CMR-0316 | **Build approved pipeline.** If approved, implement the CMR-owned ingestion, validation and tile pipeline | A repeatable non-production pipeline creates versioned outputs from authorised inputs. |
