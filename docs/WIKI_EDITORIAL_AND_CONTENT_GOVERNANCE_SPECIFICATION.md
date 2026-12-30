@@ -41,7 +41,7 @@ Quotations must be proportionate to the editorial purpose, accurately transcribe
 
 A literary reference is evidence that a work contains a particular representation or mention. It does not independently prove that the described event happened, that a fictional event is historical, that a route existed as described or that a present-day facility is operating. Corroborate factual and historical claims with suitable primary or scholarly sources.
 
-Where appropriate, connect one work to several places and one place to several works. Show the relationship in the Wiki article and, where useful, link to a map location or a curated cultural route. Do not imply that an author visited a place unless a reliable source establishes that fact.
+Where appropriate, connect one work to several places and one place to several works. Show the relationship in the Wiki article and, where useful, link to the corresponding map location. Do not imply that an author visited a place unless a reliable source establishes that fact.
 
 ## 4. Editorial lifecycle
 
