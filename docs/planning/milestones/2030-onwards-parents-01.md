@@ -23,10 +23,10 @@ This file contains 50 detailed tasks across 5 parent milestones. It is part of t
 |---|---|---|
 | CMR-0921 | **Define coverage units.** Choose the geographic and subject units used to measure | A coverage schema defines units and inclusion rules. |
 | CMR-0922 | **Build geographic inventory.** List the relevant mainland, island, regional, municipal and local coverage units | The inventory includes identifiers and boundary/source references. |
-| CMR-0923 | **Map source availability.** Record which authoritative sources cover each unit and domain in | Coverage matrix distinguishes available, partial, missing and restricted data. |
+| CMR-0923 | **Map source availability.** Record which authoritative sources cover each unit and domain | Coverage matrix distinguishes available, partial, missing and restricted data. |
 | CMR-0924 | **Measure completeness.** Calculate required-field and feature coverage using a documented denominator. | Coverage metrics can be reproduced from the dataset snapshot. |
 | CMR-0925 | **Measure freshness.** Compare source update dates and CMR ingestion dates | Freshness results include thresholds and stale-data counts. |
-| CMR-0926 | **Identify geographic bias.** Compare urban, rural, remote, coastal, mountain and island representation in | A gap report identifies underrepresented geographies and causes. |
+| CMR-0926 | **Identify geographic bias.** Compare urban, rural, remote, coastal, mountain and island representation | A gap report identifies underrepresented geographies and causes. |
 | CMR-0927 | **Prioritise gaps.** Rank missing coverage by user impact, source quality, cost and maintenance effort | A prioritised backlog includes rationale and dependencies. |
 | CMR-0928 | **Validate sample areas.** Manually inspect representative areas and records | Inspection records include sample selection, findings and corrections. |
 | CMR-0929 | **Publish coverage statement.** Prepare precise supported-area and excluded-area wording | The statement does not imply national completeness without evidence. |
