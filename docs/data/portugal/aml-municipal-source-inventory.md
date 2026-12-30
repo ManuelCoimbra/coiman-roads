@@ -4,7 +4,7 @@
 
 ## 1. Purpose and scope
 
-This file is the canonical municipal source-discovery register for the Área Metropolitana de Lisboa (AML). It supports the existing AML-first regional target of all 18 municipalities. It does not replace the national source register or the domain inventories.
+This file is the canonical municipal source-discovery register for the Área Metropolitana de Lisboa (AML). It supports the existing AML-first regional target of all 18 municipalities. The cross-municipality category comparison is maintained in the [AML Municipal Category Coverage Matrix](aml-municipal-category-coverage-matrix.md). It does not replace the national source register or the domain inventories.
 
 The register distinguishes four evidence states:
 
@@ -97,9 +97,9 @@ The six Priority C municipalities have a dedicated [municipal dataset-level audi
 - **Moita:** City as a Platform and municipal GIS infrastructure identified. 2022 topographic vector cartography has documented DGT homologation, EPSG:3763, planimetric RMSE 0.30 m, altimetric RMSE 0.40 m and thematic accuracy of at least 95%. Public reuse rights remain unverified.
 
 
-## 5. Amenity coverage matrix
+## 5. Amenity coverage categories
 
-For each municipality, assess these categories independently. Use **verified dataset**, **service layer found**, **portal only**, **not found**, or **not assessed**. “Not found” means the search did not identify a source; it does not mean the facility does not exist.
+For each municipality, assess these categories independently. The comparative 18-municipality status matrix is maintained in the [AML Municipal Category Coverage Matrix](aml-municipal-category-coverage-matrix.md). Use its evidence codes consistently. A missing entry means research has not established category-specific evidence; it does not mean the facility does not exist.
 
 | Category | Required distinctions and attributes |
 |---|---|
@@ -173,10 +173,11 @@ Create one assessment record per exact dataset or service layer, not one record 
 2. Resolve the specific CRS, source freshness, licence, schema and operational-status questions listed in that audit.
 3. Complete Priority B GIS service inventories and inspect layer metadata without bulk acquisition.
 4. Resolve the Priority C discovery gaps and verify current portal endpoints.
-5. Build an 18-municipality category coverage matrix using the evidence states in section 5.
-6. Compare municipal coverage with national and regional sources already recorded in the Portugal source register.
-7. Record conflicts, missing datasets and negative search results with search scope and date.
-8. Only after the documentation identifies a valuable, reusable source should a separate task define any acquisition or provider-contact request.
+5. Maintain the [18-municipality category coverage matrix](aml-municipal-category-coverage-matrix.md), using identical category definitions and evidence thresholds for all municipalities.
+6. Rotate research across Priority A, B and C municipalities. Compare equivalent categories across several municipalities before conducting another municipality-specific deep dive. Do not let the strongest open-data portal dominate the regional research schedule.
+7. Compare municipal coverage with national and regional sources already recorded in the Portugal source register.
+8. Record conflicts, missing datasets and negative search results with search scope and date.
+9. Only after the documentation identifies a valuable, reusable source should a separate task define any acquisition or provider-contact request.
 
 ## 9. Approval boundary
 

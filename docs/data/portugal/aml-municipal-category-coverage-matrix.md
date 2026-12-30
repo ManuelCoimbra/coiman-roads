@@ -1,0 +1,124 @@
+# AML Municipal Category Coverage Matrix
+
+**Status:** Initial evidence-based comparison. Updated 30 December 2026. This is a research index, not a complete facility inventory, dataset-quality certification or permission to acquire or reuse data.
+
+## 1. Purpose
+
+Compare the same public-amenity and municipal-service categories across all 18 AML municipalities. Use this matrix to identify geographic research gaps and select the next resource-level audits.
+
+The matrix deliberately separates evidence strength from data quality. A municipality with a mature open-data portal must not receive more regional representation merely because its records are easier to discover. Strong evidence in one municipality does not establish equivalent coverage elsewhere.
+
+## 2. Evidence codes
+
+| Code | Meaning | What it does not prove |
+|---|---|---|
+| **R** | Exact dataset record identified in the research. | A usable resource endpoint, current features, complete coverage or production readiness. |
+| **S** | A public GIS service or relevant map layer was identified or inspected. | Open licence, bulk access, freshness or permission to reuse. |
+| **P** | An official portal, catalogue or municipal source describes the category, but no exact reusable dataset/layer was established. | That the underlying information is machine-readable or publicly reusable. |
+| **H** | Historical report, planning document, older inventory or secondary evidence. | Current availability, current operational state or current completeness. |
+| **—** | No category-specific evidence recorded in the reviewed municipal audits. | That the facility or dataset does not exist. It means research remains outstanding. |
+
+A cell can contain more than one code where evidence types differ. An asterisk marks a material qualification explained below the table.
+
+## 3. Initial 18-municipality comparison
+
+| Municipality | Toilets | Water points | Waste / recycling | Public Wi-Fi | Benches / shelters | Play / recreation | Public services | Trees / green | Pedestrian | Parking / mobility | Emergency / safety |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Alcochete | — | — | P | — | — | P | P | — | — | — | — |
+| Almada | — | — | — | — | — | — | P | — | — | R | — |
+| Amadora | — | — | P | — | — | P | P | P | P | — | — |
+| Barreiro | — | — | — | — | — | P | P | — | — | — | — |
+| Cascais | — | R | — | — | — | R* | R | — | — | — | R |
+| Lisboa | R | R* | — | — | — | — | — | — | — | — | — |
+| Loures | — | — | — | — | — | S | S | S | — | — | S |
+| Mafra | — | — | — | — | — | — | P | — | — | — | — |
+| Moita | — | — | — | — | — | — | H | — | — | — | — |
+| Montijo | — | — | — | — | — | S | P | S | — | S | — |
+| Odivelas | — | — | — | — | — | P | S | S | S | S | — |
+| Oeiras | — | — | R | — | R* | R | R | R | — | R | R* |
+| Palmela | — | — | — | — | S | — | P | — | S | S | — |
+| Seixal | — | — | S | S | — | S | S | S | — | — | — |
+| Sesimbra | — | — | — | — | — | — | H | — | — | — | H |
+| Setúbal | — | — | — | — | — | P | P | H | — | — | — |
+| Sintra | — | — | — | — | — | — | — | S | S | S | — |
+| Vila Franca de Xira | — | — | — | P | — | H | — | S | — | — | — |
+
+### Qualifications
+
+- **Lisboa, water points (R*):** the identified record concerns water features. Potability and public drinking-water status have not been established.
+- **Cascais, play/recreation (R*):** the record covers sports facilities. It does not establish a complete playground inventory.
+- **Oeiras, benches/shelters (R*):** the record concerns taxi ranks and shelter/bay attributes, not a general inventory of public benches or waiting shelters.
+- **Oeiras, emergency/safety (R*):** a civil-protection and public-safety dataset is listed in the publisher index. Its exact record licence and resource-level restrictions still require confirmation.
+- **Vila Franca de Xira, public Wi-Fi (P):** municipal information links to access points on Google Maps and requires user registration. This is not an open hotspot dataset.
+- **Vila Franca de Xira, trees/green (S):** the official public tree-inventory viewer exposes tree information. Explicit reuse rights and a verified machine-readable export remain unresolved.
+- **Vila Franca de Xira, play/recreation (H):** municipal reporting documents playgrounds, sports spaces and outdoor gyms. Public dataset access and reuse rights remain unverified.
+- **Oeiras, roadworks:** not represented as a separate amenity category. It remains a distinct Navigation research candidate and must not be conflated with static parking or mobility amenities.
+
+## 4. Evidence ownership
+
+Detailed evidence and source qualifications remain in the municipal audit files. This matrix is a navigation and comparison layer; it must not duplicate complete resource records.
+
+- [Priority A audit](aml-priority-a-dataset-audit.md): Lisboa, Cascais, Almada, Loures and Seixal.
+- [Priority B audit](aml-priority-b-dataset-audit.md): Odivelas, Palmela, Mafra, Sintra, Barreiro, Montijo and Alcochete.
+- [Priority C audit](aml-priority-c-dataset-audit.md): Oeiras, Amadora, Vila Franca de Xira, Sesimbra, Setúbal and Moita.
+- [Municipal source inventory and assessment method](aml-municipal-source-inventory.md): official discovery portals, category definitions, reusable-resource assessment template and readiness rules.
+
+## 5. Balanced research method
+
+### 5.1 Equal category coverage
+
+Use the same category definitions and evidence codes for every municipality. Do not mark a category as absent because a portal search returned no result. Record the search scope, date, terms, official sources checked and unresolved access limitations.
+
+### 5.2 Rotate municipal focus
+
+After this baseline, do not continue a long sequence of Oeiras-only investigations. Select the next municipality using the following order:
+
+1. Address categories with no evidence across most or all municipalities.
+2. Prioritise municipalities with weak discovery coverage or stale/uncertain sources.
+3. Compare equivalent categories across multiple municipalities before deep-diving one municipality.
+4. Return to a municipality with strong portal infrastructure only when it answers a cross-municipality question or resolves a specific technical blocker.
+5. Keep research effort distributed across all 18 municipalities. A deeper audit in one municipality must not replace baseline checks elsewhere.
+
+### 5.3 Cross-municipality source comparison
+
+For each category, compare:
+- Exact resource title and responsible data owner.
+- Spatial coverage and parish-level gaps.
+- Resource endpoint, format, schema, geometry and CRS.
+- Exact licence/version and attribution requirements.
+- Actual feature date, metadata date and observed update cadence.
+- Operational status, validity periods and seasonal restrictions.
+- Completeness denominator and independent verification source.
+- Suitability for Wiki, Maps, Navigation and What If? separately.
+
+Where a national or AML-wide source exists, compare its coverage and definitions with municipal records. Preserve source provenance and resolve duplicates or conflicts before considering any consolidation.
+
+### 5.4 Research status transitions
+
+Update a cell only when new evidence supports a change:
+- **— to P:** official category or portal discovery evidence found.
+- **P to S:** a relevant public service/layer is identified and inspected.
+- **P/S to R:** an exact dataset record is identified. Keep resource access, rights and freshness limitations explicit.
+- **R/S to validated:** only after the separate technical, legal, quality and approval gates are satisfied. This matrix alone cannot confer that state.
+
+Do not downgrade or upgrade a cell based only on a catalogue mirror, search snippet or metadata update date. Keep conflicting snapshots separately dated.
+
+## 6. Next research sequence
+
+1. Complete baseline category checks for Priority A municipalities, focusing on categories currently unrepresented or supported only by generic portal evidence.
+2. Rotate through Priority B and Priority C municipalities using the same category checklist. Avoid another Oeiras-only sequence.
+3. Compare public toilets, drinking fountains, waste/recycling, public Wi-Fi, benches/shelters and pedestrian accessibility across all 18 municipalities.
+4. Compare playgrounds, parks, trees, public services, parking and emergency facilities using equivalent definitions and source dates.
+5. Reconcile municipal findings with national and AML-wide sources. The AML Região Inteligente partnership covers 14 municipalities, so record the four municipalities outside that partnership separately; do not assume a regional platform provides complete public datasets.
+6. Publish a dated coverage summary only when its denominator, evidence threshold and known gaps are explicit.
+
+## 7. Source and approval boundaries
+
+The national open-data catalogue distinguishes genuinely reusable open data from information that is merely publicly visible. A public viewer or endpoint is not sufficient evidence of an open licence. Check the exact resource licence and access conditions.
+
+This matrix authorises documentation and public-source research within applicable access terms. It does not authorise dataset downloads, bulk extraction, automated harvesting, imports, caching, transformations, provider contact, credentials, API integration, redistribution, publication or production use. Those activities retain separate approval and technical gates.
+
+Relevant methodology references:
+- [dados.gov.pt: About open data](https://dados.gov.pt/en/recursos/como-usar-o-portal/sobre-dados-abertos).
+- [AML: Região Inteligente](https://www.aml.pt/en/iniciativas/area-metropolitana-de-lisboa-regiao-inteligente/).
+- [AML: open data on the national portal](https://www.aml.pt/en/?p=9722).
