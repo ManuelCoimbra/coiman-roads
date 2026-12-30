@@ -235,7 +235,7 @@ The project owner must approve data providers, licences, vehicle-efficiency meth
 
 This document defines intended product behaviour. It does not authorise production implementation, paid API use, background tracking or any enforcement-evasion functionality.
 
-## 12. Conditional multi-stop journeys
+## 14. Conditional multi-stop journeys
 
 Journey costing and vehicle-efficiency calculations must support complete journeys with multiple ordered stops. Drivers may have different recurring plans for the same origin and destination depending on passengers, day, purpose or other conditions.
 
@@ -243,7 +243,7 @@ A saved plan may include passenger drop-offs/pick-ups, school, university, work,
 
 Recalculate the complete journey's ETA and arrival windows, distance, tolls, fuel/energy use by segment, refuelling/charging needs, parking and public transport costs, disruption exposure, transfer feasibility and total cost. Include dwell time. Keep the driver's stated stop purpose distinct from an automatically suggested purpose. Automatic pattern learning requires separate explicit opt-in, must remain reviewable and editable, and must not silently add or remove stops. Never infer passenger identity through contacts, messages, microphones or cameras.
 
-## 13. Petrol station and pump-level fuel data
+## 15. Petrol station and pump-level fuel data
 
 Fuel-cost routing must use station-level prices and, where verified, individual pump data. A petrol station is a structured destination, not merely a point on the road network.
 
@@ -256,14 +256,14 @@ Use the confirmed vehicle profile to exclude incompatible fuel products. Recomme
 Calculate precise refuelling quantity or total only when remaining fuel/range and consumption data support it. Unknown fuel availability or pump occupancy must remain unknown. If pump-level geometry is verified, route from the station entrance to a compatible pump area and then to the exit using internal circulation. Do not claim a pump is free without a fresh authorised availability source. Keep pump-level guidance unavailable where geometry or product assignments are unverified.
 
 Every station, product, price and pump record requires provenance, licence, effective date, retrieval time, verification status, confidence and update history. Prefer official operator data and authorised or licensed feeds. Do not scrape protected sources.
-## Transport pass and ticket wallet
+## 16. Transport pass and ticket wallet
 
 The optional passenger wallet must model the support separately from the fare product. A support may be a physical smart card, app account, QR/barcode or paper ticket. A product may be a monthly pass, zone pass, prepaid balance, stored-value/zapping product, single/return/day ticket, subscription, reservation or supplement.
 
 For every product, verify issuer, operator coverage, modes, zones, route restrictions, passenger category, validity dates, activation and validation rules, transfer conditions, balance/journey count where authorised, source and freshness. Compare the user's existing valid products against the full planned journey before recommending a purchase. Show uncovered segments and required supplements. Never assume that a card or pass works across operators merely because the same physical support can store multiple products.
 
 Navegante is an initial example, not a universal model. Support other schemes such as Andante, CP cards and passes, and regional/island operator products through a flexible issuer/product model. Keep card ownership, discount eligibility and identity data minimal. Do not infer concession eligibility. Do not read, emulate, top up or validate physical cards without explicit technical authorisation and an approved integration. See `docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md`.
-## Toll, payment and vehicle-access compatibility
+## 17. Toll, payment and vehicle-access compatibility
 
 Journey costing and vehicle routing must consume the credential and permit records defined in docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md, section 37.
 
@@ -282,20 +282,20 @@ Keep permit compatibility separate from route geometry and parking availability.
 
 See docs/ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md section 37 and docs/PARKING_SPECIFICATION.md.
 
-## Airport and aviation journey costs
+## 18. Airport and aviation journey costs
 
 Extend full-journey cost comparison to include flight fares and fees only when a current provider quote or authorised fare source exists. Separate airfare, baggage, seat selection, airport transfers, parking, rental vehicles, tolls, public transport and other charges. Distinguish an indicative fare from a live quote and a confirmed booking. Include regional and inter-island flights in multimodal comparisons where schedules and fares are reliable. Never estimate an unavailable airfare as zero. See section 38 of the Additional Mobility Services specification.
 
-## Full multimodal cost comparison
+## 19. Full multimodal cost comparison
 
 Total journey costs should include passenger flight and ferry fares where reliable current prices or authorised quotes exist. Separate base fare, taxes and mandatory charges, baggage, seat selection, payment fees, airport or port transfers, parking, rental vehicles, tolls and ground transport. Show currency, passenger category, fare conditions, baggage assumptions, quote time, validity and whether the price is indicative, quoted or booked. Compare the complete door-to-door cost across available modes, not only the price of an individual flight or surface leg.
 
 Never estimate an unavailable airfare or ferry fare as zero. Do not imply that a displayed fare is still purchasable after its quote validity expires. Keep ticket purchase and booking confirmation within authorised provider integrations.
 
-## Journey costs and essential destinations
+## 20. Journey costs and essential destinations
 
 Journey planning may target healthcare, education, employment, civic services, shopping, tourism, recreation, public events and other essential destinations. Where relevant, include verified parking tariffs, access charges, public transport fares, tolls, charging/fuel costs and booking fees. Do not estimate service eligibility, appointment cost or benefits unless an authorised source provides the applicable information. Link destination records and territorial context through the canonical specification in `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`.
-## Portugal toll exemptions, reductions and suspensions
+## 21. Portugal toll exemptions, reductions and suspensions
 
 The toll-cost engine must apply Portuguese toll benefits as legally versioned rules attached to exact road segments, vehicle categories, users or organisations, credentials and effective periods. Do not model all benefits as a generic discount.
 
