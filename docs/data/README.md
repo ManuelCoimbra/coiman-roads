@@ -2,23 +2,26 @@
 
 Start with [data standards](../DATA_STANDARDS.md), [data ingestion and lifecycle](../DATA_INGESTION_AND_LIFECYCLE_SPECIFICATION.md), and [research and data sources](../RESEARCH_AND_DATA_SOURCES.md). Then load only the relevant domain inventory.
 
+## Research tooling
+- [CMR Research Audit Toolkit](../development/RESEARCH_AUDIT_TOOLKIT.md), structured source records, evidence validation, AML coverage checks and draft report generation.
+
 ## Portugal inventory
 
 ### Source register and coverage
 - [Source register and coverage](portugal/source-register-and-coverage.md)
 - [AML municipal source inventory and assessment method](portugal/aml-municipal-source-inventory.md)
-- [AML municipal category coverage matrix](portugal/aml-municipal-category-coverage-matrix.md), balanced comparison of the same amenity and service categories across all 18 municipalities
-- [AML public toilets category audit](portugal/aml-public-toilets-category-audit.md), category-led public-toilet findings across all 18 municipalities
-- [AML drinking-water points category audit](portugal/aml-drinking-water-points-category-audit.md), public fountains, potable-water evidence, non-potable exclusions and source readiness across all 18 municipalities
-- [AML waste and recycling category audit](portugal/aml-waste-and-recycling-category-audit.md), containers, ecopoints, ecocentres, mobile collection, operator responsibilities and exact dataset/service candidates across all 18 municipalities
-- [AML public Wi-Fi category audit](portugal/aml-public-wifi-category-audit.md), municipal public Wi-Fi networks, hotspot evidence, dated deployments, access conditions and data-readiness gaps across all 18 municipalities
-- [AML category source integrity review, 30 December 2026](portugal/aml-category-source-integrity-review-2026-12-30.md), cross-check of public-toilet and drinking-water evidence, dataset metadata and imagery terms
-- [AML parking and mobility infrastructure category audit](portugal/aml-parking-and-mobility-infrastructure-category-audit.md), public and regulated parking, accessible bays, bicycle parking, taxi ranks and transport interchanges across all 18 municipalities
-- [AML pedestrian accessibility category audit](portugal/aml-pedestrian-accessibility-category-audit.md), footways, crossings, kerbs, tactile paving, ramps, barriers and route continuity across all 18 municipalities
-- [AML benches and shelters category audit](portugal/aml-benches-shelters-category-audit.md), public seating, bus-stop shelters, maintenance evidence, TML stop-intervention data and accessibility limitations across all 18 municipalities
-- [AML Priority A municipal dataset-level audit](portugal/aml-priority-a-dataset-audit.md), exact resource, licence, CRS, schema, freshness and product-readiness findings for Lisboa, Cascais, Almada, Loures and Seixal
-- [AML Priority B municipal dataset-level audit](portugal/aml-priority-b-dataset-audit.md), source and GIS findings for Odivelas, Palmela, Mafra, Sintra, Barreiro, Montijo and Alcochete
-- [AML Priority C municipal dataset-level audit](portugal/aml-priority-c-dataset-audit.md), source and GIS findings for Oeiras, Amadora, Vila Franca de Xira, Sesimbra, Setúbal and Moita
+- [AML municipal category coverage matrix](portugal/aml-municipal-category-coverage-matrix.md), balanced comparison across all 18 municipalities
+- [AML public toilets category audit](portugal/aml-public-toilets-category-audit.md)
+- [AML drinking-water points category audit](portugal/aml-drinking-water-points-category-audit.md)
+- [AML waste and recycling category audit](portugal/aml-waste-and-recycling-category-audit.md)
+- [AML public Wi-Fi category audit](portugal/aml-public-wifi-category-audit.md)
+- [AML category source integrity review, 30 December 2026](portugal/aml-category-source-integrity-review-2026-12-30.md)
+- [AML parking and mobility infrastructure category audit](portugal/aml-parking-and-mobility-infrastructure-category-audit.md)
+- [AML pedestrian accessibility category audit](portugal/aml-pedestrian-accessibility-category-audit.md)
+- [AML benches and shelters category audit](portugal/aml-benches-shelters-category-audit.md)
+- [AML Priority A municipal dataset-level audit](portugal/aml-priority-a-dataset-audit.md)
+- [AML Priority B municipal dataset-level audit](portugal/aml-priority-b-dataset-audit.md)
+- [AML Priority C municipal dataset-level audit](portugal/aml-priority-c-dataset-audit.md)
 - [Territorial services and economy](portugal/territorial-services-and-economy.md)
 
 ### Transport and public services
@@ -31,4 +34,4 @@ Start with [data standards](../DATA_STANDARDS.md), [data ingestion and lifecycle
 - [Water, land use and tourism](portugal/water-land-and-tourism.md)
 - [Specialist mobility and environmental exposure](portugal/specialist-mobility-and-environmental-exposure.md)
 
-The [Portugal inventory index](../PORTUGAL_TERRITORIAL_DATA_INVENTORY.md) remains the top-level entry point. Legacy combined indexes are retained for link compatibility. Check source rights and approval status before acquisition or provider contact.
+The [Portugal inventory index](../PORTUGAL_TERRITORIAL_DATA_INVENTORY.md) remains the top-level entry point. Check source rights and approval status before acquisition or provider contact.
