@@ -7,6 +7,7 @@ This index routes research to the focused domain files. Load only the files need
 - [Source register and coverage](data/portugal/source-register-and-coverage.md)
 - [AML municipal source inventory and assessment method](data/portugal/aml-municipal-source-inventory.md), 18-municipality source discovery and reusable dataset assessment
 - [AML municipal category coverage matrix](data/portugal/aml-municipal-category-coverage-matrix.md), comparative evidence status across the same amenity and service categories in all 18 municipalities
+- [AML drinking-water points category audit](data/portugal/aml-drinking-water-points-category-audit.md), public fountains, potable-water evidence, non-potable exclusions and source readiness across all 18 municipalities
 - [AML Priority A municipal dataset-level audit](data/portugal/aml-priority-a-dataset-audit.md), exact resource assessments for Lisboa, Cascais, Almada, Loures and Seixal
 - [AML Priority B municipal dataset-level audit](data/portugal/aml-priority-b-dataset-audit.md), source and GIS findings for Odivelas, Palmela, Mafra, Sintra, Barreiro, Montijo and Alcochete
 - [AML Priority C municipal dataset-level audit](data/portugal/aml-priority-c-dataset-audit.md), source and GIS findings for Oeiras, Amadora, Vila Franca de Xira, Sesimbra, Setúbal and Moita
