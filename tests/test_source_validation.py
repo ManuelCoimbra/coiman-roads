@@ -123,6 +123,25 @@ class LisboaSourceValidationTests(unittest.TestCase):
         self.assertEqual(SCHEMA_PATH.read_bytes(), schema_bytes)
         self.assertEqual(fixture_path.read_bytes(), fixture_bytes)
 
+    def test_service_layer_crs_policy_is_checked_when_dataset_crs_is_unknown(self):
+        data = self.load_fixture("lisboa-automatic-toilets.valid.json")
+        data["declared_crs"] = "unknown"
+        data["source_records"][2]["metadata"]["crs"] = "OGC:CRS84"
+        result = validate_source_document(data, self.schema)
+        self.assertTrue(any(item.code == "source.crs.policy" for item in result.errors))
+
+    def test_facility_attributes_do_not_create_operational_claims(self):
+        toilets = validate_source_document(
+            self.load_fixture("lisboa-general-toilets.valid.json"), self.schema
+        )
+        fire = validate_source_document(
+            self.load_fixture("lisboa-fire-stations.valid.json"), self.schema
+        )
+        for result in (toilets, fire):
+            self.assertNotIn("public_access", result.summary)
+            self.assertNotIn("operational_status", result.summary)
+            self.assertNotIn("response_readiness", result.summary)
+
     def test_epsg3857_coordinates_are_preserved_without_geographic_range_checks(self):
         data = self.load_fixture("lisboa-automatic-toilets.valid.json")
         data["features"][0]["geometry"]["coordinates"] = [25000000, 30000000]
