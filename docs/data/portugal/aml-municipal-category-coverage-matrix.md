@@ -24,24 +24,24 @@ A cell can contain more than one code where evidence types differ. An asterisk m
 
 | Municipality | Toilets | Water points | Waste / recycling | Public Wi-Fi | Benches / shelters | Play / recreation | Public services | Trees / green | Pedestrian | Parking / mobility | Emergency / safety |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Alcochete | P | — | P | — | P | P | P | — | P | H | — |
-| Almada | P | — | R | H | P | — | S | — | P | R/H | — |
+| Alcochete | P | — | P | — | P | P | P | P | P | H | — |
+| Almada | P | — | R | H | P | — | P | S | P | R/H | — |
 | Amadora | P | — | P | P | P | P | P | P | P | H | — |
-| Barreiro | H | — | P | P | P | P | P | — | P | H | — |
-| Cascais | P | R | P | P | P | R* | P | — | P | R/H | R/P |
-| Lisboa | R | R* | R | P | P | — | R | — | P | R/H | R/P/H |
+| Barreiro | H | — | P | P | P | P | P | P | P | H | — |
+| Cascais | P | R | P | P | P | R* | R | P | P | R/H | R/P |
+| Lisboa | R | R* | R | P | P | — | — | R | P | R/H | R/P/H |
 | Loures | P* | P | P | H | P | S | S | S | P | H | S |
-| Mafra | P | — | P | H | P | — | H | — | P | H | — |
-| Moita | P | — | P/H | H | P | — | H | — | P | H | — |
-| Montijo | H | — | P | — | P | S | S | S | P | S/H | — |
+| Mafra | P | — | P | H | P | — | P | H | P | H | — |
+| Moita | P | — | P/H | H | P | — | H | H | P | H | — |
+| Montijo | H | — | P | — | P | S | P | S | P | S/H | — |
 | Odivelas | P | P | P | H | P | P | S | S | P | S/H | — |
 | Oeiras | P | — | R | — | H | R | R | R | P | R/H | P/H |
-| Palmela | P | H | P | H | P | — | P | — | P | S/H | — |
-| Seixal | P | P* | S | P | P | S | P/H | S | P | H | — |
-| Sesimbra | P | — | P | H | P | — | — | — | P | H | H |
-| Setúbal | P | P | P | H | P | P | H | H | P | H | — |
-| Sintra | P | H | P | — | P | — | S | S | P | S/H | — |
-| Vila Franca de Xira | H | P | P/H | P | P | H | S | S | P | H | — |
+| Palmela | P | H | P | H | P | — | P | P | P | S/H | — |
+| Seixal | P | P* | S | P | P | S | S | P/H | P | H | — |
+| Sesimbra | P | — | P | H | P | — | H | — | P | H | H |
+| Setúbal | P | P | P | H | P | P | P | H | P | H | — |
+| Sintra | P | H | P | — | P | — | — | S | P | S/H | — |
+| Vila Franca de Xira | H | P | P/H | P | P | H | — | S | P | H | — |
 
 ### Qualifications
 
