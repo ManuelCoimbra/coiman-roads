@@ -160,6 +160,15 @@ def validate_source_document(data, schema):
     if policy == "unknown_allowed" and declared_crs != "unknown":
         findings.append(_finding("source.crs.unknown_expected", "warning",
             "The reviewed source CRS is unresolved; retain it as unknown until verified.", "declared_crs"))
+    for index, metadata in enumerate(service_records):
+        service_crs = metadata.get("crs", "unknown")
+        location = f"source_records.service_layer[{index}].metadata.crs"
+        if policy == "epsg3857" and service_crs not in ("EPSG:3857", "unknown"):
+            findings.append(_finding("source.crs.policy", "error",
+                "This source schema expects EPSG:3857 or an explicitly unknown service-layer CRS.", location))
+        if policy == "unknown_allowed" and service_crs != "unknown":
+            findings.append(_finding("source.crs.unknown_expected", "warning",
+                "The service-layer CRS is unresolved; retain it as unknown until verified.", location))
 
     features = data.get("features")
     if not isinstance(features, list) or not features:
