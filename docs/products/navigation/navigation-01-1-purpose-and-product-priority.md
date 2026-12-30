@@ -140,9 +140,9 @@ Google Play restricts multiple apps with highly similar functionality and conten
 Before public store release, the project may distribute signed Android APK builds through the official CMR GitHub repository, subject to an approved release process.
 
 Planned package experiences:
-1. **CMR Complete:** all five product areas in one application.
-2. **Single-product editions:** one APK for each of CMR Wiki, CMR Maps, CMR Navigation, CMR What If? and CMR Those Old Times.
-3. **Curated combinations:** selected multi-product APKs for users who want a smaller set of product areas.
+1. **CMR Complete:** all four product areas and shared foundations in one application, with the Those Old Times historical experience available within the ecosystem.
+2. **Single-product editions:** one APK for each of CMR Wiki, CMR Maps, CMR Navigation and CMR What If?. A dedicated Those Old Times edition may be considered as a historical-experience package, not a fifth product edition.
+3. **Curated combinations:** selected combinations of product areas, with the historical experience included where appropriate.
 
 Do not assume that every mathematically possible combination needs a separate APK. Define a manageable, user-relevant set of combinations after reviewing package size, maintenance cost, update complexity and user demand.
 
