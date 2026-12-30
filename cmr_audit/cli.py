@@ -168,7 +168,8 @@ def main(argv=None):
         else:
             print("Dataset: " + str(result.summary.get("dataset_id")))
             print("Features checked: " + str(result.summary.get("features", result.summary.get("features_checked", 0))))
-            print("Geometry types: " + str(result.summary.get("geometry_types", {})))
+            if "geometry_types" in result.summary:
+                print("Geometry types: " + str(result.summary["geometry_types"]))
             for finding in result.findings:
                 print(f"{finding.severity.upper()}: {finding.code} [{finding.location}]: {finding.message}")
             if "geometry_validation" in result.summary:
