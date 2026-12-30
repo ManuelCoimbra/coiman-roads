@@ -89,7 +89,7 @@ Example for research validation, not a finished Wiki article:
 - **Azeitão:** the novel refers to the king recovering in “naqueles felizes campos de Azeitão”. A source citing the 27th Caminho edition (1998) gives page 113. Confirm the bibliographic details and passage against the exact copy used by CMR before publication.
 - These references demonstrate two distinct place relationships in the same novel. They do not prove every narrative detail as historical fact.
 
-## 3.2 Historical research methods and names
+### 3.2 Historical research methods and names
 
 Build historical records from dated primary sources, historical maps and aerial photographs, newspapers, archaeological and architectural reports, academic research, legislation, oral testimony and field evidence. Compare independent sources and preserve uncertainty, conflicting accounts and failed searches. Oral testimony must retain attribution, consent and access conditions; it is evidence of a person's recollection, not automatic proof of every date or event.
 
@@ -282,12 +282,9 @@ Include dated historical records of airports, aerodromes, airfields, heliports, 
 
 ## Historical territorial context
 
-Historical coverage should include more than transport assets. Where credible dated sources exist, document changes to administrative boundaries, settlement footprints, land use, public buildings, schools, hospitals, markets, public spaces, industrial and agricultural areas, utilities at a public-interest level, environmental features, protected areas and major development projects. Preserve the date or period represented, source, map scale, uncertainty and historical terminology. Do not project current boundaries, service locations or land use backwards without evidence. Historical records must remain separate from current operational services and navigation.
+Historical coverage should include more than transport assets. Where credible dated sources exist, document changes to administrative boundaries, settlement footprints, land use, public buildings, schools, hospitals, markets, public spaces, industrial and agricultural areas, utilities at a public-interest level, environmental features, protected areas and major development projects. Preserve the date or period represented, source, map scale, uncertainty and historical terminology. Do not project current boundaries, service locations or land use backwards without evidence. Historical records must remain separate from current operational services and navigation. The wider territorial domain model is defined in the Territorial Context and Essential Services specification; this historical specification governs dated evidence and change over time.
 
 ## Historical multimodal networks
 
 Historical coverage must extend beyond roads to railways, tramways, ports, ferry routes, airports, aerodromes, heliports, passenger and freight services, public transport and the settlements they connected. Record the opening, expansion, renaming, closure, abandonment and redevelopment of facilities and routes with dated evidence. Preserve historical route alignments and service periods separately from present-day networks. A historical airport, runway, railway or ferry route must never be treated as operational by current Navigation.
 
-## Historical territorial context reference
-
-Historical place coverage beyond transport infrastructure follows `docs/TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md`. Preserve dated land use, settlement boundaries, public buildings, essential services, economic activity and environmental change only where credible historical evidence exists. Do not infer historical conditions from current datasets.
