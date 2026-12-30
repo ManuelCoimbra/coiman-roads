@@ -2,7 +2,9 @@
 
 This document owns task definition, context loading, planning, execution, validation, escalation, model switching, approval boundaries and documentation relationships. Use the [workflow index](CLAUDE_CODE_MODEL_AND_EFFORT_WORKFLOW.md) to select other development-process guidance.
 
-## 6. End-to-end workflow
+<a id="6-end-to-end-workflow"></a>
+
+## End-to-end workflow
 
 ### Step 1. Define the task
 
@@ -144,7 +146,9 @@ Report:
 
 Do not claim a merge, release, deployment or external action unless it has actually occurred and has been verified.
 
-## 7. Switching models during a task
+<a id="7-switching-models-during-a-task"></a>
+
+## Switching models during a task
 
 A model change is a deliberate handover, not an automatic retry.
 
@@ -158,7 +162,9 @@ Before switching:
 
 Do not silently downgrade a difficult task to a smaller model because of usage limits. Pause, reduce scope or ask the project owner to choose.
 
-## 10. Approval and safety boundaries
+<a id="10-approval-and-safety-boundaries"></a>
+
+## Approval and safety boundaries
 
 Model selection does not grant authority.
 
@@ -178,7 +184,9 @@ For factual or geographic work, follow [Supervised Development Workflow](../SUPE
 
 This workflow does not authorise any AI capability in CMR itself. It only governs supervised use of Claude Code as a development tool.
 
-## 11. Relationship to other documentation
+<a id="11-relationship-to-other-documentation"></a>
+
+## Relationship to other documentation
 
 - [Claude Code project instructions](../../CLAUDE.md) define repository-wide rules and selective context loading.
 - [Documentation index](../README.md) is the repository-wide catalogue, not a mandatory task context file.
