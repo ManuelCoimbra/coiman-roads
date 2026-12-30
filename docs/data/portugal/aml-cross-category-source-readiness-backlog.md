@@ -1,0 +1,127 @@
+# AML Cross-Category Source Readiness and Validation Backlog
+
+**Assessment date:** 30 December 2026  
+**Scope:** Existing public-source research across 11 amenity/service categories and all 18 AML municipalities.  
+**Status:** Desk-based prioritisation. No dataset was downloaded, queried in bulk, imported, transformed, cached or tested in a CMR application.
+
+## 1. Purpose
+
+The 11 category audits establish where evidence exists. They do not establish that the underlying resources are reusable, current, complete or technically suitable.
+
+This document selects the next resource-level checks across categories. It is a validation backlog, not an acquisition plan or implementation approval. The detailed category audits and municipal Priority A/B/C audits remain the owners of source-specific evidence.
+
+The assessment follows the existing [AML source inventory readiness rules](aml-municipal-source-inventory.md#7-assessment-and-readiness-rules) and [CMR Data Standards](../../DATA_STANDARDS.md). It preserves the rule that coverage, positional accuracy, topology, freshness, source reliability, verification and licence status are separate dimensions. A single composite score would conceal material gaps, so no numerical readiness score is assigned.
+
+## 2. Assessment dimensions
+
+Assess every exact dataset or service independently. Do not inherit a portal-wide licence, CRS, update cadence or completeness claim.
+
+| Dimension | Required evidence | Status vocabulary |
+|---|---|---|
+| Rights | Exact resource licence and version, attribution, share-alike, commercial reuse, modification, caching and redistribution conditions | Confirmed / Partial / Unknown / Incompatible |
+| Resource access | Exact resource URL or layer ID, current response, supported formats, authentication and documented limits | Confirmed / Partial / Unknown / Unavailable |
+| Temporal quality | Actual feature survey/edit date, metadata date, update frequency, validity period and evidence of maintenance | Confirmed / Partial / Unknown / Stale |
+| Spatial quality | Geometry type, declared and actual CRS, coordinate validity, positional accuracy and spatial coverage | Confirmed / Partial / Unknown / Defective |
+| Schema and semantics | Field definitions, stable identifiers, category meanings, ownership/provider, access and operational-status distinctions | Confirmed / Partial / Unknown / Defective |
+| Coverage and completeness | Geographic extent, known omissions, denominator, source scope and independent completeness evidence | Confirmed / Partial / Unknown / Incomplete |
+| Intended use | Suitability for Wiki, Maps, Navigation or What If? assessed separately | Suitable / Conditional / Unsuitable / Not assessed |
+
+**Confirmed** means the cited evidence directly supports the exact resource and intended use. A catalogue label alone is not enough. **Partial** means some evidence exists but a named blocker remains. **Unknown** means the audit did not establish the fact. **Stale** and **Defective** are explicit negative findings, not missing information.
+
+A candidate cannot advance to technical-test eligibility while rights, exact resource access, schema or CRS has a blocking unknown. Technical-test eligibility is not permission to download or acquire data. Separate approval remains required for any data operation.
+
+## 3. Priority queue
+
+Priorities below order research effort. They do not certify readiness.
+
+### Priority 1: Resolve exact-resource metadata for declared open datasets
+
+| Candidate | Categories | Existing evidence | Blocking questions | Next desk-based check |
+|---|---|---|---|---|
+| Cascais drinking fountains | Drinking-water points | Exact GeoCascais dataset; Creative Commons Attribution declared; WGS84 / EPSG:4326; GeoJSON, GeoPackage and other formats listed. The category audit identifies it as the strongest exact municipal drinking-fountain candidate. | Exact licence version and attribution text; direct resource URLs; feature date and update cadence; potable/non-potable classification; public access and operational-state fields; completeness. | Open the exact dataset and licence metadata pages. Record the direct resource identifiers, schema and published temporal metadata. Do not download the resource. |
+| Lisboa public toilets | Public toilets | Exact municipal dataset record; CC0 declared; GeoJSON resource listed. | Metadata labels WGS84 with WKID 3857, which is contradictory; actual geometry CRS, feature date, completeness and current operational status remain unknown. | Compare the catalogue, resource metadata and source-layer spatial-reference declarations. Record whether the contradiction is corrected by authoritative resource metadata. |
+| Lisboa selective-collection points | Waste and recycling | Exact [Ecoponto](https://dados.cm-lisboa.pt/dataset/ecoponto) record; CC0 declared; GeoJSON listed; metadata update recorded in November 2026. | CRS metadata has the same WGS84/WKID 3857 contradiction; feature survey date, actual geometry CRS, accepted waste streams and completeness remain unknown. | Inspect exact resource metadata and field definitions. Verify the source-layer CRS and whether each feature is a public ecopoint. |
+| Lisboa playgrounds | Play and recreation | Exact [Parques Infantis](https://dados.cm-lisboa.pt/pt_PT/dataset/parques-infantis) record; CC0 declared; GeoJSON listed. | CRS metadata says WGS84 (WKID:3857); feature dates, completeness, accessibility and operational condition are unknown. | Resolve the CRS at the resource/source-layer level, then document playground type, identifiers, feature date and known omissions. |
+| Lisboa fire stations | Emergency and safety | Exact municipal Bombeiros dataset; CC0 declared; GeoJSON resource listed. | CRS metadata says WGS84 with WKID 3857; feature survey date, completeness and current public-facing status are unknown. | Resolve actual CRS and feature dates. Keep public station locations separate from staffing, vehicle deployment and response capability. |
+
+These Lisboa records must remain separate dataset assessments. A repeated CRS metadata error may indicate a shared publishing problem, but it does not prove that the underlying resources share the same actual CRS or data quality.
+
+### Priority 2: Resolve licence and resource distribution for Cascais and Oeiras
+
+| Candidate | Categories | Existing evidence | Blocking questions | Next desk-based check |
+|---|---|---|---|---|
+| Cascais defibrillators | Emergency and safety | Exact [Desfibrilhador](https://dadosabertos.cascais.pt/pt_BR/dataset/geocascais-dae) record; CC BY 4.0 and EPSG:4326 declared. | Direct resource distribution, feature date, update cadence, installed versus planned/licensing-pending status, public access and completeness. | Verify resource links and exact attribution. Preserve the municipal programme's separate installed, awaiting-licensing and planned statuses. |
+| Cascais sports facilities | Play and recreation | Exact [Equipamentos Desportivos](https://dadosabertos.cascais.pt/pt_BR/dataset/geocascais-equipamentodesportivo) record; Creative Commons Attribution and WGS84 declared; multiple formats listed. | Exact licence version, attribution, direct resource links, feature date and completeness. Sports facilities are not a playground inventory. | Resolve resource metadata and schema. Confirm facility subtypes and public-access conditions. |
+| Cascais health facilities | Public services | Exact [Equipamentos Saúde](https://dadosabertos.cascais.pt/pt_BR/dataset/geocascais-equipamentosaude) record; Creative Commons Attribution and WGS84 declared; multiple formats listed. | Exact licence version, provider ownership, facility subtype, resource dates, operational status and completeness. | Verify licence and resource metadata. Preserve provider and ownership distinctions; do not assume every health facility is public. |
+| Cascais parking | Parking and mobility | Exact [Estacionamento](https://dados.gov.pt/pt/datasets/geocascais-estacionamento) record; CC BY 4.0 declared; EPSG:4326 recorded. | Resource distributions, temporal coverage, update frequency and whether the dataset covers car parks, on-street bays, accessible bays or only selected features. | Resolve exact resource URL and schema from the publisher record. Define the asset classes before any technical assessment. |
+| Oeiras green spaces and recreation | Trees and green infrastructure; play and recreation | Exact [Espaços Verdes e Recreio](https://dados.gov.pt/pt/datasets/equipamentos-de-utilizacao-coletiva-espacos-verdes-e-recreio) record; CC BY 4.0 declared. | Resource distributions, feature dates, update frequency, metadata quality and separation of park polygons from individual play assets. | Determine whether a current direct resource exists and whether it has feature-level identifiers and dates. |
+| Oeiras play equipment | Play and recreation | Exact [Equipamentos de Jogo e Recreio](https://dados.gov.pt/pt/datasets/equipamentos-jogo-recreio) record; CC BY 4.0 declared. | Resource distributions, feature dates and update frequency missing; metadata quality reported at 44%. | Resolve the actual resource and metadata before considering a technical test. |
+| Oeiras health facilities | Public services | Exact [Equipamentos de Utilização Coletiva: Saúde](https://dados.gov.pt/pt/datasets/equipamentos-utilizacao-coletiva-saude) record; CC BY 4.0 declared. | Resource distributions, temporal coverage and update frequency missing; metadata quality reported at 56%; public/private provider distinctions. | Identify the resource distribution and schema. Establish provider ownership and source-data dates. |
+| Oeiras parking and mobility | Parking and mobility | Exact records for bicycle docks, parking meters and taxi ranks; several records declare CC BY 4.0. | Resource URLs, feature dates, current operational state and differences between static infrastructure and live availability. | Assess each dataset independently. Do not treat parking meters, taxi ranks and bicycle docks as interchangeable assets. |
+
+Cascais has stronger format and CRS evidence in its municipal records than many other municipalities. Its generic Creative Commons Attribution declaration still needs an exact version and attribution statement. Oeiras has a broader catalogue and declared licences, but missing resource distributions and temporal metadata prevent a technical-readiness claim.
+
+### Priority 3: Resolve rights and layer-level semantics for GIS services
+
+| Candidate | Categories | Existing evidence | Blocking questions | Next desk-based check |
+|---|---|---|---|---|
+| Seixal municipal GIS | Waste, trees, play/recreation, public services, public Wi-Fi | Exact ArcGIS service and layer IDs; JSON, GeoJSON and PBF query formats; EPSG:3763. Some layers have source-described 2024 update information; several responses have a 2,000-record limit. | No resource-level reuse licence; layer-specific feature dates; completeness; public/private access semantics; service limits and editability. | Use published service metadata only to map layer IDs to categories, fields, dates, limits and rights statements. Do not issue bulk feature queries. |
+| Loures public-equipment GIS | Public services, play/recreation, trees/green, emergency/safety and other facilities | ArcGIS REST service, 12 facility layers, layer IDs, schema fields, EPSG:3763 and JSON/GeoJSON/PBF query formats. | No licence or reuse terms found; exact layer-level freshness, access semantics and completeness remain unknown. | Identify exact layer IDs and documented metadata fields. Record rights as unknown until an explicit resource-level statement is found. |
+| Almada WFS/WMS services | Waste, parking/mobility, public equipment and other facilities | Exact service families and municipal dataset records; some source records dated 2021. | Resource-level licence, exact layer schemas, current feature dates and completeness. | Locate individual GeoNetwork/resource records and published licence statements. Do not treat general open-data portal wording as a licence grant. |
+| Odivelas public GIS | Public services, parking/mobility and collective equipment | Public map-service directory, collective-equipment categories and EPSG:3763 service evidence. | Exact thematic layer IDs, rights, feature dates, schema and export conditions. | Identify exact public-service and parking layers through service metadata, without extracting features. |
+| Palmela municipal GIS | Parking/mobility, play/recreation and public equipment | ArcGIS REST directories, layer catalogues and EPSG:3763; some services support JSON, GeoJSON and PBF with response limits. | Resource-level licence, current dates, exact layer identifiers and public-access semantics. | Prioritise named amenity layers and find explicit resource terms. Attribution to SIG/CMM is not an open licence. |
+| Vila Franca de Xira tree inventory | Trees and green infrastructure | Official public viewer and municipal reports describe tree IDs, species, locations, survey dates and annual updates. | Machine-readable public service, explicit reuse licence, current feature date and reproducible export. | Check public layer metadata and terms. Do not request private access or contact the municipality. |
+
+A technically queryable GIS endpoint remains at **rights unknown** until the exact layer's reuse terms are established. Query format, public visibility, attribution text and editing capability are not substitutes for a licence.
+
+### Priority 4: Keep as discovery evidence until a structured resource exists
+
+| Source family | Categories | Why it remains below the resource-validation queue |
+|---|---|---|
+| AML public-library network and DGLAB directory | Public services | Strong regional coverage across all 18 municipalities and useful catalogue discovery. No complete, verified, openly licensed, geocoded branch dataset was established in the category audit. |
+| TML pedestrian-accessibility study | Pedestrian accessibility | Comparable metropolitan evidence around selected public-transport stops and interchanges, but not a current, complete municipal footway or accessible-route inventory. |
+| TML Intervenções amL OGC API | Benches and shelters | Records stop-infrastructure interventions, not the complete current bench and shelter asset state. |
+| Municipal public Wi-Fi pages and operator evidence | Public Wi-Fi | Service evidence exists in 14 municipalities, but no openly reusable hotspot dataset was identified. Access conditions and historical deployments vary. |
+| Municipal pages, procurement, park guides and assembly minutes | Public toilets, benches, play/recreation and public services | Useful discovery evidence, but generally not exact machine-readable facility resources with verified reuse rights and feature dates. |
+| TML Estacionamento amL | Parking and mobility | CC BY 4.0 is declared, but the catalogue description contains an unresolved semantic inconsistency between parking capacity and taxi-licence references. The resource schema and intended meaning must be resolved first. |
+| Oeiras undifferentiated-waste equipment record | Waste and recycling | CC0 is declared, but the catalogue record dates to 27 November 2017 and lacks temporal coverage/update frequency. Treat as stale until current source data is independently established. |
+| Lisboa automatic public-toilet resource | Public toilets | CC0 is declared, but resource metadata reports an unknown data-update date, metadata last updated in 2016, inactive datastore and incomplete record availability. Treat as stale/incomplete. |
+
+## 4. Cross-category findings
+
+1. **Declared licences are concentrated in a small set of municipal publishers.** Cascais and Lisboa have the clearest exact municipal resource records in the current AML sample. Oeiras has many declared open licences, but weaker resource-distribution and temporal metadata.
+2. **Technical access is more common than verified reuse rights.** Loures, Seixal, Almada, Odivelas and Palmela expose useful GIS discovery routes, but exact reuse conditions remain unresolved for the candidate layers.
+3. **Metadata freshness and feature freshness are repeatedly confused.** A recent catalogue update is not evidence that the underlying facilities were recently surveyed or verified.
+4. **CRS metadata needs explicit validation.** Several Lisboa records label WKID 3857 as WGS84. Do not assume the actual geometry uses the declared label.
+5. **No complete, comparable AML asset inventory has been established.** Category evidence across 18 municipalities is not equivalent to feature-level coverage across all 18.
+6. **Static location data cannot support live operational claims.** Opening hours, accessibility, potable status, service availability, installed DAE status, parking vacancy and emergency capability need separate evidence and validity dates.
+7. **Navigation remains outside this backlog's acceptance criteria.** A public-amenity point or facility layer does not establish road access, pedestrian connectivity, legal access, routing suitability or safety.
+
+## 5. Recommended validation sequence
+
+1. Complete desk-based exact-resource metadata checks for Cascais drinking fountains and the Lisboa CC0 candidates. Resolve licence text, direct resource identifiers, CRS, schema and feature dates.
+2. Verify Cascais DAE and sports/health/parking resources individually. Keep provider ownership, installed status and facility type explicit.
+3. Resolve whether the Oeiras CC BY 4.0 records have actual resource distributions. Stop if the catalogue has no usable resource or no adequate temporal metadata.
+4. Inspect published metadata for Seixal and Loures layer IDs, rights and freshness. Do not issue bulk queries.
+5. Resolve Almada, Odivelas and Palmela resource-level rights before any technical test is considered.
+6. Reassess regional discovery sources only where they can provide a stable identifier, open resource, coverage denominator or reliable update commitment.
+7. Update the source inventory readiness state with dated evidence. Do not promote any candidate solely because its metadata page is recent.
+
+## 6. Readiness decision rules
+
+Use the canonical states in the [AML municipal source inventory](aml-municipal-source-inventory.md#7-assessment-and-readiness-rules):
+
+- **Discovery:** a portal or source is identified.
+- **Metadata checked:** the exact dataset/resource metadata is inspected.
+- **Rights checked:** exact licence and relevant conditions are verified.
+- **Technical test eligible:** resource access, format, schema, CRS and limits are reviewed. This does not authorise acquisition.
+- **Validated:** provenance, quality, coverage, freshness and the intended product use pass documented checks.
+- **Rejected or stale:** rights, quality, access, freshness or suitability make the resource unusable for the intended purpose.
+
+Never skip a state. Preserve separate evidence for each dimension. An unresolved rights issue blocks data acquisition even when the technical endpoint is accessible.
+
+## 7. Approval boundary
+
+This backlog uses public documentation and previously inspected metadata only. It does not authorise resource downloads, bulk API requests, scraping, local storage, caching, transformations, data imports, provider contact, credentials, paid services, redistribution, publication, external integration, production use or deployment.
+
+Any future technical test must have its own bounded scope, acceptance criteria, isolated environment, storage preflight and owner approval under the [Supervised Development Workflow](../../SUPERVISED_DEVELOPMENT_WORKFLOW.md). Approval of this research backlog does not approve any of those downstream actions.
