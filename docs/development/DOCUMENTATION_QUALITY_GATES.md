@@ -9,8 +9,6 @@ The checker is dependency-free and uses Python's standard library. Run it locall
 ```bash
 python scripts/check_docs.py --changed-only --base origin/main
 python scripts/check_docs.py --all
-python -m cmr_audit documentation check --all
-python -m cmr_audit documentation check --all --format json
 ```
 
 The first command checks Markdown files changed against the selected base. The second runs a repository-wide audit.
