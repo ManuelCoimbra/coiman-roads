@@ -88,7 +88,7 @@ For each municipality, assess these categories independently. The comparative 18
 | Drinking fountains and water points | Drinking-water status, source type, public access, seasonal operation, flow/maintenance status. |
 | Waste and recycling | Container/recycling point, accepted materials, ecocentre, collection site, access restrictions, service operator. |
 | Public Wi-Fi | Exact access-point location, operator, public access conditions, operating hours, service status and verification date. |
-| Benches and shelters | Bench, bus shelter, public waiting shelter, covered rest area, accessibility and public-space status. |
+| Benches and shelters | Separate public bench, integrated seating, table/bench set, leaning rail, bus-stop shelter, shelter component, bus-stop post and covered rest area. Record ownership, maintenance, seat/backrest/armrest details, step-free access, clear width, wheelchair waiting space, shade, condition, source dates and public access. |
 | Playgrounds and recreation | Playground, outdoor fitness, sports facility, public park, opening/access rules, age or use restrictions. |
 | Public buildings and services | Municipal office, library, cultural venue, social service, health facility and other public-facing service. |
 | Trees and green infrastructure | Individual tree versus green area, species where verified, maintenance state, canopy/planting date if available. |
@@ -155,7 +155,7 @@ The initial source-discovery passes for Priority A, B and C are complete and cov
 1. Use the [18-municipality category coverage matrix](aml-municipal-category-coverage-matrix.md) to select a category with substantial geographic gaps.
 2. Compare that same category across all 18 municipalities using the existing Priority A, B and C audits as the starting evidence.
 3. For each municipality, check the same official source types and record search scope, date, exact resource, licence, feature date, spatial coverage, format, CRS, schema, access limits and operational status.
-4. Prioritise categories with little or no evidence across the region. Public toilets, drinking-water points, waste/recycling and public Wi-Fi now have balanced category audits. The next candidates are benches and shelters, and pedestrian accessibility.
+4. Public toilets, drinking-water points, waste/recycling, public Wi-Fi and benches/shelters now have balanced 18-municipality category audits. Prioritise pedestrian accessibility next.
 5. Rotate municipal checks within each category. Do not conduct another municipality-only deep dive simply because its portal is easier to inspect.
 6. Promote a source to resource-level technical audit only when an exact record or service is found. Resolve source-specific CRS, freshness, licence, schema and operational-status questions there.
 7. Keep unresolved Priority A technical issues and Priority C portal questions as targeted follow-ups. Revisit Oeiras roadworks and cycling endpoints only when a cross-municipality comparison or a specific Navigation requirement makes them relevant. PR #42 records the current endpoint verification limits; its manual browser inspection remains outstanding and is not a prerequisite for the wider AML category audit.
