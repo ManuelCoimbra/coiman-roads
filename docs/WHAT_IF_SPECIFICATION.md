@@ -1,6 +1,6 @@
 # CMR What If? Specification
 
-**Status: Product requirements. This area is separate from operational infrastructure.**
+**Status: Approved concept and requirements. This area is separate from operational infrastructure. This document does not authorise implementation.**
 
 ## Purpose
 CMR What If? documents infrastructure that was proposed, cancelled, delayed, modified or never built.

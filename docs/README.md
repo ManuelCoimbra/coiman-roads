@@ -76,6 +76,7 @@ Open only the canonical files required for the task. Do not load every specifica
 - [Operational cost and sustainability](OPERATIONAL_COST_AND_SUSTAINABILITY_SPECIFICATION.md)
 - [User feedback and support](USER_FEEDBACK_AND_SUPPORT_SPECIFICATION.md)
 - [Supervised development workflow](SUPERVISED_DEVELOPMENT_WORKFLOW.md)
+- [Semantic documentation review, 30 December 2026](development/2026-12-30-semantic-documentation-review.md). Cross-document findings, milestone-calendar inconsistencies and outstanding owner decisions.
 - [Flags Revamp integration boundary](FLAGS_INTEGRATION.md)
 
 ## Loading rules
