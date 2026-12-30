@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "dataset_id": "synthetic-geospatial-fixture",
+  "features": [{
+    "id": "synthetic-feature-001",
+    "geometry": {"type": "Point", "coordinates": [-9.1393, 38.7223]},
+    "geometry_metadata": {
+      "purpose": "display", "crs": "OGC:CRS84", "positional_accuracy_m": 2.5,
+      "source_ref": "synthetic-source-001", "capture_method": "synthetic_fixture",
+      "observed_at": "2026-01-01T12:00:00Z", "verification_status": "provisional",
+      "valid_from": "2026-01-01", "valid_to": null
+    },
+    "properties": {"name": "Synthetic point"}
+  }]
+}
