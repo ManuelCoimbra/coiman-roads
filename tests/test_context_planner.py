@@ -118,7 +118,7 @@ class ContextPlannerTests(unittest.TestCase):
                     ["docs/development/RESEARCH_AUDIT_TOOLKIT.md"],
                 )
             self.assertEqual(result.summary["duplicate_paths_removed"], ["docs/development/RESEARCH_AUDIT_TOOLKIT.md"])
-            self.assertEqual(result.summary["selected_document_count"], 4)
+            self.assertEqual(result.summary["selected_document_count"], 5)
 
     def test_route_rejects_links_outside_repository(self):
         with tempfile.TemporaryDirectory() as tmp:
