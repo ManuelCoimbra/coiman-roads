@@ -33,9 +33,9 @@ A cell can contain more than one code where evidence types differ. An asterisk m
 | Loures | P* | — | — | — | — | S | S | S | — | — | S |
 | Mafra | P | — | — | — | — | — | P | — | — | — | — |
 | Moita | P | — | — | — | — | — | H | — | — | — | — |
-| Montijo | — | — | — | — | — | S | P | S | — | S | — |
+| Montijo | H | — | — | — | — | S | P | S | — | S | — |
 | Odivelas | P | — | — | — | — | P | S | S | S | S | — |
-| Oeiras | — | — | R | — | R* | R | R | R | — | R | R* |
+| Oeiras | P | — | R | — | R* | R | R | R | — | R | R* |
 | Palmela | P | — | — | — | S | — | P | — | S | S | — |
 | Seixal | P | — | S | S | — | S | S | S | — | — | — |
 | Sesimbra | P | — | — | — | — | — | H | — | — | — | H |
@@ -50,7 +50,8 @@ A cell can contain more than one code where evidence types differ. An asterisk m
 - **Odivelas, toilets (P):** the 2025–2030 municipal health strategy identifies a need to increase access to sanitary facilities. It does not confirm existing locations or provide an inventory.
 - **Barreiro, toilets (H):** public facilities at Coina are identified in an older municipal source. Current operation is unverified.
 - **Vila Franca de Xira, toilets (H):** the municipal garden listing is dated 2017. Current operation is unverified.
-- **Montijo and Oeiras, toilets (—):** no category-specific facility record was identified in the reviewed pass. This does not establish that either municipality lacks public toilets.
+- **Montijo, toilets (H):** 2024 municipal Assembly minutes describe toilets in Parque Municipal, including a unit beside the sports court and a portable unit at Praça da República. The minutes also report poor condition, vandalism and possible key-controlled access. Current operation is unverified.
+- **Oeiras, toilets (P):** a 2026 municipal procurement specification covers fixed facilities at Praia da Torre, Praia de Santo Amaro and Praia de Paço de Arcos, with accessible cubicles and seasonal cleaning/opening requirements. It is not a live availability feed or a public dataset.
 
 - **Lisboa, water points (R*):** the identified record concerns water features. Potability and public drinking-water status have not been established.
 - **Cascais, play/recreation (R*):** the record covers sports facilities. It does not establish a complete playground inventory.
