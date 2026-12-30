@@ -260,9 +260,11 @@ Implement in dependency order. Each phase is a separate bounded task with its ow
 
 ### Phase 2 — Documentation Integrity integration
 - Expose existing documentation checks through the shared CLI without duplicating implementation.
-- Add deterministic canonical-owner/index checks where rules are explicit.
-- Add advisory cross-document conflict candidates with precise references.
+- Add deterministic canonical-owner/index checks from a small explicit registry.
+- Add advisory cross-document conflict candidates with precise file and line references.
+- Keep conflict detection rule-based and conservative. It may flag matching normative wording with different numeric values; it must not claim semantic completeness.
 - Preserve the existing GitHub Actions workflow and full-audit behaviour.
+- Keep the existing Markdown checker as the canonical implementation for links, anchors, task IDs and context budgets.
 
 ### Phase 3 — Claude Context and Workflow
 - Consume the existing task-guide routes.
@@ -337,3 +339,8 @@ Do not optimise for number of scripts, checks, reports or commits. Keep a toolki
 ## Phase 1 implementation note
 
 The Phase 1 branch introduces the first shared implementation under the repository-root `cmr_audit` package so the documented `python -m cmr_audit` invocation works without a custom `PYTHONPATH`. The current shared core owns profile loading, common finding/result structures, deterministic JSON serialization and the research CLI. The AML profile explicitly maps the existing `municipalities` and `municipality` register fields. Generic profiles can instead declare `administrative_units` and `administrative_unit`. The four legacy wrappers remain compatibility entry points until a later reviewed change.
+
+
+## Phase 2 implementation note
+
+The documentation module wraps `scripts/check_docs.py` as a subprocess and translates its annotations into shared findings. It does not fork or duplicate the existing Markdown rules. Canonical index obligations are limited to the explicit entries in `config/audit/documentation-ownership.json`. The advisory conflict scan compares exact normative lines after numeric-value normalisation and reports candidate pairs only. It does not decide which statement is authoritative, modify documents or approve requirements.
