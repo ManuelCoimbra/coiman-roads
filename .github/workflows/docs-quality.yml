@@ -43,6 +43,10 @@ jobs:
         if: github.event_name == 'pull_request'
         run: python scripts/check_docs.py --changed-only --base "${{ github.event.pull_request.base.sha }}"
 
+      - name: Run full repository audit for broad documentation pull requests
+        if: github.event_name == 'pull_request' && github.event.pull_request.changed_files >= 20
+        run: python scripts/check_docs.py --all
+
       - name: Check changed Markdown on main
         if: github.event_name == 'push'
         run: python scripts/check_docs.py --changed-only --base "${{ github.event.before }}"

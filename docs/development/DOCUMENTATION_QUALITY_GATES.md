@@ -44,9 +44,9 @@ These are guardrails for entry-point documents, not targets for every specificat
 
 The Documentation Quality workflow runs automatically for Markdown and checker changes in pull requests targeting `main`, and for matching changes pushed to `main`.
 
-Pull requests validate changed Markdown files and the complete milestone task-ID register. This avoids blocking unrelated work on legacy documentation debt elsewhere in the repository.
+Pull requests validate changed Markdown files and the complete milestone task-ID register. Pull requests changing 20 or more files also run the full repository audit, so broad restructurings verify repository-wide links, anchors, task IDs and context budgets before merge. Smaller changes avoid being blocked by unrelated legacy documentation debt.
 
-Use the workflow's manual dispatch to run the full repository audit. Full-audit warnings and failures should be reviewed and fixed in focused changes. Do not weaken a check merely to hide an existing issue.
+Use the workflow's manual dispatch to run the full repository audit at any time. Full-audit warnings and failures should be reviewed and fixed in focused changes. Do not weaken a check merely to hide an existing issue.
 
 ## Scope and limitations
 
