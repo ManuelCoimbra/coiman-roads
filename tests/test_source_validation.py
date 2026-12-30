@@ -10,7 +10,7 @@ sys.path.insert(0, str(ROOT))
 
 from cmr_audit.cli import main
 from cmr_audit.reporting import render_json
-from cmr_audit.source_validation import load_source_schema, validate_source_document
+from cmr_audit.source_validation import (SourceValidationError, load_source_schema,\n                                          validate_source_document, validate_source_files)
 
 
 SCHEMA_PATH = ROOT / "config/audit/schemas/lisboa-source-schemas.v1.json"
@@ -110,6 +110,28 @@ class LisboaSourceValidationTests(unittest.TestCase):
         self.assertEqual(code, 0)
         self.assertEqual(SCHEMA_PATH.read_bytes(), schema_bytes)
         self.assertEqual(fixture_path.read_bytes(), fixture_bytes)
+
+    def test_epsg3857_coordinates_are_preserved_without_geographic_range_checks(self):
+        data = self.load_fixture("lisboa-automatic-toilets.valid.json")
+        data["features"][0]["geometry"]["coordinates"] = [25000000, 30000000]
+        result = validate_source_document(data, self.schema)
+        self.assertFalse(any(item.code == "source.geometry.coordinates.range" for item in result.findings))
+        self.assertEqual(data["features"][0]["geometry"]["coordinates"], [25000000, 30000000])
+
+    def test_missing_catalogue_resource_record_is_rejected(self):
+        data = self.load_fixture("lisboa-playgrounds.valid.json")
+        data["source_records"] = [
+            item for item in data["source_records"] if item["record_type"] != "catalogue_resource"
+        ]
+        result = validate_source_document(data, self.schema)
+        self.assertTrue(any(
+            item.code == "source.provenance.type.missing" and "catalogue_resource" in item.message
+            for item in result.errors
+        ))
+
+    def test_cli_rejects_inputs_outside_synthetic_fixture_directory(self):
+        with self.assertRaises(SourceValidationError):
+            validate_source_files(SCHEMA_PATH, Path(__file__))
 
     def test_cli_returns_nonzero_for_invalid_fixture(self):
         fixture_path = FIXTURES / "conflicting-crs.invalid.json"
