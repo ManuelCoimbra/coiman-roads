@@ -9,4 +9,5 @@ from .research import (
     RegisterError, audit, gaps, load, main, render_matrix, render_report,
     valid_date, validate,
 )
+from .documentation import check_conflict_candidates, check_ownership, run_documentation_check
 from .cli import main as cli_main

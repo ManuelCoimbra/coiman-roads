@@ -13,6 +13,20 @@ python scripts/check_docs.py --all
 
 The first command checks Markdown files changed against the selected base. The second runs a repository-wide audit.
 
+## Shared audit CLI
+
+The shared entry point exposes the existing checker without reimplementing its Markdown rules:
+
+```bash
+python -m cmr_audit documentation check --all
+python -m cmr_audit documentation check --changed-only --base origin/main
+python -m cmr_audit documentation check --all --format json
+```
+
+The legacy `scripts/check_docs.py` remains the canonical implementation for local links, anchors, task IDs and context budgets. The shared CLI invokes it and translates its annotations into the common finding format. The ownership registry at `config/audit/documentation-ownership.json` lists only documents with an explicit repository-index obligation. The checker verifies that each registered canonical file exists and is linked from its declared index.
+
+The cross-document scan reports advisory candidates only. It compares exact normative lines after replacing numeric values and flags matching wording with different values. It does not infer semantic equivalence, decide which value is correct or edit documents. Every candidate includes file and line references for human review. Absence of a candidate does not prove that the documentation has no contradictions.
+
 ## Automated checks
 
 | Check | Pull request behaviour |

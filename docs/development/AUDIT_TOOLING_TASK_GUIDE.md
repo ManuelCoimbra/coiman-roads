@@ -4,7 +4,7 @@ Use the [Shared Audit Toolkit Architecture and Delivery Plan](SHARED_AUDIT_TOOLK
 
 | Task | Start with | Add when needed |
 |---|---|---|
-| Markdown structure, links, anchors or documentation consistency | Existing `scripts/check_docs.py` and [Documentation Quality Gates](DOCUMENTATION_QUALITY_GATES.md) | Shared audit architecture for proposed extensions |
+| Markdown structure, links, anchors, canonical index ownership or conflict candidates | `python -m cmr_audit documentation check` and [Documentation Quality Gates](DOCUMENTATION_QUALITY_GATES.md) | Existing checker source and explicit ownership registry |
 | Structured source research or AML coverage | [Research Audit Toolkit](RESEARCH_AUDIT_TOOLKIT.md) | Relevant research profile and category evidence |
 | Phase 0 compatibility baseline or Phase 1 research migration | [Phase 0 Compatibility Baseline](AUDIT_TOOLKIT_PHASE_0_COMPATIBILITY_BASELINE.md) | Shared architecture and only the relevant phase/module details |
 | Shared audit framework or toolkit implementation | [Shared Audit Toolkit Architecture](SHARED_AUDIT_TOOLKIT_ARCHITECTURE_AND_DELIVERY_PLAN.md) | Only the phase and module being implemented |

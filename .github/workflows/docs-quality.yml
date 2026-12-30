@@ -59,19 +59,19 @@ jobs:
 
       - name: Check changed Markdown on pull requests
         if: github.event_name == 'pull_request'
-        run: python scripts/check_docs.py --changed-only --base "${{ github.event.pull_request.base.sha }}"
+        run: python -m cmr_audit documentation check --changed-only --base "${{ github.event.pull_request.base.sha }}"
 
       - name: Run full repository audit for broad documentation pull requests
         if: github.event_name == 'pull_request' && github.event.pull_request.changed_files >= 20
-        run: python scripts/check_docs.py --all
+        run: python -m cmr_audit documentation check --all
 
       - name: Check changed Markdown on main
         if: github.event_name == 'push'
-        run: python scripts/check_docs.py --changed-only --base "${{ github.event.before }}"
+        run: python -m cmr_audit documentation check --changed-only --base "${{ github.event.before }}"
 
       - name: Run full repository audit
         if: github.event_name == 'workflow_dispatch'
-        run: python scripts/check_docs.py --all
+        run: python -m cmr_audit documentation check --all
 
       - name: Run research toolkit tests
         run: python -m unittest discover -s tests -p "test_*.py" -v
