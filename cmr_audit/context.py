@@ -159,6 +159,10 @@ def build_context_plan(task: str, guide_name: str, route: str,
     summary = {
         "task": task.strip(),
         "route_selection": "explicit",
+        "classification_confidence": "Explicit guide and route selection by the user; no automatic task classification.",
+        "suggested_commands": [],
+        "suggested_commands_note": "No task-specific command is inferred. Use commands defined by the selected canonical specification.",
+        "expected_outputs": ["A context manifest in the selected output format. No repository files are changed."],
         "guide": (Path(GUIDE_DIRECTORY) / guide_name).as_posix(),
         "route": route.strip(),
         "required_documents": documents,
@@ -178,6 +182,7 @@ def build_context_plan(task: str, guide_name: str, route: str,
         "character_count_method": "Python len() over UTF-8-decoded Unicode text; this is a character count, not a token count.",
         "estimated_tokens": None,
         "token_estimation_status": "Not calibrated against observed Claude Code usage.",
+        "missing_information": sorted({finding.location for finding in findings}),
         "read_only": True,
     }
     return AuditResult("context", "plan", {"task": task.strip(), "guide": guide_name, "route": route.strip()},
@@ -185,7 +190,10 @@ def build_context_plan(task: str, guide_name: str, route: str,
 
 def build_handover(task: str, status: str, next_action: str, scope: str = "",
                    changed: list[str] | None = None, tested: list[str] | None = None,
-                   unresolved: list[str] | None = None) -> AuditResult:
+                   unresolved: list[str] | None = None,
+                   read: list[str] | None = None,
+                   decisions: list[str] | None = None,
+                   approvals: list[str] | None = None) -> AuditResult:
     if not task.strip() or not status.strip() or not next_action.strip():
         raise ContextPlanError("Task, status and next action must be non-empty.")
     summary = {
@@ -195,6 +203,9 @@ def build_handover(task: str, status: str, next_action: str, scope: str = "",
         "changed_files": changed or [],
         "validation_evidence": tested or [],
         "unresolved_items": unresolved or [],
+        "canonical_documents_read": read or [],
+        "decisions_and_authority": decisions or [],
+        "owner_approval_required": approvals or [],
         "next_action": next_action.strip(),
         "authority_note": "A handover is a summary, not proof that changes exist, tests passed or approvals were granted.",
     }
@@ -212,8 +223,14 @@ def render_handover(result: AuditResult) -> str:
     lines.extend(f"- {item}" for item in data["changed_files"] or ["None supplied."])
     lines.extend(["", "## Validation evidence"])
     lines.extend(f"- {item}" for item in data["validation_evidence"] or ["None supplied."])
+    lines.extend(["", "## Canonical documents read"])
+    lines.extend(f"- {item}" for item in data["canonical_documents_read"] or ["None supplied."])
+    lines.extend(["", "## Decisions and authority"])
+    lines.extend(f"- {item}" for item in data["decisions_and_authority"] or ["None supplied."])
     lines.extend(["", "## Unresolved items"])
     lines.extend(f"- {item}" for item in data["unresolved_items"] or ["None supplied."])
+    lines.extend(["", "## Owner approval required"])
+    lines.extend(f"- {item}" for item in data["owner_approval_required"] or ["None supplied."])
     lines.extend(["", f"## Next action\n{data['next_action']}", "",
                   f"> {data['authority_note']}", ""])
     return "\n".join(lines)
