@@ -8,7 +8,7 @@ Prevent CMR's long-term scope from obscuring the minimum evidence required for a
 
 ## 2. Release units
 
-Assess CMR Wiki, CMR Maps and CMR Navigation independently, with shared foundation gates. A product may be useful before all four product areas are complete. CMR What If? and Those Old Times retain strict separation from operational routing.
+Assess CMR Wiki, CMR Maps, CMR Navigation, CMR What If? and Those Old Times as independently gated release tracks, with shared foundation gates. A track may be useful before the other tracks are complete. Those Old Times remains a dedicated experience within CMR, not a fifth product area. What If? and Those Old Times retain strict separation from operational routing.
 
 A CMR-wide launch is not required before individual products can enter alpha, pilot or beta. Each product and each geographic coverage increment must have a separately defined scope and acceptance decision. A beta in one area or product does not imply that other products, regions, modes or datasets are ready.
 
@@ -36,6 +36,39 @@ CMR Maps is an independent implementation using MapLibre and the CMR Data Founda
 ## 6. Navigation readiness
 
 Require validated routing topology, legal restrictions, representative reference journeys, mode-specific data coverage, source freshness thresholds, route error measurements, disruption handling, offline/degraded behaviour and safety review. Unsupported modes or regions must be clearly excluded rather than simulated as available.
+
+## 6.1 What If? readiness
+
+CMR What If? may progress through alpha, pilot, closed beta, public beta and stable release independently when its own evidence and the shared foundation gates pass. Its release scope must include:
+
+- A bounded set of projects, places, modes and time periods, with excluded coverage stated.
+- A dated project-status history supported by authoritative sources. Distinguish proposed, under assessment, approved, delayed, modified, cancelled, under construction, completed and never built where the canonical specification supports those states.
+- Evidence class kept separate from project status. Label documented, reconstructed and hypothetical content explicitly.
+- Source title, publisher, publication date, relevant event/effective date, access date, licence or rights status, claim coverage and unresolved uncertainty for every material claim.
+- Geometry provenance, date, precision, confidence and whether it is exact, approximate, reconstructed or hypothetical. Preserve competing alignments and design revisions separately.
+- Clear visual conventions, accessible labels and a legend that does not rely on colour alone.
+- Editorial review of status, chronology, source conflicts and public-facing descriptions.
+- Tests proving that proposed, cancelled, incomplete and hypothetical infrastructure cannot enter operational maps, destination search or active routing.
+- User-facing scope, known limitations, source coverage, correction process, support, incident handling and rollback arrangements.
+
+A planning approval, procurement award, construction announcement or project-status label does not prove that infrastructure is complete, open or operational. A What If? release cannot provide operational route guidance for unverified infrastructure.
+
+## 6.2 Those Old Times readiness
+
+CMR Those Old Times may progress through alpha, pilot, closed beta, public beta and stable release independently when its own evidence and the shared foundation gates pass. Its release scope must include:
+
+- A bounded historical period, geographic area, transport modes and record families, with evidence gaps and excluded periods stated.
+- Dated historical states for roads, routes, facilities, signs and relevant territorial entities. Record date precision and distinguish exact dates from ranges or estimates.
+- Source provenance for each material historical claim, including creator or authority, publication date, source date, archive or repository, relevant passage or record, rights status and confidence.
+- Historical geometry stored as a dated state. It must not overwrite current geometry or appear as current operational infrastructure.
+- Separate dates for the historical network state and any aerial or satellite image capture. Never imply that an image date and network date are identical unless evidence establishes that relationship.
+- Clear distinctions between documented originals, corroborated claims, reconstructions, disputed interpretations and hypothetical illustrations.
+- Rights review for maps, aerial and satellite imagery, photographs, archival documents, literary extracts and other media. Public availability alone does not establish reuse permission.
+- Editorial review of chronology, historical names, geographic relationships, source conflicts and sensitive historical context.
+- Tests proving that historical roads, facilities, signs and services cannot enter current destination search or active routing, and that historical signage is never presented as current legal guidance.
+- User-facing scope, known limitations, source coverage, correction process, support, incident handling and rollback arrangements.
+
+A historical experience may release with incomplete coverage when the limits are explicit and the published records meet their evidence and rights requirements. It must never imply complete historical coverage for a period or region without quantified evidence.
 
 ## 7. Beta progression and acceptance
 
