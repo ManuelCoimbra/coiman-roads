@@ -81,7 +81,7 @@ For each literary reference:
 - Keep quotations short and use paraphrase when the exact wording is not essential.
 - Corroborate historical claims with archival, archaeological, official or scholarly sources where appropriate.
 
-A literary work can be linked to multiple geographic entities. CMR may offer a curated literary route when several verified references form a meaningful journey, but must not invent an author's itinerary or imply that fictional characters travelled through real places.
+A literary work can be linked to multiple geographic entities. Articles may link to mapped places where that relationship is verified, but must not imply that an author visited a place or that fictional characters travelled through real places.
 
 Example for research validation, not a finished Wiki article:
 - **Work:** *Memorial do Convento*, José Saramago, first published in 1982.
