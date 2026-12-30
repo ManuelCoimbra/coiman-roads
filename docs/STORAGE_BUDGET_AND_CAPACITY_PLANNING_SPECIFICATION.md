@@ -62,6 +62,8 @@ Provisional guidance:
 
 Use shared or remote processing only when a task exceeds local capacity or benefits materially from centralised data. Keep raw, intermediate and accepted outputs in separate lifecycle areas.
 
+A possible owner-managed residential NAS is covered by the [Home NAS, Remote Administration and Community Hosting Plan](development/HOME_NAS_REMOTE_ADMINISTRATION_AND_COMMUNITY_HOSTING_PLAN.md). It remains a conditional proposal, not an available service or an approved production environment. Its capacity, remote access, security, backups, household suitability and community isolation must pass separate review before use.
+
 Do not create permanent duplicate copies of every intermediate stage. Use reproducible pipelines, temporary workspaces and explicit retention policies. Shared storage must have access control, cost visibility, integrity checks and a documented owner.
 
 ### 4.3 Production storage
