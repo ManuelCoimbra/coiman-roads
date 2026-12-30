@@ -4,7 +4,7 @@
 
 ## 1. Purpose
 
-Define a coherent experience across CMR's five product areas and supported form factors. Reuse shared components while allowing each product to expose the controls and information appropriate to its purpose.
+Define a coherent experience across CMR's four product areas, the Those Old Times historical experience and supported form factors. Reuse shared components while allowing each product to expose the controls and information appropriate to its purpose.
 
 ## 2. Product navigation
 
