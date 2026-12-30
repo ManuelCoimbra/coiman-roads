@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "profile_id": "aml",
+  "region": "AML",
+  "administrative_unit_label": "municipality",
+  "administrative_units": [
+    "Alcochete",
+    "Almada",
+    "Amadora",
+    "Barreiro",
+    "Cascais",
+    "Lisboa",
+    "Loures",
+    "Mafra",
+    "Moita",
+    "Montijo",
+    "Odivelas",
+    "Oeiras",
+    "Palmela",
+    "Seixal",
+    "Sesimbra",
+    "Setúbal",
+    "Sintra",
+    "Vila Franca de Xira"
+  ],
+  "categories": [
+    {
+      "id": "toilets",
+      "name": "Public toilets"
+    },
+    {
+      "id": "water_points",
+      "name": "Drinking-water points"
+    },
+    {
+      "id": "waste_recycling",
+      "name": "Waste and recycling"
+    },
+    {
+      "id": "public_wifi",
+      "name": "Public Wi-Fi"
+    },
+    {
+      "id": "benches_shelters",
+      "name": "Benches and shelters"
+    },
+    {
+      "id": "pedestrian_accessibility",
+      "name": "Pedestrian accessibility"
+    },
+    {
+      "id": "parking_mobility",
+      "name": "Parking and mobility"
+    },
+    {
+      "id": "emergency_safety",
+      "name": "Emergency and safety"
+    },
+    {
+      "id": "trees_green",
+      "name": "Trees and green infrastructure"
+    },
+    {
+      "id": "play_recreation",
+      "name": "Play and recreation"
+    },
+    {
+      "id": "public_services",
+      "name": "Public services"
+    }
+  ],
+  "register_unit_field": "municipalities",
+  "source_unit_field": "municipalities",
+  "assessment_unit_field": "municipality"
+}
