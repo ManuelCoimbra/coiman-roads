@@ -1,2 +1,2 @@
-from . import cli_main
-raise SystemExit(cli_main())
+from .cli import main
+raise SystemExit(main())
