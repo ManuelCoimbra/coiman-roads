@@ -74,6 +74,29 @@ These are source-discovery findings, not approval to acquire or reuse data. Read
 ## 4.1 Priority B detailed audit status
 
 The seven Priority B municipalities have a dedicated [municipal dataset-level audit](aml-priority-b-dataset-audit.md).
+
+- **Odivelas:** public GIS groups for roads, parking/utilities, pedestrian space, collective equipment and environmental-management facilities. EPSG:3763. DGOU/DPU/SIG attribution is not a reuse licence.
+- **Palmela:** GIS layers for taxi ranks, shelters, rail stations, traffic calming, roads, emergency access and collective equipment. EPSG:3763; road dashboard supports JSON, GeoJSON and PBF with a 2,000-record response limit. Resource-level licence unresolved.
+- **Mafra:** GeoMafra, SMOT-MM and an open-data catalogue covering equipment, environment, mobility, cartography and other municipal themes. The catalogue identifies itself as in development; individual datasets were not verified.
+- **Sintra:** public GeoSintra exposes planning, biodiversity, habitat and base-cartography layers, including roads, paths, trees, parking, rail, hydrography and toponymy. The inspected base cartography is dated December 2014; exact reuse rights remain unresolved.
+- **Barreiro:** new municipal Geoportal and named PDM equipment map categories for education, health, social services, culture, recreation and sport. Exact resource endpoints, licences and data dates remain unverified.
+- **Montijo:** municipal ArcGIS services expose 1:2,000 cartography and PDM layers for roads, parking, green/leisure areas and equipment. EPSG:3763, GeoJSON support and a 1,000-record response limit were identified. SIG/CMM attribution is not a reuse licence.
+- **Alcochete:** public Geocortex viewer provides location plans, topographic cartography, orthophotos and cadastral information. Separate municipal pages identify water, waste, beaches, sports and public services, but reusable amenity datasets were not established.
+
+The detailed audit distinguishes service inspection from portal discovery and records historic, planning-only, internal and operational data limitations. No datasets were downloaded or bulk queried.
+
+## 4.2 Priority C detailed audit status
+
+The six Priority C municipalities have a dedicated [municipal dataset-level audit](aml-priority-c-dataset-audit.md).
+
+- **Oeiras:** extensive open-data catalogue, including CC BY 4.0 and CC0 records, GeoJSON/WFS resources, green spaces, play equipment, kiosks, waste equipment, hydrography and municipal works. Source-data dates and resource metadata remain uneven.
+- **Amadora:** public GeoPortal and Atlas for equipment, services, cultural heritage, green spaces and cartography. Main 1:2,000 base derives from a 2009 survey and was homologated in 2012/2013. Several open-data records date to 2018.
+- **Vila Franca de Xira:** 2025 municipal report confirms a georeferenced tree inventory of 32,256 urban trees, plus municipal furniture and recreation/playground inventories integrated into ArcGIS Online. Public sharing and reuse rights remain unverified.
+- **Sesimbra:** public geoSesimbra provides base cartography, toponymy, POIs and territorial plans. Detailed GIS layers and monthly update cadence found in 2015 records are treated as historical, not current guarantees.
+- **Setúbal:** municipal GeoPortal covers cartography, orthophotography, POIs and PDM/PMOT. A 2019 source describes a georeferenced green-heritage inventory; current availability and rights need verification.
+- **Moita:** City as a Platform and municipal GIS infrastructure identified. 2022 topographic vector cartography has documented DGT homologation, EPSG:3763, planimetric RMSE 0.30 m, altimetric RMSE 0.40 m and thematic accuracy of at least 95%. Public reuse rights remain unverified.
+
+
 ## 5. Amenity coverage matrix
 
 For each municipality, assess these categories independently. Use **verified dataset**, **service layer found**, **portal only**, **not found**, or **not assessed**. “Not found” means the search did not identify a source; it does not mean the facility does not exist.
