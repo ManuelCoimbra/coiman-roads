@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "dataset_id": "synthetic-invalid-fixture",
+  "features": [{
+    "id": "synthetic-feature-bad-ring",
+    "geometry": {"type": "Polygon", "coordinates": [[[-9.14, 38.72], [-9.13, 38.72], [-9.13, 38.73], [-9.14, 38.73]]]},
+    "geometry_metadata": {
+      "purpose": "display", "crs": "OGC:CRS84", "positional_accuracy_m": 1.0,
+      "source_ref": "synthetic-source", "capture_method": "synthetic_fixture",
+      "observed_at": "2026-01-01T12:00:00Z", "verification_status": "unverified"
+    },
+    "properties": {}
+  }]
+}

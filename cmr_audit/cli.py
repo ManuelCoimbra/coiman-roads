@@ -9,6 +9,7 @@ from .models import AuditResult, Finding
 from .documentation import run_documentation_check
 from .context import ContextPlanError, build_context_plan, build_handover, render_handover
 from .requirements import TraceabilityError, load_manifest as load_requirements_manifest, trace as trace_requirements
+from .data_quality import DataQualityError, validate_files as validate_data_files
 
 
 def main(argv=None):
@@ -60,6 +61,13 @@ def main(argv=None):
     trace.add_argument("--manifest", required=True, help="Path to a version 1 traceability register")
     trace.add_argument("--scope", required=True, help="Parent ID, task ID or 'all'")
     trace.add_argument("--format", choices=("text", "json"), default="text")
+
+    data_tools = sub.add_parser("data", help="Structured data and geospatial quality checks")
+    data_commands = data_tools.add_subparsers(dest="data_command", required=True)
+    data_validate = data_commands.add_parser("validate", help="Validate a local feature collection")
+    data_validate.add_argument("--schema", required=True)
+    data_validate.add_argument("--input", required=True)
+    data_validate.add_argument("--format", choices=("text", "json"), default="text")
 
     args = parser.parse_args(argv)
     if args.toolkit == "research":
@@ -142,6 +150,21 @@ def main(argv=None):
             return 0
         except ContextPlanError as exc:
             parser.error(str(exc))
+    if args.toolkit == "data":
+        try:
+            result = validate_data_files(args.schema, args.input)
+        except DataQualityError as exc:
+            parser.error(str(exc))
+        if args.format == "json":
+            print(render_json(result), end="")
+        else:
+            print("Dataset: " + str(result.summary.get("dataset_id")))
+            print("Features checked: " + str(result.summary.get("features", 0)))
+            print("Geometry types: " + str(result.summary.get("geometry_types", {})))
+            for finding in result.findings:
+                print(f"{finding.severity.upper()}: {finding.code} [{finding.location}]: {finding.message}")
+            print(result.summary["geometry_validation"])
+        return 1 if result.errors else 0
     if args.toolkit == "requirements":
         try:
             data = load_requirements_manifest(args.manifest)

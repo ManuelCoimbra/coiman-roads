@@ -12,4 +12,5 @@ from .research import (
 from .documentation import check_conflict_candidates, check_ownership, run_documentation_check
 from .context import ContextPlanError, build_context_plan, build_handover, render_handover
 from .requirements import TraceabilityError, load_manifest, trace
+from .data_quality import DataQualityError, load_schema, validate_collection, validate_files
 from .cli import main as cli_main
