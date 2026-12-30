@@ -112,6 +112,14 @@ def build_context_plan(task: str, guide_name: str, route: str,
         {"path": (Path(GUIDE_DIRECTORY) / guide_name).as_posix(), "reason": "Selected focused task guide."},
     ]
     required.extend({"path": item["path"], "reason": f"Start with: {item['label']}."} for item in required_links)
+    required_by_path = {}
+    duplicate_paths = list(duplicate_required + duplicate_optional)
+    for item in required:
+        if item["path"] in required_by_path:
+            duplicate_paths.append(item["path"])
+        else:
+            required_by_path[item["path"]] = item
+    required = list(required_by_path.values())
     optional = [
         {"path": item["path"], "reason": f"Add when needed: {item['label']}.", "selected": item["path"] in selected_optional}
         for item in optional_links
@@ -131,8 +139,12 @@ def build_context_plan(task: str, guide_name: str, route: str,
         total_chars += size
         documents.append({**item, "exists": True, "characters": size})
     selected_optional_docs = []
+    required_paths = {item["path"] for item in required}
     for item in optional:
         if not item["selected"]:
+            continue
+        if item["path"] in required_paths:
+            duplicate_paths.append(item["path"])
             continue
         path = ROOT / item["path"]
         if not path.is_file():
@@ -152,7 +164,7 @@ def build_context_plan(task: str, guide_name: str, route: str,
         "required_documents": documents,
         "optional_dependencies": optional,
         "selected_optional_documents": selected_optional_docs,
-        "duplicate_paths_removed": sorted(set(duplicate_required + duplicate_optional)),
+        "duplicate_paths_removed": sorted(set(duplicate_paths)),
         "excluded_by_default": [
             "Other task guides.",
             "Optional dependencies not explicitly selected.",
