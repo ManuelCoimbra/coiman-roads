@@ -16,6 +16,7 @@ For model selection, effort, escalation and handovers, see [Claude Code Model an
 ## Shared change rules
 
 - Keep one canonical owner for each requirement. Link to it instead of copying detail.
+- Give every task row exactly one canonical document in `Start with`. Put alternatives and supporting specifications in `Add when needed`, and split distinct tasks into separate rows.
 - Treat indexes as navigation layers. Load only the relevant child specification.
 - Keep compatibility files as short pointers. Update inbound links and the canonical documentation index when files move or split.
 - Preserve requirement meaning, approval status, legal conditions, provenance and safety constraints.
