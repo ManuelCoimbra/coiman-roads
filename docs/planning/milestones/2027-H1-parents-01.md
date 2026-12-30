@@ -52,8 +52,8 @@ This file contains 50 detailed tasks across 5 parent milestones. It is part of t
 | ID | Task | Completion evidence |
 |---|---|---|
 | CMR-0031 | **Define geographic extent.** Specify the test area, boundary, scale range, feature classes and excluded geography | A versioned extent and feature-scope file is reviewed. |
-| CMR-0032 | **Audit geographic sources.** Inventory road, boundary, address, building and place sources relevant to | Source records include licence, positional accuracy, update frequency and coverage. |
-| CMR-0033 | **Check geometry integrity.** Profile coordinate reference systems, invalid shapes, duplicate features and positional anomalies in | A reproducible geometry report quantifies defects and rejected features. |
+| CMR-0032 | **Audit geographic sources.** Inventory road, boundary, address, building and place sources | Source records include licence, positional accuracy, update frequency and coverage. |
+| CMR-0033 | **Check geometry integrity.** Profile coordinate reference systems, invalid shapes, duplicate features and positional anomalies | A reproducible geometry report quantifies defects and rejected features. |
 | CMR-0034 | **Model spatial relationships.** Define identifiers, topology, grade separation, direction, access and temporal validity | Representative entities and relationships pass schema and topology checks. |
 | CMR-0035 | **Prototype map presentation.** Prototype MapLibre rendering, labels, symbols, layer order and interaction | A bounded prototype renders the sample data at agreed scales and devices. |
 | CMR-0036 | **Build approved pipeline.** If approved, implement the CMR-owned ingestion, validation and tile pipeline | A repeatable non-production pipeline creates versioned outputs from authorised inputs. |
@@ -66,13 +66,13 @@ This file contains 50 detailed tasks across 5 parent milestones. It is part of t
 
 | ID | Task | Completion evidence |
 |---|---|---|
-| CMR-0041 | **Define the data slice.** Specify the entities, fields, relationships, geography and time range covered by | A versioned data-scope definition names required and excluded records. |
+| CMR-0041 | **Define the data slice.** Specify the entities, fields, relationships, geography and time range | A versioned data-scope definition names required and excluded records. |
 | CMR-0042 | **Inventory candidate sources.** List candidate publishers, datasets, formats, geographic coverage and update frequency | A source inventory records authoritative URLs and retrieval dates. |
 | CMR-0043 | **Check reuse rights.** Review licence, attribution, redistribution, derivative-work and commercial-use terms | Each source has a documented rights decision or is marked unusable pending review. |
-| CMR-0044 | **Profile sample data.** Inspect representative samples for completeness, accuracy, duplicates, encoding, geometry and temporal gaps in | A reproducible profiling report includes counts, defects and sample limitations. |
+| CMR-0044 | **Profile sample data.** Inspect representative samples for completeness, accuracy, duplicates, encoding, geometry and temporal gaps | A reproducible profiling report includes counts, defects and sample limitations. |
 | CMR-0045 | **Define canonical mapping.** Map source fields and identifiers to the CMR canonical model | A field-mapping specification covers transformations, nulls and rejected values. |
 | CMR-0046 | **Build a controlled import prototype.** If approved, create a repeatable non-production import, retaining source and transformation provenance. | A sample import can be repeated and produces the same validated output. |
-| CMR-0047 | **Validate records.** Run schema, identifier, relationship, geometry and date checks on | Validation output lists pass rates, rejected records and actionable defect examples. |
+| CMR-0047 | **Validate records.** Run schema, identifier, relationship, geometry and date checks | Validation output lists pass rates, rejected records and actionable defect examples. |
 | CMR-0048 | **Test change handling.** Test additions, corrections, removals and superseded facts affecting | A change test demonstrates traceability from source revision to resulting CMR record. |
-| CMR-0049 | **Document uncertainty.** Record missing, disputed, inferred, stale and low-confidence information in | Uncertainty states are explicit and cannot be mistaken for verified facts. |
+| CMR-0049 | **Document uncertainty.** Record missing, disputed, inferred, stale and low-confidence information | Uncertainty states are explicit and cannot be mistaken for verified facts. |
 | CMR-0050 | **Review publication readiness.** Assess whether the validated dataset meets its intended use and publication boundary. | A signed review records coverage, known gaps, rights and release recommendation. |
