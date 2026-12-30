@@ -119,6 +119,25 @@ class LisboaSourceValidationTests(unittest.TestCase):
         self.assertFalse(any(item.code == "source.geometry.coordinates.range" for item in result.findings))
         self.assertEqual(data["features"][0]["geometry"]["coordinates"], [25000000, 30000000])
 
+    def test_malformed_identifiers_report_findings_without_crashing(self):
+        data = self.load_fixture("lisboa-automatic-toilets.valid.json")
+        data["source_records"][0]["record_id"] = ["bad"]
+        data["features"][0]["id"] = ["bad"]
+        result = validate_source_document(data, self.schema)
+        codes = [item.code for item in result.errors]
+        self.assertIn("source.provenance.id.invalid", codes)
+        self.assertIn("source.feature.id.invalid", codes)
+
+    def test_missing_provenance_records_have_distinct_finding_ids(self):
+        data = self.load_fixture("lisboa-playgrounds.valid.json")
+        data["source_records"] = [
+            item for item in data["source_records"] if item["record_type"] == "catalogue_resource"
+        ]
+        result = validate_source_document(data, self.schema)
+        findings = [item for item in result.errors if item.code == "source.provenance.type.missing"]
+        self.assertEqual(len(findings), 2)
+        self.assertEqual(len({item.finding_id for item in findings}), 2)
+
     def test_missing_catalogue_resource_record_is_rejected(self):
         data = self.load_fixture("lisboa-playgrounds.valid.json")
         data["source_records"] = [
