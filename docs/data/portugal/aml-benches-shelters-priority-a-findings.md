@@ -29,8 +29,8 @@
 
 - The municipal Ecoparque de São João da Talha page identifies garden benches at a public park with a picnic area, playground, sports court and fitness circuit.
 - The 2017 Parque Adão Barata refurbishment included new and replacement urban furniture, explicitly including benches.
-- Loures's 2019 Mobility and Transport Plan recommends shelters at bus stops and rest furniture where possible. This is a planning recommendation, not proof that all stops have shelters.
-- Sources: [Ecoparque de São João da Talha](https://cm-loures.pt/AreaConteudo.aspx?DisplayId=999), [Parque Adão Barata refurbishment](https://www.cm-loures.pt/noticia.aspx?displayid=3302), [Mobility and Transport Plan](https://www.cm-odivelas.pt/cmodivelas/uploads/document/file/7855/fase_iii___volume_ii.pdf#page=93) (this URL is an Odivelas plan; use Loures sources only for Loures assets).
+- The reviewed sources do not establish a complete Loures bench or bus-shelter inventory. TML's AML-wide stop-intervention collection is a separate regional discovery lead.
+- Sources: [Ecoparque de São João da Talha](https://cm-loures.pt/AreaConteudo.aspx?DisplayId=999), [Parque Adão Barata refurbishment](https://www.cm-loures.pt/noticia.aspx?displayid=3302).
 
 ## Seixal — P
 
