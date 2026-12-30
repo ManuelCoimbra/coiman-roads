@@ -127,11 +127,8 @@ def validate_source_document(data, schema):
             if survey_date is not None and not _valid_date(survey_date):
                 findings.append(_finding("source.feature_survey_date.invalid", "error",
                     "feature_survey_date must be an ISO date or null.", location))
-            if edit_date is not None and survey_date == edit_date:
-                findings.append(_finding("source.temporal.fields.conflated", "error",
-                    "Service edit date and feature survey date must be recorded independently.", location))
 
-    for required_type in ("catalogue_dataset", "service_layer"):
+    for required_type in ("catalogue_dataset", "catalogue_resource", "service_layer"):
         if required_type not in record_types:
             findings.append(_finding("source.provenance.type.missing", "error",
                 f"Missing distinct {required_type} provenance record.", "source_records"))
