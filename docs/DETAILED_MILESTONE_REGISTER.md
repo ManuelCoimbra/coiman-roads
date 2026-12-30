@@ -15,8 +15,9 @@ All detailed tasks inherit the target window, workstream and expected outcome fr
 
 - Follow upstream dependencies and approval gates in [the strategic roadmap](ROADMAP.md).
 - Verify source rights before using source data.
-- Obtain separate, explicit project-owner approval before implementation, external integration, data acquisition, pilot activity or release.
-- Task completion, milestone completion and documentation approval do not grant those permissions.
+- Runnable prototypes and application implementation may proceed only under the conditional approval and gates in [Supervised Development Workflow](SUPERVISED_DEVELOPMENT_WORKFLOW.md). Each task must satisfy its applicable scope, acceptance and dependency requirements.
+- Obtain separate, explicit project-owner approval before external integration, real data acquisition, provider contact, paid services, sensitive-data processing, pilot activity, deployment or release.
+- Task completion, milestone completion and documentation approval do not grant those separate permissions.
 - Preserve source provenance, legal effective dates, privacy boundaries, quality requirements and safety constraints.
 
 Parent target windows are estimates, not commitments. The parent schedule may be revised through an owner-reviewed roadmap update. Preserve all original task identifiers when tasks are moved, split, repeated or withdrawn.
