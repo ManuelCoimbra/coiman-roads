@@ -64,6 +64,17 @@ class ContextPlannerTests(unittest.TestCase):
         paths = {item["path"] for item in result.summary["required_documents"]}
         self.assertIn("docs/data/portugal/aml-municipal-category-coverage-matrix.md", paths)
         self.assertGreater(result.summary["selected_characters"], 0)
+        optional_path = "docs/data/portugal/aml-municipal-source-inventory.md"
+        self.assertEqual(result.summary["optional_dependencies"][0]["path"], optional_path)
+        self.assertFalse(result.summary["optional_dependencies"][0]["selected"])
+        selected = context.build_context_plan(
+            "Compare AML municipality coverage",
+            "data-and-research.md",
+            "AML municipal source comparison and amenity coverage",
+            [optional_path],
+        )
+        self.assertEqual(selected.errors, [])
+        self.assertEqual(selected.summary["selected_optional_documents"][0]["path"], optional_path)
 
     def test_optional_document_is_loaded_only_when_explicitly_selected(self):
         with tempfile.TemporaryDirectory() as tmp:
