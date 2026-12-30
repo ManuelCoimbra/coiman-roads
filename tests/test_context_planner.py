@@ -54,6 +54,17 @@ class ContextPlannerTests(unittest.TestCase):
             self.assertTrue(result.summary["expected_outputs"])
             self.assertEqual(result.summary["missing_information"], [])
 
+    def test_real_task_guide_route_resolves_canonical_aml_matrix(self):
+        result = context.build_context_plan(
+            "Compare AML municipality coverage",
+            "data-and-research.md",
+            "AML municipal source comparison and amenity coverage",
+        )
+        self.assertEqual(result.errors, [])
+        paths = {item["path"] for item in result.summary["required_documents"]}
+        self.assertIn("data/portugal/aml-municipal-category-coverage-matrix.md", paths)
+        self.assertGreater(result.summary["selected_characters"], 0)
+
     def test_optional_document_is_loaded_only_when_explicitly_selected(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
