@@ -103,7 +103,7 @@ A technically queryable GIS endpoint remains at **rights unknown** until the exa
 
 ## 5. Recommended validation sequence
 
-1. Prepare synthetic-only validation contracts for Lisboa toilet, playground and fire schemas. Keep service linkage and feature-date gaps explicit. Confirm Cascais attribution wording separately.
+1. Review the [synthetic-only Lisboa validation proposal](aml-lisboa-source-validation-proposal.md). Keep service linkage and feature-date gaps explicit. Confirm Cascais attribution separately.
 2. Reconcile Cascais DAE, sports and health resource timestamps with feature-date evidence. Continue metadata review of parking. Keep provider ownership, installed status and facility type explicit.
 3. Resolve whether the Oeiras CC BY 4.0 records have actual resource distributions. Stop if the catalogue has no usable resource or no adequate temporal metadata.
 4. Inspect published metadata for Seixal and Loures layer IDs, rights and freshness. Do not issue bulk queries.
