@@ -20,10 +20,12 @@ Do not count toilets reserved for staff, private premises or customers-only faci
 
 ## 2. Regional result
 
-The initial official-source pass found category-specific evidence in **16 of 18 municipalities**:
+The initial official-source pass found category-related evidence in **16 of 18 municipalities**, with different evidence strengths:
 
 - One municipality has an exact public-toilet dataset record: Lisboa.
-- Thirteen have official municipal or public-sector sources identifying public toilets or visitor-facing sanitary facilities.
+- Eleven have official sources identifying existing public toilets or visitor-facing sanitary facilities.
+- One has a conditional venue facility whose unrestricted public access is unverified: Loures.
+- One has a strategic policy reference calling for improved access, but no existing facility locations: Odivelas.
 - Two have historical official evidence whose current operational status is unresolved: Barreiro and Vila Franca de Xira.
 - No sufficiently specific public-toilet source was identified in the reviewed material for Montijo or Oeiras.
 
