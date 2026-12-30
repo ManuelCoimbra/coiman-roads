@@ -6,7 +6,7 @@
 
 The proposed NAS would provide shared storage and selected services for Coiman Roads (CMR), with the possibility of offering a limited amount of storage to trusted members of the Portuguese mapping community.
 
-The system is expected to operate unattended for extended periods at an owner-managed residential location in Portugal. The owner may be away from the property for several days and must be able to monitor and administer ordinary operations remotely.
+The system is expected to operate unattended for extended periods at an owner-managed residential location. The owner may be away from the property for several days and must be able to monitor and administer ordinary operations remotely.
 
 The NAS is a proposed shared storage and service platform. It does not automatically replace the existing development laptop or become a general-purpose geospatial compute server. Benchmark representative PostgreSQL/PostGIS, ingestion, validation, tile and routing workloads before assigning it processing responsibilities.
 
