@@ -24,6 +24,8 @@ on:
       - "*.md"
       - "scripts/check_docs.py"
       - "scripts/research_audit.py"
+      - "cmr_audit/**"
+      - "config/audit/**"
       - "scripts/validate_sources.py"
       - "scripts/check_coverage.py"
       - "scripts/generate_matrix.py"
