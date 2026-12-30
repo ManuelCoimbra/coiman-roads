@@ -8,6 +8,7 @@ class Finding:
     severity: str
     message: str
     location: str | None = None
+    finding_id: str | None = None
 
 @dataclass
 class AuditResult:
