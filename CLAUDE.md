@@ -12,7 +12,8 @@ Use canonical owners. Follow dependencies only when the task crosses them. Index
 
 ## Non-negotiable rules
 - Preserve provenance, licences, attribution and redistribution restrictions. Public availability is not reuse permission.
-- Do not acquire or publish data, contact providers or automate collection without explicit approval.
+- Research public sources within their terms. Do not ingest, store, publish or automate collection of datasets before source/licence review and explicit approval.
+- Keep source-readiness separate from provider-contact status. Do not contact providers without explicit approval.
 - Treat legal, toll, access and vehicle rules as jurisdiction-specific, versioned and date-effective. Prefer primary sources and record uncertainty.
 - Never invent coverage, freshness, availability, legal status or operational capability. Distinguish verified, provisional, disputed, stale, unavailable and unknown.
 - Navigation requires validated topology and reliable data. Instructions must remain safe and unambiguous.
