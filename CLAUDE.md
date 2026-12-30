@@ -34,7 +34,7 @@ Use canonical owners. Follow dependencies only when the task crosses them. Index
 - Never automatically delete user files, source data, accepted datasets, backups or uncommitted changes. Do not assume NAS, cloud storage, paid services or new hardware are available. Obtain explicit approval before purchases, deployment, uploads, external storage or community access.
 
 ## Approval authority
-Before scope approval, limit work to proposals, research, annotated analysis, mockups and non-executable examples. Do not create runnable prototypes or change application/runtime code. Obtain separate explicit approval for the exact implementation scope, data acquisition, provider contact, external integrations, paid services, public pilots, legal claims and releases. Roadmap dates are estimates, not commitments or release authorisation.
+The project owner has granted conditional approval for runnable prototypes and application implementation when the gates in [Supervised Development Workflow](docs/SUPERVISED_DEVELOPMENT_WORKFLOW.md) are met. Before those gates are met, limit work to proposals, research, annotated analysis, mockups and non-executable examples. This is not blanket approval for data acquisition, provider contact, external integrations, paid services, sensitive data processing, deployment, public pilots, legal claims or releases. Those activities retain separate explicit approval gates. Roadmap dates are estimates, not commitments or release authorisation.
 
 ## Working method
 1. Check the canonical owner and existing scope.
