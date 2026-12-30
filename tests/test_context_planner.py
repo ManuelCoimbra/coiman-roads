@@ -50,6 +50,9 @@ class ContextPlannerTests(unittest.TestCase):
             ))
             self.assertIsNone(result.summary["estimated_tokens"])
             self.assertFalse(result.summary["optional_dependencies"][0]["selected"])
+            self.assertIn("Explicit guide", result.summary["classification_confidence"])
+            self.assertTrue(result.summary["expected_outputs"])
+            self.assertEqual(result.summary["missing_information"], [])
 
     def test_optional_document_is_loaded_only_when_explicitly_selected(self):
         with tempfile.TemporaryDirectory() as tmp:
