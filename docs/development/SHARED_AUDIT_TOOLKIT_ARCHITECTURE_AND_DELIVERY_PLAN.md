@@ -177,7 +177,7 @@ Use one discoverable entry point:
 
 ```bash
 python -m cmr_audit --help
-python -m cmr_audit docs check --changed-only --base origin/main
+python -m cmr_audit documentation check --changed-only --base origin/main
 python -m cmr_audit research validate --profile aml
 python -m cmr_audit research coverage --profile aml
 python -m cmr_audit data validate --schema <schema> --input <fixture>
