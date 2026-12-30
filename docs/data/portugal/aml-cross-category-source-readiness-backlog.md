@@ -144,7 +144,7 @@ The [GeoJSON resource metadata](https://dadosabertos.cascais.pt/en_AU/dataset/ge
 - Format GeoJSON, reported size 164.1 KiB.
 - Resource state active, URL type upload, datastore active false, views available.
 
-The [GeoPackage resource metadata](https://dadosabertos.cascais.pt/en_AU/dataset/geocascais-bebedouro/resource/3dc0e949-a16f-4a2b-be60-448a83d54bb8) reports ID `3dc0e949-a16f-4a2b-be60-448a83d54bb8`, size 204 KiB, datastore active false and no views. The resource pages link to a generic Creative Commons Attribution declaration, not a specific version or complete attribution statement.
+The [GeoPackage resource metadata](https://dadosabertos.cascais.pt/en_AU/dataset/geocascais-bebedouro/resource/3dc0e949-a16f-4a2b-be60-448a83d54bb8) reports ID `3dc0e949-a16f-4a2b-be60-448a83d54bb8`, size 204 KiB, datastore active false and no views. The linked [Open Definition CC-BY entry](https://opendefinition.org/licenses/cc-by/) identifies CC BY 4.0 for data. The resource pages do not provide a complete dataset-specific attribution statement or any additional conditions.
 
 **Assessment:** rights Partial; resource metadata Partial; temporal quality Partial; spatial reference declared but not independently checked against file contents; schema Unknown; completeness Unknown. The 30 December resource update is not a feature survey date. The record is a strong candidate for a separately approved technical validation, not yet validated for use.
 
