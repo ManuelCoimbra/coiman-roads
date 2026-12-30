@@ -84,13 +84,13 @@ These national layers are useful for legally classified heritage and protection 
 
 1. **Two exact dataset records** were identified: Lisboa and Oeiras. Their licence labels differ, and both still require resource-level technical checks.
 2. **Six municipal GIS/service leads** were identified: Almada, Loures, Montijo, Odivelas, Sintra and Vila Franca de Xira. Public visibility and reuse rights differ; a service directory is not an open-data licence.
-3. **Five municipalities have official category or programme evidence** without a verified reusable tree resource: Alcochete, Amadora, Barreiro, Cascais and Palmela.
+3. **Six municipalities have official category or programme evidence** without a verified reusable tree resource: Alcochete, Amadora, Barreiro, Cascais, Palmela and Seixal.
 4. **Four municipalities have historical or planning evidence** that requires current verification: Mafra, Moita, Seixal and Setúbal.
 5. **Sesimbra remains unassessed** for this category.
 6. Tree inventory progress and publication status must be rechecked where a municipality announced a target completion date in 2026.
 7. Park and green-space boundaries, individual trees, tree rows, woodlands, protected habitats and classified heritage require distinct feature types and semantics.
 
-The evidence codes are a discovery summary, not a ranking of municipal environmental quality or tree coverage. The 18 municipalities have not been compared using a common tree-count denominator or a consistent definition of urban green space.
+The evidence groups overlap for Seixal, which has both programme evidence and an unresolved inventory timeline. The evidence codes are a discovery summary, not a ranking of municipal environmental quality or tree coverage. The 18 municipalities have not been compared using a common tree-count denominator or a consistent definition of urban green space.
 
 ## 6. Follow-up priorities
 
