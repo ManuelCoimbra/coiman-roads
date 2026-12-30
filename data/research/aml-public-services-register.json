@@ -1,0 +1,801 @@
+{
+  "schema_version": 1,
+  "region": "AML",
+  "municipalities": [
+    "Alcochete",
+    "Almada",
+    "Amadora",
+    "Barreiro",
+    "Cascais",
+    "Lisboa",
+    "Loures",
+    "Mafra",
+    "Moita",
+    "Montijo",
+    "Odivelas",
+    "Oeiras",
+    "Palmela",
+    "Seixal",
+    "Sesimbra",
+    "Setúbal",
+    "Sintra",
+    "Vila Franca de Xira"
+  ],
+  "categories": [
+    {
+      "id": "toilets",
+      "name": "Public toilets"
+    },
+    {
+      "id": "water_points",
+      "name": "Drinking-water points"
+    },
+    {
+      "id": "waste_recycling",
+      "name": "Waste and recycling"
+    },
+    {
+      "id": "public_wifi",
+      "name": "Public Wi-Fi"
+    },
+    {
+      "id": "benches_shelters",
+      "name": "Benches and shelters"
+    },
+    {
+      "id": "pedestrian_accessibility",
+      "name": "Pedestrian accessibility"
+    },
+    {
+      "id": "parking_mobility",
+      "name": "Parking and mobility"
+    },
+    {
+      "id": "emergency_safety",
+      "name": "Emergency and safety"
+    },
+    {
+      "id": "trees_green",
+      "name": "Trees and green infrastructure"
+    },
+    {
+      "id": "play_recreation",
+      "name": "Play and recreation"
+    },
+    {
+      "id": "public_services",
+      "name": "Public services"
+    }
+  ],
+  "sources": [
+    {
+      "id": "aml-public-library-network",
+      "title": "Rede de Bibliotecas Públicas da Área Metropolitana de Lisboa",
+      "publisher": "Área Metropolitana de Lisboa / 18 municipalities / DGLAB",
+      "url": "https://www.aml.pt/iniciativas/rede-de-bibliotecas-publicas-da-aml/",
+      "municipalities": [
+        "Alcochete",
+        "Almada",
+        "Amadora",
+        "Barreiro",
+        "Cascais",
+        "Lisboa",
+        "Loures",
+        "Mafra",
+        "Moita",
+        "Montijo",
+        "Odivelas",
+        "Oeiras",
+        "Palmela",
+        "Seixal",
+        "Sesimbra",
+        "Setúbal",
+        "Sintra",
+        "Vila Franca de Xira"
+      ],
+      "categories": [
+        "public_services"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Official regional network covers public libraries in all 18 municipalities. A shared catalogue aggregator searches holdings across the network. The page records 512 PRR-funded user computers deployed in libraries in 16 municipalities. This is a service network and discovery route, not a geocoded branch inventory or reuse licence.",
+      "resource_id": "18-municipality public-library network and integrated catalogue aggregator"
+    },
+    {
+      "id": "alcochete-municipal-services",
+      "title": "Municipal contacts and public-facing services",
+      "publisher": "Câmara Municipal de Alcochete",
+      "url": "https://www.cm-alcochete.pt/Detalhe/m-localizacao-e-contactos",
+      "municipalities": [
+        "Alcochete"
+      ],
+      "categories": [
+        "public_services"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Lists municipal divisions and public-facing contacts including social development, culture and the municipal library. No dedicated Espaço Cidadão location was confirmed on the canonical municipal site in this pass."
+    },
+    {
+      "id": "almada-citizen-centre",
+      "title": "Espaço Cidadão de Almada",
+      "publisher": "Agência para a Modernização Administrativa / gov.pt",
+      "url": "https://www.gov.pt/locais-de-atendimento/espaco-cidadao-de-almada",
+      "municipalities": [
+        "Almada"
+      ],
+      "categories": [
+        "public_services"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Official service-location record gives address and weekday hours. The page was updated 6 November 2026. A second Espaço Cidadão is listed at Cacilhas; the search result set is not a complete municipal service-location inventory."
+    },
+    {
+      "id": "amadora-citizen-centre",
+      "title": "Espaço Cidadão da Amadora",
+      "publisher": "Agência para a Modernização Administrativa / gov.pt",
+      "url": "https://www.gov.pt/locais-de-atendimento/espaco-cidadao-da-amadora",
+      "municipalities": [
+        "Amadora"
+      ],
+      "categories": [
+        "public_services"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Official location record gives address, opening hours and a range of central-government services. Updated 6 November 2026. A separate Mina de Água location is also listed."
+    },
+    {
+      "id": "barreiro-citizen-shop",
+      "title": "Loja de Cidadão do Barreiro",
+      "publisher": "Agência para a Modernização Administrativa / gov.pt",
+      "url": "https://www.gov.pt/locais-de-atendimento/loja-de-cidadao-do-barreiro",
+      "municipalities": [
+        "Barreiro"
+      ],
+      "categories": [
+        "public_services"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Official location record identifies municipal, tax, registry, transport and Espaço Cidadão counters, with opening hours. Updated 30 October 2026. Individual counter schedules differ."
+    },
+    {
+      "id": "cascais-citizen-shop",
+      "title": "Loja de Cidadão de Cascais and Espaço Cidadão",
+      "publisher": "Agência para a Modernização Administrativa / gov.pt",
+      "url": "https://www.gov.pt/locais-de-atendimento/loja-de-cidadao-de-cascais",
+      "municipalities": [
+        "Cascais"
+      ],
+      "categories": [
+        "public_services"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Official location record identifies municipal, Social Security and Espaço Cidadão counters. Updated 30 October 2026. Counter-specific hours and service availability differ."
+    },
+    {
+      "id": "cascais-health-facilities",
+      "title": "Equipamentos Saúde",
+      "publisher": "Câmara Municipal de Cascais / GeoCascais",
+      "url": "https://dadosabertos.cascais.pt/pt_BR/dataset/geocascais-equipamentosaude",
+      "municipalities": [
+        "Cascais"
+      ],
+      "categories": [
+        "public_services"
+      ],
+      "source_type": "dataset",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "open",
+        "name": "Creative Commons Attribution (version not specified)"
+      },
+      "operational_status": "unknown",
+      "limitations": "Exact municipal health-facility dataset record with GeoPackage, Shapefile, DXF, KML, CSV, JSON and GeoJSON resources; WGS84 EPSG:4326 and Creative Commons Attribution declaration. The dataset may include different facility/provider types; public ownership, current operation, completeness and exact licence version require field-level verification.",
+      "resource_id": "GeoCascais Equipamentos Saúde dataset",
+      "crs": "WGS84 / EPSG:4326 as declared"
+    },
+    {
+      "id": "lisboa-citizen-centre",
+      "title": "Espaço Cidadão da Loja de Cidadão do Saldanha",
+      "publisher": "Agência para a Modernização Administrativa / gov.pt",
+      "url": "https://www.gov.pt/locais-de-atendimento/espaco-cidadao-da-loja-de-cidadao-do-saldanha",
+      "municipalities": [
+        "Lisboa"
+      ],
+      "categories": [
+        "public_services"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Official location record identifies multiple central-government counters and service hours. Updated 6 November 2026. This is one of several citizen-service locations in the municipality."
+    },
+    {
+      "id": "loures-citizen-centre",
+      "title": "Espaço Cidadão de Loures, LoureShopping",
+      "publisher": "Agência para a Modernização Administrativa / gov.pt",
+      "url": "https://www.gov.pt/locais-de-atendimento/espaco-cidadao-de-loures-loureshopping",
+      "municipalities": [
+        "Loures"
+      ],
+      "categories": [
+        "public_services"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Official location record gives address and hours, including weekend service. Updated 6 November 2026. Other local public-service counters may exist."
+    },
+    {
+      "id": "loures-public-equipment-gis",
+      "title": "Municipal public-equipment GIS service",
+      "publisher": "Câmara Municipal de Loures",
+      "url": "https://geo.cm-loures.pt/arcgis/rest/services/",
+      "municipalities": [
+        "Loures"
+      ],
+      "categories": [
+        "public_services"
+      ],
+      "source_type": "service",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Prior municipal GIS audit identified layers for municipal administration, social support, culture/leisure, education, health and other public facilities. Layer-specific feature dates and reuse terms remain unresolved.",
+      "resource_id": "Publica/Equipamentos_WMS ArcGIS REST service and facility layers",
+      "crs": "EPSG:3763 as recorded in Priority A audit"
+    },
+    {
+      "id": "mafra-citizen-shop",
+      "title": "Espaço Cidadão da Loja de Cidadão de Mafra",
+      "publisher": "Agência para a Modernização Administrativa / gov.pt",
+      "url": "https://www.gov.pt/locais-de-atendimento/espaco-cidadao-da-loja-de-cidadao-de-mafra",
+      "municipalities": [
+        "Mafra"
+      ],
+      "categories": [
+        "public_services"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Official location record identifies municipal, tax and Social Security counters with different service hours. Updated 6 November 2026. Additional Espaço Cidadão locations are listed in Malveira, Ericeira and Encarnação."
+    },
+    {
+      "id": "moita-citizen-centre",
+      "title": "Espaço Cidadão da Moita",
+      "publisher": "Agência para a Modernização Administrativa / gov.pt",
+      "url": "https://www.gov.pt/locais-de-atendimento/espaco-cidadao-da-moita",
+      "municipalities": [
+        "Moita"
+      ],
+      "categories": [
+        "public_services"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Official location record gives address and weekday hours. Updated 6 November 2026. Payment-related services close earlier than general service."
+    },
+    {
+      "id": "montijo-canha-citizen-centre",
+      "title": "Espaço Cidadão de Canha",
+      "publisher": "Agência para a Modernização Administrativa / gov.pt",
+      "url": "https://www.gov.pt/locais-de-atendimento/espaco-cidadao-de-canha",
+      "municipalities": [
+        "Montijo"
+      ],
+      "categories": [
+        "public_services"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Official location record confirms a service point in Canha with weekday hours and a range of central-government services. Updated 24 August 2026. This is not a municipal-wide location inventory."
+    },
+    {
+      "id": "odivelas-citizen-shop",
+      "title": "Loja de Cidadão de Odivelas and Espaço Cidadão",
+      "publisher": "Agência para a Modernização Administrativa / gov.pt",
+      "url": "https://www.gov.pt/locais-de-atendimento/espaco-cidadao-da-loja-de-cidadao-de-odivelas",
+      "municipalities": [
+        "Odivelas"
+      ],
+      "categories": [
+        "public_services"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Official location record identifies multiple government counters, weekend opening and digital ticketing. Updated 6 November 2026. Counter hours and service restrictions vary."
+    },
+    {
+      "id": "odivelas-public-equipment-gis",
+      "title": "Municipal public map services and collective-equipment layers",
+      "publisher": "Câmara Municipal de Odivelas",
+      "url": "https://geo.cm-odivelas.pt/MuniSIG/REST/sites/O_Planta_de_Localizao/map/mapservices",
+      "municipalities": [
+        "Odivelas"
+      ],
+      "categories": [
+        "public_services"
+      ],
+      "source_type": "service",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Prior municipal GIS audit identified public map services and collective-equipment categories. The exact public-service layer schema, feature dates and reuse rights remain unresolved.",
+      "resource_id": "Public map services and collective-equipment map layers",
+      "crs": "EPSG:3763 as recorded in Priority B audit"
+    },
+    {
+      "id": "oeiras-citizen-centre",
+      "title": "Espaço Cidadão de Oeiras Parque",
+      "publisher": "Agência para a Modernização Administrativa / gov.pt",
+      "url": "https://www.gov.pt/locais-de-atendimento/espaco-cidadao-de-oeiras-parque",
+      "municipalities": [
+        "Oeiras"
+      ],
+      "categories": [
+        "public_services"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Official location record gives address and weekday hours. Updated 6 November 2026. The current page did not expose the complete list of counters at the time checked."
+    },
+    {
+      "id": "oeiras-health-facilities",
+      "title": "Equipamentos de Utilização Coletiva: Saúde",
+      "publisher": "Câmara Municipal de Oeiras",
+      "url": "https://dados.gov.pt/pt/datasets/equipamentos-utilizacao-coletiva-saude",
+      "municipalities": [
+        "Oeiras"
+      ],
+      "categories": [
+        "public_services"
+      ],
+      "source_type": "dataset",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "open",
+        "name": "Creative Commons Attribution 4.0 - CC BY 4.0"
+      },
+      "operational_status": "unknown",
+      "limitations": "Exact catalogue record covers hospital care, primary care, pharmacies and other health facilities. CC BY 4.0 is declared, but resource distributions, temporal coverage and update frequency are missing. Metadata quality is 56%. The dataset does not establish current operation or public ownership for every facility.",
+      "resource_id": "dados.gov.pt Equipamentos de Utilização Coletiva: Saúde record; resource distributions missing",
+      "metadata_updated": "2026-07-29"
+    },
+    {
+      "id": "palmela-citizen-shop",
+      "title": "Loja de Cidadão do Pinhal Novo and Espaço Cidadão Móvel",
+      "publisher": "Agência para a Modernização Administrativa / gov.pt",
+      "url": "https://www.gov.pt/locais-de-atendimento/loja-de-cidadao-do-pinhal-novo",
+      "municipalities": [
+        "Palmela"
+      ],
+      "categories": [
+        "public_services"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Official location record identifies municipal, Social Security, registry and Espaço Cidadão counters in Pinhal Novo. A separate mobile service operates across the municipality's parishes; its route and timetable must be treated as time-dependent.",
+      "resource_id": "Fixed Pinhal Novo service centre; separate mobile service record"
+    },
+    {
+      "id": "seixal-citizen-shop",
+      "title": "Loja de Cidadão do Seixal and Espaço Cidadão",
+      "publisher": "Agência para a Modernização Administrativa / gov.pt",
+      "url": "https://www.gov.pt/locais-de-atendimento/loja-de-cidadao-do-seixal",
+      "municipalities": [
+        "Seixal"
+      ],
+      "categories": [
+        "public_services"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Official location record updated 22 December 2026 and lists multiple government and other service counters. Counter-specific hours and availability differ. Municipal Loja do Munícipe branches also provide water, urban hygiene, education and library services."
+    },
+    {
+      "id": "seixal-municipal-service-gis",
+      "title": "SERV_GEST_MUNI_INTER municipal service layers",
+      "publisher": "Câmara Municipal do Seixal",
+      "url": "https://sig.cm-seixal.pt/arcgis/rest/services/SERV_GEST_MUNI_INTER/MapServer/layers",
+      "municipalities": [
+        "Seixal"
+      ],
+      "categories": [
+        "public_services"
+      ],
+      "source_type": "service",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Prior municipal GIS audit identified public-service and municipal-facility layers. Layer-specific dates, exact public-service classifications and reuse rights remain unresolved.",
+      "resource_id": "SERV_GEST_MUNI_INTER public facilities and service layers",
+      "crs": "EPSG:3763 as recorded in Priority A audit"
+    },
+    {
+      "id": "sesimbra-alfarim-citizen-centre",
+      "title": "Espaço Cidadão de Alfarim",
+      "publisher": "Agência para a Modernização Administrativa / gov.pt",
+      "url": "https://www.gov.pt/locais-de-atendimento/espaco-cidadao-de-alfarim",
+      "municipalities": [
+        "Sesimbra"
+      ],
+      "categories": [
+        "public_services"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Official location record gives address, weekday hours and available services. Updated 24 August 2026. A second location in Cotovia is also listed."
+    },
+    {
+      "id": "setubal-citizen-shop",
+      "title": "Loja de Cidadão de Setúbal and Espaço Cidadão",
+      "publisher": "Agência para a Modernização Administrativa / gov.pt",
+      "url": "https://www.gov.pt/locais-de-atendimento/espaco-cidadao-da-loja-de-cidadao-de-setubal",
+      "municipalities": [
+        "Setúbal"
+      ],
+      "categories": [
+        "public_services"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Official location record updated 6 November 2026. Multiple counters are listed, with service-specific hours and restrictions."
+    },
+    {
+      "id": "sintra-citizen-centre",
+      "title": "Espaço Cidadão de Sintra",
+      "publisher": "Agência para a Modernização Administrativa / gov.pt",
+      "url": "https://www.gov.pt/locais-de-atendimento/espaco-cidadao-de-sintra",
+      "municipalities": [
+        "Sintra"
+      ],
+      "categories": [
+        "public_services"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Official location record gives municipal-building address and weekday hours. Updated 9 November 2026. It is not a complete inventory of all Sintra service points."
+    },
+    {
+      "id": "vfx-citizen-services",
+      "title": "Loja do Munícipe and Espaços Cidadão",
+      "publisher": "Câmara Municipal de Vila Franca de Xira / gov.pt",
+      "url": "https://www.cm-vfxira.pt/loja-do-municipe",
+      "municipalities": [
+        "Vila Franca de Xira"
+      ],
+      "categories": [
+        "public_services"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Municipal page lists the main Loja do Munícipe, Póvoa de Santa Iria, Alverca and other citizen-service points, with service-specific hours. Government directory independently confirms the main location. Not all counters provide the same services."
+    }
+  ],
+  "assessments": [
+    {
+      "municipality": "Alcochete",
+      "category": "public_services",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "aml-public-library-network",
+        "alcochete-municipal-services"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "The regional library network establishes public-library coverage. Municipal contact pages list the municipal library, culture and social-development divisions. A dedicated municipal citizen-service counter was not independently confirmed on the canonical municipal site."
+    },
+    {
+      "municipality": "Almada",
+      "category": "public_services",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "aml-public-library-network",
+        "almada-citizen-centre"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "The AML library network and the official gov.pt directory confirm public-library and Espaço Cidadão services. A second citizen-service location is listed in Cacilhas."
+    },
+    {
+      "municipality": "Amadora",
+      "category": "public_services",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "aml-public-library-network",
+        "amadora-citizen-centre"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "The AML library network and gov.pt records confirm public-library and citizen-service provision. More than one citizen-service point is listed, including Mina de Água."
+    },
+    {
+      "municipality": "Barreiro",
+      "category": "public_services",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "aml-public-library-network",
+        "barreiro-citizen-shop"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "The AML library network and gov.pt directory confirm public-library and Loja de Cidadão services. The Loja combines municipal and central-government counters."
+    },
+    {
+      "municipality": "Cascais",
+      "category": "public_services",
+      "evidence": [
+        "R"
+      ],
+      "source_ids": [
+        "aml-public-library-network",
+        "cascais-citizen-shop",
+        "cascais-health-facilities"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "The AML library network and Loja de Cidadão are confirmed. An exact municipal health-facility dataset record is available in multiple formats, but its categories may include providers with different ownership and operational status."
+    },
+    {
+      "municipality": "Lisboa",
+      "category": "public_services",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "aml-public-library-network",
+        "lisboa-citizen-centre"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "The AML library network and official gov.pt records confirm libraries and several Loja/Espaço Cidadão locations. The Saldanha record is one example, not a full city inventory."
+    },
+    {
+      "municipality": "Loures",
+      "category": "public_services",
+      "evidence": [
+        "S"
+      ],
+      "source_ids": [
+        "aml-public-library-network",
+        "loures-citizen-centre",
+        "loures-public-equipment-gis"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "The AML library network and LoureShopping citizen-service point are confirmed. The municipal GIS service contains administration, social support, culture, education, health and other facility layers; resource-level rights and freshness remain unresolved."
+    },
+    {
+      "municipality": "Mafra",
+      "category": "public_services",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "aml-public-library-network",
+        "mafra-citizen-shop"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "The AML library network and gov.pt records confirm a Loja de Cidadão and additional Espaço Cidadão points in Malveira, Ericeira and Encarnação. Counter coverage varies by locality."
+    },
+    {
+      "municipality": "Moita",
+      "category": "public_services",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "aml-public-library-network",
+        "moita-citizen-centre"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "The AML library network and gov.pt record confirm the Espaço Cidadão in Moita. The source lists service-specific hours and payment restrictions."
+    },
+    {
+      "municipality": "Montijo",
+      "category": "public_services",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "aml-public-library-network",
+        "montijo-canha-citizen-centre"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "The AML library network and gov.pt records confirm the Espaço Cidadão in Canha. This is a locality-specific service point, not a full municipal inventory."
+    },
+    {
+      "municipality": "Odivelas",
+      "category": "public_services",
+      "evidence": [
+        "S"
+      ],
+      "source_ids": [
+        "aml-public-library-network",
+        "odivelas-citizen-shop",
+        "odivelas-public-equipment-gis"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "The AML library network and Loja de Cidadão are confirmed. The municipal public GIS audit identifies collective-equipment layers, but the exact service categories, dates and rights require layer-level review."
+    },
+    {
+      "municipality": "Oeiras",
+      "category": "public_services",
+      "evidence": [
+        "R"
+      ],
+      "source_ids": [
+        "aml-public-library-network",
+        "oeiras-citizen-centre",
+        "oeiras-health-facilities"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "The AML library network and Oeiras Parque citizen-service point are confirmed. An exact municipal health-facility catalogue record exists, but resource distributions and temporal metadata are missing."
+    },
+    {
+      "municipality": "Palmela",
+      "category": "public_services",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "aml-public-library-network",
+        "palmela-citizen-shop"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "The AML library network and Loja de Cidadão in Pinhal Novo are confirmed. A mobile Loja de Cidadão serves all parishes with a variable route and schedule; do not model it as a static point-only service."
+    },
+    {
+      "municipality": "Seixal",
+      "category": "public_services",
+      "evidence": [
+        "S"
+      ],
+      "source_ids": [
+        "aml-public-library-network",
+        "seixal-citizen-shop",
+        "seixal-municipal-service-gis"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "The AML library network and Loja de Cidadão are confirmed. Municipal Loja do Munícipe branches also provide water, hygiene, education and library services. Municipal GIS service layers are identified, but rights and freshness are unresolved."
+    },
+    {
+      "municipality": "Sesimbra",
+      "category": "public_services",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "aml-public-library-network",
+        "sesimbra-alfarim-citizen-centre"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "The AML library network and official records confirm public-library and Espaço Cidadão services in Alfarim and Cotovia. These are service locations, not a complete municipal inventory."
+    },
+    {
+      "municipality": "Setúbal",
+      "category": "public_services",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "aml-public-library-network",
+        "setubal-citizen-shop"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "The AML library network and Loja de Cidadão are confirmed. The government directory lists multiple public counters with different service schedules."
+    },
+    {
+      "municipality": "Sintra",
+      "category": "public_services",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "aml-public-library-network",
+        "sintra-citizen-centre"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "The AML library network and official gov.pt record confirm the Espaço Cidadão at the municipal building in Portela de Sintra. Other service locations were not comprehensively inventoried."
+    },
+    {
+      "municipality": "Vila Franca de Xira",
+      "category": "public_services",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "aml-public-library-network",
+        "vfx-citizen-services"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "The AML library network and municipal directory confirm a Loja do Munícipe and several local citizen-service points, including Póvoa de Santa Iria and Alverca. Counter functions and schedules differ."
+    }
+  ],
+  "profile_id": "aml"
+}
