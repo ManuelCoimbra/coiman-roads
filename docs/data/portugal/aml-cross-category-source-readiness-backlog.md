@@ -2,7 +2,7 @@
 
 **Assessment date:** 30 December 2026  
 **Scope:** Existing public-source research across 11 amenity/service categories and all 18 AML municipalities.  
-**Status:** Desk-based prioritisation. No dataset was downloaded, queried in bulk, imported, transformed, cached or tested in a CMR application.
+**Status:** Desk-based prioritisation. No local dataset file was saved, imported, transformed or cached in a CMR application. A limited set of catalogue Transferir links inadvertently triggered full GeoJSON collection requests; this is documented in section 8.
 
 ## 1. Purpose
 
