@@ -33,10 +33,11 @@ Use --format json for machine-readable output. Required missing files are errors
 ## Report fields
 
 The plan reports:
-- Task, explicitly selected guide and exact route.
+- Task, explicitly selected guide and exact route, with explicit selection confidence.
 - Required documents with reasons, existence and character counts.
 - Optional dependencies and whether each was selected.
 - Excluded context categories.
+- Suggested commands, expected outputs and missing required information.
 - Selected document count and total characters.
 - Character-count method and an uncalibrated token estimate field.
 
@@ -50,7 +51,7 @@ Generate a Markdown handover from explicit task state:
 
     python -m cmr_audit context handover --task "Implement context planner" --status "Review ready" --next "Inspect CI and review the pull request" --scope "Phase 3 approved implementation only" --changed cmr_audit/context.py --tested "python -m unittest discover -s tests -p test_context_planner.py"
 
-Repeat --changed, --tested and --unresolved for multiple entries. The command writes the handover to standard output only. It does not verify claims supplied by the caller.
+Repeat --changed, --tested, --unresolved, --read, --decision and --approval-required for multiple entries. These capture changed files, validation evidence, unresolved issues, canonical documents read, decisions and their authority, and pending owner approvals. The command writes the handover to standard output only. It does not verify claims supplied by the caller.
 
 ## Safety and limitations
 
@@ -70,5 +71,5 @@ Repeat --changed, --tested and --unresolved for multiple entries. The command wr
 - Missing required files produce errors; missing selected optional files produce warnings.
 - Character counts and exclusions are deterministic.
 - Token estimates remain unavailable until calibrated.
-- Handover output preserves supplied status, scope, files, evidence, unresolved items and next action without claiming verification.
+- Handover output preserves supplied status, scope, files, evidence, canonical documents read, decisions and authority, unresolved items, pending approvals and next action without claiming verification.
 - Standard library only, read-only by default and covered by synthetic tests.
