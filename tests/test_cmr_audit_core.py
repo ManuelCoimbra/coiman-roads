@@ -34,14 +34,25 @@ class SharedAuditCoreTests(unittest.TestCase):
             "schema_version": 1, "profile_id": "test", "region": "TEST",
             "administrative_units": ["North", "South"],
             "categories": [{"id": "parks", "name": "Parks"}],
-            "sources": [], "assessments": [],
+            "sources": [{
+                "id": "north-parks", "title": "Parks", "publisher": "Test",
+                "url": "https://example.org/parks", "administrative_units": ["North"],
+                "categories": ["parks"], "source_type": "dataset", "checked_on": "2026-12-30",
+                "licence": {"status": "open", "name": "CC0"}, "resource_id": "parks-1",
+                "crs": "EPSG:4326", "feature_date_start": "2026-01-01",
+            }],
+            "assessments": [{
+                "administrative_unit": "North", "category": "parks", "evidence": ["R"],
+                "source_ids": ["north-parks"], "reviewed_on": "2026-12-30",
+                "search_scope": "Synthetic profile fixture.",
+            }],
         }
         with tempfile.TemporaryDirectory() as tmp:
             Path(tmp, "test.json").write_text(json.dumps(profile), encoding="utf-8")
             with patch.object(profiles, "PROFILE_DIR", Path(tmp)):
                 loaded = cmr_audit.profile_for_register(data)
                 self.assertEqual(cmr_audit.validate(data, loaded), ([], []))
-                self.assertEqual(cmr_audit.gaps(data, loaded), [("North", "parks"), ("South", "parks")])
+                self.assertEqual(cmr_audit.gaps(data, loaded), [("South", "parks")])
 
     def test_profile_rejects_duplicate_administrative_units(self):
         profile = {
