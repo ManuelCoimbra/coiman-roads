@@ -105,3 +105,61 @@ No product scope, approved dates, milestone IDs, source records, technical decis
 2. Decide whether What If? and Those Old Times need independent release acceptance tracks.
 3. Run the full repository audit when a local checkout or workflow-dispatch capability is available.
 4. Complete the remaining semantic review of individual research records and detailed milestone task sections.
+
+## Expanded semantic review, 30 December 2026
+
+### Detailed milestone tasks
+
+The review retrieved and checked all 24 parent-group files, covering all 100 parent milestones and 1,000 detailed task rows. The task IDs remain sequential and the parent-group counts reconcile to the 1,000-entry register.
+
+The task library uses repeated workstream-specific task patterns. Reuse is not itself a defect, but some descriptions had lost essential words or objects and could not be interpreted reliably. Forty-four task rows were corrected across 11 files. Corrections cover decision boundaries, assumptions, checkpoint comparisons, blocker handling, change and failure handling, coverage measurement, research questions, requirement comparisons, operational-use gates, jurisdiction selection and canonical-model fit.
+
+No task IDs, parent IDs, target windows, workstream assignments or completion-evidence statements were changed. The 1,000 tasks still need future milestone-specific refinement where a generic workstream task does not identify the concrete output or acceptance threshold for its parent outcome. This review records that as a quality improvement backlog rather than silently rewriting approved scope.
+
+### Portugal research documentation and structured registers
+
+All 68 Markdown files under `docs/data/portugal/` were retrieved and reviewed for source identity, publisher authority, evidence class, licence and reuse conditions, access method, CRS and schema claims, metadata dates versus feature dates, operational status, geographic coverage, uncertainty and approval boundaries. The review did not independently re-verify every external source URL or every underlying dataset.
+
+The four populated structured AML research registers contain 99 source records and 72 municipal assessments:
+- Emergency and safety: 31 sources and 18 assessments.
+- Play and recreation: 22 sources and 18 assessments.
+- Public services: 24 sources and 18 assessments.
+- Trees and green infrastructure: 22 sources and 18 assessments.
+
+Each register defines the 18 AML municipalities and 11 shared categories. Each populated assessment set covers all 18 municipalities. Source identifiers are unique within each register, assessment source references resolve, checked-on dates use the expected date format, and each source record has a limitations field. The empty AML template remains empty. These checks validate record structure and internal references; they do not prove source truth, completeness, current operation, reuse rights or suitability for production.
+
+The review retained the established evidence distinctions:
+- A catalogue or metadata update is not a feature survey date.
+- A service edit timestamp is not proof that each feature is current.
+- A public map or query endpoint does not grant bulk access or reuse rights.
+- A declared licence must be checked against the exact resource and attribution terms.
+- A facility location does not establish public access, accessibility, potable status, staffing or operational availability.
+- Historical, proposed, reconstructed and hypothetical infrastructure must remain separate from current operational records.
+
+Several research follow-up sections listed downloads, feature inspection or provider questions without repeating the separate-approval requirement. Explicit approval-boundary text was added to the relevant follow-up sections in:
+- `portugal-water-waste-and-emergency-services.md`
+- `water-land-and-tourism.md`
+- `energy-access-and-protected-areas.md`
+- `portugal-specialist-mobility-and-public-access.md`
+- `portugal-postal-public-amenities-and-culture.md`
+- `territorial-services-and-economy.md`
+
+These changes clarify that downloads, feature queries, local storage, transformations and provider contact require separate, explicit project-owner approval for the exact scope. They do not authorise those actions. No real dataset was downloaded, no feature query was made, and no provider was contacted during this review.
+
+### Milestone index and release-track decisions
+
+The four mismatched period indexes were renamed to describe their actual target windows:
+- `2027-Jan-Apr.md`
+- `2027-Apr-Sep.md`
+- `2027-Q3-Q4.md`
+- `2028-Q1-Q2.md`
+
+The planning index, aggregate index, detailed milestone register and roadmap links were updated. The parent IDs and target windows remain unchanged, including the April overlap between the first two 2027 windows. The remaining period indexes already matched their stated windows.
+
+The MVP and Release Acceptance Criteria now define independent release tracks for Wiki, Maps, Navigation, What If? and Those Old Times, subject to shared foundation gates. What If? and Those Old Times have separate acceptance criteria for status/evidence, dated geometry, source rights, historical chronology, imagery dates and separation from operational routing. Those Old Times remains a dedicated experience within CMR, not a fifth product area. This decision permits independent assessment; it does not authorise implementation, pilots, deployment or release.
+
+### Scope and remaining limits
+
+This expanded pass reviewed all 100 parent milestone sections, all 1,000 task rows and all 68 Portugal research Markdown files, and checked all four populated AML research registers plus the empty template. It was not a literal line-by-line review of every other Markdown file in the 221-file repository, nor an independent legal, technical or factual re-verification of every external source. The earlier full-repository structural audit remains the basis for repository-wide link, task-count and test validation.
+
+No source evidence code was upgraded. No dataset was acquired, imported, cached, transformed or published. No provider was contacted. No API credentials, paid services, external integrations, public pilots, deployment or releases were authorised.
