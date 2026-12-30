@@ -88,6 +88,19 @@ def build_context_plan(task: str, guide_name: str, route: str,
     if ROOT not in guide.parents or not guide.is_file():
         raise ContextPlanError(f"Task guide does not exist: {GUIDE_DIRECTORY}/{guide_name}")
     required_links, optional_links = _read_route(guide, route)
+    def unique_links(items):
+        seen = set()
+        unique = []
+        duplicates = []
+        for item in items:
+            if item["path"] in seen:
+                duplicates.append(item["path"])
+                continue
+            seen.add(item["path"])
+            unique.append(item)
+        return unique, duplicates
+    required_links, duplicate_required = unique_links(required_links)
+    optional_links, duplicate_optional = unique_links(optional_links)
     optional_by_path = {item["path"]: item for item in optional_links}
     selected_optional = include_optional or []
     unknown = sorted(set(selected_optional) - set(optional_by_path))
@@ -139,6 +152,7 @@ def build_context_plan(task: str, guide_name: str, route: str,
         "required_documents": documents,
         "optional_dependencies": optional,
         "selected_optional_documents": selected_optional_docs,
+        "duplicate_paths_removed": sorted(set(duplicate_required + duplicate_optional)),
         "excluded_by_default": [
             "Other task guides.",
             "Optional dependencies not explicitly selected.",
