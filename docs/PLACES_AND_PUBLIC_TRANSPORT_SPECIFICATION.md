@@ -7,7 +7,8 @@ This is the canonical entry point for place and passenger-transport requirements
 ## Canonical documents
 
 - [Place, Settlement and Destination Coverage](PLACE_SETTLEMENT_AND_DESTINATION_COVERAGE_SPECIFICATION.md). Administrative geography, settlements, destination types, map relationships and place coverage.
-- [Public Transport and Passenger Wayfinding](PUBLIC_TRANSPORT_AND_PASSENGER_WAYFINDING_SPECIFICATION.md). Operators, timetables, real-time information, disruption, stations, platforms, mobility hubs and passenger accessibility.
+- [Public Transport Service Data and Disruption](PUBLIC_TRANSPORT_SERVICE_DATA_AND_DISRUPTION_SPECIFICATION.md). Operator research, timetables, real-time information, source validation and service alerts.
+- [Station and Passenger Wayfinding](STATION_AND_PASSENGER_WAYFINDING_SPECIFICATION.md). Platforms, station maps, transfers, rural services, mobility hubs, accessibility and aviation connections.
 
 ## Related canonical owners
 
