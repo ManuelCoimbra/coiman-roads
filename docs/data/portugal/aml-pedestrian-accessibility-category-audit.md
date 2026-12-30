@@ -23,13 +23,17 @@ Transportes Metropolitanos de Lisboa (TML), *Plano de Acessibilidade e Transport
 
 The report covers the 18 municipalities and analyses barriers on the public-space approach to transport stops and interchanges. It records absent or undersized footways, crossing barriers, stairs, ramps, tree pits and planting beds, degraded surfaces, lighting poles and street furniture, traffic signals, bus shelters, bollards and waste containers.
 
-The report identifies:
-- 45.5% of surveyed stops had obstacles on the pedestrian approach.
-- Only 30.6% of crossings had differentiated paving or guiding strips for blind pedestrians.
-- Only 6.3% of signalised crossings were adapted for people with visual disabilities; 43.8% were adapted for wheelchair users.
-- 60.7% of surveyed stops were accessible to wheelchair users. The report attributes failures to approach-route obstacles, shelter configuration and the gap between shelter and pavement edge.
+The report's metropolitan SWOT summary identifies:
+- 45.5% of stops had obstacles on the pedestrian approach.
+- 30.6% of crossings had differentiated paving or guiding strips for blind pedestrians.
+- 6.3% of signalised crossings were adapted for people with visual disabilities; 43.8% were adapted for wheelchair users.
+- 60.7% of stops were accessible to wheelchair users. The report attributes access failures to approach-route obstacles, shelter configuration and the gap between shelter and pavement edge.
 
-These are study-specific survey results, not current live conditions or a census of every pavement and crossing in AML. Do not extrapolate them to every street or every stop.
+These are summary indicators reported in the plan. Their denominator is not stated alongside each figure in the SWOT summary, so they must not be combined with the separately defined 110-stop PMMUS sample below.
+
+In the separate PMMUS sample of 110 stops, TML reports that 63.6% allowed wheelchair access. It also reports pavement access at 89.1% of the 110 stops, with 12 stops lacking a pavement route. This sample covered all 18 municipalities but was not a census of the 15,518 stops in AML.
+
+All figures are study-specific, not current live conditions or a census of every pavement and crossing. Do not extrapolate them to every street or every stop.
 
 Source: [TML accessibility and transport plan, diagnostic report A3 (February 2025)](https://www.tmlmobilidade.pt/wp-content/uploads/2025/04/PETPCD_REL_A3_v04-1.pdf).
 
