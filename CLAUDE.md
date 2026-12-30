@@ -24,7 +24,7 @@ Use canonical owners. Follow dependencies only when the task crosses them. Index
 - Do not introduce conflicting languages, frameworks or licences without an owner-reviewed decision.
 - Do not scrape websites, bypass access controls or derive CMR geometry from Google Maps or Street View. Respect OpenStreetMap ODbL obligations.
 - Production price feeds, camera databases, background location learning, continuous journey tracking and profiling require source/licence review, approval and privacy assessment.
-- Concept or documentation approval alone does not authorise implementation. Apply the conditional prototype and application-implementation approval in the supervised workflow when its gates are met.
+- Concept or documentation approval alone does not satisfy implementation gates. Apply the conditional prototype and application-implementation approval in the supervised workflow when its gates are met.
 
 ## Laptop-first storage
 - The laptop remains the primary development and validation machine. The proposed residential NAS is conditional, not available or approved.
