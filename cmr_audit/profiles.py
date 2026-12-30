@@ -3,7 +3,7 @@ import json
 import re
 from pathlib import Path
 
-PROFILE_DIR = Path(__file__).resolve().parents[1] / "config" / "audit" / "profiles"
+PROFILE_DIR = Path(__file__).resolve().parent.parent / "config" / "audit" / "profiles"
 PROFILE_ID = re.compile(r"^[a-z0-9][a-z0-9_-]{1,31}$")
 
 class ProfileError(ValueError):
