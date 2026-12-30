@@ -485,6 +485,30 @@
       },
       "operational_status": "unknown",
       "limitations": "Geographic representation of the public-utility restriction associated with classified trees, not a complete tree inventory. Verify the exact resource, feature dates and current legal status before use."
+    },
+    {
+      "id": "oeiras-parks-and-gardens",
+      "title": "Espaços Verdes: Parques e Jardins",
+      "publisher": "Câmara Municipal de Oeiras",
+      "url": "https://dados.gov.pt/pt/datasets/espacos-verdes-parques-e-jardins",
+      "municipalities": [
+        "Oeiras"
+      ],
+      "categories": [
+        "trees_green"
+      ],
+      "source_type": "dataset",
+      "checked_on": "2026-12-30",
+      "resource_id": "Exact dados.gov.pt dataset record; resource distributions missing",
+      "crs": "Not established from available catalogue metadata",
+      "licence": {
+        "status": "open",
+        "name": "Creative Commons Attribution 4.0 - CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "operational_status": "unknown",
+      "limitations": "Catalogue updated 2026-10-19; metadata quality 56%. Resource distributions, temporal coverage and update frequency are missing. Description cites the PDM 2015 green-structure plan and additional boundaries based on current orthophotos and topographic cartography from 2016, homologated in 2018. Park/garden polygon evidence, not an individual tree inventory.",
+      "metadata_updated": "2026-10-19"
     }
   ],
   "assessments": [
