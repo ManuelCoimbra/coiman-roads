@@ -71,14 +71,17 @@ The order may change when a high-value dataset, clear open licence or authoritat
 
 ## 4.1 Priority B detailed audit status
 
-The first two Priority B municipalities have a dedicated [Odivelas and Palmela dataset-level audit](aml-priority-b-dataset-audit.md).
+The seven Priority B municipalities have a dedicated [municipal dataset-level audit](aml-priority-b-dataset-audit.md).
 
-- **Odivelas:** the municipal CartaBaseCor2025 map service exposes roads, parking/utilities, pedestrian space, collective-use equipment, environmental-management facilities, rail and hydrography. It uses EPSG:3763. DGOU/DPU/SIG appears as copyright attribution, but no resource-level reuse licence was established.
-- **Palmela:** the municipal GIS exposes taxi ranks, shelters, rail stations, pedestrian-crossing lighting, traffic calming, roads, emergency routes, public-use private roads and collective equipment. The road dashboard supports JSON, GeoJSON and PBF with a 2,000-record response limit and EPSG:3763. No resource-level reuse licence was established.
-- Palmela's June 2025 smart-territory plan records municipal geospatial-data publication and identifies data-governance and update needs. A September 2025 draft tree regulation describes a proposed tree register; it does not prove that the register is operational or openly reusable.
-- Palmela's public Wi-Fi initiatives are documented in the strategic plan, but no current geospatial point dataset or operational status was verified.
+- **Odivelas:** public GIS groups for roads, parking/utilities, pedestrian space, collective equipment and environmental-management facilities. EPSG:3763. DGOU/DPU/SIG attribution is not a reuse licence.
+- **Palmela:** GIS layers for taxi ranks, shelters, rail stations, traffic calming, roads, emergency access and collective equipment. EPSG:3763; road dashboard supports JSON, GeoJSON and PBF with a 2,000-record response limit. Resource-level licence unresolved.
+- **Mafra:** GeoMafra, SMOT-MM and an open-data catalogue covering equipment, environment, mobility, cartography and other municipal themes. The catalogue identifies itself as in development; individual datasets were not verified.
+- **Sintra:** public GeoSintra exposes planning, biodiversity, habitat and base-cartography layers, including roads, paths, trees, parking, rail, hydrography and toponymy. The inspected base cartography is dated December 2014; exact reuse rights remain unresolved.
+- **Barreiro:** new municipal Geoportal and named equipment map categories for education, health, social services, culture, recreation and sport. Exact resource endpoints, licences and data dates remain unverified.
+- **Montijo:** municipal ArcGIS services expose 1:2,000 cartography and PDM layers for roads, parking, green/leisure areas and equipment. EPSG:3763, GeoJSON support and a 1,000-record limit were identified. SIG/CMM attribution is not a reuse licence.
+- **Alcochete:** public Geocortex viewer provides location plans, topographic cartography, orthophotos and cadastral information. Separate municipal pages identify water, waste, beaches, sports and public services, but reusable geospatial amenity datasets were not established.
 
-Both municipalities remain at **service inspected**. No datasets were downloaded or bulk queried. The detailed audit lists layer IDs, limitations and next metadata checks.
+The detailed audit distinguishes service inspection from portal discovery and records historic, planning-only, internal and operational data limitations. No datasets were downloaded or bulk queried.
 
 ## 5. Amenity coverage matrix
 
