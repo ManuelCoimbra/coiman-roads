@@ -18,6 +18,37 @@ Factual claims must link to sources at claim or section level where practical. R
 
 A source reference must not imply that every statement in an article is supported by it.
 
+### 3.1 Literary and cultural references
+
+CMR Wiki should be able to document places, roads, landscapes, buildings, journeys and local traditions that appear in novels, poems, travel writing, memoirs, plays, songs and other published cultural works. These references add literary and cultural context to geographic entities. They must remain clearly distinguishable from evidence of present-day conditions or historical fact.
+
+For each reference, record:
+- Work title and original publication date.
+- Author or creator.
+- Work type, language and relevant edition.
+- Publisher, publication year, ISBN or stable catalogue identifier where available.
+- Exact page, chapter, canto, scene or other location in the cited edition.
+- A short quotation or a clearly labelled paraphrase.
+- The place or CMR entity referenced, with the relationship type.
+- Whether the work describes a real place, fictionalises it, refers to it historically or uses it as an imagined setting.
+- Context explaining why the reference matters to the place or article.
+- Source used to verify the passage and bibliographic details.
+- Copyright status, quotation basis, attribution and permitted display or reuse.
+
+Use the edition actually consulted. Page numbers differ between editions and formats. If the exact edition or passage location cannot be verified, record the reference as provisional and do not invent a page number.
+
+Quotations must be proportionate to the editorial purpose, accurately transcribed and attributed. Prefer short extracts and paraphrase where a quotation is unnecessary. Public availability of a book or digitised text does not grant permission to reproduce it. Before publication, assess copyright, applicable quotation exceptions, attribution and the intended use. Do not reproduce substantial passages, complete poems, song lyrics or protected illustrations without permission or a suitable licence.
+
+A literary reference is evidence that a work contains a particular representation or mention. It does not independently prove that the described event happened, that a fictional event is historical, that a route existed as described or that a present-day facility is operating. Corroborate factual and historical claims with suitable primary or scholarly sources.
+
+Where appropriate, connect one work to several places and one place to several works. Show the relationship in the Wiki article and, where useful, link to the corresponding map location. Do not imply that an author visited a place unless a reliable source establishes that fact.
+
+### 3.2 Multilingual place names
+
+Place articles may list verified names used in other languages, historical periods and relevant regional or minority languages. Store each form with its language code, name type (endonym, exonym, official/standardised variant, historical form, transliteration or informal form), source, date or validity period and verification status. Preserve original spelling and diacritics. Link every name to the correct geographic entity; do not conflate a city, municipality, district or region.
+
+Use competent national naming authorities and language institutions where available. GeoNames and Wikidata may help discover variants but do not establish official status by themselves. Never generate or publish a place name through automatic translation alone. Keep verified names distinct from provisional, historical and informal forms.
+
 ## 4. Editorial lifecycle
 
 Support draft, submitted, in review, accepted, published, needs correction, disputed, archived and rejected states. Record author, reviewer, dates, reason for change and affected entities. Safety-critical, legal, access and operational claims require domain-appropriate review.
@@ -44,4 +75,4 @@ Separate public suggestions from editorial authority. Provide correction request
 
 ## 10. Dependencies
 
-Depends on Data Foundation, Data Standards, Data Ingestion, Search, Territorial Context and Security. Editorial policy, reviewer roles and publication rights require project-owner approval.
+Depends on Data Foundation, Data Standards, Data Ingestion, Search, Territorial Context and Security. Literary and cultural references also depend on bibliographic verification, source rights review and Wiki editorial approval. Editorial policy, reviewer roles and publication rights require project-owner approval.
