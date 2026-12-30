@@ -77,6 +77,49 @@ For every source, record authority, coverage, format, licence, permitted collect
 
 User reports are a supplementary source. Define consent, moderation, provenance, corroboration, abuse prevention and retention before accepting them at scale. Personal recurring-journey alerts require a separate privacy and security assessment.
  
+## Historical, cultural and field research methods
+
+Use several independent methods where a claim matters. Select methods to fit the question; do not create a separate large dossier for every method.
+
+- **Archives and primary records:** search municipal minutes, parish and census records, cadastral material, public works files, transport operator archives, maps, permits and historical directories. Start with [Digitarq](https://digitarq.arquivos.pt/en) and [DGLAB](https://dglab.gov.pt/area-arquivos/).
+- **Historical cartography and aerial imagery:** compare dated maps, cadastral plans, orthophotos and aerial photographs. Georeference old maps only where control points and scale support it. DGT's [historical aerial photography archive](https://www.dgterritorio.gov.pt/atividades/cartografia/fotografia-aerea) covers 1944–2000; the [IGOT Map Library](https://www.igot.ulisboa.pt/en/map-library) holds extensive nineteenth- and twentieth-century material.
+- **Oral history:** interview residents, former workers, operators and local specialists. Record consent, date, interviewer, narrator attribution preference, access restrictions and transcript/audio references. Treat recollection as attributed testimony, then corroborate factual dates and events. Follow [Oral History Association best practices](https://oralhistory.org/best-practices/).
+- **Field observation:** record dated and located observations of road access, signs, public transport, facilities, accessibility, structures and discrepancies with existing data. Separate direct observation from interpretation and temporary conditions.
+- **Archaeology and architecture:** consult excavation reports, heritage inventories, building surveys, conservation records and archaeological archives for dated physical evidence.
+- **Newspapers and periodicals:** search local and national press for openings, closures, accidents, public works, businesses, events and contemporary reactions. Record publication date and distinguish reporting from independently verified fact.
+- **Academic and scientific research:** use theses, peer-reviewed papers, technical reports and research datasets. Follow their references to original sources and record study area, method, date and limitations.
+- **Legal and administrative records:** trace legislation, planning instruments, public procurement, concessions, boundary changes and administrative decisions. Record issuing authority, publication, effective dates, amendments and geographic scope.
+- **Remote sensing:** compare satellite imagery, aerial photographs, elevation models and land-cover datasets to identify change. Image patterns are leads, not proof of a feature's purpose or date.
+- **Community research:** accept local identifications, photographs, corrections and memories as research leads. Preserve provenance, consent and rights; moderate and independently verify material before treating claims as established.
+- **Comparative research and microhistory:** compare similar settlements or infrastructure to generate questions, then investigate one road, bridge, station, square, business or event in depth. Similarity alone does not prove a shared history.
+- **Literary and cultural research:** use books, correspondence, art, film, music, folklore and travel writing under the edition, passage and rights rules above.
+
+For each research task, record the question, geographic and temporal scope, methods used, sources searched, findings, contradictions, gaps and next verification step. Preserve negative results where they prevent repeated work. Do not treat a search result, interview, image interpretation or single community report as independent confirmation.
+
+## Multilingual place names and linguistic variations
+
+Record names used for the same geographic entity in other languages and periods. Include city, town, village, municipality, region, river, mountain, island, road and landmark names where useful.
+
+Classify each form precisely:
+- **Endonym:** a name used in an established language in the area where the feature is located.
+- **Exonym:** a language-specific name for a place outside the area where that language is widely spoken.
+- **Official or standardised variant:** a form recognised by a competent naming authority.
+- **Historical name:** a dated former name or spelling.
+- **Regional or minority-language name:** a form used in a relevant local language.
+- **Transliteration or transcription:** a conversion between writing systems or pronunciation conventions.
+- **Informal or literary form:** a documented colloquial, cultural or work-specific form, never presented as official without evidence.
+
+Store the original form, language and language code, script, name type/status, geographic entity, source, source date, period of validity, pronunciation/transcription if sourced, and verification status. Keep municipality, city/settlement and district names as separate entities. Do not infer a localised name by automatic translation or spelling rules.
+
+Use national geographical-name authorities and language institutions first. UNGEGN guidance explains endonyms, exonyms and national naming authority responsibilities: [UNGEGN](https://unstats.un.org/unsd/ungegn/). Use [GeoNames](https://www.geonames.org/) and [Wikidata](https://www.wikidata.org/) as discovery and cross-reference tools, not automatic proof of official status.
+
+Verified examples:
+- **Bragança → Bragance** in French. Confirmed by [TERMIUM Plus](https://www.btb.termiumplus.gc.ca/tpv2alpha/alpha-eng.html?i=&index=frr&lang=eng&srchtxt=BRAGANCE) and [Larousse](https://www.larousse.fr/encyclopedie/ville/Bragance/109962).
+- **Portimão → Portimáunas** in Lithuanian, recorded by the [Visuotinė lietuvių enciklopedija](https://www.vle.lt/straipsnis/portimao/).
+- **Portimão → Portimauna** in Latvian, recorded in the [Latvian geographical names list](https://www.personvarduatveide.lv/uploads/sources/10/pdf/portugalu_ipasvardu_atveide_latviesu_valoda.pdf).
+
+The Portimão examples are different language forms. Do not label Latvian Portimauna as Lithuanian. Preserve diacritics and the source's exact spelling. A form found in a dictionary or publication is evidence of that usage, not automatically a current official exonym.
+
 ## Dataset assessment
 For each source record publisher and title, URL or identifier, geographic and temporal coverage, coordinate reference system, scale/resolution, update frequency, publication date, licence, attribution, redistribution and derivative-work permissions, known gaps, accuracy, intended CMR use and approval status.
 
