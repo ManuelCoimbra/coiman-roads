@@ -1,0 +1,58 @@
+# CMR Research Audit Toolkit
+
+## Purpose
+
+This toolkit standardises structured source recording and repeatable checks for AML category research. It complements manual source investigation and the Markdown quality checker. It does not automate discovery or certify evidence.
+
+All scripts use Python's standard library. No third-party package is required.
+
+## Register
+
+Start from [the AML register template](../../data/research/aml-register.template.json). Keep a working copy and submit reviewed changes with the relevant audit documentation.
+
+The register contains sources, one record per exact source, and assessments, one record per municipality and category. Canonical municipality and category lists must remain consistent.
+
+Required source fields: id, title, publisher, url, municipalities, categories, source_type and checked_on.
+
+Record exact resource/layer ID, licence name/version/URL, format, CRS, spatial coverage, feature dates, metadata date, operational state and validity dates whenever available. Unknown values stay unknown.
+
+Required assessment fields: municipality, category, evidence, source_ids, reviewed_on and search_scope. The evidence field is a list of one or more codes, such as [P, H], because a municipality/category can have multiple evidence types. The '-' code must appear alone.
+
+Evidence codes:
+- R: exact dataset record identified.
+- S: public GIS service or relevant map layer identified or inspected.
+- P: official portal/category evidence, without an exact reusable dataset/layer.
+- H: historical, planning or secondary evidence.
+- -: no category-specific evidence recorded after a documented search.
+
+A missing assessment means Not assessed. It must never be converted automatically to -.
+
+## Commands
+
+Run from the repository root:
+
+```bash
+python scripts/validate_sources.py --register data/research/aml-register.template.json
+python scripts/check_coverage.py --register data/research/aml-register.template.json
+python scripts/generate_matrix.py --register data/research/aml-register.template.json --output /tmp/aml-matrix-draft.md
+python scripts/generate_audit_report.py --register data/research/aml-register.template.json --output /tmp/aml-audit-report.md
+python -m unittest discover -s tests -p "test_research_audit.py" -v
+```
+
+The template intentionally contains no evidence. Coverage reports all 198 municipality/category pairs as unassessed. Existing narrative audits are not silently converted into structured records. Populate a working register only after extracting and checking each source and assessment.
+
+## Checks
+
+The validator checks canonical lists, unique IDs, required fields, HTTP(S) URLs, ISO dates, source types, licence states, operational states, municipality/category references and assessment-to-source consistency. Missing resource IDs, exact licence details, feature dates or CRS values produce warnings.
+
+The coverage command lists unassessed pairs. The matrix generator labels these cells Not assessed. The report summarises evidence codes, unassessed areas and metadata warnings.
+
+## Boundaries
+
+The toolkit does not crawl websites, scrape portals, call APIs, download datasets, contact providers or use credentials. It does not decide source authority, completeness, freshness, legal reuse, facility operation, accessibility or product readiness. It never upgrades evidence codes automatically.
+
+A passing validation means the register is structurally consistent, not that its claims are true. Acquisition, caching, transformation, integration, redistribution, publication and deployment retain separate approval gates.
+
+## Maintenance
+
+Update the canonical municipality/category constants and template together. Add tests for each new validation rule. Keep scripts/check_docs.py as the Markdown integrity checker; this toolkit validates research records and category coverage separately.

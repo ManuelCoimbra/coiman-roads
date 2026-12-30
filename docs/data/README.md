@@ -2,6 +2,9 @@
 
 Start with [data standards](../DATA_STANDARDS.md), [data ingestion and lifecycle](../DATA_INGESTION_AND_LIFECYCLE_SPECIFICATION.md), and [research and data sources](../RESEARCH_AND_DATA_SOURCES.md). Then load only the relevant domain inventory.
 
+## Research tooling
+- [CMR Research Audit Toolkit](../development/RESEARCH_AUDIT_TOOLKIT.md), structured source records, evidence validation, AML coverage checks and draft report generation.
+
 ## Portugal inventory
 
 ### Source register and coverage

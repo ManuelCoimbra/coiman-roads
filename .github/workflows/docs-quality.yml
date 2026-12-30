@@ -7,6 +7,13 @@ on:
       - "**/*.md"
       - "*.md"
       - "scripts/check_docs.py"
+      - "scripts/research_audit.py"
+      - "scripts/validate_sources.py"
+      - "scripts/check_coverage.py"
+      - "scripts/generate_matrix.py"
+      - "scripts/generate_audit_report.py"
+      - "tests/**"
+      - "data/research/**"
       - ".github/workflows/docs-quality.yml"
   push:
     branches: [main]
@@ -14,6 +21,13 @@ on:
       - "**/*.md"
       - "*.md"
       - "scripts/check_docs.py"
+      - "scripts/research_audit.py"
+      - "scripts/validate_sources.py"
+      - "scripts/check_coverage.py"
+      - "scripts/generate_matrix.py"
+      - "scripts/generate_audit_report.py"
+      - "tests/**"
+      - "data/research/**"
       - ".github/workflows/docs-quality.yml"
   workflow_dispatch:
 
@@ -26,7 +40,7 @@ concurrency:
 
 jobs:
   documentation:
-    name: Validate documentation
+    name: Validate documentation and research tools
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository history
@@ -54,3 +68,9 @@ jobs:
       - name: Run full repository audit
         if: github.event_name == 'workflow_dispatch'
         run: python scripts/check_docs.py --all
+
+      - name: Run research toolkit tests
+        run: python -m unittest discover -s tests -p "test_research_audit.py" -v
+
+      - name: Validate empty research register template
+        run: python scripts/validate_sources.py --register data/research/aml-register.template.json
