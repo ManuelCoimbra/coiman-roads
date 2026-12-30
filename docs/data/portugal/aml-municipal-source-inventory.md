@@ -40,7 +40,7 @@ Current findings:
 - **Cascais:** drinking fountains, sports equipment, health facilities and defibrillators have individual Creative Commons Attribution records, WGS84 metadata and multiple resource formats. Resource update dates and exact licence versions need confirmation.
 - **Almada:** public parking and cemetery records identify WFS/WMS service routes and 2021 record dates. Resource-level reuse licences remain unresolved.
 - **Loures:** the public equipment ArcGIS service exposes 12 facility layers, query formats and EPSG:3763. No licence was found in the inspected service metadata.
-- **Seixal:** the municipal ArcGIS service exposes public facilities, parks, waste, trees and a municipal Wi-Fi layer. Tree-layer metadata states 2024; service-level reuse rights remain unresolved.
+- **Seixal:** the municipal ArcGIS service exposes public facilities, parks, waste, trees and a municipal Wi-Fi layer. Its waste group includes containers, ecopoints, used-oil and clothing containers, ecoparks, ecocentres and litter bins. Service-level reuse rights and several feature dates remain unresolved.
 
 Do not treat technical access as permission to acquire or reuse data. Do not treat portal metadata dates as proof of source-data freshness. Read the dedicated municipal audits before selecting datasets for resource-level validation.
 
@@ -80,7 +80,7 @@ The six Priority C municipalities have a dedicated [municipal dataset-level audi
 
 ## 5. Amenity coverage categories
 
-For each municipality, assess these categories independently. The comparative 18-municipality status matrix is maintained in the [AML Municipal Category Coverage Matrix](aml-municipal-category-coverage-matrix.md). Use its evidence codes consistently. A missing entry means research has not established category-specific evidence; it does not mean the facility does not exist.
+For each municipality, assess these categories independently. The comparative 18-municipality status matrix is maintained in the [AML Municipal Category Coverage Matrix](aml-municipal-category-coverage-matrix.md). Use its evidence codes consistently. Completed category audits include [public toilets](aml-public-toilets-category-audit.md), [drinking-water points](aml-drinking-water-points-category-audit.md), [waste and recycling](aml-waste-and-recycling-category-audit.md) and [public Wi-Fi](aml-public-wifi-category-audit.md). A missing entry means research has not established category-specific evidence; it does not mean the facility does not exist.
 
 | Category | Required distinctions and attributes |
 |---|---|
@@ -155,7 +155,7 @@ The initial source-discovery passes for Priority A, B and C are complete and cov
 1. Use the [18-municipality category coverage matrix](aml-municipal-category-coverage-matrix.md) to select a category with substantial geographic gaps.
 2. Compare that same category across all 18 municipalities using the existing Priority A, B and C audits as the starting evidence.
 3. For each municipality, check the same official source types and record search scope, date, exact resource, licence, feature date, spatial coverage, format, CRS, schema, access limits and operational status.
-4. Prioritise categories with little or no evidence across the region. Initial candidates are public toilets, drinking fountains, waste and recycling facilities, public Wi-Fi, benches and shelters, and pedestrian accessibility.
+4. Prioritise categories with little or no evidence across the region. Public toilets, drinking-water points, waste/recycling and public Wi-Fi now have balanced category audits. The next candidates are benches and shelters, and pedestrian accessibility.
 5. Rotate municipal checks within each category. Do not conduct another municipality-only deep dive simply because its portal is easier to inspect.
 6. Promote a source to resource-level technical audit only when an exact record or service is found. Resolve source-specific CRS, freshness, licence, schema and operational-status questions there.
 7. Keep unresolved Priority A technical issues and Priority C portal questions as targeted follow-ups. Revisit Oeiras roadworks and cycling endpoints only when a cross-municipality comparison or a specific Navigation requirement makes them relevant. PR #42 records the current endpoint verification limits; its manual browser inspection remains outstanding and is not a prerequisite for the wider AML category audit.
