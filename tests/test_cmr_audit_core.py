@@ -66,6 +66,19 @@ class SharedAuditCoreTests(unittest.TestCase):
                 with self.assertRaises(cmr_audit.ProfileError):
                     cmr_audit.load_profile("test")
 
+    def test_json_cli_reports_invalid_input_as_json(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            invalid = Path(tmp, "invalid.json")
+            invalid.write_text("{broken", encoding="utf-8")
+            result = subprocess.run(
+                [sys.executable, "-m", "cmr_audit", "research", "validate",
+                 "--profile", "aml", "--register", str(invalid), "--format", "json"],
+                cwd=ROOT, capture_output=True, text=True, check=False,
+            )
+            self.assertEqual(result.returncode, 1)
+            payload = json.loads(result.stdout)
+            self.assertEqual(payload["findings"][0]["finding_id"], "research-input-invalid-0001")
+
     def test_findings_receive_stable_ids(self):
         profile = cmr_audit.load_profile("aml")
         result = cmr_audit.audit({"schema_version": 1, "region": "AML"}, profile, "validate")
