@@ -29,19 +29,19 @@ A cell can contain more than one code where evidence types differ. An asterisk m
 | Amadora | P | — | P | P | P | P | P | P | P | H | — |
 | Barreiro | H | — | P | P | P | P | P | P | P | H | — |
 | Cascais | P | R | P | P | P | R* | R | P | P | R/H | R/P |
-| Lisboa | R | R* | R | P | P | R | — | R | P | R/H | R/P/H |
+| Lisboa | R | R* | R | P | P | R | P | R | P | R/H | R/P/H |
 | Loures | P* | P | P | H | P | S | S | S | P | H | S |
 | Mafra | P | — | P | H | P | P | P | H | P | H | — |
-| Moita | P | — | P/H | H | P | P | H | H | P | H | — |
+| Moita | P | — | P/H | H | P | P | P | H | P | H | — |
 | Montijo | H | — | P | — | P | P | P | S | P | S/H | — |
 | Odivelas | P | P | P | H | P | P | S | S | P | S/H | — |
 | Oeiras | P | — | R | — | H | R | R | R | P | R/H | P/H |
 | Palmela | P | H | P | H | P | S | P | P | P | S/H | — |
 | Seixal | P | P* | S | P | P | S | S | P/H | P | H | — |
-| Sesimbra | P | — | P | H | P | P | H | — | P | H | H |
+| Sesimbra | P | — | P | H | P | P | P | — | P | H | H |
 | Setúbal | P | P | P | H | P | P | P | H | P | H | — |
-| Sintra | P | H | P | — | P | P | — | S | P | S/H | — |
-| Vila Franca de Xira | H | P | P/H | P | P | H | — | S | P | H | — |
+| Sintra | P | H | P | — | P | P | P | S | P | S/H | — |
+| Vila Franca de Xira | H | P | P/H | P | P | H | P | S | P | H | — |
 
 ### Qualifications
 
@@ -60,6 +60,7 @@ A cell can contain more than one code where evidence types differ. An asterisk m
 - **Water points:** see the [AML Drinking-Water Points Category Audit](aml-drinking-water-points-category-audit.md) for municipality-by-municipality evidence, source dates and limitations.
 - **Waste and recycling:** see the [AML Waste and Recycling Category Audit](aml-waste-and-recycling-category-audit.md). Lisboa, Almada and Oeiras have exact dataset records; Seixal has a public GIS service with dedicated waste layers. Other municipalities have official service, operator, facility or dated planning evidence, but no exact reusable municipal point dataset was verified in this pass.
 - **Public Wi-Fi:** see the [AML Public Wi-Fi Category Audit](aml-public-wifi-category-audit.md). Official evidence was identified in 14 municipalities: six with municipal/operator sources describing a public service and eight with historical or dated evidence. No openly reusable hotspot dataset was identified.
+- **Public services:** see the [AML Public Services Category Audit](aml-public-services-category-audit.md). The AML public-library network covers all 18 municipalities and provides an integrated catalogue. Official citizen-service counters are listed in 17 municipalities; Alcochete has municipal library and service contacts, but a dedicated citizen-service point was not confirmed on its canonical website. Exact health-facility datasets were identified for Cascais and Oeiras; municipal GIS service leads exist in Loures, Odivelas and Seixal. These are discovery findings, not a complete service inventory.
 - **Lisboa, water points (R*):** the municipal water-feature dataset and public evidence of georeferenced drinking fountains overlap, but the exact potable-feature classification, operational status and feature freshness remain unresolved.
 - **Barreiro, water points (P*):** four Mata Nacional da Machada fountains are explicitly classified by the municipality as uncontrolled and non-potable. Exclude them from drinking-water mapping.
 - **Seixal, water points (P*):** the identified fountain is in Parque Canino de Amora. It is an animal-park facility; general public drinking use is not established.
