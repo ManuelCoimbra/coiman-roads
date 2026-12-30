@@ -43,6 +43,12 @@ A literary reference is evidence that a work contains a particular representatio
 
 Where appropriate, connect one work to several places and one place to several works. Show the relationship in the Wiki article and, where useful, link to the corresponding map location. Do not imply that an author visited a place unless a reliable source establishes that fact.
 
+### 3.2 Multilingual place names
+
+Place articles may list verified names used in other languages, historical periods and relevant regional or minority languages. Store each form with its language code, name type (endonym, exonym, official/standardised variant, historical form, transliteration or informal form), source, date or validity period and verification status. Preserve original spelling and diacritics. Link every name to the correct geographic entity; do not conflate a city, municipality, district or region.
+
+Use competent national naming authorities and language institutions where available. GeoNames and Wikidata may help discover variants but do not establish official status by themselves. Never generate or publish a place name through automatic translation alone. Keep verified names distinct from provisional, historical and informal forms.
+
 ## 4. Editorial lifecycle
 
 Support draft, submitted, in review, accepted, published, needs correction, disputed, archived and rejected states. Record author, reviewer, dates, reason for change and affected entities. Safety-critical, legal, access and operational claims require domain-appropriate review.
