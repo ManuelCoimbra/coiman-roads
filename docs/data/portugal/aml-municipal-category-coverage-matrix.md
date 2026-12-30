@@ -25,27 +25,37 @@ A cell can contain more than one code where evidence types differ. An asterisk m
 | Municipality | Toilets | Water points | Waste / recycling | Public Wi-Fi | Benches / shelters | Play / recreation | Public services | Trees / green | Pedestrian | Parking / mobility | Emergency / safety |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Alcochete | — | — | P | — | — | P | P | — | — | — | — |
-| Almada | — | — | — | — | — | — | P | — | — | R | — |
-| Amadora | — | — | P | — | — | P | P | P | P | — | — |
-| Barreiro | — | — | — | — | — | P | P | — | — | — | — |
+| Almada | P | — | — | — | — | — | P | — | — | R | — |
+| Amadora | P | — | P | — | — | P | P | P | P | — | — |
+| Barreiro | P* | — | — | — | — | P | P | — | — | — | — |
 | Cascais | — | R | — | — | — | R* | R | — | — | — | R |
 | Lisboa | R | R* | — | — | — | — | — | — | — | — | — |
-| Loures | — | — | — | — | — | S | S | S | — | — | S |
+| Loures | — | P | — | — | — | S | S | S | — | — | S |
 | Mafra | — | — | — | — | — | — | P | — | — | — | — |
 | Moita | — | — | — | — | — | — | H | — | — | — | — |
 | Montijo | — | — | — | — | — | S | P | S | — | S | — |
-| Odivelas | — | — | — | — | — | P | S | S | S | S | — |
+| Odivelas | — | P | — | — | — | P | S | S | S | S | — |
 | Oeiras | — | — | R | — | R* | R | R | R | — | R | R* |
-| Palmela | — | — | — | — | S | — | P | — | S | S | — |
-| Seixal | — | — | S | S | — | S | S | S | — | — | — |
+| Palmela | — | H | — | — | S | — | P | — | S | S | — |
+| Seixal | — | P* | S | S | — | S | S | S | — | — | — |
 | Sesimbra | — | — | — | — | — | — | H | — | — | — | H |
-| Setúbal | — | — | — | — | — | P | P | H | — | — | — |
-| Sintra | — | — | — | — | — | — | — | S | S | S | — |
-| Vila Franca de Xira | — | — | — | P | — | H | — | S | — | — | — |
+| Setúbal | — | P | — | — | — | P | P | H | — | — | — |
+| Sintra | — | H | — | — | — | — | — | S | S | S | — |
+| Vila Franca de Xira | — | P | — | P | — | H | — | S | — | — | — |
 
 ### Qualifications
 
-- **Lisboa, water points (R*):** the identified record concerns water features. Potability and public drinking-water status have not been established.
+- **Water points:** see the [AML Drinking-Water Points Category Audit](aml-drinking-water-points-category-audit.md) for municipality-by-municipality evidence, source dates and limitations.
+- **Lisboa, water points (R*):** the municipal water-feature dataset and public evidence of georeferenced drinking fountains overlap, but the exact potable-feature classification, operational status and feature freshness remain unresolved.
+- **Barreiro, water points (P*):** four Mata Nacional da Machada fountains are explicitly classified by the municipality as uncontrolled and non-potable. Exclude them from drinking-water mapping.
+- **Seixal, water points (P*):** the identified fountain is in Parque Canino de Amora. It is an animal-park facility; general public drinking use is not established.
+- **Almada, water points (P):** existing fountains are mentioned in parks and gardens, but specific locations and potable status are not established. The 2026 warning about uncontrolled wells, mines and traditional fontanários must remain explicit.
+- **Palmela and Sintra, water points (H):** the sources concern historic fountains and water structures. Current potability and operation are unverified.
+- **Vila Franca de Xira, water points (P):** the official georeferenced water-structures inventory includes drinking fountains and historic/non-potable features. Each record requires classification and water-quality verification.
+- **Setúbal, water points (P):** the first inclusive public drinking fountain was inaugurated at Praça do Bocage in March 2026; ten were planned for the first phase, not all confirmed installed.
+- **Loures, water points (P):** a 2019 municipal announcement reported about 300 fountains across schools, gardens and parks. The figure is historical and not a current verified count.
+- **Amadora, water points (P):** the municipality lists dual-use fountains at named parks and streets. Some later installations are planned or dog-park specific.
+- **Odivelas, water points (P):** municipal technical guidance covers drinking-fountain maintenance and water quality, but does not identify public locations or counts.
 - **Cascais, play/recreation (R*):** the record covers sports facilities. It does not establish a complete playground inventory.
 - **Oeiras, benches/shelters (R*):** the record concerns taxi ranks and shelter/bay attributes, not a general inventory of public benches or waiting shelters.
 - **Oeiras, emergency/safety (R*):** a civil-protection and public-safety dataset is listed in the publisher index. Its exact record licence and resource-level restrictions still require confirmation.
