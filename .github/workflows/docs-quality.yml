@@ -89,3 +89,14 @@ jobs:
         run: |
           python scripts/generate_matrix.py --register data/research/aml-emergency-safety-register.json --output /tmp/aml-emergency-safety-matrix.md
           python scripts/generate_audit_report.py --register data/research/aml-emergency-safety-register.json --output /tmp/aml-emergency-safety-report.md
+
+      - name: Validate trees and green infrastructure research register
+        run: python scripts/validate_sources.py --register data/research/aml-trees-green-infrastructure-register.json
+
+      - name: Check trees and green infrastructure coverage
+        run: python scripts/check_coverage.py --register data/research/aml-trees-green-infrastructure-register.json
+
+      - name: Generate draft trees and green infrastructure matrix and report
+        run: |
+          python scripts/generate_matrix.py --register data/research/aml-trees-green-infrastructure-register.json --output /tmp/aml-trees-green-infrastructure-matrix.md
+          python scripts/generate_audit_report.py --register data/research/aml-trees-green-infrastructure-register.json --output /tmp/aml-trees-green-infrastructure-report.md
