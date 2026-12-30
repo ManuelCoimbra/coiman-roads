@@ -1,8 +1,8 @@
 # CMR Documentation Index
 
-For Claude Code, use the [task-specific reading guide](development/task-guides/README.md). It maps each type of work to the smallest relevant set of canonical documents.
+For Claude Code, start with [CLAUDE.md](../CLAUDE.md), then use the [task-specific reading guide](development/task-guides/README.md). This index is for repository-wide browsing and locating canonical documents, not a mandatory context-loading step.
 
-This repository uses selective documentation loading. Start here, then open only the canonical files required for the task. Do not load every specification or inventory by default.
+Open only the canonical files required for the task. Do not load every specification or inventory by default.
 
 ## Claude task routing
 - [Claude Code model and effort workflow](development/CLAUDE_CODE_MODEL_AND_EFFORT_WORKFLOW.md). Use this for selecting Claude models, effort levels, escalation and handovers during supervised development.
