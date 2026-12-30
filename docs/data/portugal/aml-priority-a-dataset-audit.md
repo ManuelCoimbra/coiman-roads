@@ -11,7 +11,7 @@ This document records exact dataset and service evidence for the first five AML 
 | Municipality | Exact resources inspected | Strongest evidence | Licence position | Current CMR readiness |
 |---|---|---|---|---|
 | Lisboa | Public toilets; water features | Two named GeoJSON datasets, resource pages, publisher and CC0 declaration | CC0 declared per dataset | Rights metadata checked; technical validation pending |
-| Cascais | Drinking fountains; sports equipment; health facilities; defibrillators | Four named datasets, downloadable formats, WGS84 and individual CC Attribution declarations | CC Attribution declared per dataset; exact licence version and attribution text still need confirmation | Rights metadata checked; technical validation pending |
+| Cascais | Drinking fountains; sports equipment; health facilities; defibrillators | Four named datasets, downloadable formats, WGS84 and individual CC Attribution declarations | Linked Open Definition entries identify CC BY 4.0 for data; dataset-specific attribution wording remains to confirm | Resource metadata checked; technical validation pending |
 | Almada | Public parking; cemeteries; tourism-activity locations; broader open-data categories | Exact municipal records and WFS/WMS service endpoints; public metadata catalogue | No exact licence established for the inspected resources | Discovery/metadata checked; rights unresolved |
 | Loures | Public equipment service, including health, civil protection, green space, sport and other facility layers | ArcGIS REST service, layer IDs, schema fields, EPSG:3763, JSON/GeoJSON/PBF query formats | No licence or reuse terms found in inspected service metadata | Service inspected; rights unresolved |
 | Seixal | Municipal services, recreation, waste, trees and municipal Wi-Fi layers | ArcGIS REST service, exact layer IDs, query formats, fields and a 2024 tree-layer update description | No licence or reuse terms found in inspected service metadata | Service inspected; rights and freshness unresolved |
@@ -60,7 +60,7 @@ Keep both datasets separate. Do not combine them into one generic “water” ca
 
 ## 3. Cascais
 
-The municipal portal identifies Câmara Municipal de Cascais as publisher and GeoCascais as the source. The inspected records declare Creative Commons Attribution and WGS84 (EPSG:4326). They expose GeoPackage, KML, Shapefile, DXF, CSV, JSON and GeoJSON resources, with the exact formats varying by dataset.
+The municipal portal identifies Câmara Municipal de Cascais as publisher and GeoCascais as the source. The inspected records declare Creative Commons Attribution and WGS84 (EPSG:4326). Their linked Open Definition entries identify CC BY 4.0 for data. They expose GeoPackage, KML, Shapefile, DXF, CSV, JSON and GeoJSON resources, with the exact formats varying by dataset.
 
 ### 3.1 Bebedouro
 
@@ -70,9 +70,9 @@ The municipal portal identifies Câmara Municipal de Cascais as publisher and Ge
 - CRS: WGS84 (EPSG:4326).
 - Listed resources: GeoPackage, KML, Shapefile, DXF, CSV, JSON and GeoJSON.
 - Source: GeoCascais.
-- Dataset version and underlying last-update date: not populated in the inspected record.
+- Dataset version: not populated. GeoJSON resource last updated 30 December 2026; this is not a feature survey date.
 
-**Assessment:** strongest first candidate for a reusable municipal drinking-fountain layer in this audit. Attribution is required. The exact licence version and required attribution statement still need confirmation from the linked licence and publisher terms.
+**Assessment:** strongest first candidate for a reusable municipal drinking-fountain layer in this audit. The linked licence identifies CC BY 4.0 for data. Dataset-specific attribution wording and feature survey dates remain unverified.
 
 **Unverified attributes:** potable-water confirmation, operational state, maintenance date, seasonal availability, accessibility and positional accuracy.
 
@@ -83,7 +83,7 @@ The municipal portal identifies Câmara Municipal de Cascais as publisher and Ge
 - CRS: WGS84 (EPSG:4326).
 - Listed resources: GeoPackage, KML, Shapefile, DXF, CSV, JSON and GeoJSON.
 - Source: GeoCascais.
-- Dataset version and underlying last-update date: not populated in the inspected record.
+- Dataset version: not populated. GeoJSON resource last updated 23 December 2026; this is not a feature survey date.
 
 **Assessment:** useful for sports-facility discovery. Do not infer free public access, opening hours, equipment condition or availability from the mapped facility alone.
 
@@ -94,7 +94,7 @@ The municipal portal identifies Câmara Municipal de Cascais as publisher and Ge
 - CRS: WGS84 (EPSG:4326).
 - Inspected resources include GeoPackage, Shapefile and DXF; the portal's group listing also identifies CSV, JSON, KML and GeoJSON formats.
 - Source: GeoCascais.
-- Dataset version and underlying last-update date: not populated in the inspected record.
+- Dataset version: not populated. GeoJSON resource last updated 30 December 2026; this is not a feature survey date.
 
 **Assessment:** useful facility-location discovery. It does not prove that a facility is currently operating, that it provides a particular service, or that its mapped point is the public entrance.
 
@@ -105,13 +105,13 @@ The municipal portal identifies Câmara Municipal de Cascais as publisher and Ge
 - CRS: WGS84 (EPSG:4326).
 - Listed resources: GeoPackage, Shapefile, DXF, KML, GeoJSON, JSON and CSV.
 - Source: GeoCascais.
-- Dataset version and underlying last-update date: not populated in the inspected record.
+- Dataset version: not populated. GeoJSON resource last updated 30 December 2026; this is not a feature survey date.
 
 **Assessment:** useful for discovery of mapped defibrillator locations. This is safety-relevant information. CMR must not imply that a device is present, accessible, maintained, functional or available at a particular time without current validation by a responsible source. It must not be presented as a substitute for emergency-service guidance.
 
 ### 3.5 Cascais decision
 
-These four records provide the clearest resource-level licence evidence in the five-municipality sample. Record the licence independently for each dataset. Do not infer that every Cascais portal resource uses the same licence. Before any acquisition, confirm the exact licence version, attribution requirements, resource update dates, schema, positional quality and permitted caching/redistribution.
+These four records provide the clearest resource-level licence evidence in the five-municipality sample. Record each dataset licence independently. Do not infer that every Cascais portal resource uses the same licence. Before any acquisition, confirm dataset-specific attribution, feature dates, schema, positional quality and permitted caching/redistribution.
 
 ## 4. Almada
 

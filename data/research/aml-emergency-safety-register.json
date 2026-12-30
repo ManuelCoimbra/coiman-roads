@@ -193,7 +193,7 @@
       ],
       "source_type": "dataset",
       "checked_on": "2026-12-30",
-      "resource_id": "Exact dados.gov.pt dataset record; no direct resource distribution exposed in inspected record",
+      "resource_id": "GeoJSON resource 073e2257-3bb8-4065-a503-a901dff66295",
       "crs": "WGS84 / EPSG:4326",
       "licence": {
         "status": "open",
@@ -201,7 +201,7 @@
         "url": "https://creativecommons.org/licenses/by/4.0/"
       },
       "operational_status": "unknown",
-      "limitations": "Metadata completeness 67%. Temporal coverage and update frequency are missing. Catalogue update date is not a feature survey date. Exact resource endpoint and current status remain unverified.",
+      "limitations": "Metadata completeness 67%. GeoJSON resource last updated 2026-12-30, size 20.8 KiB, datastore inactive and views available. CC BY 4.0 is declared through the linked Open Definition entry. Exact dataset-specific attribution, feature survey date, temporal coverage, update frequency and current device status remain unverified. Keep installed, awaiting-licensing and planned devices separate.",
       "metadata_updated": "2026-12-29"
     },
     {
