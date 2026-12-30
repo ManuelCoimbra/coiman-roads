@@ -28,7 +28,7 @@ This file contains 50 detailed tasks across 5 parent milestones. It is part of t
 | CMR-0925 | **Measure freshness.** Compare source update dates and CMR ingestion dates | Freshness results include thresholds and stale-data counts. |
 | CMR-0926 | **Identify geographic bias.** Compare urban, rural, remote, coastal, mountain and island representation in | A gap report identifies underrepresented geographies and causes. |
 | CMR-0927 | **Prioritise gaps.** Rank missing coverage by user impact, source quality, cost and maintenance effort | A prioritised backlog includes rationale and dependencies. |
-| CMR-0928 | **Validate sample areas.** Manually inspect representative areas and records within | Inspection records include sample selection, findings and corrections. |
+| CMR-0928 | **Validate sample areas.** Manually inspect representative areas and records | Inspection records include sample selection, findings and corrections. |
 | CMR-0929 | **Publish coverage statement.** Prepare precise supported-area and excluded-area wording | The statement does not imply national completeness without evidence. |
 | CMR-0930 | **Review expansion gate.** Assess whether the next coverage increment has adequate sources, quality and maintenance capacity. | A recorded decision approves, defers or rejects the proposed expansion. |
 
@@ -37,7 +37,7 @@ This file contains 50 detailed tasks across 5 parent milestones. It is part of t
 | ID | Task | Completion evidence |
 |---|---|---|
 | CMR-0931 | **Define interface boundary.** Specify data ownership, API contracts, identifiers and failure behaviour | An interface contract identifies producer, consumer and version. |
-| CMR-0932 | **Inventory dependencies.** List external providers, internal products, platform services and permissions required by | A dependency register records availability, terms and fallback. |
+| CMR-0932 | **Inventory dependencies.** List external providers, internal products, platform services and permissions | A dependency register records availability, terms and fallback. |
 | CMR-0933 | **Verify source and platform terms.** Review licences, API terms, platform eligibility and data protection implications | Each dependency has an approved, rejected or unresolved status. |
 | CMR-0934 | **Define data exchange.** Specify payloads, units, timestamps, provenance, freshness and error states | Example payloads validate against the documented contract. |
 | CMR-0935 | **Prototype isolated exchange.** Use synthetic or approved sample data to test without production side effects. | A repeatable prototype demonstrates the exchange and failure states. |
@@ -55,7 +55,7 @@ This file contains 50 detailed tasks across 5 parent milestones. It is part of t
 | CMR-0942 | **Set acceptance criteria.** Define measurable functional, quality, privacy, security and operational criteria | Every criterion has a test or evidence source and pass threshold. |
 | CMR-0943 | **Prepare test data.** Prepare synthetic or explicitly authorised data, avoiding unapproved personal or medical data. | Test-data provenance and permitted use are recorded. |
 | CMR-0944 | **Complete functional checks.** Run the agreed functional test suite | Results identify software version, environment, passed tests and failures. |
-| CMR-0945 | **Complete non-functional checks.** Run performance, accessibility, security, reliability and recovery checks relevant to | Reports include thresholds, measured results and unresolved exceptions. |
+| CMR-0945 | **Complete non-functional checks.** Run performance, accessibility, security, reliability and recovery checks | Reports include thresholds, measured results and unresolved exceptions. |
 | CMR-0946 | **Review user-facing limitations.** Write the known limitations, coverage gaps, freshness and unsupported scenarios | Limitations are visible, specific and consistent with actual test evidence. |
 | CMR-0947 | **Prepare operations.** Check monitoring, backups, restore, support ownership, incident handling and rollback | An operational readiness checklist is complete with named owners. |
 | CMR-0948 | **Conduct release review.** Present test results, risk status and unresolved defects | A recorded release review gives a go, defer or reject recommendation. |
