@@ -75,9 +75,18 @@ The repository contains no Markdown file above 25,000 characters.
 
 ## Validation limits
 
-The latest main-branch workflow checked changed Markdown and ran the research toolkit and register validations successfully. Its full-repository documentation audit step was skipped.
+The full-repository audit was run on the reviewed baseline `52a4a6635928bce9e6bca2fe3f81bb636df8e388` through GitHub Actions workflow-dispatch run [52861710122](https://github.com/ManuelCoimbra/coiman-roads/actions/runs/52861710122). It passed:
+- 220 Markdown files checked.
+- 1,000 task definitions found.
+- 0 errors and 0 warnings.
+- 8 canonical document ownership entries.
+- 0 advisory conflict candidates.
+- All 76 Python tests passed.
+- The empty template and all four populated research registers validated; their coverage checks and draft report generation completed successfully.
 
-A local clone was attempted for `python -m cmr_audit documentation check --all`, but the environment could not resolve `github.com`. The available GitHub integration exposes read operations and normal pull-request workflows, but no workflow-dispatch action. Therefore the full repository audit has not been run as part of this review.
+A local clone was also attempted for direct inspection, but the environment could not resolve `github.com`. The successful hosted full audit provides the repository-wide structural validation that was unavailable locally. It does not replace the semantic review of every individual research record or detailed milestone task section.
+
+The subsequent PR #80 changed-file documentation check also passed. Its full-repository audit step was skipped because the change was below the broad-documentation threshold.
 
 The review also did not independently verify every external source, legal statement, licence or dataset claim. The source reports retain their own dates, methods and limitations.
 
