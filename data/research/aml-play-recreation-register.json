@@ -160,11 +160,12 @@
       "checked_on": "2026-12-30",
       "licence": {
         "status": "open",
-        "name": "Creative Commons Attribution (version not specified)"
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
       },
       "operational_status": "unknown",
-      "limitations": "Exact sports dataset record; no underlying last-update date. Does not establish playground completeness or public access.",
-      "resource_id": "GeoCascais sports-equipment record; GeoPackage, KML, Shapefile, DXF, CSV, JSON and GeoJSON listed",
+      "limitations": "GeoJSON resource last updated 2026-12-23, size 184 KiB, datastore inactive and views available. CC BY 4.0 is identified by the linked Open Definition entry. Exact dataset-specific attribution and feature survey date remain unverified. Sports facilities do not establish playground completeness or public access.",
+      "resource_id": "GeoJSON resource de595b77-b9b3-45d7-abd5-cf1a0ab98439",
       "crs": "WGS84 / EPSG:4326 as declared"
     },
     {
