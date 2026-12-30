@@ -1,0 +1,648 @@
+{
+  "schema_version": 1,
+  "region": "AML",
+  "municipalities": [
+    "Alcochete",
+    "Almada",
+    "Amadora",
+    "Barreiro",
+    "Cascais",
+    "Lisboa",
+    "Loures",
+    "Mafra",
+    "Moita",
+    "Montijo",
+    "Odivelas",
+    "Oeiras",
+    "Palmela",
+    "Seixal",
+    "Sesimbra",
+    "Setúbal",
+    "Sintra",
+    "Vila Franca de Xira"
+  ],
+  "categories": [
+    {
+      "id": "trees_green",
+      "name": "Trees and green infrastructure"
+    }
+  ],
+  "profile_id": "aml",
+  "sources": [
+    {
+      "id": "alcochete-green-spaces",
+      "title": "Municipal green spaces and parks",
+      "publisher": "Câmara Municipal de Alcochete",
+      "url": "https://www.cm-alcochete.pt/Detalhe/espacos-verdes",
+      "municipalities": [
+        "Alcochete"
+      ],
+      "categories": [
+        "trees_green"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Official directory describes parks and gardens. No municipality-wide tree inventory or reusable geospatial resource was identified."
+    },
+    {
+      "id": "almada-tree-and-green-layers",
+      "title": "Informação Territorial: Arvoredo, Jardins Públicos and Parques Urbanos",
+      "publisher": "Câmara Municipal de Almada",
+      "url": "https://www.cm-almada.pt/informacao-territorial?area-info=10305",
+      "municipalities": [
+        "Almada"
+      ],
+      "categories": [
+        "trees_green"
+      ],
+      "source_type": "service",
+      "checked_on": "2026-12-30",
+      "resource_id": "WFS/WMS service family WFSDADOSABERTOSESPACOSVERDES",
+      "crs": "Not verified at layer level",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Catalogue describes tree and green-space layers dated 2021. Current feature dates, schema, service access conditions and reuse licence were not verified."
+    },
+    {
+      "id": "amadora-green-spaces-atlas",
+      "title": "Atlas: Carta de Espaços Verdes",
+      "publisher": "Câmara Municipal da Amadora",
+      "url": "https://cm-amadora.pt/pt/territorio/informacao-geografica/atlas.html",
+      "municipalities": [
+        "Amadora"
+      ],
+      "categories": [
+        "trees_green"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Atlas includes a green-spaces map associated with the Strategic Arborisation Plan. Not verified as a current tree-point dataset or open geospatial resource."
+    },
+    {
+      "id": "barreiro-tree-planting",
+      "title": "Aspetos Relevantes: Arvoredo",
+      "publisher": "Câmara Municipal do Barreiro",
+      "url": "https://www.cm-barreiro.pt/viver/ambiente-planeamento-gestao-territorial-e-equipamentos/ambiente-espacos-verdes-e-eficiencia-energetica/espacos-verdes/aspetos-relevantes/",
+      "municipalities": [
+        "Barreiro"
+      ],
+      "categories": [
+        "trees_green"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Municipal page reports 907 trees planted over four years. Planting totals do not establish current surviving assets or a georeferenced inventory."
+    },
+    {
+      "id": "barreiro-bosquete-bocage",
+      "title": "Bosquete do Bocage urban green-space project",
+      "publisher": "Câmara Municipal do Barreiro",
+      "url": "https://www.cm-barreiro.pt/bosquete-do-bocage-e-um-novo-espaco-verde-urbano-que-continua-a-crescer/",
+      "municipalities": [
+        "Barreiro"
+      ],
+      "categories": [
+        "trees_green"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Project report describes planting of more than 1,000 trees and shrubs initially and 87 additional trees in 2025. This is project evidence, not a complete current tree inventory.",
+      "document_date": "2025-10-23"
+    },
+    {
+      "id": "cascais-tree-tag",
+      "title": "Tree Tag initiative and selected notable trees",
+      "publisher": "Câmara Municipal de Almada",
+      "url": "https://www.cm-almada.pt/almada-adere-a-campanha-tree-tag",
+      "municipalities": [
+        "Cascais"
+      ],
+      "categories": [
+        "trees_green"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Regional initiative references selected trees in Cascais, Lisboa and Almada. It is not a complete Cascais tree inventory."
+    },
+    {
+      "id": "lisboa-arvoredo",
+      "title": "Arvoredo",
+      "publisher": "Município de Lisboa",
+      "url": "https://dados.cm-lisboa.pt/pt_PT/dataset/arvoredo",
+      "municipalities": [
+        "Lisboa"
+      ],
+      "categories": [
+        "trees_green"
+      ],
+      "source_type": "dataset",
+      "checked_on": "2026-12-30",
+      "resource_id": "Arvoredo GeoJSON, catalogue version 1.1",
+      "crs": "WGS84 as declared in catalogue",
+      "licence": {
+        "status": "known",
+        "name": "Creative Commons CC0"
+      },
+      "operational_status": "unknown",
+      "limitations": "Catalogue lists GeoJSON, WGS84 and bimonthly metadata updates; catalogue record updated 2026-11-18. Underlying feature date, schema, positional accuracy and completeness were not independently inspected."
+    },
+    {
+      "id": "loures-tree-inventory",
+      "title": "Inventário do arvoredo urbano do concelho de Loures",
+      "publisher": "Câmara Municipal de Loures",
+      "url": "https://www.cm-loures.pt/noticia.aspx?displayid=15972",
+      "municipalities": [
+        "Loures"
+      ],
+      "categories": [
+        "trees_green"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Announcement dated 2024-06-21 said the individual tree inventory was in preparation and a public platform would follow. Current completion and publication status were not confirmed.",
+      "document_date": "2024-06-21"
+    },
+    {
+      "id": "mafra-tree-inventory-pilot",
+      "title": "Jardim do Cerco urban-tree inventory pilot",
+      "publisher": "Câmara Municipal de Mafra",
+      "url": "https://www.cm-mafra.pt/cmmafra/uploads/writer_file/document/18730/1_informacao_do_presidente_da_camara_sobre_a_atividade_municipal_e_situacao_financeira.pdf",
+      "municipalities": [
+        "Mafra"
+      ],
+      "categories": [
+        "trees_green"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "2024 activity report records a pilot inventory of 694 trees at Jardim do Cerco and GIS green-space polygon work. Pilot-area evidence only.",
+      "document_year": 2024
+    },
+    {
+      "id": "moita-climate-action-plan",
+      "title": "Plano Municipal de Ação Climática da Moita",
+      "publisher": "Câmara Municipal da Moita",
+      "url": "https://www.cm-moita.pt/cmmoita/uploads/writer_file/document/10350/irradiare_pmac_final_moita.pdf",
+      "municipalities": [
+        "Moita"
+      ],
+      "categories": [
+        "trees_green"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Plan lists principal urban green spaces and their benefits. It does not provide a current georeferenced tree inventory.",
+      "document_year": 2025
+    },
+    {
+      "id": "montijo-green-space-gis",
+      "title": "Municipal GIS green-area and equipped public-green-space layers",
+      "publisher": "Câmara Municipal do Montijo",
+      "url": "https://mtgeo.mun-montijo.pt/arcgis/rest/services/",
+      "municipalities": [
+        "Montijo"
+      ],
+      "categories": [
+        "trees_green"
+      ],
+      "source_type": "service",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Existing municipal GIS discovery identifies green-area layers. Tree attributes, layer schema, feature dates, public query conditions and reuse rights remain unverified."
+    },
+    {
+      "id": "odivelas-green-space-register",
+      "title": "Regulamento de Espaços Verdes, Parques e Jardins",
+      "publisher": "Câmara Municipal de Odivelas",
+      "url": "https://aginvest.cm-odivelas.pt/cmodivelas/uploads/document/file/9736/regulamento_de_espacos_verdes__parques_e_jardins___dre.pdf",
+      "municipalities": [
+        "Odivelas"
+      ],
+      "categories": [
+        "trees_green"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Regulation published 2023 requires a georeferenced register of street trees and green spaces, with specified attributes. It does not establish public download or an open licence.",
+      "document_year": 2023
+    },
+    {
+      "id": "odivelas-green-space-gis",
+      "title": "Municipal GIS green-space layers",
+      "publisher": "Câmara Municipal de Odivelas",
+      "url": "https://geo.cm-odivelas.pt/MuniSIG/REST/sites",
+      "municipalities": [
+        "Odivelas"
+      ],
+      "categories": [
+        "trees_green"
+      ],
+      "source_type": "service",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Public GIS directory exposes green-space layers in parish map services. Coverage and schema are not municipality-wide verified; no reuse licence established."
+    },
+    {
+      "id": "oeiras-tree-heritage",
+      "title": "Biodiversidade: Património Arbóreo",
+      "publisher": "Câmara Municipal de Oeiras",
+      "url": "https://dados.gov.pt/pt/datasets/biodiversidade-patrimonio-arboreo",
+      "municipalities": [
+        "Oeiras"
+      ],
+      "categories": [
+        "trees_green"
+      ],
+      "source_type": "dataset",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "known",
+        "name": "Creative Commons Attribution 4.0 - CC BY 4.0"
+      },
+      "operational_status": "unknown",
+      "limitations": "Catalogue record updated 2026-11-25 and has 44% metadata quality. Resource distributions, temporal coverage and update frequency are missing; feature data were not inspected."
+    },
+    {
+      "id": "palmela-tree-regulation",
+      "title": "Regulamento Municipal do Arvoredo, Regulamento 1111/2025",
+      "publisher": "Câmara Municipal de Palmela",
+      "url": "https://www.cm-palmela.pt/cmpalmela/uploads/writer_file/document/27462/dr_30_09_25.pdf",
+      "municipalities": [
+        "Palmela"
+      ],
+      "categories": [
+        "trees_green"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Regulation establishes an urban-tree strategy and protection of classified trees and tree groups. It does not prove a public, complete or reusable tree dataset.",
+      "document_date": "2025-09-30"
+    },
+    {
+      "id": "seixal-tree-inventory-progress",
+      "title": "Municipal tree inventory progress and green-space information",
+      "publisher": "Câmara Municipal do Seixal",
+      "url": "https://www.cm-seixal.pt/noticia/importancia-das-arvores-nas-alteracoes-climaticas",
+      "municipalities": [
+        "Seixal"
+      ],
+      "categories": [
+        "trees_green"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Municipal article says the full inventory began in August 2025 and was expected to finish by end of H1 2026. Completion and public release were not confirmed in the reviewed source."
+    },
+    {
+      "id": "sesimbra-category-search",
+      "title": "Municipal category source discovery",
+      "publisher": "Câmara Municipal de Sesimbra",
+      "url": "https://www.sesimbra.pt/",
+      "municipalities": [
+        "Sesimbra"
+      ],
+      "categories": [
+        "trees_green"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "No sufficiently specific tree inventory, green-space layer or category source was verified in this review. This is a discovery gap, not evidence of absence."
+    },
+    {
+      "id": "setubal-tree-inventory",
+      "title": "Património arbóreo com georreferenciação",
+      "publisher": "Município de Setúbal",
+      "url": "https://noticias.mun-setubal.pt/ambiente/patrimonio-arboreo-com-georreferenciacao/",
+      "municipalities": [
+        "Setúbal"
+      ],
+      "categories": [
+        "trees_green"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Municipal announcement describes a public tree and green-space inventory portal, originally announced 2019 and updated 2025. Current service, export, licence and completeness were not verified.",
+      "document_date": "2019-03-15"
+    },
+    {
+      "id": "sintra-green-tree-gis",
+      "title": "Municipal GIS editing site: Espaços Verdes e arvoredo do município",
+      "publisher": "Câmara Municipal de Sintra",
+      "url": "https://sig.cm-sintra.pt/MuniSIG/REST/sites",
+      "municipalities": [
+        "Sintra"
+      ],
+      "categories": [
+        "trees_green"
+      ],
+      "source_type": "service",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "GIS directory lists a dedicated green-space and tree editing site. Public query access, public visibility, feature schema, completeness and reuse rights were not established."
+    },
+    {
+      "id": "vfx-tree-inventory",
+      "title": "Inventário Municipal de Arborização",
+      "publisher": "Município de Vila Franca de Xira",
+      "url": "https://www.cm-vfxira.pt/viver/ambiente/planos-e-gestao-municipal/plano-municipal-de-arborizacao-urbana-de-vila-franca-de-xira/inventario-municipal-de-arborizacao",
+      "municipalities": [
+        "Vila Franca de Xira"
+      ],
+      "categories": [
+        "trees_green"
+      ],
+      "source_type": "service",
+      "checked_on": "2026-12-30",
+      "resource_id": "Public Experience Builder tree inventory viewer; underlying service identifier not verified",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Public viewer and tree/palm ID, species, location and survey-date attributes are described. Underlying machine-readable export, schema, CRS and explicit reuse licence remain unresolved."
+    }
+  ],
+  "assessments": [
+    {
+      "municipality": "Alcochete",
+      "category": "trees_green",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "alcochete-green-spaces"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Official parks and green-space directory plus municipal planting and maintenance announcements; no municipal-wide tree inventory verified."
+    },
+    {
+      "municipality": "Almada",
+      "category": "trees_green",
+      "evidence": [
+        "S"
+      ],
+      "source_ids": [
+        "almada-tree-and-green-layers"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Municipal territorial catalogue identifies tree, public-garden and urban-park WFS/WMS layers; catalogue source date 2021; current feature freshness and reuse rights unresolved."
+    },
+    {
+      "municipality": "Amadora",
+      "category": "trees_green",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "amadora-green-spaces-atlas"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Official Atlas includes a green-spaces map associated with the Strategic Arborisation Plan; no current public tree-point dataset verified."
+    },
+    {
+      "municipality": "Barreiro",
+      "category": "trees_green",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "barreiro-tree-planting",
+        "barreiro-bosquete-bocage"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Official urban-tree management and dated planting evidence; no current georeferenced tree inventory verified."
+    },
+    {
+      "municipality": "Cascais",
+      "category": "trees_green",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "cascais-tree-tag"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Selected notable-tree initiative only; not a complete municipal inventory."
+    },
+    {
+      "municipality": "Lisboa",
+      "category": "trees_green",
+      "evidence": [
+        "R"
+      ],
+      "source_ids": [
+        "lisboa-arvoredo"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Exact municipal Arvoredo dataset record with declared CC0 and GeoJSON; underlying feature dates and schema remain unverified."
+    },
+    {
+      "municipality": "Loures",
+      "category": "trees_green",
+      "evidence": [
+        "S"
+      ],
+      "source_ids": [
+        "loures-tree-inventory"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Public GIS green-space layer evidence exists; individual tree inventory was still reported in preparation in June 2024 and current publication status is unknown."
+    },
+    {
+      "municipality": "Mafra",
+      "category": "trees_green",
+      "evidence": [
+        "H"
+      ],
+      "source_ids": [
+        "mafra-tree-inventory-pilot"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "2024 report records 694 trees in a Jardim do Cerco pilot and GIS green-space polygon work; not municipality-wide."
+    },
+    {
+      "municipality": "Moita",
+      "category": "trees_green",
+      "evidence": [
+        "H"
+      ],
+      "source_ids": [
+        "moita-climate-action-plan"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Climate plan lists principal urban green spaces; no current georeferenced tree inventory verified."
+    },
+    {
+      "municipality": "Montijo",
+      "category": "trees_green",
+      "evidence": [
+        "S"
+      ],
+      "source_ids": [
+        "montijo-green-space-gis"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Municipal GIS green-area and equipped green-space layers identified; tree attributes and rights not verified."
+    },
+    {
+      "municipality": "Odivelas",
+      "category": "trees_green",
+      "evidence": [
+        "S"
+      ],
+      "source_ids": [
+        "odivelas-green-space-register",
+        "odivelas-green-space-gis"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "GIS green-space layers identified and 2023 regulation requires a georeferenced tree/green-space register; public reuse not established."
+    },
+    {
+      "municipality": "Oeiras",
+      "category": "trees_green",
+      "evidence": [
+        "R"
+      ],
+      "source_ids": [
+        "oeiras-tree-heritage"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Exact national catalogue record for municipal tree heritage with CC BY 4.0 label; resource and temporal metadata are incomplete."
+    },
+    {
+      "municipality": "Palmela",
+      "category": "trees_green",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "palmela-tree-regulation"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "2025 municipal regulation establishes urban-tree strategy and classified-tree provisions; no public dataset verified."
+    },
+    {
+      "municipality": "Seixal",
+      "category": "trees_green",
+      "evidence": [
+        "P",
+        "H"
+      ],
+      "source_ids": [
+        "seixal-tree-inventory-progress"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Municipal inventory reported as underway from August 2025 with H1 2026 target; completion/publication not confirmed."
+    },
+    {
+      "municipality": "Sesimbra",
+      "category": "trees_green",
+      "evidence": [
+        "-"
+      ],
+      "source_ids": [
+        "sesimbra-category-search"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "No category-specific source verified; discovery remains outstanding and absence is not inferred."
+    },
+    {
+      "municipality": "Setúbal",
+      "category": "trees_green",
+      "evidence": [
+        "H"
+      ],
+      "source_ids": [
+        "setubal-tree-inventory"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Public georeferenced inventory portal described in 2019 and update noted in 2025; current service and rights not verified."
+    },
+    {
+      "municipality": "Sintra",
+      "category": "trees_green",
+      "evidence": [
+        "S"
+      ],
+      "source_ids": [
+        "sintra-green-tree-gis"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Municipal GIS directory lists a dedicated green-space and tree editing site; public access and reuse rights unresolved."
+    },
+    {
+      "municipality": "Vila Franca de Xira",
+      "category": "trees_green",
+      "evidence": [
+        "S"
+      ],
+      "source_ids": [
+        "vfx-tree-inventory"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Public tree inventory viewer exposes described tree/palm attributes; machine-readable access and reuse licence unresolved."
+    }
+  ]
+}
