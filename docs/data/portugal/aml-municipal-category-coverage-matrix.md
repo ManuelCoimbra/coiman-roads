@@ -25,21 +25,21 @@ A cell can contain more than one code where evidence types differ. An asterisk m
 | Municipality | Toilets | Water points | Waste / recycling | Public Wi-Fi | Benches / shelters | Play / recreation | Public services | Trees / green | Pedestrian | Parking / mobility | Emergency / safety |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Alcochete | P | — | P | — | — | P | P | — | — | — | — |
-| Almada | P | — | R | — | — | — | P | — | — | R | — |
-| Amadora | P | — | P | — | — | P | P | P | P | — | — |
-| Barreiro | H | — | P | — | — | P | P | — | — | — | — |
-| Cascais | P | R | P | — | — | R* | R | — | — | — | R |
-| Lisboa | R | R* | R | — | — | — | — | — | — | — | — |
-| Loures | P* | P | P | — | — | S | S | S | — | — | S |
-| Mafra | P | — | P | — | — | — | P | — | — | — | — |
-| Moita | P | — | P/H | — | — | — | H | — | — | — | — |
+| Almada | P | — | R | H | — | — | P | — | — | R | — |
+| Amadora | P | — | P | P | — | P | P | P | P | — | — |
+| Barreiro | H | — | P | P | — | P | P | — | — | — | — |
+| Cascais | P | R | P | P | — | R* | R | — | — | — | R |
+| Lisboa | R | R* | R | P | — | — | — | — | — | — | — |
+| Loures | P* | P | P | H | — | S | S | S | — | — | S |
+| Mafra | P | — | P | H | — | — | P | — | — | — | — |
+| Moita | P | — | P/H | H | — | — | H | — | — | — | — |
 | Montijo | H | — | P | — | — | S | P | S | — | S | — |
-| Odivelas | P | P | P | — | — | P | S | S | S | S | — |
+| Odivelas | P | P | P | H | — | P | S | S | S | S | — |
 | Oeiras | P | — | R | — | R* | R | R | R | — | R | R* |
-| Palmela | P | H | P | — | S | — | P | — | S | S | — |
-| Seixal | P | P* | S | S | — | S | S | S | — | — | — |
-| Sesimbra | P | — | P | — | — | — | H | — | — | — | H |
-| Setúbal | P | P | P | — | — | P | P | H | — | — | — |
+| Palmela | P | H | P | H | S | — | P | — | S | S | — |
+| Seixal | P | P* | S | P | — | S | S | S | — | — | — |
+| Sesimbra | P | — | P | H | — | — | H | — | — | — | H |
+| Setúbal | P | P | P | H | — | P | P | H | — | — | — |
 | Sintra | P | H | P | — | — | — | — | S | S | S | — |
 | Vila Franca de Xira | H | P | P/H | P | — | H | — | S | — | — | — |
 
@@ -54,6 +54,7 @@ A cell can contain more than one code where evidence types differ. An asterisk m
 - **Oeiras, toilets (P):** a 2026 municipal procurement specification covers fixed facilities at Praia da Torre, Praia de Santo Amaro and Praia de Paço de Arcos, with accessible cubicles and seasonal cleaning/opening requirements. It is not a live availability feed or a public dataset.
 - **Water points:** see the [AML Drinking-Water Points Category Audit](aml-drinking-water-points-category-audit.md) for municipality-by-municipality evidence, source dates and limitations.
 - **Waste and recycling:** see the [AML Waste and Recycling Category Audit](aml-waste-and-recycling-category-audit.md). Lisboa, Almada and Oeiras have exact dataset records; Seixal has a public GIS service with dedicated waste layers. Other municipalities have official service, operator, facility or dated planning evidence, but no exact reusable municipal point dataset was verified in this pass.
+- **Public Wi-Fi:** see the [AML Public Wi-Fi Category Audit](aml-public-wifi-category-audit.md). Official evidence was identified in 14 municipalities: six with municipal/operator sources describing a public service and eight with historical or dated evidence. No openly reusable hotspot dataset was identified.
 - **Lisboa, water points (R*):** the municipal water-feature dataset and public evidence of georeferenced drinking fountains overlap, but the exact potable-feature classification, operational status and feature freshness remain unresolved.
 - **Barreiro, water points (P*):** four Mata Nacional da Machada fountains are explicitly classified by the municipality as uncontrolled and non-potable. Exclude them from drinking-water mapping.
 - **Seixal, water points (P*):** the identified fountain is in Parque Canino de Amora. It is an animal-park facility; general public drinking use is not established.
