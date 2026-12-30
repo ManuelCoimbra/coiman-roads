@@ -136,6 +136,8 @@ Detailed evidence and source links are recorded in the [AML Resource Metadata Ve
 
 Key findings:
 - **Cascais Bebedouro:** GeoJSON and GeoPackage resource IDs, sizes and update timestamps verified. The linked Open Definition entry identifies CC BY 4.0 for data. Dataset-specific attribution wording remains unresolved.
+- **Cascais DAE, sports and health:** GeoJSON resources updated 30 December, 23 December and 30 December 2026 respectively. All three datastores are inactive; feature survey dates remain unknown. Linked licence entries identify CC BY 4.0 for data.
+- **Oeiras:** CC BY 4.0 records have metadata quality between 44% and 56%, with resource distributions and temporal coverage missing. The parks/gardens record cites PDM 2015 and cartography from 2016, homologated in 2018.
 - **Lisboa toilets and playgrounds:** GeoJSON resource metadata dates to 2016, has unknown data-update dates, inactive datastores and unconfirmed source-file completeness.
 - **Lisboa trees:** the catalogue resource metadata dates to 2016 and is incomplete, while the ArcGIS layer reports a 28 December 2026 service edit. Feature survey dates remain unknown.
 - **Lisboa ecopoints:** the GeoJSON resource metadata has no reliable update date. The ArcGIS layer reports a 28 December 2026 service edit and distinguishes surface from underground ecopoints.
