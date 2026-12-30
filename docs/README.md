@@ -61,6 +61,7 @@ This repository uses selective documentation loading. Start here, then open only
 - [Territorial context and essential services](TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md)
 
 ## Quality, operations and governance
+- [Documentation quality gates](development/DOCUMENTATION_QUALITY_GATES.md). Automated link, anchor, milestone-ID and context-budget checks.
 - [Testing and quality assurance](TESTING_ACCEPTANCE_AND_QUALITY_ASSURANCE_SPECIFICATION.md)
 - [Performance and resource management](PERFORMANCE_AND_RESOURCE_MANAGEMENT_SPECIFICATION.md)
 - [Storage budget and capacity planning](STORAGE_BUDGET_AND_CAPACITY_PLANNING_SPECIFICATION.md)
