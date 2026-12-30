@@ -24,27 +24,34 @@ A cell can contain more than one code where evidence types differ. An asterisk m
 
 | Municipality | Toilets | Water points | Waste / recycling | Public Wi-Fi | Benches / shelters | Play / recreation | Public services | Trees / green | Pedestrian | Parking / mobility | Emergency / safety |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Alcochete | — | — | P | — | — | P | P | — | — | — | — |
+| Alcochete | P | — | P | — | — | P | P | — | — | — | — |
 | Almada | P | — | — | — | — | — | P | — | — | R | — |
 | Amadora | P | — | P | — | — | P | P | P | P | — | — |
-| Barreiro | P* | — | — | — | — | P | P | — | — | — | — |
-| Cascais | — | R | — | — | — | R* | R | — | — | — | R |
+| Barreiro | H | — | — | — | — | P | P | — | — | — | — |
+| Cascais | P | R | — | — | — | R* | R | — | — | — | R |
 | Lisboa | R | R* | — | — | — | — | — | — | — | — | — |
-| Loures | — | P | — | — | — | S | S | S | — | — | S |
-| Mafra | — | — | — | — | — | — | P | — | — | — | — |
-| Moita | — | — | — | — | — | — | H | — | — | — | — |
-| Montijo | — | — | — | — | — | S | P | S | — | S | — |
-| Odivelas | — | P | — | — | — | P | S | S | S | S | — |
-| Oeiras | — | — | R | — | R* | R | R | R | — | R | R* |
-| Palmela | — | H | — | — | S | — | P | — | S | S | — |
-| Seixal | — | P* | S | S | — | S | S | S | — | — | — |
-| Sesimbra | — | — | — | — | — | — | H | — | — | — | H |
-| Setúbal | — | P | — | — | — | P | P | H | — | — | — |
-| Sintra | — | H | — | — | — | — | — | S | S | S | — |
-| Vila Franca de Xira | — | P | — | P | — | H | — | S | — | — | — |
+| Loures | P* | P | — | — | — | S | S | S | — | — | S |
+| Mafra | P | — | — | — | — | — | P | — | — | — | — |
+| Moita | P | — | — | — | — | — | H | — | — | — | — |
+| Montijo | H | — | — | — | — | S | P | S | — | S | — |
+| Odivelas | P | P | — | — | — | P | S | S | S | S | — |
+| Oeiras | P | — | R | — | R* | R | R | R | — | R | R* |
+| Palmela | P | H | — | — | S | — | P | — | S | S | — |
+| Seixal | P | P* | S | S | — | S | S | S | — | — | — |
+| Sesimbra | P | — | — | — | — | — | H | — | — | — | H |
+| Setúbal | P | P | — | — | — | P | P | H | — | — | — |
+| Sintra | P | H | — | — | — | — | — | S | S | S | — |
+| Vila Franca de Xira | H | P | — | P | — | H | — | S | — | — | — |
 
 ### Qualifications
 
+- **Public toilets:** see the [AML Public Toilets Category Audit](aml-public-toilets-category-audit.md) for municipality-by-municipality source evidence, dates and limitations.
+- **Loures, toilets (P*):** the identified facilities are inside a cafeteria/concession building in Parque Urbano do Infantado. Unrestricted public access is not established.
+- **Odivelas, toilets (P):** the 2025–2030 municipal health strategy identifies a need to increase access to sanitary facilities. It does not confirm existing locations or provide an inventory.
+- **Barreiro, toilets (H):** public facilities at Coina are identified in an older municipal source. Current operation is unverified.
+- **Vila Franca de Xira, toilets (H):** the municipal garden listing is dated 2017. Current operation is unverified.
+- **Montijo, toilets (H):** 2024 municipal Assembly minutes describe toilets in Parque Municipal, including a unit beside the sports court and a portable unit at Praça da República. The minutes also report poor condition, vandalism and possible key-controlled access. Current operation is unverified.
+- **Oeiras, toilets (P):** a 2026 municipal procurement specification covers fixed facilities at Praia da Torre, Praia de Santo Amaro and Praia de Paço de Arcos, with accessible cubicles and seasonal cleaning/opening requirements. It is not a live availability feed or a public dataset.
 - **Water points:** see the [AML Drinking-Water Points Category Audit](aml-drinking-water-points-category-audit.md) for municipality-by-municipality evidence, source dates and limitations.
 - **Lisboa, water points (R*):** the municipal water-feature dataset and public evidence of georeferenced drinking fountains overlap, but the exact potable-feature classification, operational status and feature freshness remain unresolved.
 - **Barreiro, water points (P*):** four Mata Nacional da Machada fountains are explicitly classified by the municipality as uncontrolled and non-potable. Exclude them from drinking-water mapping.

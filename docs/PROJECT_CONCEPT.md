@@ -36,7 +36,7 @@ The first planned release focuses on mainland Portugal, all nine islands of the 
 ## Shared data model
 The product areas should share stable identifiers and relationships. Articles should link to geographical representations; roads, tracks, paths, facilities and terminals should link to their valid networks; scheduled services should link facilities through time-dependent service records; and transfers should connect modes only where a real and permitted passenger path exists. Navigation may consume verified network segments and scheduled services when they meet mode-specific quality thresholds. What If? proposals may reference real assets, but unbuilt infrastructure must remain outside operational networks.
 
-The database schema and technology stack have not been selected. The shared model must not force every mode into a road-shaped graph. Each mode retains its own topology, service model, access rules, operating calendar and authority.
+The conceptual data schema and entity relationships still require detailed design. The recommended technology baseline is approved for planning and is maintained in [Technology Stack and Frameworks](TECHNOLOGY_STACK_AND_FRAMEWORKS.md). Individual components remain subject to technical validation and architecture decisions. The shared model must not force every mode into a road-shaped graph. Each mode retains its own topology, service model, access rules, operating calendar and authority.
 
 ## Data quality
 Important records should support source, source licence, publication or capture date, last verification date, confidence status, validation history, reviewer status and known limitations.
