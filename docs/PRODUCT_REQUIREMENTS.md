@@ -63,4 +63,4 @@ See [Project Concept](PROJECT_CONCEPT.md) for the product vision, [Roadmap](ROAD
 
 ## Approval boundary
 
-Concept approval records intended scope. It does not authorise implementation, data acquisition, provider contact, external integrations, paid services, public pilots or release. Obtain separate project-owner approval for each.
+Concept approval records intended scope but does not, by itself, satisfy the implementation gates in the [Supervised Development Workflow](SUPERVISED_DEVELOPMENT_WORKFLOW.md). Runnable prototypes and application implementation may proceed under its conditional approval when all applicable gates are met. Data acquisition, provider contact, external integrations, paid services, public pilots and release retain separate approval requirements.

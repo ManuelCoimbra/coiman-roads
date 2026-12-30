@@ -9,7 +9,7 @@ Use an iterative owner-reviewed process wherever factual, legal, visual, geograp
 1. Identify one bounded task and its acceptance criteria.
 2. Gather permitted sources and record dates and licences.
 3. Separate confirmed facts, assumptions and unknowns.
-4. Check that the exact task, boundaries and acceptance criteria have explicit owner approval. If they do, produce only the bounded and reversible work that was approved. If they do not, prepare a proposal, research summary, annotated analysis, mockup or non-executable example only. Do not create runnable prototypes or modify application/runtime code before implementation approval.
+4. Check the approval state and applicable gates. Runnable prototypes and application implementation may proceed under the conditional approval below when every relevant gate is met. If a gate is unmet, unresolved or outside that approval, keep the work within the authorised proposal, research, mockup or prototype stage.
 5. Present sources, assumptions and unresolved issues to the project owner.
 6. Apply corrections without discarding review history.
 7. Ask for explicit approval before treating the result as an authoritative reference.
@@ -17,7 +17,7 @@ Use an iterative owner-reviewed process wherever factual, legal, visual, geograp
 
 ## Pre-approval boundary
 
-Concept or requirements approval establishes intended behaviour; it does not authorise implementation. Before explicit approval of the exact implementation scope, work is limited to research, proposals, annotated analysis, mockups and non-executable examples. Do not create runnable prototypes, production code, data imports, automated collection, external integrations or provider accounts during this stage. Obtain separate approval for data acquisition, provider contact, paid services, deployment, public pilots and releases. An approval for one activity does not imply approval for another.
+Concept or documentation approval alone does not authorise implementation. The project owner has separately granted conditional approval for runnable prototypes and application implementation under the gates below. Work that does not meet those gates remains at the permitted research, proposal, mockup or prototype stage. Data acquisition, provider contact, external integrations, paid services, sensitive-data processing, deployment, public pilots and releases retain separate approval gates. Approval for one activity does not imply approval for another.
 
 ## Conditional approval for runnable work
 
