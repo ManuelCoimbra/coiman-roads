@@ -21,6 +21,15 @@ def main(argv=None):
         item.add_argument("--format", choices=("text", "json"), default="text")
         if name in {"matrix", "report"}:
             item.add_argument("--output", required=True)
+    documentation = sub.add_parser("documentation", help="Documentation integrity checks")
+    doc_commands = documentation.add_subparsers(dest="doc_command", required=True)
+    doc_check = doc_commands.add_parser("check", help="Run Markdown, ownership and advisory conflict checks")
+    mode = doc_check.add_mutually_exclusive_group()
+    mode.add_argument("--all", action="store_true", help="Check all Markdown files (default)")
+    mode.add_argument("--changed-only", action="store_true", help="Check changed Markdown files from --base")
+    doc_check.add_argument("--base", help="Git ref used with --changed-only")
+    doc_check.add_argument("--format", choices=("text", "json"), default="text")
+
     args = parser.parse_args(argv)
     if args.toolkit == "research":
         if args.format == "text":
@@ -54,15 +63,6 @@ def main(argv=None):
             result.outputs.append(str(output))
         print(render_json(result), end="")
         return 0
-    documentation = sub.add_parser("documentation", help="Documentation integrity checks")
-    doc_commands = documentation.add_subparsers(dest="doc_command", required=True)
-    doc_check = doc_commands.add_parser("check", help="Run Markdown, ownership and advisory conflict checks")
-    mode = doc_check.add_mutually_exclusive_group()
-    mode.add_argument("--all", action="store_true", help="Check all Markdown files (default)")
-    mode.add_argument("--changed-only", action="store_true", help="Check changed Markdown files from --base")
-    doc_check.add_argument("--base", help="Git ref used with --changed-only")
-    doc_check.add_argument("--format", choices=("text", "json"), default="text")
-
     if args.toolkit == "documentation":
         if args.changed_only and not args.base:
             parser.error("--changed-only requires --base")
