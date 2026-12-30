@@ -8,6 +8,7 @@ Start with [data standards](../DATA_STANDARDS.md), [data ingestion and lifecycle
 - [Source register and coverage](portugal/source-register-and-coverage.md)
 - [AML municipal source inventory and assessment method](portugal/aml-municipal-source-inventory.md)
 - [AML Priority A municipal dataset-level audit](portugal/aml-priority-a-dataset-audit.md), exact resource, licence, CRS, schema, freshness and product-readiness findings for Lisboa, Cascais, Almada, Loures and Seixal
+- [AML Priority B municipal dataset-level audit](portugal/aml-priority-b-dataset-audit.md), GIS layer and source-governance findings for Odivelas and Palmela
 - [Territorial services and economy](portugal/territorial-services-and-economy.md)
 
 ### Transport and public services
