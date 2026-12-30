@@ -22,7 +22,9 @@ The planner always includes:
 1. CLAUDE.md.
 2. docs/development/task-guides/README.md.
 3. The selected task guide.
-4. Every local Markdown link in that route's Start with cell.
+4. The single canonical Markdown link in that route's Start with cell.
+
+Each task-guide row must contain exactly one canonical link in Start with. Put alternatives and supporting specifications in Add when needed, and split distinct tasks into separate rows. The planner loads every Start with link, so multiple links would force unrelated documents into the required context.
 
 Links in Add when needed remain optional. Add one only when the task crosses that dependency:
 
@@ -57,7 +59,7 @@ Repeat --changed, --tested, --unresolved, --read, --decision and --approval-requ
 
 - The user selects the existing task-guide route. The planner does not guess the task category.
 - The planner does not parse optional prose into dependencies. It uses local Markdown links in the selected row.
-- The planner includes all linked documents in Start with. If a row links alternatives with "or", review the result and avoid loading irrelevant alternatives.
+- The planner includes the single canonical document linked in Start with. Optional dependencies remain excluded unless selected.
 - Character counts include full file contents and do not account for Claude Code system prompts, caching, tokenizer differences or tool context.
 - No automatic context injection, external model/API calls, telemetry, repository-wide loading, approvals, merges or releases.
 - No document is modified. Output is a report only.
@@ -65,6 +67,7 @@ Repeat --changed, --tested, --unresolved, --read, --decision and --approval-requ
 ## Acceptance criteria
 
 - Existing task-guide files remain the canonical routing source.
+- Every task row in every focused guide contains exactly one Markdown link in Start with.
 - Only an explicitly selected guide and exact task row are accepted.
 - Required documents resolve from safe repository-relative links.
 - Optional documents remain excluded unless explicitly selected.
