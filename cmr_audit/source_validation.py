@@ -136,7 +136,7 @@ def validate_source_document(data, schema):
     for required_type in ("catalogue_dataset", "catalogue_resource", "service_layer"):
         if required_type not in record_types:
             findings.append(_finding("source.provenance.type.missing", "error",
-                f"Missing distinct {required_type} provenance record.", "source_records"))
+                f"Missing distinct {required_type} provenance record.", "source_records." + required_type))
     if len(service_records) > 1:
         findings.append(_finding("source.provenance.service_layer.multiple", "warning",
             "Multiple service-layer records are retained separately; their relationship is not inferred.",
@@ -257,9 +257,9 @@ def validate_source_files(schema_path, input_path):
         selected_input = Path(input_path).resolve(strict=True)
     except FileNotFoundError as exc:
         raise SourceValidationError(f"Prototype input not found: {exc.filename}") from exc
-    if selected_schema != allowed_schema:
+    if selected_schema != allowed_schema or not selected_schema.is_file():
         raise SourceValidationError("The prototype accepts only its versioned Lisboa source schema.")
-    if not selected_input.is_relative_to(allowed_fixtures):
+    if not selected_input.is_relative_to(allowed_fixtures) or not selected_input.is_file():
         raise SourceValidationError("Input must resolve inside tests/fixtures/lisboa_sources; external files are outside this prototype scope.")
     return validate_source_document(_read_json(selected_input, "input source document"),
                                     load_source_schema(selected_schema))
