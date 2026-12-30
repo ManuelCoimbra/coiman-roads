@@ -44,7 +44,18 @@ Research checked on 30 December 2026.
 
 **Assessment:** the Douro provides a useful pilot for linking waterway sections to specific public-access facilities and operational constraints. No national open register of public boat ramps, canoe/kayak launches or river access points was confirmed. Other river basins need separate authority and municipal research.
 
-### 21.5 Updated readiness decisions
+### 21.5 Autonomous-region geospatial and environmental sources
+
+- **Azores Spatial Data Infrastructure (IDEA):** the regional portal provides WMS/WFS services and map viewers for territorial planning, coastal inundation risk and vulnerability, protected-area plans and other geographic themes. Its published service catalogue marks land-cover and landscape sections as still in development. Treat each island, layer and service separately; a working map service does not establish a licence for downloading, caching or redistributing its source data. https://idea.ambiente.azores.gov.pt/ and https://ot.azores.gov.pt/Informacao-Geografica-WMS.aspx
+- **Azores flood-risk planning:** the Regional Flood Risk Management Plan 2022–2027 is approved under Regional Legislative Decree 1/2025/A. Its published risk-area summary identifies locations across Flores, Terceira, Pico and São Miguel. Use the underlying official layers and current plan documents for geometry and legal meaning; the summary is not a complete list of all hazard areas or a live warning feed. https://idea.ambiente.azores.gov.pt/publicacoes/visualizadores/plano-de-gestao-de-riscos-de-inundacoes-dos-acores-2022-2027/
+- **Azores water information:** the Sistema Regional de Informação sobre a Água (SRIA) describes reference information for water resources, quantity and quality monitoring networks, water-use titles, bathing waters, projects, municipal supply systems and wastewater drainage/treatment. This is a high-priority regional discovery route. Exact service endpoints, resource licences, update dates and downloadable geometry still require inspection. https://idea.ambiente.azores.gov.pt/
+- **Madeira Regional Geographic Information Infrastructure (IRIG):** the regional open-data portal exposes CKAN catalogue records and resources. A geosite GeoJSON record is labelled public domain and was last updated 16 February 2026. A road dataset labelled “Estradas Madeira” displays a Creative Commons Attribution licence but does not state the version in the visible record; another roads record has no specified licence. The records demonstrate available regional data, not a blanket licence for all IRIG layers. https://irig-opendata.madeira.gov.pt/dataset/teste_geositios, https://irig-opendata.madeira.gov.pt/dataset/estradas and https://irig-opendata.madeira.gov.pt/dataset/estradas1
+- **Madeira flood-risk information:** the PGRI RAM viewer provides regional flood-extent and risk maps, including fluvial and coastal scenarios, downloadable map products and risk-analysis layers. Verify the source edition, geospatial download format, licence and current planning cycle before use. This is planning-risk information, not a live flood warning. https://pgri-ram.madeira.gov.pt/
+- **DGT national overview:** EuroGlobalMap 1:1,000,000 provides transport and hydrographic context for mainland Portugal, the Azores and Madeira under CC BY 4.0. It is suitable for national-scale overview and cross-checking only. DGT's OGC API collections and several detailed transport datasets are mainland-only, so they cannot be assumed to provide island coverage. https://dados.gov.pt/pt/datasets/euroglobalmap-de-portugal-1-1-000-000 and https://www.dgterritorio.gov.pt/dados-abertos
+
+**Assessment:** island coverage has identifiable official regional data infrastructures and flood/water sources. Reusable, detailed and current coverage is still uneven. The Azores and Madeira require independent layer-level inventories, not extrapolation from mainland national datasets.
+
+### 21.6 Updated readiness decisions
 
 - **Discovery only, no reuse permission established:** CampingCar Portugal motorhome POI database.
 - **Institutional discovery and potential partnership lead:** Outdoor Routes national ASA platform.
@@ -52,10 +63,12 @@ Research checked on 30 December 2026.
 - **Institutional directory lead:** Conferência Episcopal Portuguesa and Anuário Católico. No open bulk-reuse terms confirmed.
 - **Technical-test lead:** DGEG GIS and DGEGSIG open-data portal. Individual layer metadata and licences not yet inspected.
 - **Douro-specific operational source:** APDL public FAQ for ramp access and emergency constraints.
+- **Autonomous-region discovery sources:** IDEA/WMS/WFS and SRIA in the Azores; IRIG and PGRI RAM in Madeira. Individual layers remain subject to licence, technical-access and date checks.
+- **National overview only:** DGT EuroGlobalMap 1:1,000,000, CC BY 4.0, includes mainland, Azores and Madeira but is not navigation-grade.
 - **Facility-level discovery lead:** AMN Douro rescue-plan records. Confirm date, licence and current condition before reuse.
 - **Unresolved:** all-faith national worship-site register; national open geospatial register of motorhome service areas; nationwide public river-launch inventory; exact DGEG renewable-generation layer licences and operational-status semantics.
 
-### 21.6 Next verification tasks
+### 21.7 Next verification tasks
 
 1. Ask Turismo de Portugal and the Federação de Campismo e Montanhismo de Portugal whether Outdoor Routes exposes an authorised API, bulk export, update schedule, licence and redistribution permission for ASA locations and service attributes.
 2. Ask CampingCar Portugal for its data licence, bulk-use terms, API availability, source provenance, update process, correction workflow and permission for public display and redistribution. Do not copy its photos, comments or POI files before permission is established.
@@ -66,7 +79,10 @@ Research checked on 30 December 2026.
 7. Identify equivalent public directories for other religious communities through their own representative bodies. Keep faith affiliation data limited to public institutional sites and avoid profiling individuals.
 8. Build a Douro public-access facility list from APDL and competent maritime-authority records. Confirm current public access, emergency restrictions, ownership and craft compatibility for each point.
 9. Search APA, regional hydrographic authorities, municipalities, marinas, canoeing federations and river-basin organisations for public ramps and launch sites beyond the Douro.
-10. Keep every unlicensed or unverified source at discovery status. Do not ingest or republish it until permission and data quality are documented.
+10. Inspect IDEA and SRIA layer metadata for the nine Azores islands, including service endpoints, data dates, licences and downloadable formats.
+11. Inspect Madeira IRIG CKAN records and resource metadata, resolve the exact Creative Commons licence version for the roads layer, and distinguish it from the separate unlicensed roads record.
+12. Inspect PGRI RAM and regional water/environment layers for geospatial download formats, current plan editions, licence and update dates.
+13. Keep every unlicensed or unverified source at discovery status. Do not ingest or republish it until permission and data quality are documented.
 
 
 
@@ -113,7 +129,8 @@ The identified national flood datasets cover mainland Portugal. Confirm resource
 
 ### Supporting geology and hydrogeology sources
 
-- **LNEG Open Data and OGC API:** LNEG publishes high-value geological and hydrogeological datasets with CC BY 4.0, including harmonised geological maps at 1:1,000,000, 1:200,000 and 1:50,000 scales, the Portuguese Hydrogeological Map, groundwater-resource records and borehole data. The OGC API exposes selected collections, including geological mapping, boreholes, hydrogeological resources, mineral occurrences and onshore wind-potential products. Coverage differs by dataset: several detailed products cover mainland Portugal, while the 1:1,000,000 geological map is listed for Portugal. Verify the exact collection metadata, geometry, date and coverage before use. https://geoportal.lneg.pt/pt/dados_abertos/dadoselevadovalor/ and https://ogcapi.lneg.pt
+- **LNEG Open Data and OGC API:** LNEG identifies specific high-value datasets under CC BY 4.0, including the geological borehole database, Portuguese hydrogeological resources database, hydrogeological map, and selected energy/mineral datasets. Many listed HVD resources are mainland-only. The OGC API exposes selected machine-readable collections. Check each collection's metadata and geographic scope before use. https://geoportal.lneg.pt/en/opendata/hvd/ and https://ogcapi.lneg.pt
+- **Island geological maps:** LNEG separately provides geological maps for the Azores and Madeira. The 1:1,000,000 Geological Map of Portugal includes mainland, all Azores and Madeira islands, and continental shelf. The detailed 1:50,000 and 1:200,000 maps are organised by sheets and must be checked for island coverage and edition individually. The LNEG download page lists dedicated autonomous-region map collections. https://geoportal.lneg.pt/pt/dados_abertos/cartografia_geologica/cgp1m/ and https://geoportal.lneg.pt/en/opendata/geological_maps/
 - **Use boundary:** these datasets provide geological and hydrogeological context. They do not establish current water availability, potable-water access, groundwater safety, active extraction, flood conditions or operational energy facilities. Preserve scale, reference date, uncertainty and the distinction between observed geology and modelled potential.
 
 ### 22.5 Roadside vegetation and visibility management
