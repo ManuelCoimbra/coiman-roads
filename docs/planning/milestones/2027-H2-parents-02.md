@@ -13,7 +13,7 @@ This file contains 50 detailed tasks across 5 parent milestones. It is part of t
 | CMR-0215 | **Measure freshness.** Compare source update dates and CMR ingestion dates | Freshness results include thresholds and stale-data counts. |
 | CMR-0216 | **Identify geographic bias.** Compare urban, rural, remote, coastal, mountain and island representation in | A gap report identifies underrepresented geographies and causes. |
 | CMR-0217 | **Prioritise gaps.** Rank missing coverage by user impact, source quality, cost and maintenance effort | A prioritised backlog includes rationale and dependencies. |
-| CMR-0218 | **Validate sample areas.** Manually inspect representative areas and records within | Inspection records include sample selection, findings and corrections. |
+| CMR-0218 | **Validate sample areas.** Manually inspect representative areas and records | Inspection records include sample selection, findings and corrections. |
 | CMR-0219 | **Publish coverage statement.** Prepare precise supported-area and excluded-area wording | The statement does not imply national completeness without evidence. |
 | CMR-0220 | **Review expansion gate.** Assess whether the next coverage increment has adequate sources, quality and maintenance capacity. | A recorded decision approves, defers or rejects the proposed expansion. |
 
@@ -67,8 +67,8 @@ This file contains 50 detailed tasks across 5 parent milestones. It is part of t
 | ID | Task | Completion evidence |
 |---|---|---|
 | CMR-0251 | **Define geographic extent.** Specify the test area, boundary, scale range, feature classes and excluded geography | A versioned extent and feature-scope file is reviewed. |
-| CMR-0252 | **Audit geographic sources.** Inventory road, boundary, address, building and place sources relevant to | Source records include licence, positional accuracy, update frequency and coverage. |
-| CMR-0253 | **Check geometry integrity.** Profile coordinate reference systems, invalid shapes, duplicate features and positional anomalies in | A reproducible geometry report quantifies defects and rejected features. |
+| CMR-0252 | **Audit geographic sources.** Inventory road, boundary, address, building and place sources | Source records include licence, positional accuracy, update frequency and coverage. |
+| CMR-0253 | **Check geometry integrity.** Profile coordinate reference systems, invalid shapes, duplicate features and positional anomalies | A reproducible geometry report quantifies defects and rejected features. |
 | CMR-0254 | **Model spatial relationships.** Define identifiers, topology, grade separation, direction, access and temporal validity | Representative entities and relationships pass schema and topology checks. |
 | CMR-0255 | **Prototype map presentation.** Prototype MapLibre rendering, labels, symbols, layer order and interaction | A bounded prototype renders the sample data at agreed scales and devices. |
 | CMR-0256 | **Build approved pipeline.** If approved, implement the CMR-owned ingestion, validation and tile pipeline | A repeatable non-production pipeline creates versioned outputs from authorised inputs. |
