@@ -29,14 +29,20 @@ Historical municipal-archive research identifies public toilets at Praia do Ros�
 - Sources: [2025 contract for Parque José Afonso public toilets](https://www.base.gov.pt/Base4/pt/resultados/?ext=.pdf&id=2216161&type=doc_documentos); [Moita municipal organic regulation](https://files.dre.pt/2s/2022/05/096000000/0048900544.pdf); [Praia do Rosário historical sanitary facility](https://arquitecturaaqui.eu/pt/obras/66899/sanitarios-publicos-praia-do-rosario-moita).
 
 
-### Oeiras — No specific facility source identified in this pass
+### Oeiras — Three fixed beach facilities in the 2026 municipal service specification
 
-The Oeiras Interativa portal and municipal open-data ecosystem are already documented in the source audits. The public-toilet searches in this pass did not identify an exact municipal toilet dataset, public GIS layer or official facility page.
+A municipal public procurement specification, prepared on 27 February 2026, defines the 2026 beach-season cleaning and disinfection service for fixed public toilets at Praia da Torre, Praia de Santo Amaro and Praia de Paço de Arcos.
 
-- Evidence: no category-specific official facility record established in this pass.
-- This is not evidence that Oeiras has no public toilets.
-- Do not use third-party directory entries as a substitute for municipal confirmation.
-- Next step: inspect the current Oeiras metadata catalogue and public-space layers only if a specific toilet record or service can be identified. Record exact resource IDs and licence terms.
+- Evidence: official municipal procurement specification, procedure 300.10.005/2026/311.
+- Facilities: one sanitary installation at each of the three named beaches. Each specification includes cubicles for men, women and users with reduced mobility.
+- Operating schedule in the specification: daily opening at 09:00 and closing at 19:00 during the 2026 bathing season, 1 June to 30 September.
+- Maintenance: six cleaning/disinfection cycles and six consumable replenishments per day are specified.
+- Status qualification: this is a procurement/service specification, not proof that every service was delivered or that the facilities remain open outside the stated season. Verify the award/contract and current seasonal arrangements before treating the hours as operational fact.
+- Caxias: a 2022 report based on municipal information says temporary toilets were installed at Caxias, while the 2025–2029 programme summary says permanent facilities there were still in planning. Caxias is not among the three fixed installations listed in the 2026 specification. Keep it as a separate unresolved lead, not a confirmed fourth fixed facility.
+- Accessibility: the specification explicitly includes a cubicle for users with reduced mobility at each of the three installations. This is a design/service attribute, not a full accessibility audit.
+- Dataset/API, licence and export: no public-toilet dataset or reusable municipal GIS layer identified.
+- Additional discovery lead: a third-party directory lists 17 Oeiras public-toilet points, including Parque dos Poetas, Jardim Fernando Pessoa, Parque Anjos and Passeio Marítimo. Its records appear community-sourced; treat them as leads only and do not accept the count or attributes as municipal inventory.
+- Sources: [Oeiras 2026 public procurement specification, especially Annex V](https://community.vortal.biz/archive/api/PublicDownload/download?token=QTY4OUE5RTgyMUIzNzE2QTc3QzNGQzdFNDgwNzc0MDMyREFBRTREMzcyMDBGNzcxMzQ5NzczN0ZERkM0ODRFOCNQUF9DRSBIaWdpZW5pemHDp2FvIHNhbml0YXJpb3MgXyAzMTEtc2lnbmVkLnBkZiN7IkJ1eWVyUFBJIjoiUFQxLlBQSS4xMzMzNDQ4NTUiLCJDb21wYW55Q29kZSI6IlZPUlRBTCJ9); [Bandeira Azul beach profile for Santo Amaro](https://bandeiraazul.abaae.pt/plataforma/index.php?id=1032&p=beaches&s=beach); [Oeiras beach facilities report, 2 June 2022](https://newinoeiras.nit.pt/fora-de-casa/ja-abriu-a-epoca-balnear-em-oeiras-e-ha-novidades-nas-praias); [Oeiras 2025–2029 programme balance](https://isaltino25.pt/docs/Balanco_2025_2029_web.pdf); [third-party Oeiras toilet directory, OSM-based](https://outdoorpitstop.com/en-gb/portugal/lisbon/oeiras/public-toilets).
 
 
 ### Sesimbra — Multiple public and accessible facilities identified
