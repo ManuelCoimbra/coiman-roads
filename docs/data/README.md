@@ -13,6 +13,7 @@ Start with [data standards](../DATA_STANDARDS.md), [data ingestion and lifecycle
 - [AML municipal category coverage matrix](portugal/aml-municipal-category-coverage-matrix.md), balanced comparison of the same amenity and service categories across all 18 municipalities
 - [AML cross-category source readiness and validation backlog](portugal/aml-cross-category-source-readiness-backlog.md), prioritised resource-level checks across all 11 categories, with separate rights, freshness, spatial, schema and coverage gates
 - [AML resource metadata verification, 30 December 2026](portugal/aml-resource-metadata-verification-2026-12-30.md), exact Cascais and Lisboa resource metadata, CRS interpretation, timestamps and access limitations
+- [Lisboa source validation proposal](portugal/aml-lisboa-source-validation-proposal.md), bounded synthetic-only prototype scope, schemas, acceptance criteria and separate real-data approval gates
 - [AML public toilets category audit](portugal/aml-public-toilets-category-audit.md), category-led public-toilet findings across all 18 municipalities
 - [AML drinking-water points category audit](portugal/aml-drinking-water-points-category-audit.md), public fountains, potable-water evidence, non-potable exclusions and source readiness across all 18 municipalities
 - [AML waste and recycling category audit](portugal/aml-waste-and-recycling-category-audit.md), containers, ecopoints, ecocentres, mobile collection, operator responsibilities and exact dataset/service candidates across all 18 municipalities

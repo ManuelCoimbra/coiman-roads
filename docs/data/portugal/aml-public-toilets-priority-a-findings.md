@@ -32,8 +32,8 @@ The municipality describes public toilets at Parque Marechal Carmona. The offici
 
 Lisboa has two separate public-toilet catalogue records:
 
-1. **Instalações Sanitárias:** a GeoJSON resource with a declared CC0 licence. The catalogue reports a metadata update on 18 November 2026 and a bimonthly metadata cadence. Its CRS field reports WGS84 with WKID 3857. WKID 3857 is WGS 84 / Pseudo-Mercator, distinct from EPSG:4326. The catalogue wording is imprecise, not inherently contradictory. Exact source-layer metadata and feature freshness remain unresolved.
-2. **Instalações Sanitárias Públicas Automáticas:** a separate GeoJSON resource with a declared CC0 licence. Its resource metadata reports an unknown data-update date, metadata last updated on 25 August 2016, `datastore active: false` and `datastore contains all records: false`. Treat this as a stale or incomplete candidate until the current source service and feature set are independently verified.
+1. **Instalações Sanitárias:** a GeoJSON resource with declared CC0. The catalogue metadata was updated 18 November 2026, but its separate resource metadata has an unknown data-update date, a 2016 metadata date and inactive datastore. Geocortex layer 21 metadata identifies a point layer with address, parish, owner, conservation-state and record-date fields. The service CRS, edit date and exact linkage to the catalogue resource remain unresolved. Its `WS_EquipamentoPrivado` service grouping and owner field require explicit public/private access verification.
+2. **Instalações Sanitárias Públicas Automáticas:** a separate CC0 dataset with stale/incomplete catalogue resource metadata. Its ArcGIS layer 1 is a point layer in EPSG:3857, supports GeoJSON, has a 2,000-record limit and reports a 21 September 2026 data/schema edit. Feature survey dates, completeness, access and operation remain unknown.
 
 - Evidence: two exact municipal dataset records and GeoJSON resource references.
 - Licence: CC0 is declared on both catalogue records. Preserve each record and resource identifier when assessing reuse.

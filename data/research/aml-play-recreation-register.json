@@ -186,9 +186,9 @@
         "name": "Creative Commons CC0"
       },
       "operational_status": "unknown",
-      "limitations": "GeoJSON resource metadata reports data last updated unknown, metadata last updated 2016-06-06, datastore inactive and source-file completeness unconfirmed, although the resource is marked active and has views. Catalogue metadata uses WKID 3857, which denotes WGS 84 / Pseudo-Mercator rather than EPSG:4326. Exact playground layer metadata, feature dates, completeness, accessibility and operational condition remain unverified. Following the catalogue Transferir link inadvertently triggered a single full GeoJSON collection request; no local file was saved or imported.",
-      "resource_id": "Parques Infantis GeoJSON resource 74208cbf-873b-492b-81e6-b373b63db1b3",
-      "crs": "Catalogue reports WGS84 datum with WKID 3857 (WGS 84 / Pseudo-Mercator); exact playground layer metadata not independently inspected.",
+      "limitations": "Metadata-only MapServer layer 13 confirms point geometry, EPSG:3857, GeoJSON support, maximum record count 1,000 and fields COD_SIG, IDTIPO, MORADA, DESIGNACAO, DTM_ADD, DTM_UPD, GESTAO and SERVICO_CML. The values of DTM_ADD/DTM_UPD and a service-level edit timestamp were not inspected. A separate Geocortex layer 32 with the same name links to the same Geodados catalogue record, but its relationship to MapServer layer 13 and the catalogue GeoJSON resource is unverified. Catalogue resource metadata remains stale/incomplete. Feature survey dates, completeness, accessibility and operational condition remain unknown. No feature queries or downloads were made.",
+      "resource_id": "Parques Infantis catalogue GeoJSON resource 74208cbf-873b-492b-81e6-b373b63db1b3; MapaBase_WGS84 MapServer layer 13; Geocortex mapservice 17 layer 32",
+      "crs": "MapaBase_WGS84 MapServer layer 13: 102100 (3857), WGS 84 / Pseudo-Mercator. Geocortex layer 32 CRS not established.",
       "metadata_updated": "2026-11-18"
     },
     {

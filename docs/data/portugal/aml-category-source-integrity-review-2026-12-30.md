@@ -22,8 +22,8 @@ The groups total 18 municipalities. They count evidence classifications, not fac
 
 The municipal open-data portal exposes two separate records:
 
-- [Instalações Sanitárias](https://dados.cm-lisboa.pt/dataset/instalacoes-sanitarias): declared CC0, GeoJSON resource, catalogue metadata updated 18 November 2026, stated bimonthly metadata cadence. Its CRS metadata says WGS84 (WKID 3857), meaning the WGS84 datum with the Web Mercator projection. This is distinct from EPSG:4326, but not inherently contradictory. Exact source-layer metadata and feature survey dates remain unresolved.
-- [Instalações Sanitárias Públicas Automáticas](https://dados.cm-lisboa.pt/dataset/instalacoes-sanitarias-publicas-automaticas): declared CC0, GeoJSON resource. The resource page reports unknown data-update date, metadata last updated 25 August 2016, datastore inactive and datastore contents not confirmed complete. Do not treat it as a current or complete feed.
+- [Instalações Sanitárias](https://dados.cm-lisboa.pt/dataset/instalacoes-sanitarias): declared CC0; catalogue metadata updated 18 November 2026. Geocortex layer 21 identifies a point layer with address, parish, owner, conservation-state and record-date fields. Service CRS, edit date and exact linkage to the catalogue resource remain unknown. The separate resource metadata is stale/incomplete.
+- [Instalações Sanitárias Públicas Automáticas](https://dados.cm-lisboa.pt/dataset/instalacoes-sanitarias-publicas-automaticas): declared CC0; catalogue resource metadata remains stale/incomplete. Its separate ArcGIS layer 1 is point geometry in EPSG:3857 and reports a 21 September 2026 data/schema edit. This does not prove feature survey freshness or completeness.
 
 This does not change the municipality count. Lisboa remains the only municipality in the reviewed AML pass with exact public-toilet dataset records. It changes the record count from one to two and adds an important freshness qualification.
 
