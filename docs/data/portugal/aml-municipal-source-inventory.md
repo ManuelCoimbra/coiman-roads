@@ -1,0 +1,171 @@
+# AML Municipal Source Inventory and Assessment Method
+
+**Status:** Municipal source-discovery register. Checked on 30 December 2026. This is not a verified national dataset catalogue, proof of completeness, or approval to acquire or reuse data.
+
+## 1. Purpose and scope
+
+This file is the canonical municipal source-discovery register for the Área Metropolitana de Lisboa (AML). It supports the existing AML-first regional target of all 18 municipalities. It does not replace the national source register or the domain inventories.
+
+The register distinguishes four evidence states:
+
+- **Dataset verified:** an exact dataset record and at least one resource were inspected.
+- **Service inspected:** a public map or GIS service and its visible layers or query capabilities were inspected, but dataset-level reuse rights remain unresolved.
+- **Portal identified:** an official municipal discovery portal was identified; its datasets have not yet been assessed individually.
+- **Discovery pending:** no sufficiently verified municipal source endpoint was established in this research pass.
+
+A portal, map viewer, WMS, WFS or ArcGIS endpoint does not itself grant permission to download, cache, transform, publish or redistribute its data. Record licence and terms at the exact dataset/resource level.
+
+## 2. Regional discovery source
+
+### AML Região Inteligente
+
+The AML project is being developed with 14 municipalities: Alcochete, Amadora, Loures, Mafra, Moita, Montijo, Odivelas, Oeiras, Palmela, Seixal, Sesimbra, Setúbal, Sintra and Vila Franca de Xira. Its announced themes include public housing, incident management, culture, flood prevention, sea-level rise, parking, water, sanitation and waste services. Its current guarantee and evolutionary-maintenance period is stated to run for 27 months, through the end of 2028.
+
+Source: [AML Região Inteligente](https://www.aml.pt/iniciativas/area-metropolitana-de-lisboa-regiao-inteligente/).
+
+**CMR assessment:** treat this as a regional discovery and potential future interoperability source. Do not assume that the platform exposes public bulk datasets, an API, an open licence, stable identifiers or redistribution rights. Verify each public resource and its responsible data owner. The four AML municipalities outside this partnership are Almada, Barreiro, Cascais and Lisboa.
+
+## 3. Municipal discovery register
+
+The entries below identify official or municipal discovery routes. A listed portal is not equivalent to a reusable dataset.
+
+| Municipality | Identified municipal source | Evidence state and useful scope | Next verification |
+|---|---|---|---|
+| Alcochete | [Plantas de Localização (SIG)](https://www.cm-alcochete.pt/detalhe/plantas-de-localizacao-sig) | Portal identified. Location plans, topographic cartography, orthophotos and cadastral information are described. | Inspect each layer, export/query options, licence and update date. |
+| Almada | [Open Data catalogue](https://www.cm-almada.pt/territorio/dados-abertos); [territorial information](https://www.cm-almada.pt/informacao-territorial) | Portal and catalogue inspected. Categories include hygiene, green spaces, equipment, infrastructure, mobility, urban planning and vulnerability. Some records expose WFS/WMS endpoints. | Select exact public-amenity resources; reconcile record dates, licences, geometry and service terms. |
+| Amadora | [Municipal SIG](https://sig.cm-amadora.pt/) | Portal identified as a municipal geographic information entry point. | Confirm current availability, public layers, machine access, export and terms. |
+| Barreiro | [Municipal Geoportal](https://barreiroonline.cm-barreiro.pt/); [official portal announcement](https://www.cm-barreiro.pt/autarquia-do-barreiro-apresenta-novo-geoportal-municipal/) | Portal inspected. Official municipal information describes cartography, urban planning, equipment, heritage and territorial projects. | Inventory individual layers and metadata; confirm download/API access and reuse terms. |
+| Cascais | [Open Data portal](https://dadosabertos.cascais.pt/); [drinking fountains dataset](https://dadosabertos.cascais.pt/sq/dataset/geocascais-bebedouro) | Dataset verified. The drinking-fountain record offers GeoPackage, KML, DXF, Shapefile, CSV, JSON and GeoJSON, WGS84, with a Creative Commons Attribution licence. The catalogue also exposes health, safety, sports, equipment and other groups. | Audit each dataset separately. Do not generalise the fountain dataset's licence to the entire catalogue. Check source-layer update dates and operational attributes. |
+| Lisboa | [Lisboa Aberta](https://dados.cm-lisboa.pt/); [public toilets](https://dados.cm-lisboa.pt/dataset/instalacoes-sanitarias); [water features](https://dados.cm-lisboa.pt/dataset/elementos-de-agua) | Dataset verified. Public toilets and water features have GeoJSON resources and CC0 records. Catalogue metadata reports updates on 18 November 2026 and a bimonthly cadence. | Verify actual source-layer update dates, opening/access status, fees, accessibility and drinking-water potability. |
+| Loures | [Public equipment ArcGIS service](https://geoweb1.cm-loures.pt/arcgis/rest/services/Publica/Equipamentos_WMS/MapServer) | Service inspected. Visible layers include social support, cemeteries, worship, culture/leisure/tourism, education, green spaces, sport, civil protection/public safety, health, administration and facilities. Query formats include JSON, GeoJSON and PBF; spatial reference is EPSG:3763. | Inspect layer-level fields, last edits, service metadata, export limits, terms and reuse rights. |
+| Mafra | [Open Data portal](https://dadosabertos.cm-mafra.pt/); [GeoMafra](https://www.cm-mafra.pt/p/geomafra); [territorial monitoring portal announcement](https://www.cm-mafra.pt/pages/1144?news_id=7351) | Portals identified. Open Data currently labels itself “Em Desenvolvimento” and lists environment, cartography, equipment, mobility, urban planning and other categories. GeoMafra provides public map consultation. The SMOT announcement links to a geographic planning portal. | Recheck catalogue maturity, individual datasets, service endpoints, licence, dates and whether export is available without authentication. |
+| Moita | Municipal GIS and AML Região Inteligente participation | Discovery pending. The municipality is a participant in the regional project, but a specific reusable municipal catalogue was not verified in this pass. | Find the current official GIS/open-data entry point; inspect public layers and exact reuse terms. |
+| Montijo | [Municipal ArcGIS services](https://mtgeo.mun-montijo.pt/arcgis/rest/services/) | Service endpoint identified. Earlier discovery indicates municipal cartography, roads and planning services; layer-level evidence needs a fresh inventory. | Enumerate public services and layers; check access, fields, update dates and licences. |
+| Odivelas | [Municipal ArcGIS/Geoportal](https://geo.cm-odivelas.pt/MuniSIG/REST/sites/O_Planta_de_Localizao/map/mapservices) | Service inspected. Public map services expose base layers such as addresses, places, toponymy, hydrography, metro and road networks, alongside urban-planning layers. Additional amenity layers require exact service inspection. | Inspect candidate public-equipment, hydrant, tree, parking and pedestrian layers individually; record resource-level terms. |
+| Oeiras | [Oeiras Interativa](https://oeirasinterativa.oeiras.pt/) | Portal identified as a municipal interactive geographic/open-data discovery route. | Confirm current catalogue, public service endpoints, exact dataset licences, exports and update dates. |
+| Palmela | [Municipal Geoportal](https://geoportal.cm-palmela.pt/); [municipal website](https://www.cm-palmela.pt/) | Service inspected. Public map services expose toponymy, road and rail networks, hydrography, building/address information and planning layers. | Find public amenities and service datasets; inspect source dates, coordinate systems, export and reuse rights. |
+| Seixal | [Infomapa Seixal](https://www.cm-seixal.pt/noticia/infomapa-seixal); [municipal online pages](https://www.cm-seixal.pt/publicacoes-e-edicoes/paginas-na-internet) | Portal inspected. Municipal descriptions include equipment, schools, services, parks, play areas, waste, trees, cycling and public infrastructure. | Identify the underlying service endpoints and exact dataset records. Verify licence, freshness and operational status. |
+| Sesimbra | [geoSesimbra](http://geosesimbra.cm-sesimbra.pt/) | Portal identified in previous source discovery. Current availability and technical access were not independently confirmed in this pass. | Confirm whether the portal remains active, find official replacement if needed, inspect layers and terms. |
+| Setúbal | [Municipal GeoPortal](https://setubal.city-platform.com/v2/portal) | Portal identified in previous source discovery. Current public access and layer inventory were not independently confirmed in this pass. | Verify municipal ownership, public access, downloadable resources, licences and update metadata. |
+| Sintra | [GeoSintra public map services](https://sig.cm-sintra.pt/MuniSIG/REST/sites/Dados_abertos__GeoSintra/map); [SIG viewer](https://cm-sintra.pt/sintra/espaco-publico/plano-diretor-municipal/visualizador-sig) | Service inspected. Public map-service directory identifies a “Dados abertos - GeoSintra” site and planning/territorial layers. | Inspect individual amenity datasets and confirm licence, export, update frequency and coverage. |
+| Vila Franca de Xira | [SIG Mapa Interativo](https://www.cm-vfxira.pt/atendimento-ao-publico/urbanismo/portal-geografico) | Portal identified through the official municipal website. | Verify current viewer, public layers, query/export methods, dataset metadata and reuse terms. |
+
+## 4. First detailed audit priorities
+
+Prioritise exact dataset assessment in this order. This is a research order, not a claim that the listed municipalities have complete or production-ready data.
+
+### Priority A: inspect exact datasets first
+
+1. **Lisboa:** public toilets and water features. CC0 and GeoJSON are recorded at dataset level. Confirm the source-layer dates and operational attributes.
+2. **Cascais:** drinking fountains, public equipment, health facilities, defibrillators, sports and cycling. The fountain record has a verified CC BY licence and multiple formats. Assess each other dataset separately.
+3. **Almada:** hygiene, green spaces, public equipment, mobility and infrastructure. The catalogue and some WFS/WMS routes are visible.
+4. **Loures:** public equipment layers, particularly health, safety, civil protection, green spaces, social support and administration.
+5. **Seixal:** public services, parks, waste, trees, cycling and play areas. Trace the public viewer to underlying data resources.
+
+### Priority B: inspect municipal GIS services
+
+6. **Odivelas:** base geography and candidate amenities, parking, hydrants, trees and pedestrian infrastructure.
+7. **Palmela:** roads, hydrography, buildings, addresses and public equipment.
+8. **Mafra:** open-data catalogue, GeoMafra and SMOT layers. Record the portal's development status.
+9. **Sintra:** GeoSintra public services and municipal planning layers.
+10. **Barreiro:** new geoportal and its equipment/territorial layers.
+11. **Montijo:** ArcGIS service directory and municipal layers.
+12. **Alcochete:** cartography, location plans and municipal equipment.
+
+### Priority C: complete discovery and access checks
+
+13. **Oeiras:** Oeiras Interativa.
+14. **Amadora:** municipal SIG.
+15. **Vila Franca de Xira:** SIG Mapa Interativo.
+16. **Sesimbra:** geoSesimbra, including confirmation that the HTTP endpoint remains current.
+17. **Setúbal:** City Platform geoportal.
+18. **Moita:** identify the current municipal GIS or open-data entry point.
+
+The order may change when a high-value dataset, clear open licence or authoritative regional source is discovered.
+
+## 5. Amenity coverage matrix
+
+For each municipality, assess these categories independently. Use **verified dataset**, **service layer found**, **portal only**, **not found**, or **not assessed**. “Not found” means the search did not identify a source; it does not mean the facility does not exist.
+
+| Category | Required distinctions and attributes |
+|---|---|
+| Public toilets | Public/private, opening hours, seasonal status, fees, accessible facilities, baby-changing facilities, maintenance/closure status. |
+| Drinking fountains and water points | Drinking-water status, source type, public access, seasonal operation, flow/maintenance status. |
+| Waste and recycling | Container/recycling point, accepted materials, ecocentre, collection site, access restrictions, service operator. |
+| Public Wi-Fi | Exact access-point location, operator, public access conditions, operating hours, service status and verification date. |
+| Benches and shelters | Bench, bus shelter, public waiting shelter, covered rest area, accessibility and public-space status. |
+| Playgrounds and recreation | Playground, outdoor fitness, sports facility, public park, opening/access rules, age or use restrictions. |
+| Public buildings and services | Municipal office, library, cultural venue, social service, health facility and other public-facing service. |
+| Trees and green infrastructure | Individual tree versus green area, species where verified, maintenance state, canopy/planting date if available. |
+| Pedestrian infrastructure | Footways, crossings, steps, ramps, tactile paving, pedestrian zones and accessibility attributes. |
+| Public parking and mobility amenities | Public parking, accessible spaces, bicycle parking, charging points and shared-mobility stations. |
+| Emergency and safety facilities | Public-facing fire station, police facility, defibrillator and emergency equipment. Keep static facility locations separate from live operational availability. |
+
+## 6. Reusable dataset assessment record
+
+Create one assessment record per exact dataset or service layer, not one record per portal. Reuse this template for all Portuguese municipalities.
+
+| Field | Required record |
+|---|---|
+| Assessment ID | Stable CMR identifier. |
+| Municipality and coverage | Municipality, parish or cross-boundary extent; note gaps and overlaps. |
+| Category | Amenity or infrastructure category from section 5. |
+| Publisher and data owner | Responsible public authority or operator, not merely the portal vendor. |
+| Dataset/resource title | Exact official title and resource identifier. |
+| Canonical source URL | Dataset record and direct resource/service endpoint. |
+| Access method | Download, API, WFS, WMS, ArcGIS REST, catalogue only, manual viewer or other. |
+| Formats and schema | GeoJSON, GeoPackage, CSV, Shapefile, JSON, PBF or other; fields and geometry type. |
+| Coordinate reference system | Declared CRS and any transformation required. |
+| Licence and rights | Exact licence/version, attribution, share-alike, commercial-use, caching and redistribution conditions. Record “unknown” where unresolved. |
+| Source and data dates | Publication, last metadata update, actual data update, retrieval date and effective date if applicable. |
+| Update cadence | Published cadence and observed cadence, kept separate. |
+| Spatial quality | Positional accuracy, scale, geometry validity, topology and coordinate precision where known. |
+| Attribute quality | Required fields, null rates, definitions, identifiers and classification consistency. |
+| Completeness | Expected entities versus observed entities, denominator source and known exclusions. |
+| Operational validity | Open/closed, active/inactive, seasonal, planned, under construction or unknown; record evidence date. |
+| Provenance | Original producer, upstream sources, transformations and dependencies. |
+| CMR product suitability | Wiki, Maps, Navigation, What If?; assess separately and explain limitations. |
+| Privacy and sensitivity | Personal data, sensitive facilities, security or disclosure concerns. |
+| Readiness state | Discovery, metadata checked, rights checked, technical test eligible, owner-approved acquisition, validated, rejected or stale. |
+| Next action and owner | Exact verification task, responsible party and dependency. |
+| Evidence | Official metadata, licence text, service description, technical inspection and verification date. |
+
+## 7. Assessment and readiness rules
+
+1. Assess each resource independently. A portal-wide licence statement is insufficient unless it explicitly covers the exact resource.
+2. Distinguish metadata update date from the date the underlying data was last updated.
+3. Do not infer operational status from a mapped point. Opening hours, seasonal availability, potable water, accessibility and service status require suitable evidence.
+4. Do not compare completeness without a defined denominator and matching geographic/time scope.
+5. Keep municipal, regional and national sources linked by provenance. Do not silently merge duplicate or conflicting records.
+6. Treat a map viewer as discovery evidence until its underlying data, access method and rights are established.
+7. Do not infer absence from an empty catalogue, missing layer or failed endpoint.
+8. Preserve source-specific CRS and geometry quality. Do not assume all municipal services use WGS84.
+9. Navigation suitability requires separate topology, access, restriction, freshness and safety validation. A public-amenity dataset alone is not navigation-ready.
+10. Record the exact date and evidence supporting every readiness transition.
+
+### Readiness states
+
+- **Discovery:** portal, catalogue or potential source found.
+- **Metadata checked:** exact dataset/resource and publisher identified.
+- **Rights checked:** exact licence and relevant reuse conditions verified.
+- **Technical test eligible:** access, format, schema, CRS and resource limits reviewed. This state does not authorise acquisition.
+- **Owner-approved acquisition:** separate explicit approval exists for the exact resource and bounded acquisition task.
+- **Validated:** quality, provenance, coverage, freshness and intended product use have passed documented checks.
+- **Rejected or stale:** rights, quality, access, freshness or suitability make the resource unusable for the intended purpose.
+
+## 8. Next research sequence
+
+1. Complete Priority A dataset-level assessments, beginning with Lisbon toilets/water and Cascais fountains.
+2. Trace the underlying resources for Almada, Loures and Seixal and record exact rights and technical access.
+3. Complete Priority B GIS service inventories and inspect layer metadata without bulk acquisition.
+4. Resolve the Priority C discovery gaps and verify current portal endpoints.
+5. Build an 18-municipality category coverage matrix using the states in section 5.
+6. Compare municipal coverage with national and regional sources already recorded in the Portugal source register.
+7. Record conflicts, missing datasets and negative search results with search scope and date.
+8. Only after the documentation identifies a valuable, reusable source should a separate task define any acquisition or provider-contact request.
+
+## 9. Approval boundary
+
+This inventory authorises documentation and public-source research within the applicable access terms. It does not authorise dataset downloads, bulk extraction, automated harvesting, imports, storage, transformation, provider contact, credentials, API integration, redistribution, publication, paid services or production use. Those activities retain their separate approval, licensing, privacy, security and technical gates.
+
+Do not place municipal datasets, generated map files, caches, routing graphs or build outputs in Git. Follow the [AML laptop-first development and storage plan](../../development/AML_LAPTOP_FIRST_DEVELOPMENT_AND_STORAGE_PLAN.md) before any separately approved data operation.
