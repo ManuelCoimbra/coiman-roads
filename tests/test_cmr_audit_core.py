@@ -66,6 +66,12 @@ class SharedAuditCoreTests(unittest.TestCase):
                 with self.assertRaises(cmr_audit.ProfileError):
                     cmr_audit.load_profile("test")
 
+    def test_findings_receive_stable_ids(self):
+        profile = cmr_audit.load_profile("aml")
+        result = cmr_audit.audit({"schema_version": 1, "region": "AML"}, profile, "validate")
+        self.assertTrue(result.errors)
+        self.assertEqual(result.errors[0].finding_id, "research-register-error-0001")
+
     def test_shared_cli_emits_stable_json(self):
         result = subprocess.run(
             [sys.executable, "-m", "cmr_audit", "research", "validate",
