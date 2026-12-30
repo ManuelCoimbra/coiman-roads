@@ -183,7 +183,7 @@ def validate_collection(data, schema):
         elif _timestamp(observed) is None:
             findings.append(_finding("data.geometry.observation.invalid", "error", "observed_at needs an ISO 8601 timestamp with UTC offset.", loc))
         status = meta.get("verification_status")
-        if status not in statuses:
+        if not isinstance(status, str) or status not in statuses:
             findings.append(_finding("data.geometry.verification.invalid", "error", "Unknown verification_status.", loc))
         valid_from, valid_to = meta.get("valid_from"), meta.get("valid_to")
         parsed = []
