@@ -1,9 +1,9 @@
 # Lisboa Source Validation Proposal
 
-**Status:** Proposed bounded synthetic-only prototype.  
+**Status:** Approved bounded synthetic-only prototype. Implementation submitted for review.  
 **Prepared:** 30 December 2026.  
 **Scope:** Four Lisboa municipal point-layer candidates across public toilets, playgrounds and fire stations.  
-**Decision requested:** Approval of the synthetic-only prototype described below. This document does not approve real-data access, dataset acquisition or application implementation.
+**Approval:** The project owner approved this exact synthetic-only scope on 30 December 2026. This does not approve real-data access, dataset acquisition or application implementation.
 
 ## 1. Purpose
 
@@ -78,10 +78,10 @@ The prototype must report structural validity only. Passing tests do not certify
 
 ## 6. Implementation sequence after approval
 
-1. Confirm this exact synthetic-only scope and acceptance criteria.
-2. Review the existing `cmr_audit` data contracts and GeoJSON profile to avoid duplicate validators.
-3. Prepare the isolated workspace and synthetic fixtures.
-4. Implement the smallest read-only validator, reusing existing shared finding and report structures.
+1. Approval of this exact synthetic-only scope and acceptance criteria is recorded above.
+2. Reuse the existing `cmr_audit` data contracts and GeoJSON profile.
+3. Keep the validator confined to the versioned schema and synthetic fixture directory.
+4. Reuse shared finding and report structures; do not modify the existing generic GeoJSON contract.
 5. Run automated tests and produce a limitations report.
 6. Review the result against the acceptance criteria before considering any real-data validation.
 
@@ -93,6 +93,6 @@ A real-data test must also establish that the service-layer record is the same r
 
 Any download, API query, caching, transformation, import, redistribution, provider contact, credentials, paid service, deployment, public pilot or release remains separately gated.
 
-## 8. Recommendation
+## 8. Approval boundary
 
-Approve only the synthetic-only prototype. It can test CMR's schema handling and uncertainty controls without acquiring or processing municipal data. Keep all four real sources at metadata-review stage until the source identity, rights, feature freshness and completeness questions are resolved.
+Approval applies only to the synthetic-only prototype. The implementation must not acquire or process municipal data. Keep all four real sources at metadata-review stage until source identity, rights, feature freshness and completeness questions are resolved. Any later real-data test requires separate explicit approval.
