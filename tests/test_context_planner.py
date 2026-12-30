@@ -170,6 +170,9 @@ class ContextPlannerTests(unittest.TestCase):
                 "context", "handover", "--task", "Test planner",
                 "--status", "Ready", "--next", "Review PR",
                 "--changed", "cmr_audit/context.py",
+                "--read", "CLAUDE.md",
+                "--decision", "Keep token estimates uncalibrated",
+                "--approval-required", "None",
             ])
         self.assertEqual(code, 0)
         self.assertIn("Claude Code Handover", output.call_args.args[0])
@@ -180,10 +183,14 @@ class ContextPlannerTests(unittest.TestCase):
             "Review the pull request", "Phase 3 only",
             ["cmr_audit/context.py"], ["python -m unittest: 6 tests passed"],
             ["Token calibration remains open"],
+            ["CLAUDE.md"], ["Explicit route selection"], ["No further approval"],
         )
         rendered = context.render_handover(result)
         self.assertIn("Token calibration remains open", rendered)
         self.assertIn("A handover is a summary", rendered)
+        self.assertIn("CLAUDE.md", rendered)
+        self.assertIn("Explicit route selection", rendered)
+        self.assertIn("No further approval", rendered)
         self.assertEqual(result.summary["validation_evidence"], ["python -m unittest: 6 tests passed"])
 
 
