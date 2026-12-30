@@ -1,0 +1,58 @@
+# Documentation Quality Gates
+
+## Purpose
+
+The documentation quality checker protects CMR's selective-loading structure and catches avoidable documentation errors before they reach `main`.
+
+The checker is dependency-free and uses Python's standard library. Run it locally:
+
+```bash
+python scripts/check_docs.py --changed-only --base origin/main
+python scripts/check_docs.py --all
+```
+
+The first command checks Markdown files changed against the selected base. The second runs a repository-wide audit.
+
+## Automated checks
+
+| Check | Pull request behaviour |
+|---|---|
+| Relative Markdown links | Errors for missing local files |
+| Markdown heading anchors | Errors for missing local heading anchors |
+| Duplicate heading text | Warning, because repeated headings can be intentional |
+| Milestone task definitions | Errors for duplicate, missing, unexpected or non-unique IDs |
+| Context budgets | Errors when changed entry-point documents exceed their character budget |
+| Oversized specifications | Warning above 25,000 characters |
+| Repeated parent-milestone boilerplate | Warning when present in changed Markdown |
+
+The milestone register is checked globally on every run. It must contain exactly 1,000 unique task definitions, from `CMR-0001` through `CMR-1000`.
+
+## Context budgets
+
+The checker currently enforces these maximum sizes:
+
+| Document | Maximum |
+|---|---:|
+| `CLAUDE.md` | 6,000 characters |
+| Task guide entry point | 3,000 characters |
+| `docs/README.md` | 12,000 characters |
+| Detailed milestone register index | 4,000 characters |
+
+These are guardrails for entry-point documents, not targets for every specification. The task-guide limit accommodates the current router size and should be tightened after its focused-guide restructuring is integrated. Child specifications should be split when that improves task-specific loading without fragmenting coherent requirements.
+
+## GitHub Actions
+
+The Documentation Quality workflow runs automatically for Markdown and checker changes in pull requests targeting `main`, and for matching changes pushed to `main`.
+
+Pull requests validate changed Markdown files and the complete milestone task-ID register. This avoids blocking unrelated work on legacy documentation debt elsewhere in the repository.
+
+Use the workflow's manual dispatch to run the full repository audit. Full-audit warnings and failures should be reviewed and fixed in focused changes. Do not weaken a check merely to hide an existing issue.
+
+## Scope and limitations
+
+- Local file links and Markdown heading anchors are checked. External URLs are not fetched, so link availability, provider status and source accuracy still need separate review.
+- Duplicate headings are warnings, not automatic failures.
+- Character counts are proxies for context size. They are not exact tokenizer measurements.
+- The checker does not decide whether requirements are correct, legally valid, safe or approved.
+- A passing check does not grant implementation, data acquisition, provider contact, integration, deployment, pilot or release permission.
+- Update the expected task count and budgets deliberately when the canonical project structure changes.

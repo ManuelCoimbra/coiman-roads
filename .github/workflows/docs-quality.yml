@@ -1,0 +1,52 @@
+name: Documentation Quality
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "**/*.md"
+      - "*.md"
+      - "scripts/check_docs.py"
+      - ".github/workflows/docs-quality.yml"
+  push:
+    branches: [main]
+    paths:
+      - "**/*.md"
+      - "*.md"
+      - "scripts/check_docs.py"
+      - ".github/workflows/docs-quality.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: docs-quality-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  documentation:
+    name: Validate documentation
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check changed Markdown on pull requests
+        if: github.event_name == 'pull_request'
+        run: python scripts/check_docs.py --changed-only --base "${{ github.event.pull_request.base.sha }}"
+
+      - name: Check changed Markdown on main
+        if: github.event_name == 'push'
+        run: python scripts/check_docs.py --changed-only --base "${{ github.event.before }}"
+
+      - name: Run full repository audit
+        if: github.event_name == 'workflow_dispatch'
+        run: python scripts/check_docs.py --all
