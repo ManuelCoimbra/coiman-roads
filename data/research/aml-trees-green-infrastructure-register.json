@@ -443,6 +443,48 @@
       },
       "operational_status": "unknown",
       "limitations": "Public viewer and tree/palm ID, species, location and survey-date attributes are described. Underlying machine-readable export, schema, CRS and explicit reuse licence remain unresolved."
+    },
+    {
+      "id": "icnf-public-interest-trees",
+      "title": "Arvoredo de Interesse Público",
+      "publisher": "Instituto da Conservação da Natureza e das Florestas, I.P.",
+      "url": "https://dados.gov.pt/pt/datasets/arvoredo-de-interesse-publico/",
+      "municipalities": [
+        "*"
+      ],
+      "categories": [
+        "trees_green"
+      ],
+      "source_type": "dataset",
+      "checked_on": "2026-12-30",
+      "resource_id": "National public-interest tree catalogue record",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "National classified-tree reference. Catalogue does not specify a licence. It is not a complete municipal street-tree or park inventory."
+    },
+    {
+      "id": "dgt-srup-public-interest-trees",
+      "title": "SRUP: Árvores de Interesse Público",
+      "publisher": "Direção-Geral do Território",
+      "url": "https://dados.gov.pt/pt/datasets/srup-arvores-de-interesse-publico",
+      "municipalities": [
+        "*"
+      ],
+      "categories": [
+        "trees_green"
+      ],
+      "source_type": "dataset",
+      "checked_on": "2026-12-30",
+      "metadata_updated": "2026-03-06",
+      "resource_id": "National SRUP catalogue record",
+      "licence": {
+        "status": "open",
+        "name": "Creative Commons Attribution 4.0 - CC BY 4.0"
+      },
+      "operational_status": "unknown",
+      "limitations": "Geographic representation of the public-utility restriction associated with classified trees, not a complete tree inventory. Verify the exact resource, feature dates and current legal status before use."
     }
   ],
   "assessments": [
