@@ -8,7 +8,7 @@ CMR has four product areas: Wiki, Maps, Navigation and What If?. Shared foundati
 ## Context loading
 Read [Claude Task Guides](docs/development/task-guides/README.md) first. Follow the smallest relevant reading path. Do not load the root README, full documentation index, unrelated specifications, all inventories or all milestone periods by default.
 
-Use canonical owners. Follow dependencies only when the task crosses them. Indexes guide navigation; they do not replace requirements. Open only the relevant inventory domain, milestone period and parent section.
+Use canonical owners. Follow dependencies only when the task crosses them. Indexes guide navigation; they do not replace requirements. A split specification's index points to child documents, and each child owns its detailed requirements. Keep legacy paths as short compatibility pointers where practical. Open only the relevant inventory domain, milestone period and parent section.
 
 ## Non-negotiable rules
 - Preserve provenance, licences, attribution and redistribution restrictions. Public availability is not reuse permission.
@@ -34,7 +34,7 @@ Use canonical owners. Follow dependencies only when the task crosses them. Index
 - Never automatically delete user files, source data, accepted datasets, backups or uncommitted changes. Do not assume NAS, cloud storage, paid services or new hardware are available. Obtain explicit approval before purchases, deployment, uploads, external storage or community access.
 
 ## Approval authority
-Obtain separate explicit approval before implementation, data acquisition, provider contact, external integrations, paid services, public pilots, legal claims or releases. Roadmap dates are estimates, not commitments or release authorisation.
+Before scope approval, limit work to proposals, research, annotated analysis, mockups and non-executable examples. Do not create runnable prototypes or change application/runtime code. Obtain separate explicit approval for the exact implementation scope, data acquisition, provider contact, external integrations, paid services, public pilots, legal claims and releases. Roadmap dates are estimates, not commitments or release authorisation.
 
 ## Working method
 1. Check the canonical owner and existing scope.
