@@ -21,6 +21,10 @@
     {
       "canonical_path": "docs/development/RESEARCH_AUDIT_TOOLKIT.md",
       "index_path": "docs/README.md"
+    },
+    {
+      "canonical_path": "docs/development/CLAUDE_CONTEXT_AND_WORKFLOW_TOOLKIT.md",
+      "index_path": "docs/README.md"
     }
   ]
 }
