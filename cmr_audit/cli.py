@@ -5,6 +5,7 @@ from . import __version__
 from .profiles import ProfileError, profile_for_register
 from .research import RegisterError, audit, gaps, load, main as research_main
 from .reporting import render_json
+from .models import AuditResult, Finding
 
 def main(argv=None):
     parser = argparse.ArgumentParser(prog="python -m cmr_audit", description="CMR shared audit toolkit")
@@ -30,7 +31,11 @@ def main(argv=None):
             data = load(args.register)
             profile = profile_for_register(data, args.profile)
         except (RegisterError, ProfileError) as exc:
-            print(str(exc), file=sys.stderr)
+            result = AuditResult(
+                "research", args.command, {"profile": args.profile},
+                [Finding("research.input.invalid", "error", str(exc), finding_id="research-input-invalid-0001")],
+            )
+            print(render_json(result), end="")
             return 1
         result = audit(data, profile, args.command)
         if result.errors:
