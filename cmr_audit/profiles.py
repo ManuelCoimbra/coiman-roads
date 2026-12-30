@@ -45,5 +45,5 @@ def load_profile(profile_id: str) -> dict:
     return profile
 
 def profile_for_register(data: dict, explicit: str | None = None) -> dict:
-    profile_id = explicit or data.get("profile_id") or str(data.get("region", "")).lower()
+    profile_id = explicit or data.get("profile_id") or str(data.get("region", "")).lower() or "aml"
     return load_profile(profile_id)
