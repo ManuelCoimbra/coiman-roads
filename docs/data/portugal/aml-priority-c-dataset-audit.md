@@ -18,182 +18,22 @@ This audit completes the initial municipal source-discovery pass for the six rem
 ## 2. Oeiras
 
 ### 2.1 Oeiras Interativa and open-data infrastructure
-
-- [Oeiras Interativa](https://oeirasinterativa.oeiras.pt/#/portal/home).
-- [GeoPortal](https://oeirasinterativa.oeiras.pt/#/ig/home).
-- [Municipal open-data catalogue](https://oeirasinterativa.oeiras.pt/dadosabertos/).
-- [Municipal works dataset on dados.gov.pt](https://dados.gov.pt/pt/datasets/obras-municipais).
-
-Oeiras Interativa combines a public GeoPortal, open-data downloads, metadata catalogue, dashboards, public participation, live information and other municipal modules. An ECOXXI case description reports 241 open datasets, 954 published files and 76 interoperable WFS services for 2025. It also reports 1,813 georeferenced infrastructures. These are platform-level figures, not a verified count of datasets suitable for CMR.
-
 ### 2.2 Identified datasets and terms
-
-The national open-data catalogue exposes several Oeiras resources with explicit licences:
-
-| Dataset | Subject | Published licence | Data date or limitation |
-|---|---|---|---|
-| [Quiosques](https://dados.gov.pt/pt/datasets/quiosques-1) | Kiosk locations and characteristics | CC BY 4.0 | European data catalogue lists a GeoJSON distribution dated 30 November 2022 and a WFS distribution; verify current municipal resource |
-| [Equipamentos de Jogo e Recreio](https://dados.gov.pt/pt/datasets/equipamentos-jogo-recreio) | Fitness, play and recreation equipment | CC BY 4.0 | Catalogue record updated 29 July 2026; source-data date and frequency fields missing |
-| [Espaços de Jogo e Recreio](https://dados.gov.pt/pt/datasets/espacos-jogo-recreio) | Areas for play, recreation and fitness | CC BY 4.0 | Catalogue record updated 29 July 2026; source-data date and frequency fields missing |
-| [Espaços Verdes de Gestão Municipal](https://dados.gov.pt/pt/datasets/espacos-verdes-gestao-municipal/) | Municipal-managed green-space polygons | CC BY 4.0 | Record updated 28 July 2026; underlying feature dates need verification |
-| [Espaços Verdes: Parques e Jardins](https://dados.gov.pt/pt/datasets/espacos-verdes-parques-e-jardins) | Parks and gardens | CC BY 4.0 | Derived partly from PDM 2015 green-space typology and 1:2,000 topographic cartography from 2016, homologated in 2018 |
-| [Animais: Dispensadores de sacos](https://dados.gov.pt/pt/datasets/animais-dispensadores-de-sacos) | Dog-waste bag dispensers and condition attributes | CC BY 4.0 | Record updated 28 July 2026; source-data cadence not stated |
-| [Equipamentos de Utilização Coletiva: Abastecimento e Consumo](https://dados.gov.pt/pt/datasets/equipamentos-de-utilizacao-coletiva-abastecimento-e-consumo) | Markets, fairs, shopping centres and other relevant facilities | CC BY 4.0 | Record updated 29 July 2026; resource and temporal metadata incomplete |
-| [Equipamentos de Recolha - Indiferenciado](https://dados.gov.pt/pt/datasets/indiferenciado/) | Public unsorted-waste collection equipment | CC0 | Record updated 27 November 2017; likely stale until source data is checked |
-| [Hidrografia do concelho de Oeiras](https://dados.gov.pt/pt/datasets/hidrografia-do-concelho-de-oeiras) | Hydrography | CC BY 4.0 | Derived from 1:2,000 homologated cartography from 2016 |
-| [Obras Municipais](https://dados.gov.pt/pt/datasets/obras-municipais) | Georeferenced municipal works and public-road constraints | CC BY 4.0 | Catalogue updated 29 July 2026; metadata lacks resource, temporal-coverage and frequency fields |
-| [Áreas inundáveis do Rio Jamor](https://dados.gov.pt/pt/datasets/ehh-areas-inundaveis-rio-jamor-periodos-retorno/) | Hydraulic flood extents for 20, 50, 100 and 500-year return periods | CC BY 4.0 | Study-derived hazard information, not a live flood warning feed |
-| [Lugares Estatísticos: Toponímia e N.ºs de Polícia](https://dados.gov.pt/pt/datasets/lugares-estatisticos-toponimia-e-n-s-de-policia) | Street names and building numbers | CC BY 4.0 | Based on 2016 planimetry; assess address-data precision and permitted use |
-| [Cartografia Topográfica 2016](https://dados.gov.pt/pt/datasets/cartografia-topografica-2016-altimetria-e-planimetria) | Homologated 1:2,000 topographic cartography, DWG and SHP | Creative Commons Attribution Share-Alike as shown in catalogue | Cartography edition 2016; confirm exact licence version and attribution conditions before reuse |
-
-The national catalogue's record update date is not necessarily the date when the source features were surveyed or last edited. Missing resource links, temporal coverage and update frequency must remain explicit metadata gaps.
-
 ### 2.2.1 Resource-level metadata checks
-
-A focused check of the national catalogue confirms CC BY 4.0 for the following records, but also exposes gaps that prevent treating all of them as fully verified downloadable resources:
-
-| Dataset | Confirmed metadata | Unresolved technical evidence |
-|---|---|---|
-| [Equipamentos de Utilização Coletiva: Espaços Verdes e Recreio](https://dados.gov.pt/pt/datasets/equipamentos-de-utilizacao-coletiva-espacos-verdes-e-recreio) | CC BY 4.0; catalogue record updated 29 July 2026; includes public recreation areas, parks and gardens | National record leaves resource distributions, temporal coverage and update frequency blank; inspect the municipal catalogue's current download/WFS entry before acquisition |
-| [Espaços Verdes: Parques e Jardins](https://dados.gov.pt/pt/datasets/espacos-verdes-parques-e-jardins) | CC BY 4.0; record updated 19 October 2026; source description identifies PDM 2015 green-space typology, supplemented with orthophotos and 1:2,000 topographic cartography from 2016, homologated in 2018 | Resource distribution, feature-level survey date and update frequency are not supplied in the national record |
-| [Espaços de Jogo e Recreio](https://dados.gov.pt/pt/datasets/espacos-jogo-recreio) | CC BY 4.0; record updated 29 July 2026; areas classified for play, recreation and fitness | Resource distributions, temporal coverage and update frequency are blank |
-| [Quiosques](https://data.europa.eu/data/datasets/67a5e925a3ee7360b61cd5da) | Public access; GeoJSON distribution dated 30 November 2022 and a WFS distribution are listed | Accrual periodicity is unknown; inspect current feature currency and exact municipal licence statement before relying on the distribution |
-
-The national catalogue's "updated" date is the metadata record date, not necessarily the feature-data date. A catalogue-level CC BY 4.0 label supports reuse subject to its attribution terms, but does not fill missing schema, CRS, temporal coverage or update-frequency fields. Preserve these as unresolved until the actual distribution and metadata record are inspected.
-
-The Oeiras Interativa 2025 platform report describes 241 datasets, 954 published files and 76 interoperable WFS services. These are platform-wide figures, not proof that every listed dataset is spatial, downloadable or suitable for CMR.
-
 ### 2.2.2 Additional transport, public-space and environmental datasets
-
-A broader catalogue review identifies further Oeiras datasets relevant to CMR. The national catalogue currently displays CC BY 4.0 for the records below. Several records have low metadata completeness and explicitly omit resource distributions, temporal coverage or update frequency. The file formats below are confirmed by the publisher catalogue index, which is a third-party mirror of the national catalogue. They are discovery evidence, not a substitute for checking each current municipal resource.
-
-| Dataset | Published subject and licence | Listed resource format | Main limitation and CMR use |
-|---|---|---|---|
-| [Mobilidade: Estações da CP](https://dados.gov.pt/pt/datasets/mobilidade-estacoes-da-cp) | Locations of CP railway stations on the Cascais and Sintra lines; CC BY 4.0 | WFS, GeoJSON | Station locations only; does not provide live services, timetables, accessibility or operational status |
-| [Mobilidade: Parquímetros](https://dados.gov.pt/pt/datasets/mobilidade-parquimetros) | Parking meters and tariffs; CC BY 4.0 | WFS, GeoJSON | Tariff validity, payment methods, restrictions and update cadence need verification before journey-cost use |
-| [Mobilidade: Praça de Táxis](https://dados.gov.pt/pt/datasets/mobilidade-praca-de-taxis) | Taxi ranks, shelter/bay presence and maximum capacity; CC BY 4.0 | WFS, GeoJSON | Does not establish current taxi availability or operating hours |
-| [Mobilidade: Vias Ferroviárias](https://dados.gov.pt/datasets/vias-ferroviarias) | Railway alignment geometry; publisher index lists WFS and GeoJSON | WFS, GeoJSON | Check exact licence, geometry date and whether it duplicates or differs from the national railway network source |
-| [Espaço público: Docas de estacionamento de bicicletas](https://dados.gov.pt/pt/datasets/espaco-publico-docas-de-estacionamento-de-bicicletas) | Bicycle parking locations and number of spaces; CC BY 4.0 | GeoJSON | No feature date or update frequency in national metadata |
-| [Espaço público: Estações de reparação de bicicletas](https://dados.gov.pt/pt/datasets/espaco-publico-estacoes-de-reparacao-de-bicicletas) | Bicycle repair-station locations; CC BY 4.0 | GeoJSON | European catalogue lists a GeoJSON distribution dated 21 May 2025; no update frequency or current operational status |
-| [Rede Viária: Ciclovias](https://dados.gov.pt/pt/datasets/rede-viaria-ciclovias) | Cycling routes and spaces, including existing and planned sections; CC BY 4.0 | WFS, GeoJSON | Existing and planned infrastructure must be represented separately. Do not route cyclists over planned sections |
-| [Biodiversidade: Património Arbóreo](https://dados.gov.pt/pt/datasets/biodiversidade-patrimonio-arboreo) | Municipal tree heritage; CC BY 4.0 | WFS | Catalogue record updated 25 November 2026, but survey date, feature freshness and service schema are not supplied in the national metadata |
-| [Equipamentos de Utilização Coletiva: Saúde](https://dados.gov.pt/pt/datasets/equipamentos-utilizacao-coletiva-saude) | Hospitals, primary-care facilities, pharmacies and other health facilities; CC BY 4.0 | WFS, GeoJSON, PDF | A facility directory is not a live service-status, appointment or emergency-capacity feed |
-| [Equipamentos de Utilização Coletiva: Proteção Civil e Segurança Pública](https://dados.gov.pt/pt/datasets/equipamentos-de-utilizacao-coletiva-protecao-civil-e-seguranca-publica) | Public-safety and civil-protection facilities; listed by the publisher index with WFS, GeoJSON and PDF distributions. Apply the national portal's CC BY 4.0 default only after checking that the individual record has no different licence | WFS, GeoJSON, PDF | Verify facility categories, public display restrictions, operational status and whether sensitive infrastructure is excluded |
-| [Equipamentos de Utilização Coletiva: Abastecimento e Consumo](https://dados.gov.pt/pt/datasets/equipamentos-de-utilizacao-coletiva-abastecimento-e-consumo) | Markets, fairs, shopping centres and other relevant facilities; CC BY 4.0 | WFS, GeoJSON, PDF | Catalogue describes categories, not necessarily opening hours, current tenants or service availability |
-
-The publisher index reports 181 datasets and 674 files for Câmara Municipal de Oeiras, with 83 WFS and 73 GeoJSON files in its 28 November 2026 snapshot. It reports 177 CC BY, three CC BY-SA and one CC0 dataset-level licence labels. These are counts from a third-party catalogue mirror of dados.gov.pt, not counts of CMR-ready datasets. The index lists only 100 of the 181 dataset records in its visible sample. Use it to discover candidates, then verify every selected record on the national and municipal source pages.
-
-The national portal's terms state that data uploaded by public bodies are published under CC BY 4.0 unless a different licence is specified. The individual dataset record remains the first check, especially where a record shows CC BY-SA or another exception. Preserve the licence statement and attribution instructions from the specific record.
-
 ### 2.2.3 Roadworks and operational freshness
-
-The [Obras Municipais dataset](https://dados.gov.pt/pt/datasets/obras-municipais) is a particularly valuable Navigation candidate. Its description says that georeferenced works and road constraints are made available immediately in the GeoPortal's public-space module and that restrictions are also reported to Waze so drivers can be alerted to traffic closures in real time. The record carries CC BY 4.0 and lists GeoJSON and WFS distributions in the publisher catalogue index.
-
-This establishes a documented municipal operational workflow, not a guaranteed public real-time API for third-party applications. Before any Navigation integration, verify:
-- The current WFS/GeoJSON endpoint and whether it is public without credentials.
-- Feature attributes for affected road segments, restriction type, direction, start/end dates, status and source timestamp.
-- Whether completed works are retained and how historical versus active restrictions are distinguished.
-- Update latency, service availability, rate limits, pagination and outage behaviour.
-- Whether the municipal licence covers the actual service payload and any embedded third-party material.
-- Whether the Waze reporting workflow and municipal GeoPortal expose identical restriction states.
-
-Until those checks pass, treat this dataset as a high-priority source candidate, not an operational routing feed. Navigation must never infer that a road is open merely because no restriction feature is returned.
-
 ### 2.2.4 Technical metadata and service-access audit
-
 #### Municipal geographic infrastructure
-
-The official [Oeiras Interativa platform description](https://ecoxxi.abaae.pt/boa-pratica/plataforma-oeiras-interativa/) describes three distinct public-facing components:
-- GeoPortal for map consultation.
-- Open Data for dataset downloads.
-- Metadata for dataset descriptions.
-
-The same 2025 platform report describes API and web-service interoperability, 241 open datasets, 954 published files, 76 interoperable WFS services and 1,813 georeferenced infrastructures. These are platform-level figures, not a resource-level guarantee that any specific dataset has a public WFS endpoint or downloadable data.
-
-A third-party publisher index, using a 28 November 2026 catalogue snapshot, reports 181 Oeiras datasets and 674 files, including 83 WFS and 73 GeoJSON distributions. It lists only 100 dataset records in its visible sample. Its figures differ from the 2025 platform report because the sources have different dates and counting scopes. Do not combine them into one platform metric or treat the difference as a decline or increase.
-
-The municipal metadata catalogue is linked from the official Oeiras Interativa platform. A third-party registry identifies a GeoNetwork service on the older `oeiras30mais.municipia.pt` domain, with search, CSW 2.0.2, OAI-PMH and OpenSearch endpoints. The registry labels that service active, but does not establish that it is the current production catalogue endpoint. The current Oeiras Interativa GeoNetwork API base, public service capabilities and catalogue record identifiers have not been independently confirmed in this audit. Treat the older endpoints as discovery leads only.
-
-A 2018 technical presentation describes an earlier Oeiras geographic information architecture using GeoServer, GeoNetwork, PostgreSQL/PostGIS, WMS and WFS. It also distinguishes internet-facing services from intranet-only modules. This is historical architecture evidence, not proof of the current production stack or present public accessibility. Do not assume that a layer visible to municipal staff is publicly accessible.
-
 #### Direct portal and endpoint verification attempt
-
-The current Oeiras Interativa domain is `oeirasinterativa.oeiras.pt`. Publicly indexed files confirm that the portal hosts resources under dataset and resource identifiers, with downloadable files under its `/dadosabertos/dataset/{dataset-id}/resource/{resource-id}/download/{filename}` path. The indexed examples found during this audit were PDF documents, not the roadworks or cycling vector resources. This establishes a current portal file-hosting pattern, but does not establish a feature-service endpoint or a downloadable vector resource for the target datasets.
-
-The public ECOXXI platform description confirms the current three-part structure (GeoPortal, Dados Abertos and Metadados), API/web-service interoperability and 76 WFS services reported for 2025. However, the public description does not identify the individual service URLs or feature types. The national open-data records for Obras Municipais and Rede Viária: Ciclovias currently show no populated resource distributions, temporal coverage or update frequency in their metadata-quality summaries. A third-party publisher index lists WFS and GeoJSON formats, but does not expose a verified current endpoint in the indexed record.
-
-The current metadata catalogue UI is now confirmed at [Oeiras Interativa Metadados](https://oeirasinterativa.oeiras.pt/geonetwork/srv/por/catalog.search#/home), linked from the Oeiras open-data ecosystem. This confirms the current catalogue entry point. The catalogue's underlying API routes and the roadworks/cycling WFS GetCapabilities URLs, layer names and vector download URLs have not yet been verified. The older GeoNetwork/CSW endpoint on the Oeiras30Mais domain remains a historical discovery lead and must not be substituted for the current catalogue.
-
-A current third-party planning guide links an Oeiras GeoNetwork record through the standard record API path `/geonetwork/srv/api/records/{record-uuid}` and its JSON formatter `/formatters/json`. The cited record UUID (`fb5f53ae-7f12-4f49-b608-30402e6d8d79`) describes RPATOR, not roadworks or cycling, so it proves only that this API path is used for at least one Oeiras metadata record. It does not identify either target record or prove that its service links are public. Direct retrieval of the current catalogue UI and this JSON URL was not available through the research browser in this audit. Record this as an API-pattern lead, not a verified target endpoint. Source: [Oeiras urban-planning guide and linked metadata record](https://advpaulosilvasilva.com/guia-urbanistico/oeiras/).
-
-A fresh public-index search on 30 December 2026 found no indexed Oeiras GeoNetwork record for the exact titles `Obras Municipais` or `Rede Viária: Ciclovias`, and no indexed current WFS GetCapabilities URL for either layer. Direct requests to the current catalogue's `/srv/api/site`, `/srv/por/catalog.search` and `/srv/por/q` routes were not retrievable through the research browser. The official ECOXXI description independently confirms the three public modules (GeoPortal, Dados Abertos and Metadados), API/web-service interoperability and 76 WFS services reported for 2025, but does not publish per-layer endpoints. The national records still describe roadworks and cycling as CC BY 4.0 while showing missing resource distributions, temporal coverage and update frequency. Sources: [Oeiras Interativa platform description](https://ecoxxi.abaae.pt/boa-pratica/plataforma-oeiras-interativa/), [Obras Municipais](https://dados.gov.pt/pt/datasets/obras-municipais), [Rede Viária: Ciclovias](https://dados.gov.pt/pt/datasets/rede-viaria-ciclovias).
-
-**Result of this stage:** no exact machine-readable endpoint has been verified for roadworks or cycling infrastructure. The next valid step is a manual inspection of the public Oeiras Interativa metadata and service links in a normal browser, recording the exact metadata record identifier, service URL, GetCapabilities response, layer name, CRS, output formats and access terms. This remains metadata inspection only. Do not query or download feature records, automate harvesting, cache or import data until separately authorised.
-
 #### Current catalogue record recheck (30 December 2026)
-
-A fresh public search of the national catalogue reconfirmed the two exact Oeiras records:
-
-- [Obras Municipais](https://dados.gov.pt/pt/datasets/obras-municipais): catalogue record states that georeferenced works in progress, completed and upcoming are made available in the GeoPortal's public-space section, and that road restrictions are reported to Waze. The record displays CC BY 4.0 and a catalogue update date of 29 July 2026. Its metadata-quality panel remains at 56% and identifies missing resource distributions, temporal coverage and update frequency.
-- [Rede Viária: Ciclovias](https://dados.gov.pt/pt/datasets/rede-viaria-ciclovias): catalogue record describes existing cycling routes and spaces as well as those in project phase. It displays CC BY 4.0 and the same catalogue update date, 29 July 2026. Its metadata-quality panel remains at 44% and identifies missing dataset description, resource distributions, temporal coverage and update frequency.
-
-The catalogue update date is not a feature-survey date. The displayed CC BY 4.0 label is evidence of the catalogue's declared licence, but the absence of an actual resource distribution prevents checking the licence notice, attribution and any third-party components attached to the downloadable service payload.
-
-The works description supports the existence of a public GeoPortal presentation and an operational municipal-to-Waze reporting process. It does not expose a CMR-accessible feed, prove real-time public API availability, or define the status and validity semantics needed for routing. The cycling description explicitly mixes existing and planned infrastructure. Until a feature-level status field is verified, planned sections must not be treated as open cycling routes.
-
 #### What the available format evidence proves
-
-The publisher catalogue index lists WFS and/or GeoJSON distributions for the selected roadworks, cycling, railway, parking, taxi, health, civil-protection, tree and public-space datasets. This confirms declared distribution formats in the catalogue mirror. It does not expose a verified current service URL, feature type name, schema, CRS, service version, pagination behaviour or query limit for each resource.
-
-A fresh inspection of the publisher index on 30 December 2026 confirmed the exact entries: [Obras Municipais](https://datafromgov.com/countries/pt/publishers/camara-municipal-de-oeiras) is listed as `geojson, wfs` at lines 350–352, and [Rede Viária: Ciclovias](https://datafromgov.com/countries/pt/publishers/camara-municipal-de-oeiras) is listed as `geojson, wfs` at lines 422–424. The index identifies itself as a mirror of dados.gov.pt and its visible snapshot is dated 28 November 2026. This strengthens the evidence that both vector distribution types are declared in the harvested national catalogue. It still does not expose the underlying resource URLs, so it does not verify a live GeoJSON download or WFS endpoint. The national records' metadata-quality panels continue to flag resource distributions as missing. Keep the distinction between a declared format in the catalogue mirror and a directly inspected, accessible resource.
-
-For CMR, distinguish:
-- **WMS/WMTS:** map-image visualisation services. Useful for visual context, not a substitute for feature-level data.
-- **WFS:** feature access and, where enabled, vector-data download. Verify supported versions, operations, output formats, paging and filters.
-- **GeoJSON distribution:** a file or service distribution whose URL, date, schema and completeness must be inspected individually.
-- **GeoPortal viewer:** evidence that a layer can be viewed by a user, not proof of an open download or public API.
-
-The SNIG guidance explains the distinction between visualisation services and download services, and recommends checking the dataset metadata for access and usage conditions. Apply that distinction before classifying a municipal resource as machine-readable or reusable.
-
 #### Dataset-by-dataset technical status
-
-| Dataset | Declared distribution evidence | What is verified now | What remains unverified |
-|---|---|---|---|
-| Obras Municipais | GeoJSON and WFS listed by publisher catalogue index | National record describes georeferenced ongoing, past and upcoming works; says information is made available in the GeoPortal and restrictions are reported to Waze; CC BY 4.0 record label | Current service URL, feature type, schema, CRS, active/closed status model, validity timestamps, update latency, query limits and licence scope of the actual service payload |
-| Rede Viária: Ciclovias | GeoJSON and WFS listed | National record describes existing and planned cycling routes/spaces; CC BY 4.0 record label | Geometry date, route topology, directionality, surface, access restrictions, construction status field, CRS, endpoint and update cadence |
-| Mobilidade: Estações da CP | WFS and GeoJSON listed | Catalogue record describes CP station locations on the Cascais and Sintra lines; CC BY 4.0 record label | Current coordinates, station identifiers, entrances, accessibility, service links, CRS, endpoint and update cadence |
-| Mobilidade: Parquímetros | WFS and GeoJSON listed | National record describes parking meters and tariffs; CC BY 4.0 record label | Tariff tables, tariff validity dates, payment methods, operating periods, zone identifiers, enforcement conditions, endpoint and update cadence |
-| Mobilidade: Praça de Táxis | GeoJSON and WFS listed | Dataset title and catalogue description identify taxi ranks; CC BY 4.0 record label | Rank coordinates, capacity, shelter attributes, operating status, feature dates, endpoint and update cadence |
-| Public safety and civil-protection facilities | GeoJSON and WFS listed | Catalogue mirror lists distributions; individual licence must be checked on the current record | Exact facility categories, sensitive-feature exclusions, public-display restrictions, schema, endpoint, operational status and resource-level licence |
-
-The national portal records for roadworks, cycling infrastructure and parking meters show metadata completeness scores of 56%, 44% and 44% respectively. Their metadata pages explicitly identify missing resource links, temporal coverage and update frequency. The catalogue's 29 July 2026 record-update date must not be interpreted as the date of the underlying features.
-
 #### Navigation-specific roadworks gate
-
-The roadworks dataset remains the highest-value candidate, but it is not ready for live routing. Before any integration proposal can pass technical review, the resource must provide or document:
-1. A stable, publicly accessible endpoint and service terms.
-2. A defined feature schema and geometry type.
-3. A documented CRS and coordinate-axis behaviour.
-4. Stable feature identifiers and a clear road-segment or affected-area relationship.
-5. Restriction type, affected direction, start time, expected end time and current status where available.
-6. Source timestamp, publication timestamp and update cadence or latency evidence.
-7. Distinction between planned, active, suspended, completed and cancelled works.
-8. Pagination, maximum record count, filtering, rate limits and availability expectations.
-9. Behaviour for expired, withdrawn, missing or contradictory records.
-10. A licence and attribution statement that applies to the actual downloadable/service data, including any embedded third-party material.
-
-The Waze reporting workflow is corroborating evidence that the municipality operationally distributes some restrictions to a third party. It does not prove that the same feed is available to CMR, that Waze receives every GeoPortal record, or that Waze's own data can be reused by CMR.
-
-**Current classification:** resource formats are catalogue-declared; exact endpoints and machine-readable service behaviour are not yet verified. No resource is approved for ingestion or live routing on this evidence alone.
-
 ### 2.3 Suitability
 
-- **Wiki:** strong candidate for named facilities, green spaces, parks, public works and local context after record-level validation.
-- **Maps:** strong candidate for licensed point and polygon layers, subject to geometry, CRS, topology and date checks.
-- **Navigation:** works and road constraints may be useful only after checking effective dates, affected road segments, direction, access restrictions and update latency. A general works dataset is not automatically a live routing feed.
-- **What If?:** green-space, flood-study and infrastructure layers may support scenarios after source-method and uncertainty review.
+**Source and dataset findings:** [Oeiras datasets and sources](aml-priority-c-oeiras-datasets-and-sources.md)
 
-**Assessment:** Highest-priority open-data source in this Priority C group. Catalogue-level licensing is unusually explicit, but the incomplete resource and temporal metadata means each dataset still needs its own technical and freshness review.
+**Technical verification:** [Oeiras metadata and service verification](aml-priority-c-oeiras-technical-verification.md)
 
 ## 3. Amadora
 
