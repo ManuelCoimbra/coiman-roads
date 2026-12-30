@@ -64,11 +64,16 @@ Current findings:
 Do not treat technical access as permission to acquire or reuse data. Do not treat portal metadata dates as proof of source-data freshness. Read the dedicated audit before continuing these five municipalities.
 
 The remaining AML municipalities retain the discovery order below:
-- **Priority B:** Odivelas, Palmela, Mafra, Sintra, Barreiro, Montijo and Alcochete.
-- **Priority C:** Oeiras, Amadora, Vila Franca de Xira, Sesimbra, Setúbal and Moita.
+- **Priority B:** Odivelas, Palmela, Mafra, Sintra, Barreiro, Montijo and Alcochete. Their detailed audit is in [AML Priority B: Municipal Source Audit](aml-priority-b-dataset-audit.md).
+- **Priority C:** Oeiras, Amadora, Vila Franca de Xira, Sesimbra, Setúbal and Moita. Their detailed audit is in [AML Priority C: Municipal Source Audit](aml-priority-c-dataset-audit.md).
 
-The order may change when a high-value dataset, clear open licence or authoritative regional source is discovered.
+The Priority C audit identifies Oeiras as the strongest open-data discovery route in this group, with numerous catalogue records carrying CC BY 4.0 or CC0 and some GeoJSON/WFS distributions. Amadora has thematic equipment, heritage and green-space maps, but its principal 1:2,000 cartographic base derives from a 2009 survey. Vila Franca de Xira's 2025 municipal report confirms a georeferenced inventory of 32,256 urban trees and new public-space equipment inventories in ArcGIS Online, but public sharing and reuse rights remain unverified. Sesimbra and Setúbal have public GeoPortal discovery routes, with historical POI and green-heritage inventory evidence. Moita has documented 2022 homologated NdD1 topographic cartography with EPSG:3763 and reported positional accuracy, but public reuse rights remain unverified.
 
+These are source-discovery findings, not approval to acquire or reuse data. Read the dedicated audit for source dates, licences, technical access, product suitability and unresolved questions.
+
+## 4.1 Priority B detailed audit status
+
+The seven Priority B municipalities have a dedicated [municipal dataset-level audit](aml-priority-b-dataset-audit.md).
 ## 5. Amenity coverage matrix
 
 For each municipality, assess these categories independently. Use **verified dataset**, **service layer found**, **portal only**, **not found**, or **not assessed**. “Not found” means the search did not identify a source; it does not mean the facility does not exist.
