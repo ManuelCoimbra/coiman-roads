@@ -101,6 +101,8 @@ A valid tourism opening title does not guarantee that a site is open today, has 
 
 ### 20.4 Verification tasks
 
+**Approval boundary:** The actions below are research proposals, not authorisations. Dataset downloads, feature queries, local storage, transformations and provider contact require separate, explicit project-owner approval for the exact scope before they begin. Use metadata-only checks until that approval exists.
+
 1. Download the RNET CC0 JSON resource and inspect schema, record count, coordinate reference, update timestamp, typology values, operating-period fields and closure fields.
 2. Compare the RNET dataset against the live public RNET search and SIGTUR feature service. Quantify missing records, duplicate registration IDs and coordinate-reliability categories.
 3. Confirm whether the CC0 licence covers the full resource, including operator and contact fields, and retain required source attribution if the provider's terms require it.
