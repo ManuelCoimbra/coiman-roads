@@ -42,7 +42,7 @@ Use TypeScript as the primary language for the web application and initial backe
 - Extract independently deployed services only when measured scale, reliability, security or ownership requirements justify the operational cost.
 - Use OpenAPI for versioned HTTP contracts.
 
-Do not create microservices merely because CMR has five product areas. Product boundaries do not automatically require separate deployments.
+Do not create microservices merely because CMR has four product areas. Product boundaries do not automatically require separate deployments.
 
 ## 3. Desktop
 
