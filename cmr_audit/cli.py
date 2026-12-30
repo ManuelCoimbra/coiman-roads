@@ -7,6 +7,7 @@ from .research import RegisterError, audit, gaps, load, main as research_main
 from .reporting import render_json
 from .models import AuditResult, Finding
 from .documentation import run_documentation_check
+from .context import ContextPlanError, build_context_plan, build_handover, render_handover
 
 def main(argv=None):
     parser = argparse.ArgumentParser(prog="python -m cmr_audit", description="CMR shared audit toolkit")
@@ -29,6 +30,24 @@ def main(argv=None):
     mode.add_argument("--changed-only", action="store_true", help="Check changed Markdown files from --base")
     doc_check.add_argument("--base", help="Git ref used with --changed-only")
     doc_check.add_argument("--format", choices=("text", "json"), default="text")
+
+    context = sub.add_parser("context", help="Claude Code context planning and handovers")
+    context_commands = context.add_subparsers(dest="context_command", required=True)
+    plan = context_commands.add_parser("plan", help="Build a read-only context plan from an existing task-guide route")
+    plan.add_argument("--task", required=True, help="Task objective or identifier")
+    plan.add_argument("--guide", required=True, help="Task-guide filename inside docs/development/task-guides")
+    plan.add_argument("--route", required=True, help="Exact Task-column label from the selected guide")
+    plan.add_argument("--include-optional", action="append", default=[], help="Optional linked Markdown path to include; repeat as needed")
+    plan.add_argument("--format", choices=("text", "json"), default="text")
+    handover = context_commands.add_parser("handover", help="Render a compact handover from supplied task state")
+    handover.add_argument("--task", required=True)
+    handover.add_argument("--status", required=True)
+    handover.add_argument("--next", required=True, dest="next_action")
+    handover.add_argument("--scope", default="")
+    handover.add_argument("--changed", action="append", default=[])
+    handover.add_argument("--tested", action="append", default=[])
+    handover.add_argument("--unresolved", action="append", default=[])
+    handover.add_argument("--format", choices=("text", "json"), default="text")
 
     args = parser.parse_args(argv)
     if args.toolkit == "research":
@@ -78,4 +97,38 @@ def main(argv=None):
             print("Ownership entries: " + str(result.summary.get("ownership_entries", 0)))
             print("Advisory conflict candidates: " + str(result.summary.get("conflict_candidates", 0)))
         return exit_code
+    if args.toolkit == "context":
+        try:
+            if args.context_command == "plan":
+                result = build_context_plan(args.task, args.guide, args.route, args.include_optional)
+                if args.format == "json":
+                    print(render_json(result), end="")
+                else:
+                    print("Task: " + result.summary["task"])
+                    print("Route: " + result.summary["guide"] + " :: " + result.summary["route"])
+                    print("Required documents:")
+                    for item in result.summary["required_documents"]:
+                        count = str(item["characters"]) + " characters" if item["exists"] else "MISSING"
+                        print(f"  - {item['path']} ({count})")
+                    print("Optional dependencies:")
+                    for item in result.summary["optional_dependencies"]:
+                        state = "selected" if item["selected"] else "excluded"
+                        print(f"  - {item['path']} ({state})")
+                    print("Excluded by default:")
+                    for item in result.summary["excluded_by_default"]:
+                        print("  - " + item)
+                    print("Selected characters: " + str(result.summary["selected_characters"]))
+                    print("Estimated tokens: not calibrated")
+                    for finding in result.findings:
+                        print(f"{finding.severity.upper()}: {finding.code} [{finding.location}]: {finding.message}")
+                return 1 if result.errors else 0
+            result = build_handover(args.task, args.status, args.next_action, args.scope,
+                                    args.changed, args.tested, args.unresolved)
+            if args.format == "json":
+                print(render_json(result), end="")
+            else:
+                print(render_handover(result), end="")
+            return 0
+        except ContextPlanError as exc:
+            parser.error(str(exc))
     return 2
