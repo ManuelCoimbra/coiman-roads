@@ -112,7 +112,7 @@ No product scope, approved dates, milestone IDs, source records, technical decis
 
 The review retrieved and checked all 24 parent-group files, covering all 100 parent milestones and 1,000 detailed task rows. The task IDs remain sequential and the parent-group counts reconcile to the 1,000-entry register.
 
-The task library uses repeated workstream-specific task patterns. Reuse is not itself a defect, but some descriptions had lost essential words or objects and could not be interpreted reliably. Forty-four task rows were corrected across 11 files. Corrections cover decision boundaries, assumptions, checkpoint comparisons, blocker handling, change and failure handling, coverage measurement, research questions, requirement comparisons, operational-use gates, jurisdiction selection and canonical-model fit.
+The task library uses repeated workstream-specific task patterns. Reuse is not itself a defect, but some descriptions had lost essential words or objects and could not be interpreted reliably. Forty-five task rows were corrected across 11 files. Corrections cover decision boundaries, assumptions, checkpoint comparisons, blocker handling, change and failure handling, coverage measurement, research questions, requirement comparisons, operational-use gates, jurisdiction selection and canonical-model fit.
 
 No task IDs, parent IDs, target windows, workstream assignments or completion-evidence statements were changed. The 1,000 tasks still need future milestone-specific refinement where a generic workstream task does not identify the concrete output or acceptance threshold for its parent outcome. This review records that as a quality improvement backlog rather than silently rewriting approved scope.
 
