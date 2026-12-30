@@ -11,6 +11,7 @@ Start with [data standards](../DATA_STANDARDS.md), [data ingestion and lifecycle
 - [Source register and coverage](portugal/source-register-and-coverage.md)
 - [AML municipal source inventory and assessment method](portugal/aml-municipal-source-inventory.md)
 - [AML municipal category coverage matrix](portugal/aml-municipal-category-coverage-matrix.md), balanced comparison of the same amenity and service categories across all 18 municipalities
+- [AML cross-category source readiness and validation backlog](portugal/aml-cross-category-source-readiness-backlog.md), prioritised resource-level checks across all 11 categories, with separate rights, freshness, spatial, schema and coverage gates
 - [AML public toilets category audit](portugal/aml-public-toilets-category-audit.md), category-led public-toilet findings across all 18 municipalities
 - [AML drinking-water points category audit](portugal/aml-drinking-water-points-category-audit.md), public fountains, potable-water evidence, non-potable exclusions and source readiness across all 18 municipalities
 - [AML waste and recycling category audit](portugal/aml-waste-and-recycling-category-audit.md), containers, ecopoints, ecocentres, mobile collection, operator responsibilities and exact dataset/service candidates across all 18 municipalities
