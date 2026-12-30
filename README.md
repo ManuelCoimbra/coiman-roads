@@ -17,10 +17,10 @@ The initial planned coverage is mainland Portugal, the nine islands of the Azore
 The repository contains concept documents, specifications, research inventories and provisional planning. No production service or release should be inferred from these documents. Roadmap dates are estimates and remain subject to review and approval.
 
 ## Documentation
-Start with the [documentation index](docs/README.md). Claude Code instructions are in [CLAUDE.md](CLAUDE.md). The documentation is split by product, domain, data area and planning period. Load only the files relevant to a task.
+For Claude Code, start with [CLAUDE.md](CLAUDE.md), then follow the task-specific reading path in [Claude Task Guides](docs/development/task-guides/README.md). For general repository browsing, use the [documentation index](docs/README.md). Load only files relevant to the task.
 
 ## Contributing
-Read [CONTRIBUTING.md](CONTRIBUTING.md) and the relevant specifications before proposing changes. Concept approval does not authorise implementation, external integrations, provider contact, data acquisition, pilots or releases. Those require separate approval and appropriate legal, licensing, privacy, security and safety reviews.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) and the relevant specifications before proposing changes. Concept or documentation approval alone does not authorise implementation. Runnable prototypes and application implementation have conditional approval when the gates in the [Supervised Development Workflow](docs/SUPERVISED_DEVELOPMENT_WORKFLOW.md) are met. External integrations, provider contact, real data acquisition, paid services, sensitive-data processing, deployment, pilots and releases retain separate approval gates and applicable legal, licensing, privacy, security and safety reviews.
 
 ## Languages
 Technical documentation is maintained in English. Public-facing documentation may also be provided in European Portuguese.
