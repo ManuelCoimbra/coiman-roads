@@ -16,7 +16,7 @@ Required source fields: id, title, publisher, url, municipalities, categories, s
 
 Record exact resource/layer ID, licence name/version/URL, format, CRS, spatial coverage, feature dates, metadata date, operational state and validity dates whenever available. Unknown values stay unknown.
 
-Required assessment fields: municipality, category, evidence, source_ids, reviewed_on and search_scope.
+Required assessment fields: municipality, category, evidence, source_ids, reviewed_on and search_scope. The evidence field is a list of one or more codes, such as [P, H], because a municipality/category can have multiple evidence types. The '-' code must appear alone.
 
 Evidence codes:
 - R: exact dataset record identified.

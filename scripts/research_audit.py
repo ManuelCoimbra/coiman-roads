@@ -34,9 +34,10 @@ def validate(data):
     cats=data.get("categories")
     if not isinstance(cats,list): errors.append("categories must be an array."); cats=[]
     ids=[x.get("id") for x in cats if isinstance(x,dict)]
-    if set(ids)!=set(CATEGORIES) or len(ids)!=len(CATEGORIES): errors.append("categories must contain all 11 canonical IDs exactly once.")
+    safe_ids=[x for x in ids if isinstance(x,str)]
+    if set(safe_ids)!=set(CATEGORIES) or len(ids)!=len(CATEGORIES): errors.append("categories must contain all 11 canonical IDs exactly once.")
     for x in cats:
-        if isinstance(x,dict) and x.get("name")!=CATEGORIES.get(x.get("id")): errors.append(f"Incorrect category name for {x.get('id')}.")
+        if isinstance(x,dict) and isinstance(x.get("id"),str) and x.get("name")!=CATEGORIES.get(x.get("id")): errors.append(f"Incorrect category name for {x.get('id')}.")
     sources=data.get("sources",[]); assessments=data.get("assessments",[])
     if not isinstance(sources,list): errors.append("sources must be an array."); sources=[]
     if not isinstance(assessments,list): errors.append("assessments must be an array."); assessments=[]
@@ -77,21 +78,26 @@ def validate(data):
         if missing: errors.append(f"{p} missing: {', '.join(sorted(missing))}."); continue
         m,c=a["municipality"],a["category"]
         if m not in MUNICIPALITIES: errors.append(f"{p} has unknown municipality: {m}.")
-        if c not in CATEGORIES: errors.append(f"{p} has unknown category: {c}.")
-        if (m,c) in seen: errors.append(f"Duplicate assessment: {m} / {c}.")
-        seen.add((m,c))
+        if not isinstance(c,str) or c not in CATEGORIES: errors.append(f"{p} has unknown category: {c}.")
+        if isinstance(m,str) and isinstance(c,str):
+            if (m,c) in seen: errors.append(f"Duplicate assessment: {m} / {c}.")
+            seen.add((m,c))
         ev=a["evidence"]
-        if not isinstance(ev,str) or ev not in EVIDENCE: errors.append(f"{p}.evidence is invalid.")
+        if not isinstance(ev,list) or not ev or any(not isinstance(code,str) or code not in EVIDENCE for code in ev) or len(set(code for code in ev if isinstance(code,str))) != len(ev):
+            errors.append(f"{p}.evidence must be a non-empty list of unique evidence codes.")
+            ev=[]
+        elif "-" in ev and len(ev)>1:
+            errors.append(f"{p}.evidence cannot combine '-' with other codes.")
         refs=a["source_ids"]
         if not isinstance(refs,list): errors.append(f"{p}.source_ids must be an array."); refs=[]
         for sid in refs:
             s=by_id.get(sid) if isinstance(sid,str) else None
             if s is None: errors.append(f"{p} references unknown source: {sid}.")
-            elif c not in s.get("categories",[]): errors.append(f"{p} source {sid} is not tagged for {c}.")
-            elif m not in s.get("municipalities",[]) and "*" not in s.get("municipalities",[]): errors.append(f"{p} source {sid} does not cover {m}.")
+            elif isinstance(c,str) and c not in s.get("categories",[]): errors.append(f"{p} source {sid} is not tagged for {c}.")
+            elif isinstance(m,str) and m not in s.get("municipalities",[]) and "*" not in s.get("municipalities",[]): errors.append(f"{p} source {sid} does not cover {m}.")
         if not valid_date(a["reviewed_on"]): errors.append(f"{p}.reviewed_on must use YYYY-MM-DD.")
         if not isinstance(a["search_scope"],str) or not a["search_scope"].strip(): errors.append(f"{p}.search_scope is required.")
-        if ev in EVIDENCE-{"-"} and not refs: errors.append(f"{p}: positive evidence requires a source id.")
+        if any(code != "-" for code in ev) and not refs: errors.append(f"{p}: positive evidence requires a source id.")
     return errors,warnings
 
 def gaps(data):
@@ -99,7 +105,7 @@ def gaps(data):
     return [(m,c) for m in MUNICIPALITIES for c in CATEGORIES if (m,c) not in done]
 
 def render_matrix(data):
-    lookup={(a["municipality"],a["category"]):a["evidence"] for a in data.get("assessments",[])}
+    lookup={(a["municipality"],a["category"]):"/".join(a["evidence"]) for a in data.get("assessments",[])}
     lines=["# Generated AML Research Coverage Matrix","","Generated from the structured register. Draft output only. It does not replace the canonical evidence matrix.","","| Municipality | "+" | ".join(CATEGORIES.values())+" |","|---|"+"|".join("---:" for _ in CATEGORIES)+"|"]
     for m in MUNICIPALITIES: lines.append("| "+m+" | "+" | ".join(lookup.get((m,c),"Not assessed") for c in CATEGORIES)+" |")
     lines += ["","Evidence: R exact dataset record, S public GIS service/layer, P official portal/category evidence, H historical/planning/secondary evidence, - no category-specific evidence recorded after a documented search. Not assessed is not evidence of absence.",""]
@@ -107,7 +113,8 @@ def render_matrix(data):
 
 def render_report(data,warnings):
     counts={c:Counter() for c in CATEGORIES}
-    for a in data.get("assessments",[]): counts[a["category"]][a["evidence"]]+=1
+    for a in data.get("assessments",[]):
+        for code in a["evidence"]: counts[a["category"]][code]+=1
     missing=gaps(data)
     lines=["# AML Research Audit Report","",f"- Sources: {len(data.get('sources',[]))}",f"- Assessments: {len(data.get('assessments',[]))} / 198",f"- Unassessed pairs: {len(missing)}","","## Category coverage","","| Category | R | S | P | H | - | Unassessed |","|---|---:|---:|---:|---:|---:|---:|"]
     for c,n in CATEGORIES.items(): lines.append(f"| {n} | "+" | ".join(str(counts[c][x]) for x in ["R","S","P","H","-"])+f" | {sum(1 for m,x in missing if x==c)} |")
