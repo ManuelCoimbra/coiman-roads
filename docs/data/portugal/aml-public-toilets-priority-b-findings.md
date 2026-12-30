@@ -40,13 +40,17 @@ The municipal page for Parque Urbano da Póvoa da Galega, Milharado, lists sanit
 - Sources: [Mafra, Parque Urbano da Póvoa da Galega](https://www.cm-mafra.pt/pages/1307?poi_id=35); [Mafra outdoor swimming-pool rules](https://desporto.cm-mafra.pt/bilheteira.php?act=detalhes&idsel=5).
 
 
-### Montijo — No specific facility source identified in this pass
+### Montijo — Historical official facility evidence and community-mapped leads
 
-The reviewed municipal ArcGIS discovery material exposed planning and cartographic services, but no public-toilet dataset or sanitary-facility layer was identified. Searches of municipal public pages for public toilets and sanitary facilities did not establish an exact location or reusable resource.
+The municipal Assembly minutes of 30 September 2024 record public toilets at Parque Municipal Carlos Hidalgo Gomes de Loureiro, including a former toilet building beside the Domus café and a unit beside the sports court. The speaker described the former building as being in ruins and the court-side toilet as intermittently closed, with missing taps and flushes. The Mayor replied that the toilets beside Domus were in very poor condition and that municipal services had been asked to intervene. She also said the court-side toilets had been repaired in June but had already been vandalised, and that controlled access with a key-holder was being considered. The minutes also refer to a portable toilet at Praça da República.
 
-- Evidence: discovery search only; no category-specific facility record established.
-- This is not evidence that Montijo has no public toilets.
-- Next step: inspect municipal parks, markets, waterfronts, public buildings and any operational asset inventory. Check exact layer metadata before changing the matrix.
+- Evidence: official municipal Assembly minutes, 30 September 2024.
+- Locations: Parque Municipal Carlos Hidalgo Gomes de Loureiro, beside Domus and beside the sports court; portable toilet at Praça da República.
+- Status: historical evidence of facilities and reported maintenance problems in 2024. It does not confirm their current condition, opening or availability.
+- Access: controlled access was being considered for the court-side toilets. Do not classify these as reliably open public facilities.
+- Dataset/API, licence and export: no official public-toilet dataset or reusable GIS layer identified.
+- Secondary discovery leads: OpenStreetMap-derived directories currently list points around Rua Guerra Junqueiro, Praça Gomes Freire de Andrade, Rua Cidade de Angra do Heroísmo and Travessa do Cais. The same Rua Guerra Junqueiro address appears twice. These are community-mapped leads, not municipal confirmation; check their underlying OSM objects and on-site status before accepting or deduplicating them.
+- Sources: [Montijo Municipal Assembly minutes, 30 September 2024, pp. 83 and 93](https://www.mun-montijo.pt/cmmontijo/uploads/document/file/19112/ata_10_de_30_de_setembro___2a_reuniao_da_4a_ordinaria.pdf); [OnBouge public toilet listing, explicitly sourced from OpenStreetMap](https://onbouge.eu/pt/portugal/setubal/montijo/quotidien?lang=pt); [OpenAlfa Montijo service map, OpenStreetMap-derived](https://portugal-streets.openalfa.com/montijo-e-afonsoeiro/other).
 
 
 ### Odivelas — Strategic need identified, facility inventory not established
