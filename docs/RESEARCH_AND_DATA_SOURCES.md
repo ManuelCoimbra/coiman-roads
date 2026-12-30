@@ -8,6 +8,36 @@
 3. Street-level observations and user-provided photographs or videos.
 4. Official infrastructure documents, plans and technical standards.
 5. Community contributions with traceable provenance and rights.
+6. Books and other literary or cultural works that mention, depict or are associated with geographic places, routes, landscapes, buildings and infrastructure.
+
+## Literary and cultural sources
+
+Use literary and cultural works as a distinct research source category for CMR Wiki and CMR Those Old Times. Relevant formats include novels, poetry, travel writing, memoirs, plays, historical accounts, songs and other published works.
+
+For every work, record:
+- Author or creator, title, original publication date and work type.
+- Language and the exact edition consulted.
+- Publisher, publication year, ISBN or stable catalogue identifier where available.
+- Page, chapter, canto, scene or other passage location in that edition.
+- The place or CMR entity referenced and the relationship type.
+- Whether the passage is a direct place mention, fictional setting, historical representation, author biography or later cultural association.
+- A short quotation or paraphrase, with attribution and context.
+- Copyright status, licence or quotation basis, attribution requirements and permitted display/reuse.
+- Verification source and date checked.
+
+A literary source is authoritative for the fact that the work contains a particular passage. It does not automatically establish that the passage describes a real event accurately, that a fictional event happened or that an author personally visited the place. Corroborate historical and geographic claims with archival, official, archaeological or scholarly evidence where appropriate.
+
+Use the exact edition consulted. Page numbers vary across editions and formats. Do not invent page references. Preserve original-language quotations and identify the translator and translated edition when using a translation. Keep extracts proportionate to the editorial purpose. Prefer short quotations or paraphrases. Public access to a book or digitised text does not grant permission to reproduce it. Assess copyright and quotation exceptions before public display, and obtain permission or a suitable licence for substantial extracts, illustrations or other protected material.
+
+### Initial Portugal research example: *Memorial do Convento*
+
+José Saramago's *Memorial do Convento* (first published in 1982) offers a useful example of one literary work connecting multiple Portuguese places:
+- **Mafra:** central to the novel through the royal promise and construction of the Franciscan convent. The opening chapter includes the phrase “um convento de franciscanos na vila de Mafra”. Verify the page number against the precise edition used.
+- **Azeitão:** appears in the passage describing D. João V recovering in the area, attended by Franciscan friars of Arrábida. The short phrase “naqueles felizes campos de Azeitão” is cited on page 113 in the 27th Caminho edition (1998). Verify the bibliographic record and passage against the exact copy before publication.
+
+These are research leads and an example of a place-to-work relationship, not finished Wiki articles or independent proof of every narrative detail. The [Fundação José Saramago bibliography](https://www.josesaramago.org/livro/memorial-do-convento/) confirms the work and its 1982 publication. The [Rota Memorial do Convento](https://www.rotamemorialdoconvento.pt/) provides a cultural-geographic reference for locations and passages associated with the novel. A municipal-library publication also records the Azeitão passage and page reference; confirm its cited edition before relying on pagination.
+
+Do not assume that *Amor de Perdição* is the source of the Azeitão reference. It is a separate work by Camilo Castelo Branco, and its relevance to any particular place must be established from the text and edition rather than inferred from memory.
 
 ## Portugal research starting points
 
@@ -59,7 +89,7 @@ User-provided photos and videos can support visual analysis when rights and prov
 Research one road or bounded road section at a time. A dossier may cover geometry, junctions, lanes, structures, signage, toll systems, service areas, sources, dates, confidence and unresolved issues.
 
 ## Evidence discipline
-Do not fill gaps by guessing. Preserve conflicting sources, record why a source was selected and distinguish verified facts from inference. Recheck time-sensitive datasets before use.
+Do not fill gaps by guessing. Preserve conflicting sources, record why a source was selected and distinguish verified facts from inference. Recheck time-sensitive datasets before use. For literary references, distinguish what a work says from independently verified historical or geographic facts.
 
 ## Aviation and aerodrome sources
 
@@ -105,7 +135,7 @@ The canonical record for Portuguese dataset discoveries is `docs/PORTUGAL_TERRIT
 | 13 | Water, waste, wastewater, emergency response and public safety services |
 | 14 | Postal services, public amenities, libraries, museums, trails, police and justice facilities |
 | 15 | Provider correspondence, permission workflow, contact priorities and approval states |
-| 16 | Road-fuel stations, fuel prices and public EV charging data | 
+| 16 | Road-fuel stations, fuel prices and public EV charging data |
 | 17 | Physical accessibility, public Wi-Fi, markets, fairs and cemeteries |
 | 18 | Protected areas, nature trails, outdoor recreation and camping research |
 | 19 | Inland navigation, religious heritage and electricity distribution infrastructure |
