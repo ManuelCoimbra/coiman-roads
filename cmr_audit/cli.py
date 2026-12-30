@@ -47,6 +47,9 @@ def main(argv=None):
     handover.add_argument("--changed", action="append", default=[])
     handover.add_argument("--tested", action="append", default=[])
     handover.add_argument("--unresolved", action="append", default=[])
+    handover.add_argument("--read", action="append", default=[], dest="canonical_read")
+    handover.add_argument("--decision", action="append", default=[])
+    handover.add_argument("--approval-required", action="append", default=[])
     handover.add_argument("--format", choices=("text", "json"), default="text")
 
     args = parser.parse_args(argv)
@@ -123,7 +126,8 @@ def main(argv=None):
                         print(f"{finding.severity.upper()}: {finding.code} [{finding.location}]: {finding.message}")
                 return 1 if result.errors else 0
             result = build_handover(args.task, args.status, args.next_action, args.scope,
-                                    args.changed, args.tested, args.unresolved)
+                                    args.changed, args.tested, args.unresolved,
+                                    args.canonical_read, args.decision, args.approval_required)
             if args.format == "json":
                 print(render_json(result), end="")
             else:
