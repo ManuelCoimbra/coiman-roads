@@ -74,7 +74,7 @@ This repository uses selective documentation loading. Start here, then open only
 1. Read the smallest relevant specification first.
 2. Follow links only when the task crosses a documented dependency.
 3. For large inventories, use the index and open only the matching domain file.
-4. For milestones, load only the relevant period and parent milestone.
+4. For milestones, load the relevant period index and extract only the required parent section from its group file.
 5. Treat summaries and indexes as navigation aids, not replacements for canonical requirements.
 6. Do not duplicate canonical requirements in another document. Link to the owning specification.
 7. Update this index whenever a canonical document is added, renamed, moved or split.

@@ -56,7 +56,7 @@ Use official municipal and operator sources. Verify current regulations, tariffs
 
 ## Airport and aerodrome parking
 
-Include airport and aerodrome car parks, short-stay and long-stay areas, drop-off and pickup zones, rental-car return areas, accessible spaces, charging facilities, shuttle links and pedestrian routes to the correct terminal. Record operator, public access, tariffs, restrictions, booking requirements, vehicle limits, opening periods and source freshness. Live space availability and reservations require authorised provider data. Do not treat a drop-off zone as a parking space or imply access to restricted airside areas. See section 38 of the Additional Mobility Services specification.
+Include airport and aerodrome car parks, short-stay and long-stay areas, drop-off and pickup zones, rental-car return areas, accessible spaces, charging facilities, shuttle links and pedestrian routes to the correct terminal. Record operator, public access, tariffs, restrictions, booking requirements, vehicle limits, opening periods and source freshness. Live space availability and reservations require authorised provider data. Do not treat a drop-off zone as a parking space or imply access to restricted airside areas. See [Aviation, Aerodromes and Air Mobility Intelligence](domains/mobility/mobility-05-38-aviation-aerodromes-and-air-mobility-intelligence.md#38-aviation-aerodromes-and-air-mobility-intelligence).
 
 ## Intermodal parking and access hubs
 

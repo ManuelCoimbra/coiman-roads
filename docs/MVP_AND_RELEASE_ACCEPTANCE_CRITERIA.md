@@ -1,6 +1,6 @@
 # MVP and Release Acceptance Criteria
 
-**Status: Approved planning requirements.** Indicative release windows are recorded in section 9 and the roadmap. They are estimates, not commitments, and do not authorise a release.
+**Status: Approved planning requirements.** Release dates, sequencing and cadence are maintained exclusively in [the strategic roadmap](ROADMAP.md). They are estimates, not commitments, and do not authorise a release.
 
 ## 1. Purpose
 
@@ -61,35 +61,11 @@ Navigation beta access must be limited to routes, modes and areas that pass the 
 
 ## 8. Beta update cadence
 
-Plan one monthly beta milestone for each product that is actively in beta. Use it to review and communicate the accumulated changes, test results, data coverage, known issues and next priorities. A monthly milestone is a planning rhythm, not a requirement to publish a build when no meaningful, validated change is ready.
+The monthly beta planning rhythm, between-milestone updates and urgent-fix handling are defined exclusively in [the strategic roadmap](ROADMAP.md). This document owns release acceptance evidence, not release scheduling.
 
-Smaller updates may be published between monthly milestones when they pass the relevant tests and review. Critical security fixes, serious defects and verified safety-related or operational data corrections must not wait for the monthly milestone. Do not ship unvalidated changes to maintain a weekly release schedule.
+## 9. Release timing
 
-Maintain versioned release notes for each beta update. Products may follow different cadences and must not be held back by unrelated product readiness.
-
-## 9. Indicative release windows
-
-The planned start of active project work is **1 January 2027 at 13:00 WET (Europe/Lisbon)**. Use the following estimates for planning and reassess them as evidence accumulates.
-
-| Release track | Indicative target |
-|---|---|
-| CMR Wiki internal alpha | Q2 2027 |
-| CMR Wiki limited pilot | Q3 2027 |
-| First public CMR beta, expected to be Wiki-led | Q4 2027–H1 2028 |
-| CMR Wiki stable release | H2 2028–2029 |
-| CMR Maps internal alpha | H2 2027–H1 2028, subject to its separate implementation approval |
-| CMR Maps regional beta | H2 2028–2029 |
-| CMR Maps stable release | 2029–2030 |
-| CMR Navigation internal alpha | 2028–2029 |
-| CMR Navigation closed beta | 2029–2030, subject to all navigation safety gates |
-| CMR Navigation public beta | 2030 or later |
-| Mature integrated Portugal platform | 2029–2030 or later |
-
-The first useful public CMR release is estimated for late 2027 to H1 2028. The estimates use the development pace demonstrated by Coiman IDE as a reference for delivery capacity, while accounting for CMR-specific geographic data, licensing, topology, legal, operational and safety dependencies. These dependencies make the estimates less predictable than ordinary application feature development.
-
-Products may release independently. CMR What If? and CMR Those Old Times may be delivered as bounded content-led experiences when their own source, editorial and acceptance requirements are met. Do not delay a ready product solely because another product is behind.
-
-These dates are planning ranges only. They are not deadlines, public launch announcements or permission to bypass acceptance criteria. Review them at monthly planning milestones and whenever scope, available development time, external data access or critical dependencies change. The project owner must approve each pilot, beta and stable release separately.
+Use [the strategic roadmap](ROADMAP.md) as the sole source of release windows, target dates, sequencing and schedule estimates. Do not copy those dates into acceptance documents or infer a release commitment from a target window. Reassess timing through the roadmap's review process. All releases remain subject to the product-specific evidence in this document and explicit project-owner approval.
 
 ## 10. Release candidate and public launch
 

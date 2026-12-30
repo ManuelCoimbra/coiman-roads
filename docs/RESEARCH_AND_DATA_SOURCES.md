@@ -157,13 +157,13 @@ The project owner prepares and sends approved messages, unless another sender is
 
 ## Additional environmental and multimodal source research
 
-The Portugal Territorial Data Inventory now includes a dedicated section for the ten environmental, roadside, active-mobility, logistics and maritime research areas. Use section 22 of `docs/PORTUGAL_TERRITORIAL_DATA_INVENTORY.md` as the canonical source register. Do not duplicate its detailed source records here.
+The Portugal Territorial Data Inventory now includes a dedicated section for the ten environmental, roadside, active-mobility, logistics and maritime research areas. Use [section 22, Environmental Exposure and Specialist Mobility](data/portugal/specialist-mobility-and-environmental-exposure.md#22-environmental-exposure-roadside-assets-and-specialist-mobility) as the canonical source register. Do not duplicate its detailed source records here.
 
 Research conclusions and source limitations must remain explicit: air-quality stations do not provide measured values for every street; strategic noise maps are not live measurements; coarse heat products do not establish pedestrian-level shade; flood-risk maps do not prove current flooding; tree inventories do not prove visibility obstruction; mapped cycleways do not establish safety or continuity; GBFS does not provide historical trip or maintenance records; project announcements do not prove a logistics facility is operating; and scheduled ferry feeds do not prove live sailing status.
 
 
 ## Entertainment, culture and audio data sources
 
-The entertainment domain has a dedicated canonical specification at `docs/ENTERTAINMENT_AND_AUDIO_EXPERIENCE_SPECIFICATION.md` and a source inventory in section 24 of `docs/PORTUGAL_TERRITORIAL_DATA_INVENTORY.md`. The inventory records candidate Portuguese event datasets, their formats, update claims and reuse constraints.
+The entertainment domain has a dedicated canonical specification at `docs/ENTERTAINMENT_AND_AUDIO_EXPERIENCE_SPECIFICATION.md` and a source inventory in [section 24, Entertainment, Cultural Events and Audio Sources](data/portugal/legal-tolls-and-audio.md#24-entertainment-cultural-events-and-audio-sources). The inventory records candidate Portuguese event datasets, their formats, update claims and reuse constraints.
 
 Treat provider catalogues, radio streams, event listings and ticket links as externally governed content. Verify resource-level licences and provider terms before ingestion, caching, display, transformation or redistribution. Public accessibility does not establish reuse rights. Record source publication and retrieval times, event validity, territorial coverage and verification state. Recheck API terms and platform policies before implementation because provider rules can change.

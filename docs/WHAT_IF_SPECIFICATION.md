@@ -106,7 +106,7 @@ Road Design Review may compare documented proposal revisions and approved design
 
 ## Proposed and hypothetical aviation infrastructure
 
-CMR What If? may document proposed, cancelled, delayed, modified or never-built airports, aerodromes, runways, terminals, heliports and regional air links. Preserve evidence class, project status, dates, source material and uncertainty. Keep every unbuilt aviation asset separate from operational facility records and current passenger routing. A proposal or approval does not mean an aerodrome is built, certified or open. See section 38 of the Additional Mobility Services specification.
+CMR What If? may document proposed, cancelled, delayed, modified or never-built airports, aerodromes, runways, terminals, heliports and regional air links. Preserve evidence class, project status, dates, source material and uncertainty. Keep every unbuilt aviation asset separate from operational facility records and current passenger routing. A proposal or approval does not mean an aerodrome is built, certified or open. See [Aviation, Aerodromes and Air Mobility Intelligence](domains/mobility/mobility-05-38-aviation-aerodromes-and-air-mobility-intelligence.md#38-aviation-aerodromes-and-air-mobility-intelligence).
 
 ## Proposed multimodal infrastructure
 

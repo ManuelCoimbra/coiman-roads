@@ -4,7 +4,7 @@
 
 ## 1. Purpose
 
-Define optional CMR identity, profile, preferences and cross-device synchronisation. External transport credentials and operator accounts remain governed by section 37 of the Additional Mobility Services specification.
+Define optional CMR identity, profile, preferences and cross-device synchronisation. External transport credentials and operator accounts remain governed by [Mobility Accounts, Credentials and Permits](domains/mobility/mobility-04-37-mobility-accounts-credentials-permits-and-vehicle-ac.md#37-mobility-accounts-credentials-permits-and-vehicle-access).
 
 ## 2. Guest-first use
 
