@@ -2,7 +2,7 @@
 
 **Scope:** First resource-level metadata checks for the highest-priority AML candidates. This report supports the [cross-category source-readiness backlog](aml-cross-category-source-readiness-backlog.md).
 
-## 8. First resource-level metadata verification
+## Resource-level metadata results
 
 **Checked:** 30 December 2026. **Method:** catalogue records, resource metadata pages and ArcGIS service/layer metadata only. No local dataset files were retained or imported.
 
@@ -54,7 +54,7 @@ The GeoJSON resource link was opened inadvertently while following the catalogue
 
 ### Lisboa playgrounds and fire stations
 
-The [Parques Infantis record](https://dados.cm-lisboa.pt/pt_PT/dataset/parques-infantis) and [Bombeiros record](https://dados.cm-lisboa.pt/dataset/bombeiros) declare CC0 and list GeoJSON. The [playground resource metadata](https://dados.cm-lisboa.pt/dataset/parques-infantis/resource/74208cbf-873b-492b-81e6-b373b63db1b3) reports data last updated unknown, metadata last updated 6 June 2016, datastore inactive, source-file completeness unconfirmed and views available. The resource state is active. The playground catalogue record reports WGS84 with WKID 3857; exact layer metadata was not independently inspected. The [`POISocorro` service metadata](https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/POISocorro/FeatureServer) identifies a Bombeiros layer (ID 1), service spatial reference 102100 (3857), a maximum record count of 1,000 and GeoJSON support at the service level. The fire-service feature date and layer schema remain unknown.
+The [Parques Infantis record](https://dados.cm-lisboa.pt/pt_PT/dataset/parques-infantis) and [Bombeiros record](https://dados.cm-lisboa.pt/dataset/bombeiros) declare CC0 and list GeoJSON. The [playground resource metadata](https://dados.cm-lisboa.pt/dataset/parques-infantis/resource/74208cbf-873b-492b-81e6-b373b63db1b3) reports data last updated unknown, metadata last updated 6 June 2016, datastore inactive, source-file completeness unconfirmed and views available. The resource state is active. The playground catalogue record reports WGS84 with WKID 3857; exact layer metadata was not independently inspected. The [`POISocorro` service metadata](https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/POISocorro/FeatureServer) identifies a Bombeiros layer (ID 1), service spatial reference 102100 (3857), a maximum record count of 1,000 and GeoJSON support at the service level. The fire-service feature date and layer schema remain unknown. Its catalogue resource metadata page could not be inspected; no feature request was made in this follow-up.
 
 The GeoJSON resource links for both records were opened inadvertently while following their catalogue Transferir links. Each triggered a single full-collection request. No local files were saved or imported. No further feature queries were made.
 
@@ -66,7 +66,7 @@ Following catalogue `Transferir` links for Lisboa public toilets, playgrounds, e
 
 ### Updated next steps
 
-1. Obtain and inspect the exact Cascais licence text and attribution conditions from its linked licence target. Keep the resource metadata dates separate from feature survey dates.
+1. Confirm the dataset-specific Cascais attribution wording and any additional conditions. Keep resource metadata dates separate from feature survey dates.
 2. Locate metadata-only ArcGIS layer pages for Lisboa public toilets, playgrounds and fire stations. Do not open catalogue Transferir links or query endpoints.
 3. For the Lisboa water-elements layer, identify the exact typology values through published schema documentation or metadata-only layer descriptions. Do not infer potability.
 4. For trees and ecopoints, document the 28 December 2026 service edit timestamps as service metadata only. Establish whether the publisher exposes feature survey or maintenance dates.
