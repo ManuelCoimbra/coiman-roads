@@ -48,7 +48,7 @@ The labels reflect the original discovery batches only. They are not municipal r
 
 Lisboa is the only municipality in this pass with exact public-toilet dataset records. Two separate records are now identified:
 
-- **Instalações Sanitárias:** declared CC0, with a GeoJSON resource. The catalogue reports a metadata update on 18 November 2026 and a bimonthly metadata cadence. Its CRS field reports WGS84 with WKID 3857. WKID 3857 is the Web Mercator projected CRS using the WGS84 datum, not EPSG:4326. This is a valid CRS identifier, though the catalogue label is imprecise. The source-layer metadata and feature freshness remain unresolved. [Municipal dataset record](https://dados.cm-lisboa.pt/dataset/instalacoes-sanitarias).
+- **Instalações Sanitárias:** declared CC0, with a GeoJSON resource. The catalogue reports a metadata update on 18 November 2026 and a bimonthly metadata cadence. Its CRS field reports WGS84 with WKID 3857. WKID 3857 is WGS 84 / Pseudo-Mercator, distinct from EPSG:4326. The linked [GeoJSON resource metadata](https://dados.cm-lisboa.pt/dataset/instalacoes-sanitarias/resource/a84b3919-f139-46d2-a4c9-83909e8ed21b) reports data last updated unknown, metadata last updated 6 June 2016, datastore inactive and source-file completeness unconfirmed, although the resource itself is marked active. The exact service-layer metadata and feature freshness remain unresolved. [Municipal dataset record](https://dados.cm-lisboa.pt/dataset/instalacoes-sanitarias).
 - **Instalações Sanitárias Públicas Automáticas:** declared CC0, with a GeoJSON resource URL. The resource metadata reports an unknown data-update date, metadata last updated on 25 August 2016, `datastore active: false` and `datastore contains all records: false`. Treat it as a stale or incomplete candidate until the source service and current feature set are independently checked. [Municipal dataset record](https://dados.cm-lisboa.pt/dataset/instalacoes-sanitarias-publicas-automaticas) and [resource metadata](https://dados.cm-lisboa.pt/dataset/instalacoes-sanitarias-publicas-automaticas/resource/bdada6e1-2862-4bc6-95da-7e704c9f25b6).
 
 Both records are municipal catalogue evidence, not proof of current facility operation or complete city coverage. The declared CC0 status should be retained with its exact record and resource provenance.
@@ -103,7 +103,7 @@ For all municipalities, the following remain incomplete:
 
 ## 6. Next verification tasks
 
-1. **Lisboa:** inspect the exact GeoJSON resource metadata and actual geometry CRS; compare representative features with current official municipal information. Do not bulk download or import without separate approval.
+1. **Lisboa:** inspect the source-layer metadata without opening the GeoJSON Transferir link. Resolve current service freshness, schema and actual geometry/export CRS. Do not request features or import data without separate approval.
 2. **Sesimbra:** confirm current seasonal dates, operating hours and whether the listed accessible toilets are separate facilities or duplicate references.
 3. **Seixal:** obtain exact locations for the named waterfront, Quinta de Marialva and Paio Pires facilities from official public records. Preserve the distinction between the municipality's broad statement and independently verified points.
 4. **Almada:** reconcile the named facilities in the municipal reports and procurement records; confirm which remain operational and whether the €0.50 automatic-toilet fee applies to specific locations.

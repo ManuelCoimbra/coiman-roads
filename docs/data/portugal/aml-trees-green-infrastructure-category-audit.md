@@ -48,7 +48,7 @@ Evidence codes retain the definitions in the [AML Municipal Category Coverage Ma
 
 ### 3.1 Strongest exact dataset candidates
 
-**Lisboa:** [Arvoredo](https://dados.cm-lisboa.pt/pt_PT/dataset/arvoredo) identifies the spatial location of Lisbon's trees. The catalogue declares CC0 and a GeoJSON resource, WGS84, and a bimonthly metadata cadence. The catalogue's 18 November 2026 update is a metadata timestamp. It does not prove that the tree features were surveyed or checked on that date.
+**Lisboa:** [Arvoredo](https://dados.cm-lisboa.pt/pt_PT/dataset/arvoredo) identifies the spatial location of Lisbon's trees. The catalogue declares CC0 and a GeoJSON resource, WGS84, and a bimonthly metadata cadence. The catalogue's 18 November 2026 update is a metadata timestamp. The separate [GeoJSON resource metadata](https://dados.cm-lisboa.pt/pt_PT/dataset/arvoredo/resource/268a877d-6d9b-4868-82d5-55e17b324f04) reports data last updated unknown, metadata last updated 14 September 2016, datastore inactive and source-file completeness unconfirmed. The linked ArcGIS tree layer reports a service data last-edit timestamp of 28 December 2026. That service edit timestamp is not an individual tree survey date.
 
 **Oeiras:** [Biodiversidade: Património Arbóreo](https://dados.gov.pt/pt/datasets/biodiversidade-patrimonio-arboreo) describes the municipal tree heritage and displays CC BY 4.0. The record was updated on 25 November 2026, but its resource distribution, temporal coverage and update frequency fields are blank. The 44% metadata-quality score reinforces the need for resource-level verification.
 
@@ -82,7 +82,7 @@ These national layers are useful for legally classified heritage and protection 
 
 ## 5. Cross-municipality findings
 
-1. **Two exact dataset records** were identified: Lisboa and Oeiras. Their licence labels differ, and both still require resource-level technical checks.
+1. **Two exact dataset records** were identified: Lisboa and Oeiras. Their licence labels differ. Lisboa has a recent ArcGIS service edit timestamp but old/incomplete GeoJSON resource metadata; feature survey dates and completeness remain unknown.
 2. **Six municipal GIS/service leads** were identified: Almada, Loures, Montijo, Odivelas, Sintra and Vila Franca de Xira. Public visibility and reuse rights differ; a service directory is not an open-data licence.
 3. **Six municipalities have official category or programme evidence** without a verified reusable tree resource: Alcochete, Amadora, Barreiro, Cascais, Palmela and Seixal.
 4. **Four municipalities have historical or planning evidence** that requires current verification: Mafra, Moita, Seixal and Setúbal.
@@ -95,7 +95,7 @@ The evidence groups overlap for Seixal, which has both programme evidence and an
 ## 6. Follow-up priorities
 
 1. Verify the current public status and underlying service of the Vila Franca de Xira tree viewer.
-2. Inspect the exact Lisboa and Oeiras resource distributions, schemas, CRS, feature dates and attribution/licence details.
+2. Inspect the Lisboa ArcGIS layer's published metadata and Oeiras resource distributions, schemas, CRS, feature dates and attribution/licence details. Do not open catalogue Transferir links.
 3. Confirm whether Loures and Seixal completed and published their announced inventories.
 4. Inspect the municipal GIS layers for Almada, Odivelas, Sintra, Montijo and the green-space services already identified for the Priority A/B municipalities.
 5. Revisit Sesimbra through its official GIS and environmental source directories.

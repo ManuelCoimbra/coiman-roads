@@ -11,7 +11,8 @@ A 2024 investigation citing municipal open data reported 411 georeferenced publi
 - Dataset rights: CC0 declared for the water-feature dataset in the existing municipal audit.
 - Resource: GeoJSON identified; exact feature-to-fountain classification and field semantics need inspection.
 - Potability: the public drinking-fountain network is described as supplied by EPAL's public network. Do not assume every generic water feature is potable.
-- Freshness: feature survey/edit dates and operational status remain unresolved.
+- Resource metadata: the [GeoJSON resource record](https://dados.cm-lisboa.pt/dataset/elementos-de-agua/resource/2daf5d1f-76d7-48cd-9c1d-47b8e69e4866) reports data last updated unknown, metadata last updated 14 September 2016, datastore inactive and source-file completeness unconfirmed. The ArcGIS layer reports a service data last-edit timestamp of 28 December 2026. This is not a feature survey date.
+- Freshness: individual feature survey dates and operational status remain unresolved.
 - Accessibility: secondary reporting gives an approximate 49% reduced-mobility figure; verify field definitions and current state.
 - Sources: [Elementos de Água dataset, CC0 and GeoJSON](https://dados.cm-lisboa.pt/dataset/elementos-de-agua); [cartographic project documenting selection of the Bebedouro typology](https://dados.cm-lisboa.pt/dataset/c9699bc1-bbd5-49c7-a234-3fdeeff0b738/resource/b576c939-11bf-4c4b-8a3a-435e942081f9/download/2---relatoriociclisboa.pdf); [2024 investigation of Lisboa and Cascais fountains](https://lisboaparapessoas.pt/2024/08/27/bebedouros-cidade-lisboa-cascais/); [Assembleia Municipal recommendation, 16 September 2026](https://www.am-lisboa.pt/503500/1/029011,000159/index.htm); [community interface using CML Geodados](https://bebedouros.pt/).
 
@@ -21,18 +22,19 @@ A 2024 investigation citing municipal open data reported 411 georeferenced publi
 
 The municipal open-data portal publishes the dataset **Bebedouro**, described as geographic data for municipal drinking fountains.
 
-- Licence: Creative Commons Attribution. Exact licence version and required attribution wording remain to be confirmed.
+- Licence: the linked Open Definition CC-BY entry identifies CC BY 4.0 for data. The dataset-specific attribution wording remains to be confirmed.
 - Source: GeoCascais.
 - CRS: WGS84, EPSG:4326.
 - Formats: GeoJSON, JSON, CSV, GeoPackage, KML, Shapefile and DXF.
 - Publisher and maintainer: Câmara Municipal de Cascais.
+- Resource metadata: GeoJSON resource last updated 30 December 2026; GeoPackage resource also lists a 30 December 2026 update. Both report datastore inactive. The GeoJSON resource has a preview; the GeoPackage does not.
 - Operational status, feature survey dates and maintenance cadence: not established by the catalogue record.
 
 A 2024 investigation says Cascais provides a public map with fountain type, inclusive design, bottle-filling taps and animal bowls, and that the map is maintained with a public correction form. The municipality and Água de Cascais share responsibility for the infrastructure.
 
 - Sources: [Cascais Bebedouro dataset](https://dadosabertos.cascais.pt/pt_PT/dataset/geocascais-bebedouro); [GeoCascais](https://geocascais.cascais.pt/); [2024 investigation and map description](https://lisboaparapessoas.pt/2024/08/27/bebedouros-cidade-lisboa-cascais/).
 
-**Assessment:** strongest AML candidate for a reusable drinking-fountain layer. Confirm the licence version, attribution, current export endpoint, fields, feature dates and operational-state semantics before any acquisition or production use.
+**Assessment:** strongest AML candidate for a reusable drinking-fountain layer. Confirm the exact attribution wording, fields, feature dates and operational-state semantics before any acquisition or production use.
 
 ## Almada — Existing fountains, but quality warning for uncontrolled sources
 

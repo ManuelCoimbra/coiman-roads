@@ -45,7 +45,7 @@ These are public-facing finders and service descriptions. They are not confirmed
 
 [**Ecoponto**](https://dados.cm-lisboa.pt/dataset/ecoponto) is an exact municipal dataset record for selective collection locations. It declares **CC0** and lists a GeoJSON resource. The record reports a metadata update on 18 November 2026 and a bimonthly metadata cadence. Its source is the municipal [Geodados recycling layer](https://geodados-cml.hub.arcgis.com/datasets/CML::amb-reciclagem-1/explore?layer=2).
 
-The CRS field states “WGS84 (WKID: 3857)”. WKID 3857 identifies WGS 84 / Pseudo-Mercator, a projected CRS whose coordinates are in metres. It is distinct from geographic WGS84 / EPSG:4326, but the catalogue wording is not inherently contradictory. The ArcGIS Ecopontos layer metadata confirms spatial reference 102100 (3857), point geometry and GeoJSON support. Its data last-edit timestamp is 28 December 2026; this is a service edit timestamp, not a feature survey date. A catalogue metadata update does not prove that the underlying locations were surveyed or changed on that date.
+The CRS field states “WGS84 (WKID: 3857)”. WKID 3857 identifies WGS 84 / Pseudo-Mercator, a projected CRS whose coordinates are in metres. It is distinct from geographic WGS84 / EPSG:4326, but the catalogue wording is not inherently contradictory. The ArcGIS Ecopontos layer metadata confirms spatial reference 102100 (3857), point geometry and GeoJSON support. Its data last-edit timestamp is 28 December 2026; this is a service edit timestamp, not a feature survey date. The separate [GeoJSON resource metadata](https://dados.cm-lisboa.pt/dataset/ecoponto/resource/29e1dcc3-c57b-4f60-bf1a-03c422a549a0) reports unknown data-update and creation dates, no views and an active resource state. A catalogue metadata update does not prove that the underlying locations were surveyed or changed on that date.
 
 ### 3.2 Almada — R
 
@@ -125,7 +125,7 @@ For mobile ecocentres, preserve each stop and its validity dates. A recurring ro
 
 ## 7. Next verification work
 
-1. Inspect Lisboa's actual GeoJSON resource and CRS after separate data-access approval.
+1. Inspect Lisboa's source-layer metadata and reconcile it with the undated GeoJSON resource metadata. Do not open the Transferir link or query features without separate data-access approval.
 2. Resolve Almada WFS/WMS licence, current layer names, schemas, CRS and feature dates.
 3. Establish whether Oeiras has a current replacement for its 2017 residual-container dataset.
 4. Review Seixal layer metadata, update dates and exact reuse terms before any acquisition or publication proposal.

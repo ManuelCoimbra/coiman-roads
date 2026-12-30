@@ -38,13 +38,13 @@ Priorities below order research effort. They do not certify readiness.
 
 | Candidate | Categories | Existing evidence | Blocking questions | Next desk-based check |
 |---|---|---|---|---|
-| Cascais drinking fountains | Drinking-water points | Exact GeoCascais dataset; Creative Commons Attribution declared; WGS84 / EPSG:4326; GeoJSON, GeoPackage and other formats listed. The category audit identifies it as the strongest exact municipal drinking-fountain candidate. | Exact licence version and attribution text; direct resource URLs; feature date and update cadence; potable/non-potable classification; public access and operational-state fields; completeness. | Open the exact dataset and licence metadata pages. Record the direct resource identifiers, schema and published temporal metadata. Do not download the resource. |
-| Lisboa public toilets | Public toilets | Exact municipal dataset record; CC0 declared; GeoJSON resource listed. | Catalogue reports WGS84 with WKID 3857. This identifies the WGS84 datum with Web Mercator, not EPSG:4326. The exact source-layer metadata and feature date remain unknown; a linked GeoJSON resource is listed. | Compare the catalogue, resource metadata and source-layer spatial-reference declarations. Record whether the contradiction is corrected by authoritative resource metadata. |
-| Lisboa water features | Drinking-water points | Exact municipal water-feature dataset record; CC0 declared; GeoJSON resource listed. | The generic water-feature dataset must be reconciled with actual drinking-fountain features; potable classification, actual geometry CRS, feature date and operational status remain unknown. | Compare resource metadata and source-layer fields with the municipal drinking-fountain evidence. Record which feature types are potable and which must be excluded. |
-| Lisboa tree inventory | Trees and green infrastructure | Exact [Arvoredo](https://dados.cm-lisboa.pt/pt_PT/dataset/arvoredo) record; CC0 declared; GeoJSON and WGS84 listed. | Feature dates, schema, positional accuracy and current completeness are unknown; catalogue update is not a field-survey date. | Inspect exact resource metadata and source-layer fields. Record feature date, tree identifiers, geometry and completeness limitations. |
-| Lisboa selective-collection points | Waste and recycling | Exact [Ecoponto](https://dados.cm-lisboa.pt/dataset/ecoponto) record; CC0 declared; GeoJSON listed; metadata update recorded in November 2026. | Catalogue reports WGS84 with WKID 3857. The ArcGIS Ecopontos layer confirms spatial reference 102100 (3857), point geometry and GeoJSON support. Feature survey date, accepted waste streams and completeness remain unknown. | Inspect exact resource metadata and field definitions. Verify the source-layer CRS and whether each feature is a public ecopoint. |
-| Lisboa playgrounds | Play and recreation | Exact [Parques Infantis](https://dados.cm-lisboa.pt/pt_PT/dataset/parques-infantis) record; CC0 declared; GeoJSON listed. | Catalogue reports WGS84 (WKID:3857), a WGS84-datum Web Mercator CRS. The exact playground layer CRS and export behaviour were not independently inspected. Feature dates, completeness, accessibility and operational condition are unknown. | Resolve the CRS at the resource/source-layer level, then document playground type, identifiers, feature date and known omissions. |
-| Lisboa fire stations | Emergency and safety | Exact municipal Bombeiros dataset; CC0 declared; GeoJSON resource listed. | Catalogue reports WGS84 with WKID 3857. The POISocorro service metadata confirms spatial reference 102100 (3857) and identifies the Bombeiros layer. Feature survey date, completeness and current public-facing status remain unknown. | Resolve actual CRS and feature dates. Keep public station locations separate from staffing, vehicle deployment and response capability. |
+| Cascais drinking fountains | Drinking-water points | Exact GeoCascais dataset; Creative Commons Attribution declared; WGS84 / EPSG:4326; GeoJSON, GeoPackage and other formats listed. The category audit identifies it as the strongest exact municipal drinking-fountain candidate. | The linked Open Definition CC-BY entry identifies CC BY 4.0 for data; exact attribution wording and any dataset-specific conditions; feature date and update cadence; potable/non-potable classification; public access and operational-state fields; completeness. | Open the exact dataset and licence metadata pages. Record the direct resource identifiers, schema and published temporal metadata. Do not download the resource. |
+| Lisboa public toilets | Public toilets | Exact municipal dataset record; CC0 declared; GeoJSON resource listed. | The separate GeoJSON resource metadata is old/incomplete: data-update date unknown, metadata date 2016, datastore inactive and source-file completeness unconfirmed. WKID 3857 identifies WGS 84 / Pseudo-Mercator. The source-layer metadata and feature date remain unknown. | Inspect the service-layer metadata without opening the Transferir link. Establish service freshness, schema and export CRS. |
+| Lisboa water features | Drinking-water points | Exact municipal dataset record; CC0 declared; GeoJSON listed. The ArcGIS layer is point geometry in 102100 (3857), with typology and accessibility fields; service edit 28 December 2026. | Resource metadata is old/incomplete, with unknown data-update date, 2016 metadata date and inactive datastore. The layer mixes fountains, taps, wells, lakes and other water structures; no potable-status field is published. | Reconcile the stale resource metadata with the service schema. Establish potable feature types from authoritative evidence; do not infer potability. |
+| Lisboa tree inventory | Trees and green infrastructure | Exact [Arvoredo](https://dados.cm-lisboa.pt/pt_PT/dataset/arvoredo) record; CC0 declared; GeoJSON listed. ArcGIS layer 0 is a point layer in 102100 (3857), with SIG/GlobalID, species, address, maintenance and typology fields; service edit 28 December 2026. | Separate resource metadata is old/incomplete, with unknown data-update date and inactive datastore. Individual tree survey dates, positional accuracy and completeness remain unknown. | Verify feature-survey dates, field meanings, attribution and completeness from metadata or official documentation. |
+| Lisboa selective-collection points | Waste and recycling | Exact [Ecoponto](https://dados.cm-lisboa.pt/dataset/ecoponto) record; CC0 declared; GeoJSON listed. ArcGIS layer 2 is point geometry in 102100 (3857), distinguishes surface and underground ecopoints, and reports a 28 December 2026 service edit. | Separate GeoJSON resource metadata has unknown update dates and no views. Feature survey dates, accepted streams and completeness remain unknown. | Reconcile resource metadata with service metadata; verify category semantics and completeness without requesting features. |
+| Lisboa playgrounds | Play and recreation | Exact [Parques Infantis](https://dados.cm-lisboa.pt/pt_PT/dataset/parques-infantis) record; CC0 declared; GeoJSON listed. | Resource metadata is old/incomplete: data-update date unknown, metadata date 2016, datastore inactive and source-file completeness unconfirmed. Exact layer schema and service edit date remain unknown. | Inspect metadata-only layer details and feature-date documentation. Do not open the Transferir link. |
+| Lisboa fire stations | Emergency and safety | Exact municipal Bombeiros dataset; CC0 declared; GeoJSON listed. POISocorro service metadata confirms spatial reference 102100 (3857) and identifies Bombeiros layer 1. | Layer schema, feature survey date, completeness and current public-facing status remain unknown. The resource metadata page could not be inspected. | Inspect layer-level metadata without opening Transferir links. Keep public station locations separate from staffing, vehicle deployment and response capability. |
 
 These Lisboa records must remain separate dataset assessments. WKID 3857 identifies the WGS84 / Web Mercator projected CRS. Do not treat it as EPSG:4326, and do not infer that every dataset in the same catalogue uses the same service CRS.
 
@@ -131,70 +131,14 @@ Any future technical test must have its own bounded scope, acceptance criteria, 
 
 ## 8. First resource-level metadata verification
 
-**Checked:** 30 December 2026. **Method:** catalogue records, resource metadata pages and ArcGIS service/layer metadata only. No local dataset files were retained or imported.
+Detailed evidence and source links are recorded in the [AML Resource Metadata Verification report](aml-resource-metadata-verification-2026-12-30.md).
 
-### Cascais drinking fountains
+Key findings:
+- **Cascais Bebedouro:** GeoJSON and GeoPackage resource IDs, sizes and update timestamps verified. The linked Open Definition entry identifies CC BY 4.0 for data. Dataset-specific attribution wording remains unresolved.
+- **Lisboa toilets and playgrounds:** GeoJSON resource metadata dates to 2016, has unknown data-update dates, inactive datastores and unconfirmed source-file completeness.
+- **Lisboa trees:** the catalogue resource metadata dates to 2016 and is incomplete, while the ArcGIS layer reports a 28 December 2026 service edit. Feature survey dates remain unknown.
+- **Lisboa ecopoints:** the GeoJSON resource metadata has no reliable update date. The ArcGIS layer reports a 28 December 2026 service edit and distinguishes surface from underground ecopoints.
+- **Lisboa water features:** resource metadata is old/incomplete, while the ArcGIS layer reports a 28 December 2026 edit. It mixes fountains, taps, wells, lakes and other water structures; published fields do not establish potability.
+- **CRS:** WKID 3857 is WGS 84 / Pseudo-Mercator, distinct from EPSG:4326. It is not inherently contradictory when labelled with the WGS84 datum.
 
-The exact [Bebedouro dataset record](https://dadosabertos.cascais.pt/en_AU/dataset/geocascais-bebedouro) declares Creative Commons Attribution, identifies GeoCascais as its source and states WGS84 / EPSG:4326. It lists KML, GeoPackage, Shapefile, DXF, CSV, JSON and GeoJSON resources.
-
-The [GeoJSON resource metadata](https://dadosabertos.cascais.pt/en_AU/dataset/geocascais-bebedouro/resource/271d3e44-c0d0-4123-85ff-5c5fc2db6c22) reports:
-- Resource ID `271d3e44-c0d0-4123-85ff-5c5fc2db6c22`.
-- Resource created 9 March 2026.
-- Data and metadata last updated 30 December 2026.
-- Format GeoJSON, reported size 164.1 KiB.
-- Resource state active, URL type upload, datastore active false, views available.
-
-The [GeoPackage resource metadata](https://dadosabertos.cascais.pt/en_AU/dataset/geocascais-bebedouro/resource/3dc0e949-a16f-4a2b-be60-448a83d54bb8) reports ID `3dc0e949-a16f-4a2b-be60-448a83d54bb8`, size 204 KiB, datastore active false and no views. The resource pages link to a generic Creative Commons Attribution declaration, not a specific version or complete attribution statement.
-
-**Assessment:** rights Partial; resource metadata Partial; temporal quality Partial; spatial reference declared but not independently checked against file contents; schema Unknown; completeness Unknown. The 30 December resource update is not a feature survey date. The record is a strong candidate for a separately approved technical validation, not yet validated for use.
-
-### Lisboa public toilets
-
-The [Instalações Sanitárias record](https://dados.cm-lisboa.pt/dataset/instalacoes-sanitarias) declares CC0 and lists a GeoJSON resource. Its catalogue metadata reports a bimonthly cadence and an 18 November 2026 metadata update. It reports WGS84 with WKID 3857. WKID 3857 means WGS 84 / Pseudo-Mercator, a projected CRS in metres. It is not EPSG:4326, but the label is not inherently contradictory.
-
-The advertised GeoJSON resource link resolves to the municipal `Utilidades` ArcGIS FeatureServer layer 1 query endpoint. The service-layer metadata page could not be inspected in this review. The GeoJSON link was opened inadvertently while following the catalogue's Transferir link; this triggered a single full-collection request. No local file was saved or imported. No further feature queries were made.
-
-**Assessment:** rights Partial pending exact CC0 resource provenance; resource access Partial; temporal quality Unknown; service-layer CRS Unknown; completeness Unknown; operational status Unknown. Keep the candidate in metadata review until the layer metadata can be checked without requesting features.
-
-### Lisboa trees and water features
-
-The [Arvoredo record](https://dados.cm-lisboa.pt/pt_PT/dataset/arvoredo) and [Elementos de Água record](https://dados.cm-lisboa.pt/dataset/elementos-de-agua) each declare CC0 and list GeoJSON. Both point to the [`Ambiente_DMEVAE` ArcGIS FeatureServer](https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/Ambiente_DMEVAE/FeatureServer).
-
-The published service metadata identifies:
-- Service spatial reference 102100 (3857), units metres.
-- Maximum record count 2,000.
-- [Tree layer ID 0](https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/Ambiente_DMEVAE/FeatureServer/0), point geometry, GeoJSON support, stable SIG and GlobalID fields, species, address, maintenance and typology attributes.
-- [Water-elements layer ID 1](https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/Ambiente_DMEVAE/FeatureServer/1), point geometry, GeoJSON support, SIG and GlobalID fields, address, designation, typology and a mobility-reduced field.
-- Both layers report a service data last-edit timestamp of 28 December 2026.
-
-The water-elements description explicitly combines fountains, taps, wells, lakes, reservoirs, aqueducts and other water features. The published field list does not expose a potable-water status field. Do not treat this layer as a drinking-fountain inventory without separate feature classification and potability evidence. The tree layer's data last-edit timestamp is not an individual tree survey date.
-
-**Assessment:** catalogue rights Partial pending exact resource attribution and reuse conditions; service access Partial; spatial service CRS Confirmed as 102100 (3857); schema Partial; feature survey dates and completeness Unknown. No feature queries were made for these two layers.
-
-### Lisboa selective-collection points
-
-The [Ecoponto record](https://dados.cm-lisboa.pt/dataset/ecoponto) declares CC0 and lists GeoJSON. The linked [`Amb_Reciclagem` ArcGIS layer metadata](https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/Amb_Reciclagem/FeatureServer/layers) identifies layer 2 as `Ecopontos`, point geometry, spatial reference 102100 (3857), and supports JSON, GeoJSON and PBF. Its fields include SIG code, type identifier, description, parish, address/locality and installation type. The service distinguishes surface ecopoints from underground ecopoints. The layer metadata reports a data last-edit timestamp of 28 December 2026.
-
-The GeoJSON resource link was opened inadvertently while following the catalogue's Transferir link, triggering a single full-collection request. No local file was saved or imported. No further feature queries were made.
-
-**Assessment:** service CRS and schema Partial to Confirmed for structural metadata; rights Partial pending exact resource provenance; temporal quality Partial because the service edit timestamp is not a feature survey date; completeness and operational status Unknown. The layer represents ecopoints, not every municipal waste container or collection facility.
-
-### Lisboa playgrounds and fire stations
-
-The [Parques Infantis record](https://dados.cm-lisboa.pt/pt_PT/dataset/parques-infantis) and [Bombeiros record](https://dados.cm-lisboa.pt/dataset/bombeiros) declare CC0 and list GeoJSON. The playground catalogue record reports WGS84 with WKID 3857; exact layer metadata was not independently inspected. The [`POISocorro` service metadata](https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/POISocorro/FeatureServer) identifies a Bombeiros layer (ID 1), service spatial reference 102100 (3857), a maximum record count of 1,000 and GeoJSON support at the service level. The fire-service feature date and layer schema remain unknown.
-
-The GeoJSON resource links for both records were opened inadvertently while following their catalogue Transferir links. Each triggered a single full-collection request. No local files were saved or imported. No further feature queries were made.
-
-**Assessment:** playground CRS and feature metadata Partial; fire-service service CRS Confirmed at service level but layer-level schema and feature date Unknown; rights Partial pending exact resource provenance; completeness and current operational status Unknown. Public fire-station locations do not establish staffing or response readiness.
-
-### Data-access incident and boundary
-
-Following catalogue `Transferir` links for Lisboa public toilets, playgrounds, ecopoints and fire stations caused the browser retrieval to request each linked full GeoJSON feature collection. This was unintended. No response was saved as a local file, imported, transformed, cached or used in a CMR application. No additional feature queries were made after identifying this behaviour. Further verification must use metadata-only pages unless a separately approved technical test explicitly authorises feature access.
-
-### Updated next steps
-
-1. Obtain and inspect the exact Cascais licence text and attribution conditions from its linked licence target. Keep the resource metadata dates separate from feature survey dates.
-2. Locate metadata-only ArcGIS layer pages for Lisboa public toilets, playgrounds and fire stations. Do not open catalogue Transferir links or query endpoints.
-3. For the Lisboa water-elements layer, identify the exact typology values through published schema documentation or metadata-only layer descriptions. Do not infer potability.
-4. For trees and ecopoints, document the 28 December 2026 service edit timestamps as service metadata only. Establish whether the publisher exposes feature survey or maintenance dates.
-5. Keep every dataset at metadata-review stage until rights, exact resource access, schema, CRS, feature freshness and completeness are separately supported.
+**Access incident:** opening the catalogue Transferir links for four Lisboa resources inadvertently triggered full GeoJSON collection requests. No local files were saved or imported. This is documented in the detailed report. No further feature queries were made. Future checks must use metadata-only pages unless a separately approved test authorises feature access.

@@ -185,8 +185,8 @@
         "name": "Creative Commons CC0"
       },
       "operational_status": "unknown",
-      "limitations": "GeoJSON listed; catalogue metadata uses WKID 3857, which denotes projected Web Mercator rather than EPSG:4326. Feature dates, completeness, accessibility and operational condition remain unverified. Following the catalogue Transferir link inadvertently triggered a single full GeoJSON collection request; no local file was saved or imported.",
-      "resource_id": "Parques Infantis GeoJSON dataset",
+      "limitations": "GeoJSON resource metadata reports data last updated unknown, metadata last updated 2016-06-06, datastore inactive and source-file completeness unconfirmed, although the resource is marked active and has views. Catalogue metadata uses WKID 3857, which denotes WGS 84 / Pseudo-Mercator rather than EPSG:4326. Exact playground layer metadata, feature dates, completeness, accessibility and operational condition remain unverified. Following the catalogue Transferir link inadvertently triggered a single full GeoJSON collection request; no local file was saved or imported.",
+      "resource_id": "Parques Infantis GeoJSON resource 74208cbf-873b-492b-81e6-b373b63db1b3",
       "crs": "Catalogue reports WGS84 datum with WKID 3857 (WGS 84 / Pseudo-Mercator); exact playground layer metadata not independently inspected.",
       "metadata_updated": "2026-11-18"
     },

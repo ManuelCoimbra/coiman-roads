@@ -199,14 +199,14 @@
       ],
       "source_type": "dataset",
       "checked_on": "2026-12-30",
-      "resource_id": "Arvoredo GeoJSON, catalogue version 1.1",
-      "crs": "WGS84 as declared in catalogue",
+      "resource_id": "Arvoredo GeoJSON resource 268a877d-6d9b-4868-82d5-55e17b324f04; Ambiente_DMEVAE FeatureServer layer 0",
+      "crs": "ArcGIS service layer spatial reference 102100 (3857), WGS 84 / Pseudo-Mercator; catalogue labels WGS84; GeoJSON export CRS not independently verified.",
       "licence": {
         "status": "open",
         "name": "Creative Commons CC0"
       },
       "operational_status": "unknown",
-      "limitations": "Catalogue lists GeoJSON, WGS84 and bimonthly metadata updates; catalogue record updated 2026-11-18. Underlying feature date, schema, positional accuracy and completeness were not independently inspected."
+      "limitations": "Catalogue record declares CC0, GeoJSON and WGS84 and was updated 2026-11-18. Separate resource metadata reports data last updated unknown, metadata last updated 2016-09-14, datastore inactive and source-file completeness unconfirmed, although the resource is marked active. ArcGIS layer 0 is a point layer with GeoJSON support and reports data last edit 2026-12-28. This is a service edit timestamp, not an individual tree survey date. Feature completeness and positional accuracy remain unverified."
     },
     {
       "id": "loures-tree-inventory",
