@@ -169,15 +169,18 @@ Create one assessment record per exact dataset or service layer, not one record 
 
 ## 8. Next research sequence
 
-1. Read [AML Priority A: Municipal Dataset-Level Audit](aml-priority-a-dataset-audit.md) for the detailed findings from Lisboa, Cascais, Almada, Loures and Seixal.
-2. Resolve the specific CRS, source freshness, licence, schema and operational-status questions listed in that audit.
-3. Complete Priority B GIS service inventories and inspect layer metadata without bulk acquisition.
-4. Resolve the Priority C discovery gaps and verify current portal endpoints.
-5. Maintain the [18-municipality category coverage matrix](aml-municipal-category-coverage-matrix.md), using identical category definitions and evidence thresholds for all municipalities.
-6. Rotate research across Priority A, B and C municipalities. Compare equivalent categories across several municipalities before conducting another municipality-specific deep dive. Do not let the strongest open-data portal dominate the regional research schedule.
-7. Compare municipal coverage with national and regional sources already recorded in the Portugal source register.
-8. Record conflicts, missing datasets and negative search results with search scope and date.
-9. Only after the documentation identifies a valuable, reusable source should a separate task define any acquisition or provider-contact request.
+The initial source-discovery passes for Priority A, B and C are complete and cover all 18 AML municipalities. Their detailed findings remain in the three audit documents. Do not repeat the portal-discovery phase as if Priority B or Priority C were still unaudited.
+
+1. Use the [18-municipality category coverage matrix](aml-municipal-category-coverage-matrix.md) to select a category with substantial geographic gaps.
+2. Compare that same category across all 18 municipalities using the existing Priority A, B and C audits as the starting evidence.
+3. For each municipality, check the same official source types and record search scope, date, exact resource, licence, feature date, spatial coverage, format, CRS, schema, access limits and operational status.
+4. Prioritise categories with little or no evidence across the region. Initial candidates are public toilets, drinking fountains, waste and recycling facilities, public Wi-Fi, benches and shelters, and pedestrian accessibility.
+5. Rotate municipal checks within each category. Do not conduct another municipality-only deep dive simply because its portal is easier to inspect.
+6. Promote a source to resource-level technical audit only when an exact record or service is found. Resolve source-specific CRS, freshness, licence, schema and operational-status questions there.
+7. Keep unresolved Priority A technical issues and Priority C portal questions as targeted follow-ups. Revisit Oeiras roadworks and cycling endpoints only when a cross-municipality comparison or a specific Navigation requirement makes them relevant. PR #42 records the current endpoint verification limits; its manual browser inspection remains outstanding and is not a prerequisite for the wider AML category audit.
+8. Compare municipal evidence with national and regional sources, including the AML Região Inteligente platform, without assuming its 14-municipality partnership provides complete public datasets.
+9. Record negative searches, conflicts, missing data and denominator limitations. Never interpret a missing source as proof that a facility does not exist.
+10. Define any dataset acquisition, provider contact or integration as a separate task with its own approval and technical gates.
 
 ## 9. Approval boundary
 
