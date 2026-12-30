@@ -36,7 +36,7 @@ The ecosystem covers road, rail, public transport, aviation, maritime, walking, 
 
 ## Navigation capability catalogue
 
-The [Navigation documentation index](products/navigation/README.md) routes to focused specifications for the core experience, distribution, petrol stations and pump guidance, advanced navigation, travel memory, voice guidance and map presentation. The [Routing and Journey Engine](ROUTING_AND_JOURNEY_ENGINE_SPECIFICATION.md) owns route feasibility and shared journey calculations. The [Journey Costs, Vehicles and Alerts specification](JOURNEY_COSTS_VEHICLES_AND_ALERTS_SPECIFICATION.md) owns cost, vehicle and alert requirements. Load only the relevant part.
+The [Navigation documentation index](products/navigation/README.md) routes to focused specifications for the core experience, distribution, Student Mode, advanced navigation, petrol stations and pump guidance, travel memory, voice guidance and map presentation. The [Routing and Journey Engine](ROUTING_AND_JOURNEY_ENGINE_SPECIFICATION.md) owns route feasibility, Journey Intelligence and shared journey calculations. The [Journey Costs, Vehicles and Alerts specification](JOURNEY_COSTS_VEHICLES_AND_ALERTS_SPECIFICATION.md) owns cost, vehicle and alert requirements. Load only the relevant part.
 
 ## Advanced and cross-product systems
 
@@ -54,7 +54,7 @@ Portugal-specific legal rules, operator capabilities, fares, tolls and source di
 
 ## Delivery and geography
 
-- Portugal is the initial country scope. The first complete regional target is Área Metropolitana de Lisboa, including all 18 municipalities and both banks of the Tagus. Verify administrative membership and parish counts against the current authoritative boundary dataset.
+- Initial Portugal scope includes mainland Portugal, all nine Azores islands, Madeira and Porto Santo. The first complete regional target is Área Metropolitana de Lisboa, including all 18 municipalities and both banks of the Tagus. Verify administrative membership and parish counts against the current authoritative boundary dataset.
 - CMR Wiki is the first product development priority. Wiki and Maps have independent development tracks on the shared data foundation.
 - Navigation depends on validated road, pedestrian and public transport topology, operational data and safety review.
 - Spain and other countries require separate source, language, legal and coverage assessments.
