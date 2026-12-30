@@ -67,6 +67,7 @@ Open only the canonical files required for the task. Do not load every specifica
 - [Audit tooling task guide](development/AUDIT_TOOLING_TASK_GUIDE.md). Focused document routing for audit tooling work.
 - [Audit toolkit Phase 0 compatibility baseline](development/AUDIT_TOOLKIT_PHASE_0_COMPATIBILITY_BASELINE.md). Current research CLI contract, ownership map, regression coverage and Phase 1 migration risks.
 - [Claude Context and Workflow Toolkit](development/CLAUDE_CONTEXT_AND_WORKFLOW_TOOLKIT.md). Read-only task context plans, optional dependency selection, character counts and compact handovers.
+- [Requirements and Delivery Toolkit](development/REQUIREMENTS_AND_DELIVERY_TOOLKIT.md). Read-only traceability between existing milestone tasks, requirements, designs, tests and completion evidence.
 - [Testing and quality assurance](TESTING_ACCEPTANCE_AND_QUALITY_ASSURANCE_SPECIFICATION.md)
 - [Performance and resource management](PERFORMANCE_AND_RESOURCE_MANAGEMENT_SPECIFICATION.md)
 - [Storage budget and capacity planning](STORAGE_BUDGET_AND_CAPACITY_PLANNING_SPECIFICATION.md)
