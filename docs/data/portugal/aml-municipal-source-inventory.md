@@ -88,7 +88,7 @@ For each municipality, assess these categories independently. The comparative 18
 | Drinking fountains and water points | Drinking-water status, source type, public access, seasonal operation, flow/maintenance status. |
 | Waste and recycling | Container/recycling point, accepted materials, ecocentre, collection site, access restrictions, service operator. |
 | Public Wi-Fi | Exact access-point location, operator, public access conditions, operating hours, service status and verification date. |
-| Benches and shelters | Bench, bus shelter, public waiting shelter, covered rest area, accessibility and public-space status. |
+| Benches and shelters | Separate public bench, integrated seating, table/bench set, leaning rail, bus-stop shelter, shelter component, bus-stop post and covered rest area. Record ownership, maintenance, seat/backrest/armrest details, step-free access, clear width, wheelchair waiting space, shade, condition, source dates and public access. |
 | Playgrounds and recreation | Playground, outdoor fitness, sports facility, public park, opening/access rules, age or use restrictions. |
 | Public buildings and services | Municipal office, library, cultural venue, social service, health facility and other public-facing service. |
 | Trees and green infrastructure | Individual tree versus green area, species where verified, maintenance state, canopy/planting date if available. |

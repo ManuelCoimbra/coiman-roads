@@ -24,28 +24,29 @@ A cell can contain more than one code where evidence types differ. An asterisk m
 
 | Municipality | Toilets | Water points | Waste / recycling | Public Wi-Fi | Benches / shelters | Play / recreation | Public services | Trees / green | Pedestrian | Parking / mobility | Emergency / safety |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Alcochete | P | — | P | — | — | P | P | — | — | — | — |
-| Almada | P | — | R | H | — | — | P | — | — | R | — |
-| Amadora | P | — | P | P | — | P | P | P | P | — | — |
-| Barreiro | H | — | P | P | — | P | P | — | — | — | — |
-| Cascais | P | R | P | P | — | R* | R | — | — | — | R |
-| Lisboa | R | R* | R | P | — | — | — | — | — | — | — |
-| Loures | P* | P | P | H | — | S | S | S | — | — | S |
-| Mafra | P | — | P | H | — | — | P | — | — | — | — |
-| Moita | P | — | P/H | H | — | — | H | — | — | — | — |
-| Montijo | H | — | P | — | — | S | P | S | — | S | — |
-| Odivelas | P | P | P | H | — | P | S | S | S | S | — |
-| Oeiras | P | — | R | — | R* | R | R | R | — | R | R* |
-| Palmela | P | H | P | H | S | — | P | — | S | S | — |
-| Seixal | P | P* | S | P | — | S | S | S | — | — | — |
-| Sesimbra | P | — | P | H | — | — | H | — | — | — | H |
-| Setúbal | P | P | P | H | — | P | P | H | — | — | — |
-| Sintra | P | H | P | — | — | — | — | S | S | S | — |
-| Vila Franca de Xira | H | P | P/H | P | — | H | — | S | — | — | — |
+| Alcochete | P | — | P | — | P | P | P | — | — | — | — |
+| Almada | P | — | R | H | P | — | P | — | — | R | — |
+| Amadora | P | — | P | P | P | P | P | P | P | — | — |
+| Barreiro | H | — | P | P | P | P | P | — | — | — | — |
+| Cascais | P | R | P | P | P | R* | R | — | — | — | R |
+| Lisboa | R | R* | R | P | P | — | — | — | — | — | — |
+| Loures | P* | P | P | H | P | S | S | S | — | — | S |
+| Mafra | P | — | P | H | P | — | P | — | — | — | — |
+| Moita | P | — | P/H | H | P | — | H | — | — | — | — |
+| Montijo | H | — | P | — | P | S | P | S | — | S | — |
+| Odivelas | P | P | P | H | P | P | S | S | S | S | — |
+| Oeiras | P | — | R | — | H | R | R | R | — | R | R* |
+| Palmela | P | H | P | H | P | — | P | — | S | S | — |
+| Seixal | P | P* | S | P | P | S | S | S | — | — | — |
+| Sesimbra | P | — | P | H | P | — | H | — | — | — | H |
+| Setúbal | P | P | P | H | P | P | P | H | — | — | — |
+| Sintra | P | H | P | — | P | — | — | S | S | S | — |
+| Vila Franca de Xira | H | P | P/H | P | P | H | — | S | — | — | — |
 
 ### Qualifications
 
 - **Public toilets:** see the [AML Public Toilets Category Audit](aml-public-toilets-category-audit.md) for municipality-by-municipality source evidence, dates and limitations.
+- **Benches and shelters:** see the [AML Benches and Shelters Category Audit](aml-benches-shelters-category-audit.md). Official evidence exists in all 18 municipalities, but it is mostly project, park, maintenance or procurement evidence rather than a complete reusable geospatial inventory. The TML *Intervenções amL* OGC API layer records stop-infrastructure interventions, not the complete current bench/shelter asset state.
 - **Loures, toilets (P*):** the identified facilities are inside a cafeteria/concession building in Parque Urbano do Infantado. Unrestricted public access is not established.
 - **Odivelas, toilets (P):** the 2025–2030 municipal health strategy identifies a need to increase access to sanitary facilities. It does not confirm existing locations or provide an inventory.
 - **Barreiro, toilets (H):** public facilities at Coina are identified in an older municipal source. Current operation is unverified.
