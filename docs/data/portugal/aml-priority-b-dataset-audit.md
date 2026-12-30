@@ -12,6 +12,11 @@ This audit covers all seven Priority B municipalities under the [AML municipal s
 |---|---|---|---|---|
 | Odivelas | Geocortex public map-service directory; CartaBaseCor2025 service details and layer catalogue | Roads, parking/utilities, pedestrian space, public-use equipment, environmental-management facilities, rail and hydrography | Copyright attribution shown as DGOU/DPU/SIG for the inspected base-map service; no general data-reuse licence established | Service inspected; thematic-layer rights unresolved |
 | Palmela | ArcGIS REST service directories, layer catalogues and municipal 2025 smart-territory action plan | Taxi ranks, shelters, rail stations, pedestrian crossings, traffic calming, roads, emergency routes, public equipment, associations, water/sanitation and municipal Wi-Fi initiatives | No resource-level licence established for inspected services | Service inspected; rights and freshness unresolved |
+| Mafra | GeoMafra, SMOT-MM and municipal open-data catalogue | Equipment, environment, mobility, cartography, culture, sport, education, heritage and territorial planning | Individual resource licences not inspected; open-data catalogue marked in development | Portal identified; datasets not assessed |
+| Sintra | Public GeoSintra service directory, base cartography, biodiversity and planning layers | Roads, paths, trees, parking, rail, parks, hydrography, toponymy, habitats and recreation | Exact municipal layer licences unresolved; DGT imagery has separate terms | Service inspected; base cartography dated December 2014 |
+| Barreiro | New municipal Geoportal and official geographic-information page | Education, health, social services, culture, recreation, sport, cartography, orthophotos and urban works | No exact layer licence or export terms established | Portal identified; individual layers not assessed |
+| Montijo | Municipal ArcGIS REST cartography and PDM services | 1:2,000 cartography, roads, parking, green/leisure areas, rail, equipment and planning | SIG/CMM attribution; no resource-level open licence established | Service inspected; technical metadata inspected |
+| Alcochete | Municipal Geocortex location-plan and territorial-planning viewers | Topographic cartography, orthophotos, cadastral information, water, waste, beaches, sports and public services | Free viewer access; reuse licence and resource export rights unresolved | Portal identified; individual layers not assessed |
 
 ## 2. Odivelas
 
@@ -367,26 +372,7 @@ These pages are useful source leads. They do not establish that the information 
 - Cross-municipality identifiers and duplicate handling.
 - Whether displayed layers are current, historical, internal-management or planning-only information.
 
-## 4. Cross-municipality findings
-
-### Most useful discoveries
-
-- **Odivelas:** public-space and pedestrian-space groups, parking/utilities, collective-use equipment and environmental-management installations, using EPSG:3763.
-- **Palmela:** detailed road and mobility layers, including taxi ranks, shelters, rail stations, pedestrian-crossing lighting, traffic calming, emergency routes, maintenance and heavy-vehicle restrictions.
-- **Palmela:** collective equipment and association layer, plus a municipal smart-territory plan documenting public-service categories and data-governance gaps.
-- **Palmela:** proposed urban-tree register and public Wi-Fi initiatives worth tracking, but neither was verified as a current, open, downloadable geospatial dataset.
-
-### Unresolved for both municipalities
-
-- Exact resource-level licences and attribution conditions.
-- Actual last-edit dates and update cadence for each layer.
-- Feature-level public access, operating status and ownership.
-- Geometry type, positional quality and attribute completeness.
-- Whether query/export is permitted for reuse and what rate/volume restrictions apply.
-- Cross-municipality identifiers and duplicate handling.
-- Whether displayed layers are current, historical, internal-management or planning-only information.
-
-## 5. CMR product suitability
+## 10. CMR product suitability
 
 | Dataset class | Wiki | Maps | Navigation | What If? |
 |---|---|---|---|---|
@@ -398,16 +384,19 @@ These pages are useful source leads. They do not establish that the information 
 | Water and sanitation infrastructure | Not a public drinking-water inventory | Only after sensitivity and rights review | Not a routing input by default | Candidate for infrastructure scenarios after authorisation |
 | Trees and green infrastructure | Candidate when individual assets and attributes are verified | Candidate after rights and freshness review | Only verified physical constraints or accessibility effects | Candidate for environmental/service analysis |
 
-## 6. Next research actions
+Planning layers, historic base cartography, environmental studies and cadastral viewers require their own source-specific interpretation. A planned facility, land-use reservation, internal management record or old map feature must not be presented as an operating public amenity.
 
-1. **Odivelas:** inspect child layers under public equipment, environmental facilities, parking/utilities and pedestrian space. Record exact IDs, fields, geometry, last-edit metadata, CRS and resource rights.
-2. **Palmela:** inspect layer metadata for taxi ranks, shelters, rail stations, collective equipment, pedestrian lighting, traffic calming, emergency routes and public-use private roads.
-3. Confirm whether Palmela's public tree register described in the draft regulation has become an operational public resource.
-4. Verify the current status and exact locations of Palmela's municipal Wi-Fi initiatives from an official public resource.
-5. Inspect Mafra, Sintra, Barreiro, Montijo and Alcochete.
-6. Update the 18-municipality coverage matrix only with evidence-backed states. Keep uninspected amenity categories marked “not assessed”.
+## 11. Next research actions
 
-## 7. Approval boundary
+1. Resolve exact resource licences, data dates, schemas and export conditions for the strongest Priority B services.
+2. Inspect Mafra's individual open-data records as its catalogue matures; distinguish published resources from category placeholders.
+3. Inspect Sintra's public amenity and transport layers individually. Keep internal editing and operational sites excluded unless a separate public access route and permission are established.
+4. Enumerate Barreiro's new Geoportal layers and identify exact public service endpoints, resource metadata and terms.
+5. Inspect Montijo's feature-layer fields, last-edit metadata and whether mapped equipment/green areas are existing assets or planning reservations.
+6. Identify Alcochete's underlying public map services and assess whether any thematic public-service information is published as geospatial data.
+7. Update the 18-municipality category coverage matrix only with evidence-backed states. Keep uninspected amenity categories marked “not assessed”.
+
+## 12. Approval boundary
 
 This audit covers public portal, map-service directory, layer-catalogue and published-document inspection only. It does not authorise bulk queries, downloads, scraping, automated harvesting, dataset imports, local storage, caching, transformations, provider contact, credentials, API integration, redistribution, publication, paid services or production use.
 
