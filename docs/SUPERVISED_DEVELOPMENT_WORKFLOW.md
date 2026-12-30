@@ -9,11 +9,15 @@ Use an iterative owner-reviewed process wherever factual, legal, visual, geograp
 1. Identify one bounded task and its acceptance criteria.
 2. Gather permitted sources and record dates and licences.
 3. Separate confirmed facts, assumptions and unknowns.
-4. If the implementation scope is already approved, produce a small, bounded and reversible implementation or visual example. Otherwise, prepare a proposal, annotated analysis or non-executable example only.
+4. Check that the exact task, boundaries and acceptance criteria have explicit owner approval. If they do, produce only the bounded and reversible work that was approved. If they do not, prepare a proposal, research summary, annotated analysis, mockup or non-executable example only. Do not create runnable prototypes or modify application/runtime code before implementation approval.
 5. Present sources, assumptions and unresolved issues to the project owner.
 6. Apply corrections without discarding review history.
 7. Ask for explicit approval before treating the result as an authoritative reference.
-8. Store approved examples and provenance in the relevant reference directory.
+8. Store approved examples and provenance in the relevant reference directory, using the canonical owner and reference-state labels.
+
+## Pre-approval boundary
+
+Concept or requirements approval establishes intended behaviour; it does not authorise implementation. Before explicit approval of the exact implementation scope, work is limited to research, proposals, annotated analysis, mockups and non-executable examples. Do not create runnable prototypes, production code, data imports, automated collection, external integrations or provider accounts during this stage. Obtain separate approval for data acquisition, provider contact, paid services, deployment, public pilots and releases. An approval for one activity does not imply approval for another.
 
 ## Reference states
 - **Approved:** may guide future work.
