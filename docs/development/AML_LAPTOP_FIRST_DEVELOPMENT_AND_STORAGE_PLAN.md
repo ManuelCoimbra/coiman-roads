@@ -11,7 +11,7 @@ This guide defines a capacity-aware development process. It does not assume that
 
 Do not treat any earlier free-space estimate or CMR footprint limit as a permanent budget. After operating-system or partition changes, measure the actual free SSD space and the current footprint of the repository, tools, dependencies and existing project data.
 
-- Preserve at least 5 GB of free SSD space as the current minimum safety reserve. Reassess this reserve if the operating system or measured workload requires more headroom.
+- Preserve a safety reserve based on measured operating-system maintenance needs and representative workload peaks. The reserve must never be below 5 GB. Increase it when Windows updates, temporary processing or normal user activity require more headroom.
 - Calculate the usable CMR budget from measured free space, minus the safety reserve and any capacity needed for normal operating-system and unrelated user activity.
 - Do not set a fixed CMR footprint ceiling until the current machine state and representative workload have been measured.
 - Recheck actual free space before each storage-intensive operation. A budget is a ceiling, not a target to fill.
@@ -31,7 +31,7 @@ Record the following after any operating-system removal, partition resize, stora
 | CMR repository and tools | GB |
 | Existing CMR datasets and generated files | GB |
 | Other user data occupying the SSD | GB, where relevant |
-| Safety reserve | At least 5 GB |
+| Safety reserve | At least 5 GB, or the larger measured requirement |
 | Available CMR working capacity | Calculated from the measurements above |
 
 Do not estimate a multi-month or multi-year capacity horizon from one measurement. Recalculate the usable budget as actual storage use changes.
@@ -43,22 +43,17 @@ Do not estimate a multi-month or multi-year capacity horizon from one measuremen
 - Keep the CMR Git repository limited to source code, specifications, small synthetic fixtures and lightweight manifests.
 - Do not commit geographic extracts, imagery, database dumps, routing graphs, generated tiles, caches or build outputs.
 - Keep datasets outside the repository in a clearly separated local working directory.
-- Prefer small, bounded extracts for the current task. Avoid downloading national datasets.
-- Use incremental imports and rebuild derived outputs only when required.
-- Prefer compressed source packages and remove only verified disposable extraction copies or reproducible outputs.
-- Do not run multiple large processing jobs concurrently unless their combined peak disk use has been measured.
-- Record actual storage before and after each import, transformation, index build and export.
 
-## 3. Mandatory preflight before data operations
+## 3. Preflight for storage-intensive operations
 
-Before downloading, extracting, importing, indexing, tiling, routing or exporting a dataset, Claude Code must:
+Before downloading, extracting, importing, indexing, tiling, routing or exporting:
 
-1. Identify the exact dataset, geographic extent, version and licence.
+1. Identify the source, version, licence, geographic extent and expected compressed and extracted sizes.
 2. Check the current available disk space on the laptop.
-3. Estimate download size, extracted size, final output size and peak temporary space.
+3. Estimate final output size, temporary peak usage, database/index growth and any staging or rollback copies.
 4. Identify which existing files will remain during processing.
-5. Include database expansion, indexes, caches, staging and rollback copies where applicable.
-6. Confirm the operation will preserve at least 5 GB of free SSD space.
+5. Confirm the task's expected output and whether it can be generated incrementally.
+6. Confirm the operation will preserve the measured safety reserve.
 7. Present the estimate before any operation that could materially consume the remaining budget.
 8. Stop and request owner direction if the estimate is uncertain or the reserve cannot be preserved.
 
@@ -83,8 +78,7 @@ Use these stages in dependency order. They are work stages, not calendar commitm
 
 - Define the AML data model and provenance manifest.
 - Implement or prototype bounded ingestion using synthetic data first.
-- Validate geometry, identifiers, topology and administrative relationships using small samples.
-- Measure source-to-import expansion on representative extracts.
+- Validate geometry, identifiers, administrative membership and topology.
 - Keep both banks of the Tagus and all 18 municipalities in the AML scope.
 - Preserve cross-boundary connections for continuity without expanding the AML administrative completion boundary.
 
@@ -100,7 +94,6 @@ Use these stages in dependency order. They are work stages, not calendar commitm
 
 - Work on approved Wiki and geographic foundation tasks.
 - Prepare Maps-related architecture and data validation only within the existing approval boundaries.
-- Do not assume that documentation or data preparation authorises a Maps implementation.
 - Benchmark selected search, map-tile or routing outputs only where their scope has been explicitly approved.
 - Keep each benchmark geographically bounded and record its storage cost.
 
@@ -118,15 +111,13 @@ AML remains the first full regional completion target. A small sample, prototype
 
 Maintain a lightweight record for every meaningful data operation:
 
-| Field | Required record |
+| Field | Record |
 | --- | --- |
-| Measurement date | Date and time |
-| Dataset | Name and version |
-| Geographic extent | AML, municipality, parish or sample bounds |
-| Source and licence | Publisher, source URL and reuse conditions |
-| Compressed source | GB |
-| Extracted source | GB |
-| Accepted/imported data | GB |
+| Date and machine state | OS, partition and software changes |
+| Source and version | Dataset, publisher, licence and release |
+| Geographic extent | Region and resolution |
+| Source size | Compressed and extracted GB |
+| Accepted data | Canonical GB |
 | Derived outputs | GB by type |
 | Peak temporary usage | GB |
 | Free SSD before and after | GB |
@@ -135,14 +126,16 @@ Maintain a lightweight record for every meaningful data operation:
 
 Do not infer national capacity from one AML sample. AML is dense and varied, and its results must be supplemented with rural, coastal and cross-boundary samples before wider extrapolation.
 
-## 6. Escalation thresholds
+## 6. Capacity-based escalation
 
-- **15 GB or less free on the laptop:** remeasure and keep the CMR footprint within the available budget.
-- **10 GB or less free:** pause optional dataset expansion and generated-output growth. Prioritise code, documentation, tests and small fixtures.
-- **7 GB or less free:** do not start large imports, builds or transformations. Review safe, approved cleanup candidates.
-- **5 GB free:** hard stop for any operation that could consume additional reserved space. Preserve system operation and user data.
+Do not use fixed free-space thresholds inherited from the earlier 20 GB starting condition. Base each decision on the current measured free space, the required safety reserve and the forecast peak usage of the next operation.
 
-These are conservative operating thresholds for this laptop constraint. Recalibrate them if the operating system, installed applications or actual workload requires more headroom. Never treat a threshold as permission to delete files.
+- **Early warning:** the next operation's forecast peak usage approaches the free space available above the safety reserve. Recalculate the budget and reduce the operation's scope where needed.
+- **Pause optional expansion:** the forecast cannot preserve the safety reserve, or free-space trends show that normal operating-system and user activity could breach it before the next review.
+- **Stop storage-intensive work:** the current free space is at or below the measured safety reserve, or the operation's peak estimate would take free space below it.
+- **Resume:** only after measurements show that the operation can complete while preserving the reserve, or after an explicitly approved capacity change.
+
+The reserve must be at least 5 GB and may need to be larger. Do not use a fixed 15 GB, 10 GB or 7 GB trigger as a universal rule. Never treat a threshold as permission to delete files.
 
 ## 7. Remote and external storage
 
@@ -159,24 +152,21 @@ Any remote environment must have a documented owner, access controls, licence re
 
 ## 8. Claude Code session instructions
 
-At the start of each storage-sensitive session, Claude Code should:
+For every storage-sensitive session:
 
-- Read `CLAUDE.md`, this guide, the [storage specification](../../STORAGE_BUDGET_AND_CAPACITY_PLANNING_SPECIFICATION.md), the [Portugal coverage plan](../../PORTUGAL_COVERAGE_PLAN.md), and only the task-specific data or architecture documents.
-- Confirm the repository is `https://github.com/ManuelCoimbra/coiman-roads`.
 - Treat the laptop as the primary development machine unless the owner explicitly updates this constraint.
-- Ask for or inspect the current free-space measurement before planning a disk-intensive operation, especially after OS or partition changes.
-- State the estimated final and peak temporary storage before starting that operation.
+- Measure current free SSD space and the existing CMR footprint.
 - Preserve at least 5 GB of free SSD space, or a larger measured reserve if required.
 - Calculate the available CMR budget from current measurements. Do not apply a fixed footprint ceiling or assume an earlier free-space estimate remains valid.
-- Prefer synthetic data, small AML samples, incremental processing and reproducible pipelines.
-- Avoid national bulk downloads and parallel large jobs.
-- Never delete files or move data off-device without explicit approval.
-- Report actual storage measurements and update the log after meaningful data operations.
+- Estimate final and peak temporary storage before large operations.
+- Prefer small AML-only samples, synthetic fixtures and incremental processing.
+- Do not download national datasets or start overlapping large jobs without explicit approval.
+- Never delete user data, source data, accepted datasets, backups or uncommitted changes automatically.
 - Stop and propose a smaller alternative if the budget or uncertainty prevents safe execution.
+- Keep the 18-municipality AML scope, verify the parish count against the current authoritative boundary dataset, and preserve the existing licensing, provenance, quality and approval gates.
+- Report measured storage use and update the storage log.
 
-### Session prompt
-
-Use the following prompt when starting a storage-sensitive CMR task:
+### Reusable session prompt
 
 > Work on Coiman Roads in https://github.com/ManuelCoimbra/coiman-roads. My laptop is the primary development machine. A residential NAS is only a conditional July 2027 proposal; do not assume it is available until the owner confirms purchase and operational acceptance. Follow the AML Laptop-First Development and Storage Plan. First inspect current free SSD space and measure the existing CMR footprint. Preserve at least 5 GB of free SSD space, or a larger reserve if measurements show it is needed. Calculate the usable CMR budget from current measurements. Do not assume the previous 20 GB free-space estimate or 15 GB CMR footprint limit is still valid. Before any download, extraction, import, build or data transformation, inspect current free space and estimate final plus peak temporary disk usage. Prefer synthetic fixtures, small AML-only samples, compressed inputs, incremental processing and reproducible pipelines. Do not download national datasets, start overlapping large jobs, delete files, move data to external services, create paid services or purchase hardware. Stop before any operation that could breach the reserve and propose a smaller approach. Keep the 18-municipality AML scope, verify the parish count against the current authoritative boundary dataset, and preserve the existing licensing, provenance, quality and approval gates. Report measured storage use and update the storage log.
 
@@ -184,13 +174,13 @@ Use the following prompt when starting a storage-sensitive CMR task:
 
 The laptop-first plan remains effective while:
 
-- CMR development has continued without requiring a new SSD or dedicated home server.
+- CMR development can continue within measured local capacity or a separately approved environment.
 - The repository remains free of large geographic datasets and generated artifacts.
-- The AML administrative scope and selected boundary provenance are documented and verified.
-- Small, repeatable ingestion and validation workflows exist for approved sample data.
+- AML source provenance, licence and version are recorded.
+- Ingestion and validation are reproducible.
 - Peak temporary storage has been measured for representative operations.
 - The storage log records source, accepted, derived and temporary sizes.
-- The 5 GB laptop reserve has been preserved during planned data operations.
+- The measured safety reserve has been preserved during planned data operations.
 - Capacity decisions use measured evidence rather than provisional estimates.
 
 Review these criteria whenever storage use, the operating environment, data scope or processing workload changes materially. These criteria assess the development process and data foundation. They do not authorise or imply completion of all AML product coverage, a public beta, paid infrastructure or any release.
