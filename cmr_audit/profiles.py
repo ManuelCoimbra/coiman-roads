@@ -23,6 +23,12 @@ def load_profile(profile_id: str) -> dict:
         raise ProfileError("Profile schema_version must be 1.")
     if profile.get("profile_id") != profile_id:
         raise ProfileError("Profile ID does not match its filename.")
+    if not isinstance(profile.get("region"), str) or not profile["region"].strip():
+        raise ProfileError("Profile region must be a non-empty string.")
+    for field in ("register_unit_field", "source_unit_field", "assessment_unit_field", "administrative_unit_label"):
+        value = profile.get(field)
+        if value is not None and (not isinstance(value, str) or not value.strip()):
+            raise ProfileError(f"Profile {field} must be a non-empty string.")
     units = profile.get("administrative_units")
     categories = profile.get("categories")
     if not isinstance(units, list) or not units or any(not isinstance(x, str) or not x.strip() for x in units):
