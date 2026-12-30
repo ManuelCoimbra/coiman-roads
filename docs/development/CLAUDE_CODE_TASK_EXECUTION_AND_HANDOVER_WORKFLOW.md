@@ -174,7 +174,7 @@ The following always require the project owner's explicit approval under the rep
 - Public pilots, legal claims and releases.
 - Changes to authoritative geographic, infrastructure or operational data.
 
-For factual or geographic work, follow [Supervised Development Workflow](../../SUPERVISED_DEVELOPMENT_WORKFLOW.md). AI-generated content must not become authoritative CMR data without source checking and human approval.
+For factual or geographic work, follow [Supervised Development Workflow](../SUPERVISED_DEVELOPMENT_WORKFLOW.md). AI-generated content must not become authoritative CMR data without source checking and human approval.
 
 This workflow does not authorise any AI capability in CMR itself. It only governs supervised use of Claude Code as a development tool.
 
@@ -183,5 +183,5 @@ This workflow does not authorise any AI capability in CMR itself. It only govern
 - [Claude Code project instructions](../../CLAUDE.md) define repository-wide rules and selective context loading.
 - [Documentation index](../README.md) is the repository-wide catalogue, not a mandatory task context file.
 - [Task-specific reading guide](task-guides/README.md) identifies which project specifications to load.
-- [Supervised Development Workflow](../../SUPERVISED_DEVELOPMENT_WORKFLOW.md) governs reference-sensitive work and approval.
+- [Supervised Development Workflow](../SUPERVISED_DEVELOPMENT_WORKFLOW.md) governs reference-sensitive work and approval.
 - Future CMR runtime model-management requirements, if approved, must remain separate from this development workflow.
