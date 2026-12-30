@@ -28,7 +28,11 @@ Preferred provisional candidate:
 - Two 10 GbE and two 5 GbE network ports.
 - UPS support, system monitoring, account quotas, snapshots and Wake-on-LAN/Wake-on-WAN features documented by the manufacturer.
 
-The product's current official specifications and feature support must be rechecked before purchase. Do not assume that a feature described for the product family works in every firmware, network or VPN configuration.
+Manufacturer references:
+- [ASUSTOR LOCKERSTOR 6 Gen3 AS6806T product specifications](https://www.asustor.com/en/product/spec?p_id=87). Recheck the current hardware, firmware, drive compatibility, supported RAID modes and software features before purchase.
+- [ASUSTOR Wake on WAN documentation](https://www.asustor.com/en/solution/wake_on_wan). ASUSTOR notes that connecting to a VPN or using the NAS as a VPN server may cause Wake-on-LAN or Wake-on-WAN to stop functioning properly.
+
+Do not assume that a feature described for the product family works in every firmware, network or VPN configuration.
 
 The purchase budget is provisionally **€2,000–€2,500 for the complete setup**, not just the NAS chassis. Include drives, any required NVMe devices, UPS, network equipment, backup destination and contingency. Do not spend the full budget merely because it is available.
 
@@ -50,6 +54,8 @@ The initial allocation concept is:
 - Up to 25% of measured usable capacity for CMR Portugal Edition 1.0 production data and its required operational files.
 - Remaining capacity may be considered for community storage only after system overhead, snapshots, growth headroom and independent backup capacity have been accounted for.
 - Keep operating-system, application, temporary, log and monitoring needs outside user-facing quotas where the platform permits.
+
+For illustration, six 2 TB drives in RAID 6 provide about 8 TB nominal capacity before filesystem and system overhead. A 25% CMR allocation would therefore represent about 2 TB nominally, with the actual usable allocation set only after the volume and backup requirements are measured.
 
 Do not promise a fixed 75% community allocation before measuring actual usable capacity and backup requirements. Storage quotas limit user consumption but do not provide physical isolation. Use separate volumes or storage pools where supported and justified; otherwise use separate shared folders, accounts, groups and explicit access-control lists.
 
