@@ -110,6 +110,8 @@ It should display the road network and infrastructure as they are known to have 
 - Rail, ferry and port connections where they explain road-network history.
 - Construction, opening, closure and realignment events.
 - Modern roads for contextual comparison.
+- Dated historical aerial and satellite imagery where suitable source coverage and reuse rights exist.
+- Historically documented signs and sign systems, displayed at their evidenced locations and valid periods.
 
 ### Timeline controls
 
@@ -127,6 +129,20 @@ When the selected date changes:
 
 Do not interpolate a road's existence across a period unless evidence supports that continuity. If a road is only known to have existed between two approximate dates, display the uncertainty.
 
+### Historical imagery
+
+Those Old Times should allow users to inspect dated aerial and satellite imagery alongside the historical road and infrastructure layers. Imagery is a separate evidence layer, not a substitute for the dated historical network model.
+
+- Offer imagery only for dates and geographic extents supported by an identified source.
+- Show the image capture or survey date, source, resolution or scale where known, coverage, licence and known limitations.
+- Distinguish capture date from publication, upload, processing and catalogue dates.
+- Allow users to move through available imagery dates on a timeline. Do not imply continuous annual coverage when only isolated survey years exist.
+- Allow comparison of two available dates using a split view or swipe divider, with a clear indication of each side's date and source.
+- Preserve the selected historical network date separately from the imagery capture date. They may differ and must not be silently treated as identical.
+- Support alignment and georeferencing quality labels. Warn when imagery is not accurately aligned or its spatial reference is uncertain.
+- Do not infer road opening dates, signage installation dates or feature existence solely from an image. Treat visual observations as leads requiring corroboration.
+- Do not derive or publish CMR geometry from imagery unless its licence and terms permit that use.
+
 ### Map interactions
 
 - Select a road or feature to open its historical record.
@@ -135,6 +151,8 @@ Do not interpolate a road's existence across a period unless evidence supports t
 - Compare two selected dates or periods.
 - Show a current-network outline for orientation, clearly distinguished from the selected historical state.
 - Toggle layers by period, infrastructure type and evidence class.
+- Toggle dated historical imagery independently of historical road, place and signage layers.
+- Select a historically documented sign to open its record, image or drawing, source, evidence class and valid period.
 - Display historical events and construction milestones.
 - Zoom between local, regional, national and Iberian or overseas views when those geographic scopes are available.
 
@@ -157,7 +175,11 @@ The timeline should make important events discoverable without overwhelming the 
 
 ## 6. Historical signage
 
-Historical road signs should be documented by country, period, legal framework and road authority where known.
+Historical road signs should be documented by country, period, legal framework and road authority where known. Where evidence establishes a sign's former location, Those Old Times should be able to display it on the historical map for its supported validity period. A sign's map position must describe the documented installation location, not the current location of a surviving museum object or archived photograph.
+
+Each mappable sign should retain geographic position or area, positional accuracy, orientation and viewing direction where known, associated road/junction/approach, installation and removal date or date range, date precision, evidence source and confidence. Link the sign to its original photograph, official plan or standard where rights permit. If only a photograph without reliable location evidence exists, keep it as an unlocated historical record rather than inventing a map position.
+
+Historical signage visibility must follow the selected historical date and the sign's supported validity interval. Approximate dates must be shown as approximate. Reconstructed signs must be visually distinct from documented surviving originals and documented historical depictions.
 
 The product may eventually include signage from:
 - Portugal across different historical periods.
@@ -270,7 +292,8 @@ Do not rely on colour alone. Include labels, patterns, line styles and a clear l
 
 The project owner must approve:
 - The first historical pilot period and geographic area.
-- The source and licensing policy for digitised historical maps.
+- The source and licensing policy for digitised historical maps and historical aerial/satellite imagery.
+- The first satellite basemap provider and permitted usage model for CMR Maps.
 - The final historical data model.
 - The visual language for uncertain and reconstructed geometry.
 - Any country or territory expansion beyond the approved Portugal scope.
