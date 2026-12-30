@@ -22,8 +22,8 @@ This file contains 50 detailed tasks across 5 parent milestones. It is part of t
 | ID | Task | Completion evidence |
 |---|---|---|
 | CMR-0451 | **Define geographic extent.** Specify the test area, boundary, scale range, feature classes and excluded geography | A versioned extent and feature-scope file is reviewed. |
-| CMR-0452 | **Audit geographic sources.** Inventory road, boundary, address, building and place sources relevant to | Source records include licence, positional accuracy, update frequency and coverage. |
-| CMR-0453 | **Check geometry integrity.** Profile coordinate reference systems, invalid shapes, duplicate features and positional anomalies in | A reproducible geometry report quantifies defects and rejected features. |
+| CMR-0452 | **Audit geographic sources.** Inventory road, boundary, address, building and place sources | Source records include licence, positional accuracy, update frequency and coverage. |
+| CMR-0453 | **Check geometry integrity.** Profile coordinate reference systems, invalid shapes, duplicate features and positional anomalies | A reproducible geometry report quantifies defects and rejected features. |
 | CMR-0454 | **Model spatial relationships.** Define identifiers, topology, grade separation, direction, access and temporal validity | Representative entities and relationships pass schema and topology checks. |
 | CMR-0455 | **Prototype map presentation.** Prototype MapLibre rendering, labels, symbols, layer order and interaction | A bounded prototype renders the sample data at agreed scales and devices. |
 | CMR-0456 | **Build approved pipeline.** If approved, implement the CMR-owned ingestion, validation and tile pipeline | A repeatable non-production pipeline creates versioned outputs from authorised inputs. |
@@ -37,8 +37,8 @@ This file contains 50 detailed tasks across 5 parent milestones. It is part of t
 | ID | Task | Completion evidence |
 |---|---|---|
 | CMR-0461 | **Define geographic extent.** Specify the test area, boundary, scale range, feature classes and excluded geography | A versioned extent and feature-scope file is reviewed. |
-| CMR-0462 | **Audit geographic sources.** Inventory road, boundary, address, building and place sources relevant to | Source records include licence, positional accuracy, update frequency and coverage. |
-| CMR-0463 | **Check geometry integrity.** Profile coordinate reference systems, invalid shapes, duplicate features and positional anomalies in | A reproducible geometry report quantifies defects and rejected features. |
+| CMR-0462 | **Audit geographic sources.** Inventory road, boundary, address, building and place sources | Source records include licence, positional accuracy, update frequency and coverage. |
+| CMR-0463 | **Check geometry integrity.** Profile coordinate reference systems, invalid shapes, duplicate features and positional anomalies | A reproducible geometry report quantifies defects and rejected features. |
 | CMR-0464 | **Model spatial relationships.** Define identifiers, topology, grade separation, direction, access and temporal validity | Representative entities and relationships pass schema and topology checks. |
 | CMR-0465 | **Prototype map presentation.** Prototype MapLibre rendering, labels, symbols, layer order and interaction | A bounded prototype renders the sample data at agreed scales and devices. |
 | CMR-0466 | **Build approved pipeline.** If approved, implement the CMR-owned ingestion, validation and tile pipeline | A repeatable non-production pipeline creates versioned outputs from authorised inputs. |
@@ -52,8 +52,8 @@ This file contains 50 detailed tasks across 5 parent milestones. It is part of t
 | ID | Task | Completion evidence |
 |---|---|---|
 | CMR-0471 | **Define geographic extent.** Specify the test area, boundary, scale range, feature classes and excluded geography | A versioned extent and feature-scope file is reviewed. |
-| CMR-0472 | **Audit geographic sources.** Inventory road, boundary, address, building and place sources relevant to | Source records include licence, positional accuracy, update frequency and coverage. |
-| CMR-0473 | **Check geometry integrity.** Profile coordinate reference systems, invalid shapes, duplicate features and positional anomalies in | A reproducible geometry report quantifies defects and rejected features. |
+| CMR-0472 | **Audit geographic sources.** Inventory road, boundary, address, building and place sources | Source records include licence, positional accuracy, update frequency and coverage. |
+| CMR-0473 | **Check geometry integrity.** Profile coordinate reference systems, invalid shapes, duplicate features and positional anomalies | A reproducible geometry report quantifies defects and rejected features. |
 | CMR-0474 | **Model spatial relationships.** Define identifiers, topology, grade separation, direction, access and temporal validity | Representative entities and relationships pass schema and topology checks. |
 | CMR-0475 | **Prototype map presentation.** Prototype MapLibre rendering, labels, symbols, layer order and interaction | A bounded prototype renders the sample data at agreed scales and devices. |
 | CMR-0476 | **Build approved pipeline.** If approved, implement the CMR-owned ingestion, validation and tile pipeline | A repeatable non-production pipeline creates versioned outputs from authorised inputs. |
@@ -67,7 +67,7 @@ This file contains 50 detailed tasks across 5 parent milestones. It is part of t
 | ID | Task | Completion evidence |
 |---|---|---|
 | CMR-0481 | **Frame the research question.** State the decision that research into must inform and the scope it does not cover. | A research brief defines question, scope and intended decision. |
-| CMR-0482 | **Identify authoritative publishers.** List competent authorities, operators, standards bodies and primary documents relevant to | A source register ranks primary sources and records retrieval dates. |
+| CMR-0482 | **Identify authoritative publishers.** List competent authorities, operators, standards bodies and primary documents | A source register ranks primary sources and records retrieval dates. |
 | CMR-0483 | **Collect source evidence.** Gather permitted public documentation and representative samples | Each evidence item has a publisher, date, URL and relevance note. |
 | CMR-0484 | **Compare requirements.** Compare legal, technical, operational and geographic requirements affecting | A comparison matrix identifies agreement, conflict and missing evidence. |
 | CMR-0485 | **Record uncertainties.** List unresolved questions, unavailable data and assumptions in | Every uncertainty has an impact assessment and next research action. |
