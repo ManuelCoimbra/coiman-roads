@@ -1,10 +1,10 @@
 # CMR Those Old Times Specification
 
-**Status: Concept-stage specification. This document does not authorise implementation.**
+**Status: Approved concept and requirements. This document does not authorise implementation.**
 
 ## 1. Purpose
 
-CMR Those Old Times is the historical road-infrastructure product within Coiman Roads. It lets users explore how roads, routes, bridges, crossings, transport corridors, signage and related infrastructure developed over time.
+CMR Those Old Times is the historical road-infrastructure experience within Coiman Roads. It lets users explore how roads, routes, bridges, crossings, transport corridors, signage and related infrastructure developed over time.
 
 It combines three connected experiences:
 - Historical Wiki articles and structured records.

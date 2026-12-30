@@ -1,6 +1,6 @@
 # CMR Maps Basemaps and Historical Imagery Specification
 
-**Status: Proposed requirements for project-owner review. This document does not authorise implementation, imagery acquisition, provider contact or paid services.**
+**Status: Approved concept and requirements. This document does not authorise implementation, imagery acquisition, provider contact or paid services.**
 
 This document owns selectable map basemaps, satellite imagery, imagery-source governance and the relationship between current map imagery and historical imagery in CMR Those Old Times.
 
