@@ -83,6 +83,40 @@ class ContextPlannerTests(unittest.TestCase):
                 with self.assertRaises(context.ContextPlanError):
                     context.build_context_plan("Research AML", "data-and-research.md", "AML research")
 
+    def test_duplicate_context_paths_are_counted_once(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self._fixture(root)
+            guide = root / "docs/development/task-guides/data-and-research.md"
+            text = guide.read_text(encoding="utf-8").replace(
+                "[Coverage matrix](../../data/matrix.md)",
+                "[Coverage matrix](../../data/matrix.md) and [Matrix copy](../../data/matrix.md)",
+            )
+            guide.write_text(text, encoding="utf-8")
+            with patch.object(context, "ROOT", root):
+                result = context.build_context_plan(
+                    "Research AML", "data-and-research.md",
+                    "AML public amenity category research",
+                )
+            self.assertEqual(result.summary["duplicate_paths_removed"], ["docs/data/matrix.md"])
+            self.assertEqual(result.summary["selected_document_count"], 4)
+
+    def test_route_rejects_links_outside_repository(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self._fixture(root)
+            guide = root / "docs/development/task-guides/data-and-research.md"
+            text = guide.read_text(encoding="utf-8").replace(
+                "../../data/matrix.md", "../../../../outside.md"
+            )
+            guide.write_text(text, encoding="utf-8")
+            with patch.object(context, "ROOT", root):
+                with self.assertRaises(context.ContextPlanError):
+                    context.build_context_plan(
+                        "Research AML", "data-and-research.md",
+                        "AML public amenity category research",
+                    )
+
     def test_missing_required_document_is_reported_as_error(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
