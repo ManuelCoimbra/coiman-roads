@@ -2,7 +2,7 @@
 
 ## 12. Transport networks, public transport and maritime facilities
 
-Research checked on 29 December 2026.
+Research checked on 30 December 2026.
 
 ### 12.1 National road and rail geometry
 
@@ -92,11 +92,11 @@ Research checked on 29 December 2026.
 
 ### 14.3 Libraries and mobile library services
 
-- **DGLAB / Rede Nacional de Bibliotecas Públicas (RNBP):** the official network page reports 494 municipal public libraries across 266 municipalities and 70 mobile libraries. It provides a map and lists in Excel/PDF. The page was updated 29 July 2024, so current totals and individual operating status need a fresh check. https://bibliotecas.dglab.gov.pt/pt/Bibliotecas/Paginas/default.aspx
+- **DGLAB / Rede Nacional de Bibliotecas Públicas (RNBP):** the official RNBP page provides a searchable directory, map and Excel/PDF lists. A current indexed version reports 207 municipal libraries in the network, while a separate DGLAB page updated 29 July 2024 reported 494 municipal public libraries across 266 municipalities and 70 mobile libraries. These figures use different or insufficiently explained counting scopes and must not be combined or treated as a verified current total. Reconcile the downloadable lists, their definitions and their update dates before publishing national counts. https://bibliotecas.dglab.gov.pt/pt/Bibliotecas/Bibliotecas/Paginas/default.aspx and https://bibliotecas.dglab.gov.pt/pt/Bibliotecas/Paginas/default.aspx
 - **RNBP search service:** the government service allows search by name, type, municipality and district and returns location and contact information. Its service page was updated 19 October 2026. https://www.gov.pt/servicos/consultar-a-rede-nacional-de-bibliotecas-publicas
 - **Open statistical data:** DGLAB published RNBP statistical datasets for 2019–2024 on dados.gov.pt in April 2026. These are useful for service context but do not replace geocoded branch and mobile-stop locations. https://bibliotecas.dglab.gov.pt/pt/noticias/Paginas/RNBP-na-Plataforma-Dados-Abertos-Administracao-Publica.aspx
 
-**Assessment:** a national library directory exists and is a strong starting point. Mobile libraries require route, timetable and stop data from the responsible municipality; a static library point does not describe that service.
+**Assessment:** national directory and statistical sources exist, but their counting units and dates need reconciliation. Confirm whether each downloadable list includes coordinates, individual branches, mobile-library vehicles, stops, routes and schedules. The existence of a mobile-library service does not establish a current stop or timetable.
 
 ### 14.4 Museums and cultural venues
 
@@ -118,18 +118,27 @@ Research checked on 29 December 2026.
 ### 14.6 Police, courts and justice facilities
 
 - **PSP public-facing units:** the official “Onde estamos” directory provides unit names, addresses, postcodes, localities and contact details, with district filtering. It includes a mixture of public-facing stations and administrative/specialist units. CMR should include only facilities intended for public access or necessary public contact, not operationally sensitive units or tactical details. https://www.psp.pt/Pages/onde-estamos.aspx?lang=en
+- **GNR territorial units:** the official GNR address directory lists commands, detachments and territorial posts, including unit names and addresses. It is a useful national discovery source, but the reviewed page does not establish a bulk export, API, open licence or a stable geospatial dataset. Confirm which listed units provide public-facing services and exclude closed or operationally sensitive locations. https://www.gnr.pt/MVC_GNR/UnEnderecos
+- **Fire-brigade organisations:** ANEPC publishes public directories and lists of fire-brigade associations/corps. The 2025 National Operational Directive also contains a corps-of-firefighters table, but it is an operational planning document rather than a reusable geospatial register. These sources can support entity discovery and cross-checking, not a claim of current station coordinates or crew availability. https://prociv.gov.pt/pt/bombeiros/associacoes-humanitarias/estatutos/ and https://prociv.gov.pt/media/d3rjmgs3/don_02_2025.pdf
 - **Justice equipment map:** the Ministry of Justice's DGPJ map provides location discovery for courts, arbitration centres, prisons, justices of the peace, forensic medicine facilities and registry/notary services. It says location/contact information is updated regularly. Public visibility does not establish an open bulk-reuse licence. https://justicanomapa.justica.gov.pt/
-- A national, current, openly licensed point register for GNR posts, fire stations and ambulance bases was not established in this research pass. Official directories and local authority sources need to be cross-checked, with sensitive operational sites excluded.
+- **Ambulance and INEM bases:** no current, openly licensed national point register of ambulance bases or deployable emergency medical resources was confirmed. A facility, ambulance station, contracted provider and temporary operational deployment are different entities. Do not infer ambulance availability from a hospital or fire-station point.
 
-**Assessment:** official public directories exist for PSP and justice services. A documented public API, bulk export and reuse licence remain to be confirmed. Emergency response facility mapping remains a separate controlled workstream.
+**Assessment:** PSP, GNR, ANEPC and justice directories improve national facility discovery. Their publication does not establish a common data schema, geospatial completeness, open reuse rights or current operational status. INEM base coverage remains unresolved. Treat public-facing facility mapping separately from operational response data.
+
+### Additional national sports-facility source
+
+- **Sistema Nacional de Informação Desportiva / Carta Desportiva Nacional (SNID/CDN):** the public portal describes nationwide information on sports facilities and natural recreation/sports spaces, including descriptions, mapped locations, condition, activities and opening hours. It is a strong national discovery and validation source. The public portal description does not establish an open-data licence, bulk export, documented API, caching rights or redistribution permission. Treat it as discovery only until the actual data-access and reuse conditions are verified. https://www.snid.pt/sobre-o-portal
+
+**Assessment:** SNID materially improves the source landscape for sports and natural recreation facilities. Its national public-facing coverage claim is not equivalent to an independently validated, openly reusable geospatial dataset.
 
 ### 14.7 Updated readiness decisions
 
-- **Promising and technically accessible:** DGLAB RNBP directory and lists; Turismo de Portugal walking/cycling GIS service; Lisbon CC0 public-toilet, water-point and museum datasets; PSP public directory; Justice equipment map.
+- **National discovery sources, reuse/access still to verify:** DGLAB RNBP directory and lists; SNID/CDN sports-facility portal; GNR territorial-unit directory; ANEPC fire-brigade directories; Turismo de Portugal walking/cycling GIS service; PSP public directory; Justice equipment map.
+- **Open-data route identified:** ANACOM GEO.ANACOM fixed, mobile and satellite coverage datasets published on dados.gov.pt in July 2026. ANACOM states that geographic coverage information is updated quarterly; the 14 December 2026 update covers Q3 2026. Verify each dataset's licence, resolution, schema and actual service terms before reuse. This is network coverage, not a public Wi-Fi hotspot register. https://anacom.pt/render.jsp?contentId=1852442 and https://anacom.pt/render.jsp?contentId=1864439
 - **Public disclosure or commercial route, not open data:** CTT postal establishment and mailbox data; CTT geospatial address services.
 - **Local discovery only pending terms or validation:** Coimbra public-space facilities; Lisbon ArcGIS street-equipment service; municipal route and amenity datasets.
-- **Do not assume operational status:** mobile libraries, walking/cycling trails, toilets, drinking fountains, museums, police units and public buildings.
-- **Still unresolved:** nationwide open data for postal points, public toilets, drinking fountains, libraries including mobile stops, museums and cultural venues, sports/recreation facilities, GNR/fire/ambulance facilities and public Wi-Fi.
+- **Do not assume operational status:** mobile libraries, walking/cycling trails, toilets, drinking fountains, museums, police units, fire-brigade facilities and public buildings.
+- **Still unresolved:** reusable national postal points, public toilets, drinking fountains, mobile-library stops and schedules, museums and cultural venues, public Wi-Fi hotspots, current INEM/ambulance bases and independently verified national amenity coverage.
 
 ### 14.8 Next verification tasks
 
@@ -139,8 +148,11 @@ Research checked on 29 December 2026.
 4. Test the Lisbon CC0 toilets, water-points and museum datasets. Record feature IDs, source timestamps, opening/access status and accessibility attributes. Do not equate water-point presence with potable water.
 5. Resolve Coimbra's public-space dataset licence before reuse and inspect its data age.
 6. Determine whether PSP and Justice map records can be exported or queried in a permitted machine-readable format. Restrict CMR records to public-facing services.
-7. Identify authoritative GNR, fire-brigade and INEM facility directories, with an explicit public-disclosure review.
-8. Build a reusable municipal amenity checklist covering toilets, fountains, benches, shelters, playgrounds, lighting, public Wi-Fi, recycling points, kiosks and public buildings.
+7. Reconcile the current RNBP directory and downloadable lists, resolve the conflicting library counts, and establish whether branch coordinates and mobile-library stops/routes are included.
+8. Inspect SNID/CDN for export/API options, dataset-level licence, update cadence, geographic coverage and sports-facility attributes. Do not treat portal visibility as reuse permission.
+9. Inspect ANACOM's GEO.ANACOM open datasets and OGC services, record the exact resource licences, resolution, schema and Q3 2026 reference period, and distinguish coverage surfaces from public Wi-Fi access points.
+10. Cross-check GNR and ANEPC public directories against current municipality and operator sources. Determine whether INEM can provide a public-facing facility register without exposing operational deployment data.
+11. Build a reusable municipal amenity checklist covering toilets, fountains, benches, shelters, playgrounds, lighting, public Wi-Fi, recycling points, kiosks and public buildings.
 
 
 
