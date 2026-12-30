@@ -9,6 +9,7 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 import cmr_audit
+import cmr_audit.profiles as profiles
 
 class SharedAuditCoreTests(unittest.TestCase):
     def test_aml_profile_preserves_198_pair_scope(self):
@@ -37,7 +38,7 @@ class SharedAuditCoreTests(unittest.TestCase):
         }
         with tempfile.TemporaryDirectory() as tmp:
             Path(tmp, "test.json").write_text(json.dumps(profile), encoding="utf-8")
-            with patch.object(cmr_audit, "PROFILE_DIR", Path(tmp)):
+            with patch.object(profiles, "PROFILE_DIR", Path(tmp)):
                 loaded = cmr_audit.profile_for_register(data)
                 self.assertEqual(cmr_audit.validate(data, loaded), ([], []))
                 self.assertEqual(cmr_audit.gaps(data, loaded), [("North", "parks"), ("South", "parks")])
