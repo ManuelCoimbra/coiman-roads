@@ -71,3 +71,51 @@ Following catalogue `Transferir` links for Lisboa public toilets, playgrounds, e
 3. For the Lisboa water-elements layer, identify the exact typology values through published schema documentation or metadata-only layer descriptions. Do not infer potability.
 4. For trees and ecopoints, document the 28 December 2026 service edit timestamps as service metadata only. Establish whether the publisher exposes feature survey or maintenance dates.
 5. Keep every dataset at metadata-review stage until rights, exact resource access, schema, CRS, feature freshness and completeness are separately supported.
+
+## Priority 2: Cascais and Oeiras
+
+### Cascais defibrillators
+
+The [Desfibrilhador dataset](https://dadosabertos.cascais.pt/pt_BR/dataset/geocascais-desfibrilhador) declares WGS84 / EPSG:4326 and Creative Commons Attribution. Its linked Open Definition CC-BY entry identifies CC BY 4.0 for data. The [GeoJSON resource metadata](https://dadosabertos.cascais.pt/pt_BR/dataset/geocascais-desfibrilhador/resource/073e2257-3bb8-4065-a503-a901dff66295) reports:
+- Resource ID `073e2257-3bb8-4065-a503-a901dff66295`.
+- Data and metadata last updated 30 December 2026.
+- Created 9 March 2026; GeoJSON size 20.8 KiB.
+- Resource state active, datastore inactive, views available.
+
+**Assessment:** rights Partial because dataset-specific attribution wording remains unclear; resource metadata Partial; feature survey date, completeness and current operational state Unknown. Keep the municipal distinction between installed devices, awaiting licensing and planned devices. The resource timestamp does not establish when each device was verified.
+
+### Cascais sports facilities
+
+The [Equipamentos Desportivos dataset](https://dadosabertos.cascais.pt/pt_BR/dataset/geocascais-equipamentodesportivo) declares WGS84 / EPSG:4326 and Creative Commons Attribution. Its linked Open Definition CC-BY entry identifies CC BY 4.0 for data. The [GeoJSON resource metadata](https://dadosabertos.cascais.pt/pt_BR/dataset/geocascais-equipamentodesportivo/resource/de595b77-b9b3-45d7-abd5-cf1a0ab98439) reports:
+- Resource ID `de595b77-b9b3-45d7-abd5-cf1a0ab98439`.
+- Data and metadata last updated 23 December 2026.
+- Created 9 March 2026; GeoJSON size 184 KiB.
+- Resource state active, datastore inactive, views available.
+
+**Assessment:** rights Partial pending dataset-specific attribution; resource metadata Partial; feature survey date, schema-level facility classification, public access and completeness remain Unknown. Sports facilities are not a playground inventory. The resource timestamp is not a feature survey date.
+
+### Cascais health facilities
+
+The [Equipamentos Saúde dataset](https://dadosabertos.cascais.pt/pt_BR/dataset/geocascais-equipamentosaude) declares WGS84 / EPSG:4326 and Creative Commons Attribution. Its linked Open Definition CC-BY entry identifies CC BY 4.0 for data. The [GeoJSON resource metadata](https://dadosabertos.cascais.pt/pt_BR/dataset/geocascais-equipamentosaude/resource/1f32f448-7ea4-4d16-a64b-9e4eb4fffa12) reports:
+- Resource ID `1f32f448-7ea4-4d16-a64b-9e4eb4fffa12`.
+- Data and metadata last updated 30 December 2026.
+- Created 9 March 2026; GeoJSON size 17.2 KiB.
+- Resource state active, datastore inactive, views available.
+
+**Assessment:** rights Partial pending dataset-specific attribution; resource metadata Partial; provider ownership, feature survey date, completeness and current operation remain Unknown. Preserve public/private provider distinctions. The resource timestamp is not a feature survey date.
+
+All three Cascais resource pages have the same pattern: an active resource record with a recent update timestamp, an inactive datastore and a preview. This does not prove that the linked file is complete, current at feature level or suitable for ingestion. No resource was downloaded.
+
+### Oeiras catalogue-only records
+
+The following Oeiras records declare CC BY 4.0, but their catalogue pages report no resource distributions, temporal coverage or update frequency:
+
+| Dataset | Catalogue update | Metadata quality | Remaining limitation |
+|---|---:|---:|---|
+| [Equipamentos de Utilização Coletiva: Espaços Verdes e Recreio](https://dados.gov.pt/pt/datasets/equipamentos-de-utilizacao-coletiva-espacos-verdes-e-recreio) | 29 July 2026 | 56% | No direct resource distribution or temporal coverage. Broad categories include parks, gardens, recreation and play assets. |
+| [Equipamentos de Jogo e Recreio](https://dados.gov.pt/pt/datasets/equipamentos-jogo-recreio) | 29 July 2026 | 44% | Description, resource distribution, temporal coverage and update frequency are missing. |
+| [Equipamentos de Utilização Coletiva: Saúde](https://dados.gov.pt/pt/datasets/equipamentos-utilizacao-colectiva-saude) | 29 July 2026 | 56% | Resource distribution, temporal coverage and update frequency are missing. Categories include hospital care, primary care, pharmacies and other facilities; ownership is not established by the catalogue. |
+| [Espaços Verdes: Parques e Jardins](https://dados.gov.pt/pt/datasets/espacos-verdes-parques-e-jardins) | 19 October 2026 | 56% | No resource distribution, temporal coverage or update frequency. Description cites the PDM 2015 green-structure plan and additional boundaries based on current orthophotos and topographic cartography from 2016, homologated in 2018. This is park/garden polygon evidence, not an individual tree inventory. |
+
+**Assessment:** declared CC BY 4.0 licences are useful rights evidence, but missing resource distributions prevent exact-resource verification. Catalogue update dates and cartographic source dates do not establish feature freshness. Keep these records at discovery or metadata-review stage. Do not treat catalogue downloads, views or record counts as proof that a reusable file exists.
+
