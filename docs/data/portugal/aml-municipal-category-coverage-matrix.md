@@ -25,29 +25,27 @@ A cell can contain more than one code where evidence types differ. An asterisk m
 | Municipality | Toilets | Water points | Waste / recycling | Public Wi-Fi | Benches / shelters | Play / recreation | Public services | Trees / green | Pedestrian | Parking / mobility | Emergency / safety |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Alcochete | P | — | P | — | P | P | P | P | P | H | — |
-| Almada | P | — | R | H | P | — | P | S | P | R/H | — |
+| Almada | P | — | R | H | P | P | P | S | P | R/H | — |
 | Amadora | P | — | P | P | P | P | P | P | P | H | — |
 | Barreiro | H | — | P | P | P | P | P | P | P | H | — |
-| Cascais | P | R | P | P | R* | R* | R | P | P | R/H | R/P |
-| Lisboa | R | R* | R | P | R | — | — | R | P | R/H | R/P/H |
-| Loures | P* | P | P | H | S | S | S | S | P | H | S |
-| Mafra | P | — | P | H | P | — | P | H | P | H | — |
-| Moita | P | — | P/H | H | P | — | H | H | P | H | — |
-| Montijo | H | — | P | — | P | S | P | S | P | S/H | — |
+| Cascais | P | R | P | P | P | R* | R | P | P | R/H | R/P |
+| Lisboa | R | R* | R | P | P | R | — | R | P | R/H | R/P/H |
+| Loures | P* | P | P | H | P | S | S | S | P | H | S |
+| Mafra | P | — | P | H | P | P | P | H | P | H | — |
+| Moita | P | — | P/H | H | P | P | H | H | P | H | — |
+| Montijo | H | — | P | — | P | P | P | S | P | S/H | — |
 | Odivelas | P | P | P | H | P | P | S | S | P | S/H | — |
-| Oeiras | P | — | R | — | R | R | R | R | P | R/H | P/H |
-| Palmela | P | H | P | H | S | — | P | P | P | S/H | — |
-| Seixal | P | P* | S | P | S | S | S | P/H | P | H | — |
-| Sesimbra | P | — | P | H | P | — | H | — | P | H | H |
+| Oeiras | P | — | R | — | H | R | R | R | P | R/H | P/H |
+| Palmela | P | H | P | H | P | S | P | P | P | S/H | — |
+| Seixal | P | P* | S | P | P | S | S | P/H | P | H | — |
+| Sesimbra | P | — | P | H | P | P | H | — | P | H | H |
 | Setúbal | P | P | P | H | P | P | P | H | P | H | — |
-| Sintra | P | H | P | — | P | — | — | S | P | S/H | — |
-| Vila Franca de Xira | H | P | P/H | P | H | H | — | S | P | H | — |
+| Sintra | P | H | P | — | P | P | — | S | P | S/H | — |
+| Vila Franca de Xira | H | P | P/H | P | P | H | — | S | P | H | — |
 
 ### Qualifications
 
 - **Trees and green infrastructure:** see the [AML Trees and Green Infrastructure Category Audit](aml-trees-green-infrastructure-category-audit.md). Lisboa and Oeiras have exact dataset records; municipal GIS/service leads exist in Almada, Loures, Montijo, Odivelas, Sintra and Vila Franca de Xira. Other municipalities have official programme, park, planning or historical evidence. Sesimbra remains unassessed. Dataset rights, feature freshness and public access vary by source.
-
-- **Play and recreation:** see the [AML Play and Recreation Category Audit](aml-play-recreation-category-audit.md). Exact catalogue records were identified for Lisboa, Cascais and Oeiras; municipal GIS/service leads exist in Loures, Palmela and Seixal. Vila Franca de Xira has an internal-inventory lead. Other municipalities are supported mainly by named-site directories, project records or historical evidence. None of these records establishes a complete regional inventory or current facility condition.
 
 - **Public toilets:** see the [AML Public Toilets Category Audit](aml-public-toilets-category-audit.md) for municipality-by-municipality source evidence, dates and limitations.
 - **Parking and mobility infrastructure:** see the [AML Parking and Mobility Infrastructure Category Audit](aml-parking-and-mobility-infrastructure-category-audit.md). TML's 2026 tender plans 57 secure bicycle lockers across all 18 municipalities; these are planned quantities, not confirmed operational assets. Exact municipal datasets are identified for Cascais, Lisboa and Oeiras, with further GIS discovery leads in Almada, Montijo, Odivelas and Palmela.
