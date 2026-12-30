@@ -116,6 +116,16 @@ The municipal metadata catalogue is linked from the official Oeiras Interativa p
 
 A 2018 technical presentation describes an earlier Oeiras geographic information architecture using GeoServer, GeoNetwork, PostgreSQL/PostGIS, WMS and WFS. It also distinguishes internet-facing services from intranet-only modules. This is historical architecture evidence, not proof of the current production stack or present public accessibility. Do not assume that a layer visible to municipal staff is publicly accessible.
 
+#### Direct portal and endpoint verification attempt
+
+The current Oeiras Interativa domain is `oeirasinterativa.oeiras.pt`. Publicly indexed files confirm that the portal hosts resources under dataset and resource identifiers, with downloadable files under its `/dadosabertos/dataset/{dataset-id}/resource/{resource-id}/download/{filename}` path. The indexed examples found during this audit were PDF documents, not the roadworks or cycling vector resources. This establishes a current portal file-hosting pattern, but does not establish a feature-service endpoint or a downloadable vector resource for the target datasets.
+
+The public ECOXXI platform description confirms the current three-part structure (GeoPortal, Dados Abertos and Metadados), API/web-service interoperability and 76 WFS services reported for 2025. However, the public description does not identify the individual service URLs or feature types. The national open-data records for Obras Municipais and Rede Viária: Ciclovias currently show no populated resource distributions, temporal coverage or update frequency in their metadata-quality summaries. A third-party publisher index lists WFS and GeoJSON formats, but does not expose a verified current endpoint in the indexed record.
+
+The current municipal portal and its linked application could not be inspected sufficiently through the available public page retrieval to confirm the exact live catalogue API, WFS GetCapabilities URL, layer names or resource download URLs. The older GeoNetwork/CSW endpoint remains a historical discovery lead, not a confirmed current endpoint.
+
+**Result of this stage:** no exact machine-readable endpoint has been verified for roadworks or cycling infrastructure. The next valid step is a manual inspection of the public Oeiras Interativa metadata and service links in a normal browser, recording the exact metadata record identifier, service URL, GetCapabilities response, layer name, CRS, output formats and access terms. This remains metadata inspection only. Do not query or download feature records, automate harvesting, cache or import data until separately authorised.
+
 #### What the available format evidence proves
 
 The publisher catalogue index lists WFS and/or GeoJSON distributions for the selected roadworks, cycling, railway, parking, taxi, health, civil-protection, tree and public-space datasets. This confirms declared distribution formats in the catalogue mirror. It does not expose a verified current service URL, feature type name, schema, CRS, service version, pagination behaviour or query limit for each resource.
