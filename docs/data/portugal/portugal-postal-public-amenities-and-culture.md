@@ -77,6 +77,8 @@ Research checked on 30 December 2026.
 
 ### 14.8 Next verification tasks
 
+**Approval boundary:** The actions below are research proposals, not authorisations. Dataset downloads, feature queries, local storage, transformations and provider contact require separate, explicit project-owner approval for the exact scope before they begin. Use metadata-only checks until that approval exists.
+
 1. Inspect CTT's current public letter-box search/listing and determine whether a complete downloadable dataset is available under explicit reuse terms. If not, prepare a narrow request for a machine-readable feed and reuse conditions.
 2. Obtain the current DGLAB RNBP Excel lists, compare their coverage with the 494-library/70-mobile-library summary, and identify whether coordinates and mobile routes/stops are supplied.
 3. Inspect the SIGTUR walking/cycling layers, fields, coverage and metadata; compare with EuroVelo and municipal/regionally maintained route registers.
