@@ -23,8 +23,48 @@
   ],
   "categories": [
     {
+      "id": "toilets",
+      "name": "Public toilets"
+    },
+    {
+      "id": "water_points",
+      "name": "Drinking-water points"
+    },
+    {
+      "id": "waste_recycling",
+      "name": "Waste and recycling"
+    },
+    {
+      "id": "public_wifi",
+      "name": "Public Wi-Fi"
+    },
+    {
+      "id": "benches_shelters",
+      "name": "Benches and shelters"
+    },
+    {
+      "id": "pedestrian_accessibility",
+      "name": "Pedestrian accessibility"
+    },
+    {
+      "id": "parking_mobility",
+      "name": "Parking and mobility"
+    },
+    {
+      "id": "emergency_safety",
+      "name": "Emergency and safety"
+    },
+    {
       "id": "trees_green",
       "name": "Trees and green infrastructure"
+    },
+    {
+      "id": "play_recreation",
+      "name": "Play and recreation"
+    },
+    {
+      "id": "public_services",
+      "name": "Public services"
     }
   ],
   "profile_id": "aml",
@@ -346,25 +386,6 @@
       "limitations": "Municipal article says the full inventory began in August 2025 and was expected to finish by end of H1 2026. Completion and public release were not confirmed in the reviewed source."
     },
     {
-      "id": "sesimbra-category-search",
-      "title": "Municipal category source discovery",
-      "publisher": "Câmara Municipal de Sesimbra",
-      "url": "https://www.sesimbra.pt/",
-      "municipalities": [
-        "Sesimbra"
-      ],
-      "categories": [
-        "trees_green"
-      ],
-      "source_type": "document",
-      "checked_on": "2026-12-30",
-      "licence": {
-        "status": "unknown"
-      },
-      "operational_status": "unknown",
-      "limitations": "No sufficiently specific tree inventory, green-space layer or category source was verified in this review. This is a discovery gap, not evidence of absence."
-    },
-    {
       "id": "setubal-tree-inventory",
       "title": "Património arbóreo com georreferenciação",
       "publisher": "Município de Setúbal",
@@ -602,9 +623,7 @@
       "evidence": [
         "-"
       ],
-      "source_ids": [
-        "sesimbra-category-search"
-      ],
+      "source_ids": [],
       "reviewed_on": "2026-12-30",
       "search_scope": "No category-specific source verified; discovery remains outstanding and absence is not inferred."
     },
