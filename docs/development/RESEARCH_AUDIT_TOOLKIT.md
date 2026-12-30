@@ -4,7 +4,7 @@
 
 This toolkit standardises structured source recording and repeatable checks for AML category research. It complements manual source investigation and the Markdown quality checker. It does not automate discovery or certify evidence.
 
-All scripts use Python's standard library. No third-party package is required.
+The shared engine and CLI use Python's standard library. No third-party package is required. The AML scope is held in the versioned profile at [aml.json](../../config/audit/profiles/aml.json).
 
 ## Register
 
@@ -32,12 +32,17 @@ A missing assessment means Not assessed. It must never be converted automaticall
 Run from the repository root:
 
 ```bash
+python -m cmr_audit --help
+python -m cmr_audit research validate --profile aml --register data/research/aml-register.template.json --format json
+python -m cmr_audit research coverage --profile aml --register data/research/aml-register.template.json
 python scripts/validate_sources.py --register data/research/aml-register.template.json
 python scripts/check_coverage.py --register data/research/aml-register.template.json
 python scripts/generate_matrix.py --register data/research/aml-register.template.json --output /tmp/aml-matrix-draft.md
 python scripts/generate_audit_report.py --register data/research/aml-register.template.json --output /tmp/aml-audit-report.md
 python -m unittest discover -s tests -p "test_research_audit.py" -v
 ```
+
+The shared command supports stable JSON output with `--format json` and concise human-readable output by default. The four legacy wrapper scripts remain supported and retain their existing arguments and output behaviour during migration.
 
 The template intentionally contains no evidence. Coverage reports all 198 municipality/category pairs as unassessed. Existing narrative audits are not silently converted into structured records. Populate a working register only after extracting and checking each source and assessment.
 
@@ -55,4 +60,4 @@ A passing validation means the register is structurally consistent, not that its
 
 ## Maintenance
 
-Update the canonical municipality/category constants and template together. Add tests for each new validation rule. Keep scripts/check_docs.py as the Markdown integrity checker; this toolkit validates research records and category coverage separately.
+Update the versioned region profile and its register template together. Add tests for each new validation rule. The shared engine reads administrative units, category IDs and legacy field mappings from the selected profile. New profiles can use generic `administrative_units` and `administrative_unit` fields without editing engine code. Keep scripts/check_docs.py as the Markdown integrity checker; this toolkit validates research records and category coverage separately.
