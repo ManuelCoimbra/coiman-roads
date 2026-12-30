@@ -14,10 +14,10 @@ from .models import AuditResult, Finding
 
 ROOT = Path(__file__).resolve().parent.parent
 OWNERSHIP_FILE = ROOT / "config" / "audit" / "documentation-ownership.json"
-LINK = re.compile(r"!?\\[[^\\]]*\\]\\((<[^>]+>|[^)]+)\\)")
-FENCE = re.compile(r"^\\s*(\x60{3,}|~~~+)")
-VALUE = re.compile(r"(?<![A-Za-z])\\d+(?:[,.]\\d+)?\\s*(?:%|GB|MB|TB|KB|hours?|days?|weeks?|months?|years?|px|characters?|files?|tests?)?", re.I)
-NORMATIVE = re.compile(r"\\b(must|shall|required|only|never|always|minimum|maximum|at least|no more than|exactly|limit|budget|keep)\\b", re.I)
+LINK = re.compile(r"!?\[[^\]]*\]\((<[^>]+>|[^)]+)\)")
+FENCE = re.compile(r"^\s*(\x60{3,}|~~~+)")
+VALUE = re.compile(r"(?<![A-Za-z])\d+(?:[,.]\d+)?\s*(?:%|GB|MB|TB|KB|hours?|days?|weeks?|months?|years?|px|characters?|files?|tests?)?", re.I)
+NORMATIVE = re.compile(r"\b(must|shall|required|only|never|always|minimum|maximum|at least|no more than|exactly|limit|budget|keep)\b", re.I)
 
 
 def _finding(code: str, severity: str, message: str, location: str, identity: str) -> Finding:
@@ -114,13 +114,13 @@ def check_conflict_candidates() -> AuditResult:
                 continue
             if in_fence or len(line.strip()) < 55 or not NORMATIVE.search(line):
                 continue
-            if re.search(r"CMR-\\d{4}", line):
+            if re.search(r"CMR-\d{4}", line):
                 continue
             values = VALUE.findall(line)
             if not values:
                 continue
             normalised = VALUE.sub("<value>", line.lower())
-            normalised = re.sub(r"[*_>#|\\[\\]()]|\\s+", " ", normalised).strip()
+            normalised = re.sub(r"[*_>#|\[\]()]|\s+", " ", normalised).strip()
             if len(normalised.split()) < 8:
                 continue
             value_key = " | ".join(value.strip().lower() for value in values)
@@ -156,7 +156,7 @@ def check_markdown(base: str | None = None, changed_only: bool = False) -> tuple
         command.append("--all")
     result = subprocess.run(command, cwd=ROOT, capture_output=True, text=True, check=False)
     findings: list[Finding] = []
-    annotation = re.compile(r"^::(error|warning) file=([^,]+),line=(\\d+)::(.*)$")
+    annotation = re.compile(r"^::(error|warning) file=([^,]+),line=(\d+)::(.*)$")
     for line in result.stdout.splitlines():
         match = annotation.match(line)
         if not match:
@@ -166,10 +166,10 @@ def check_markdown(base: str | None = None, changed_only: bool = False) -> tuple
         findings.append(_finding(code, severity, message, f"{path}:{line_no}", f"{path}:{line_no}:{message}"))
     summary = {}
     for key, pattern in {
-        "markdown_files_checked": r"Markdown files checked: (\\d+)",
-        "task_definitions_found": r"Task definitions found: (\\d+)",
-        "errors": r"Errors: (\\d+)",
-        "warnings": r"Warnings: (\\d+)",
+        "markdown_files_checked": r"Markdown files checked: (\d+)",
+        "task_definitions_found": r"Task definitions found: (\d+)",
+        "errors": r"Errors: (\d+)",
+        "warnings": r"Warnings: (\d+)",
     }.items():
         match = re.search(pattern, result.stdout)
         if match:
