@@ -99,6 +99,66 @@ This establishes a documented municipal operational workflow, not a guaranteed p
 
 Until those checks pass, treat this dataset as a high-priority source candidate, not an operational routing feed. Navigation must never infer that a road is open merely because no restriction feature is returned.
 
+### 2.2.4 Technical metadata and service-access audit
+
+#### Municipal geographic infrastructure
+
+The official [Oeiras Interativa platform description](https://ecoxxi.abaae.pt/boa-pratica/plataforma-oeiras-interativa/) describes three distinct public-facing components:
+- GeoPortal for map consultation.
+- Open Data for dataset downloads.
+- Metadata for dataset descriptions.
+
+The same 2025 platform report describes API and web-service interoperability, 241 open datasets, 954 published files, 76 interoperable WFS services and 1,813 georeferenced infrastructures. These are platform-level figures, not a resource-level guarantee that any specific dataset has a public WFS endpoint or downloadable data.
+
+A third-party publisher index, using a 28 November 2026 catalogue snapshot, reports 181 Oeiras datasets and 674 files, including 83 WFS and 73 GeoJSON distributions. It lists only 100 dataset records in its visible sample. Its figures differ from the 2025 platform report because the sources have different dates and counting scopes. Do not combine them into one platform metric or treat the difference as a decline or increase.
+
+The municipal metadata catalogue is linked from the official Oeiras Interativa platform. A third-party registry identifies a GeoNetwork service on the older `oeiras30mais.municipia.pt` domain, with search, CSW 2.0.2, OAI-PMH and OpenSearch endpoints. The registry labels that service active, but does not establish that it is the current production catalogue endpoint. The current Oeiras Interativa GeoNetwork API base, public service capabilities and catalogue record identifiers have not been independently confirmed in this audit. Treat the older endpoints as discovery leads only.
+
+A 2018 technical presentation describes an earlier Oeiras geographic information architecture using GeoServer, GeoNetwork, PostgreSQL/PostGIS, WMS and WFS. It also distinguishes internet-facing services from intranet-only modules. This is historical architecture evidence, not proof of the current production stack or present public accessibility. Do not assume that a layer visible to municipal staff is publicly accessible.
+
+#### What the available format evidence proves
+
+The publisher catalogue index lists WFS and/or GeoJSON distributions for the selected roadworks, cycling, railway, parking, taxi, health, civil-protection, tree and public-space datasets. This confirms declared distribution formats in the catalogue mirror. It does not expose a verified current service URL, feature type name, schema, CRS, service version, pagination behaviour or query limit for each resource.
+
+For CMR, distinguish:
+- **WMS/WMTS:** map-image visualisation services. Useful for visual context, not a substitute for feature-level data.
+- **WFS:** feature access and, where enabled, vector-data download. Verify supported versions, operations, output formats, paging and filters.
+- **GeoJSON distribution:** a file or service distribution whose URL, date, schema and completeness must be inspected individually.
+- **GeoPortal viewer:** evidence that a layer can be viewed by a user, not proof of an open download or public API.
+
+The SNIG guidance explains the distinction between visualisation services and download services, and recommends checking the dataset metadata for access and usage conditions. Apply that distinction before classifying a municipal resource as machine-readable or reusable.
+
+#### Dataset-by-dataset technical status
+
+| Dataset | Declared distribution evidence | What is verified now | What remains unverified |
+|---|---|---|---|
+| Obras Municipais | GeoJSON and WFS listed by publisher catalogue index | National record describes georeferenced ongoing, past and upcoming works; says information is made available in the GeoPortal and restrictions are reported to Waze; CC BY 4.0 record label | Current service URL, feature type, schema, CRS, active/closed status model, validity timestamps, update latency, query limits and licence scope of the actual service payload |
+| Rede Viária: Ciclovias | GeoJSON and WFS listed | National record describes existing and planned cycling routes/spaces; CC BY 4.0 record label | Geometry date, route topology, directionality, surface, access restrictions, construction status field, CRS, endpoint and update cadence |
+| Mobilidade: Estações da CP | WFS and GeoJSON listed | Catalogue record describes CP station locations on the Cascais and Sintra lines; CC BY 4.0 record label | Current coordinates, station identifiers, entrances, accessibility, service links, CRS, endpoint and update cadence |
+| Mobilidade: Parquímetros | WFS and GeoJSON listed | National record describes parking meters and tariffs; CC BY 4.0 record label | Tariff tables, tariff validity dates, payment methods, operating periods, zone identifiers, enforcement conditions, endpoint and update cadence |
+| Mobilidade: Praça de Táxis | GeoJSON and WFS listed | Dataset title and catalogue description identify taxi ranks; CC BY 4.0 record label | Rank coordinates, capacity, shelter attributes, operating status, feature dates, endpoint and update cadence |
+| Public safety and civil-protection facilities | GeoJSON and WFS listed | Catalogue mirror lists distributions; individual licence must be checked on the current record | Exact facility categories, sensitive-feature exclusions, public-display restrictions, schema, endpoint, operational status and resource-level licence |
+
+The national portal records for roadworks, cycling infrastructure and parking meters show metadata completeness scores of 56%, 44% and 44% respectively. Their metadata pages explicitly identify missing resource links, temporal coverage and update frequency. The catalogue's 29 July 2026 record-update date must not be interpreted as the date of the underlying features.
+
+#### Navigation-specific roadworks gate
+
+The roadworks dataset remains the highest-value candidate, but it is not ready for live routing. Before any integration proposal can pass technical review, the resource must provide or document:
+1. A stable, publicly accessible endpoint and service terms.
+2. A defined feature schema and geometry type.
+3. A documented CRS and coordinate-axis behaviour.
+4. Stable feature identifiers and a clear road-segment or affected-area relationship.
+5. Restriction type, affected direction, start time, expected end time and current status where available.
+6. Source timestamp, publication timestamp and update cadence or latency evidence.
+7. Distinction between planned, active, suspended, completed and cancelled works.
+8. Pagination, maximum record count, filtering, rate limits and availability expectations.
+9. Behaviour for expired, withdrawn, missing or contradictory records.
+10. A licence and attribution statement that applies to the actual downloadable/service data, including any embedded third-party material.
+
+The Waze reporting workflow is corroborating evidence that the municipality operationally distributes some restrictions to a third party. It does not prove that the same feed is available to CMR, that Waze receives every GeoPortal record, or that Waze's own data can be reused by CMR.
+
+**Current classification:** resource formats are catalogue-declared; exact endpoints and machine-readable service behaviour are not yet verified. No resource is approved for ingestion or live routing on this evidence alone.
+
 ### 2.3 Suitability
 
 - **Wiki:** strong candidate for named facilities, green spaces, parks, public works and local context after record-level validation.
