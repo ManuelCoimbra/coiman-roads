@@ -32,6 +32,17 @@
         "service_data_edit_date": null,
         "feature_survey_date": null
       }
+    },
+    {
+      "record_id": "geocortex-layer-lisboa-playgrounds",
+      "record_type": "service_layer",
+      "source_ref": "urn:cmr:synthetic:geocortex-layer:lisboa-playgrounds",
+      "metadata": {
+        "crs": "unknown",
+        "geometry_type": "Point",
+        "service_data_edit_date": null,
+        "feature_survey_date": null
+      }
     }
   ],
   "features": [
