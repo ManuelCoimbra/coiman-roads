@@ -23,10 +23,10 @@ All detailed tasks inherit the target window, workstream and expected outcome fr
 Parent target windows are estimates, not commitments. The parent schedule may be revised through an owner-reviewed roadmap update. Preserve all original task identifiers when tasks are moved, split, repeated or withdrawn.
 
 ## 2027–2028
-- [2027 first half](planning/milestones/2027-H1.md)
-- [2027 second half](planning/milestones/2027-H2.md)
-- [2028 first half](planning/milestones/2028-H1.md)
-- [2028 second half](planning/milestones/2028-H2.md)
+- [2027 Jan–Apr](planning/milestones/2027-Jan-Apr.md)
+- [2027 Apr–Sep](planning/milestones/2027-Apr-Sep.md)
+- [2027 Q3–Q4](planning/milestones/2027-Q3-Q4.md)
+- [2028 Q1–Q2](planning/milestones/2028-Q1-Q2.md)
 
 ## Later periods
 - [2028–2029](planning/milestones/2028-2029.md)
