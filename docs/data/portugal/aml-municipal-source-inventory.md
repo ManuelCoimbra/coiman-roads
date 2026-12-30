@@ -69,6 +69,17 @@ The remaining AML municipalities retain the discovery order below:
 
 The order may change when a high-value dataset, clear open licence or authoritative regional source is discovered.
 
+## 4.1 Priority B detailed audit status
+
+The first two Priority B municipalities have a dedicated [Odivelas and Palmela dataset-level audit](aml-priority-b-dataset-audit.md).
+
+- **Odivelas:** the municipal CartaBaseCor2025 map service exposes roads, parking/utilities, pedestrian space, collective-use equipment, environmental-management facilities, rail and hydrography. It uses EPSG:3763. DGOU/DPU/SIG appears as copyright attribution, but no resource-level reuse licence was established.
+- **Palmela:** the municipal GIS exposes taxi ranks, shelters, rail stations, pedestrian-crossing lighting, traffic calming, roads, emergency routes, public-use private roads and collective equipment. The road dashboard supports JSON, GeoJSON and PBF with a 2,000-record response limit and EPSG:3763. No resource-level reuse licence was established.
+- Palmela's June 2025 smart-territory plan records municipal geospatial-data publication and identifies data-governance and update needs. A September 2025 draft tree regulation describes a proposed tree register; it does not prove that the register is operational or openly reusable.
+- Palmela's public Wi-Fi initiatives are documented in the strategic plan, but no current geospatial point dataset or operational status was verified.
+
+Both municipalities remain at **service inspected**. No datasets were downloaded or bulk queried. The detailed audit lists layer IDs, limitations and next metadata checks.
+
 ## 5. Amenity coverage matrix
 
 For each municipality, assess these categories independently. Use **verified dataset**, **service layer found**, **portal only**, **not found**, or **not assessed**. “Not found” means the search did not identify a source; it does not mean the facility does not exist.
