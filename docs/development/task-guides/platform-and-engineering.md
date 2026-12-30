@@ -2,7 +2,8 @@
 
 | Task | Start with | Add when needed |
 |---|---|---|
-| Architecture, APIs or technology | [Platform Architecture](../../PLATFORM_ARCHITECTURE_AND_API_CONTRACTS_SPECIFICATION.md) or [Technology Stack](../../TECHNOLOGY_STACK_AND_FRAMEWORKS.md) | Relevant domain and data contracts |
+| Architecture or API contracts | [Platform Architecture](../../PLATFORM_ARCHITECTURE_AND_API_CONTRACTS_SPECIFICATION.md) | Technology Stack, relevant domain and data contracts |
+| Technology selection or stack compatibility | [Technology Stack](../../TECHNOLOGY_STACK_AND_FRAMEWORKS.md) | Platform Architecture and relevant domain constraints |
 | UX, visual design or shared components | [Application UX and Design System](../../APPLICATION_UX_AND_DESIGN_SYSTEM_SPECIFICATION.md) | Accessibility, platform-specific requirements and the owning product specification |
 | Search, geocoding or discovery | [Search, Geocoding and Discovery](../../SEARCH_GEOCODING_AND_DISCOVERY_SPECIFICATION.md) | Data Foundation, Internationalisation, relevant entity/domain sources and privacy |
 | Offline operation or resilience | [Offline and Resilience](../../OFFLINE_AND_RESILIENCE_SPECIFICATION.md) | Navigation or Maps requirements, storage, data freshness and Performance |
