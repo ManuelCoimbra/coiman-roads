@@ -71,7 +71,7 @@ jobs:
 
       - name: Run full repository audit
         if: github.event_name == 'workflow_dispatch'
-        run: python scripts/check_docs.py --all
+        run: python -m cmr_audit documentation check --all
 
       - name: Run research toolkit tests
         run: python -m unittest discover -s tests -p "test_*.py" -v
