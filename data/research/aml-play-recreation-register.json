@@ -185,9 +185,9 @@
         "name": "Creative Commons CC0"
       },
       "operational_status": "unknown",
-      "limitations": "GeoJSON listed; catalogue CRS label WGS84 (WKID 3857) is contradictory. Feature dates and completeness unverified.",
+      "limitations": "GeoJSON listed; catalogue metadata uses WKID 3857, which denotes projected Web Mercator rather than EPSG:4326. Feature dates, completeness, accessibility and operational condition remain unverified. Following the catalogue Transferir link inadvertently triggered a single full GeoJSON collection request; no local file was saved or imported.",
       "resource_id": "Parques Infantis GeoJSON dataset",
-      "crs": "Catalogue says WGS84 (WKID:3857), internally inconsistent",
+      "crs": "Catalogue reports WGS84 datum with WKID 3857 (WGS 84 / Pseudo-Mercator); exact playground layer metadata not independently inspected.",
       "metadata_updated": "2026-11-18"
     },
     {

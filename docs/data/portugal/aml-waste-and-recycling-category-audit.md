@@ -45,7 +45,7 @@ These are public-facing finders and service descriptions. They are not confirmed
 
 [**Ecoponto**](https://dados.cm-lisboa.pt/dataset/ecoponto) is an exact municipal dataset record for selective collection locations. It declares **CC0** and lists a GeoJSON resource. The record reports a metadata update on 18 November 2026 and a bimonthly metadata cadence. Its source is the municipal [Geodados recycling layer](https://geodados-cml.hub.arcgis.com/datasets/CML::amb-reciclagem-1/explore?layer=2).
 
-The CRS field states “WGS84 (WKID: 3857)”. WKID 3857 is Web Mercator, not geographic WGS84. This is an internal metadata contradiction. The actual GeoJSON geometry CRS and feature survey date have not been checked. A metadata update does not prove that the underlying locations were surveyed or changed on that date.
+The CRS field states “WGS84 (WKID: 3857)”. WKID 3857 identifies WGS 84 / Pseudo-Mercator, a projected CRS whose coordinates are in metres. It is distinct from geographic WGS84 / EPSG:4326, but the catalogue wording is not inherently contradictory. The ArcGIS Ecopontos layer metadata confirms spatial reference 102100 (3857), point geometry and GeoJSON support. Its data last-edit timestamp is 28 December 2026; this is a service edit timestamp, not a feature survey date. A catalogue metadata update does not prove that the underlying locations were surveyed or changed on that date.
 
 ### 3.2 Almada — R
 

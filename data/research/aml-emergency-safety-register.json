@@ -167,14 +167,14 @@
       "source_type": "dataset",
       "checked_on": "2026-12-30",
       "resource_id": "POISocorro ArcGIS FeatureServer layer 1; GeoJSON query endpoint linked from catalogue",
-      "crs": "Catalogue declares WGS84 (WKID:3857), internally contradictory",
+      "crs": "POISocorro FeatureServer service spatial reference 102100 (3857), WGS 84 / Pseudo-Mercator; layer-level CRS not independently inspected.",
       "licence": {
         "status": "open",
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/"
       },
       "operational_status": "unknown",
-      "limitations": "Feature survey date and freshness are not stated. Catalogue CRS says WGS84 (WKID:3857), which is contradictory. A single request for the public GeoJSON feature collection was opened to verify the advertised resource format; no local file was saved or imported. Recheck CRS against authoritative service metadata before any use.",
+      "limitations": "Feature survey date and freshness are not stated. The service metadata identifies a Bombeiros layer and service spatial reference 102100 (3857). The catalogue's WGS84 (WKID:3857) wording is imprecise, not inherently contradictory. A full GeoJSON collection request was inadvertently triggered by opening the catalogue Transferir link; no local file was saved or imported. Public location data does not establish operational readiness.",
       "metadata_updated": "2026-11-17",
       "format": "GeoJSON",
       "resource_url": "https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/POISocorro/FeatureServer/1/query?f=geojson&outFields=*&where=1%3D1",
