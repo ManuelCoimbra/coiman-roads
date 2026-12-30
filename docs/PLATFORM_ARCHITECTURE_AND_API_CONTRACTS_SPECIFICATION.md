@@ -1,6 +1,6 @@
 # Platform Architecture and API Contracts Specification
 
-**Status: Approved architecture baseline.** The languages, primary frameworks and geospatial foundation below are the selected planning baseline. Individual production components still require implementation approval, technical validation and architecture decision records.
+**Status: Approved architecture baseline.** Individual production components still require implementation approval, technical validation and architecture decision records.
 
 ## 1. Purpose
 
@@ -51,12 +51,18 @@ The Open Ecosystem may expose approved APIs, SDKs, map embeds and exports. Each 
 
 ## 11. Dependencies
 
-Depends on Data Foundation, Data Standards, Search, Routing, Data Ingestion, Security, Offline and Operations. The baseline stack is selected; component-level implementation decisions, deployment choices and production integrations remain subject to separate validation and approval.
+Depends on Data Foundation, Data Standards, Search, Routing, Data Ingestion, Security, Offline and Operations. Component-level implementation decisions, deployment choices and production integrations remain subject to separate validation and approval.
 
 ## 12. Technology baseline
 
-The canonical language, framework and geospatial technology decisions are maintained in [Technology Stack and Frameworks](TECHNOLOGY_STACK_AND_FRAMEWORKS.md). This architecture document defines service boundaries and contracts; it must not reproduce or independently revise the selected stack. Any proposed change requires an architecture decision record and project-owner approval.
+The canonical language, framework and geospatial technology decisions are maintained in [Technology Stack and Frameworks](TECHNOLOGY_STACK_AND_FRAMEWORKS.md). This document defines service boundaries and contracts; it must not reproduce or independently revise the selected stack. Any proposed change requires an architecture decision record and project-owner approval.
 
-## 13. Health integration boundary
+## 13. Architecture decision status
+
+The selected baseline resolves the initial architecture direction. It does not authorise production implementation, external integrations, paid services, data collection or release.
+
+Before implementation of each major component, record alternatives, compatibility requirements, licensing, security and privacy implications, performance evidence, operational cost, maintenance ownership and migration path. Benchmark map rendering, tile generation, geospatial queries, routing and offline packages with representative Portugal data before committing to detailed implementation choices.
+
+## 14. Health integration boundary
 
 Health integrations follow the isolated, permission-controlled architecture and data safeguards in [Health and Medical Device Integration](HEALTH_AND_MEDICAL_DEVICE_INTEGRATION_SPECIFICATION.md). Keep health records outside public geographic entities and APIs. Use synthetic data for early feasibility work. This reference does not authorise device integration, clinical interpretation, background collection or production storage.
