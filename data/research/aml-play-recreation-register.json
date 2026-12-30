@@ -1,0 +1,734 @@
+{
+  "schema_version": 1,
+  "region": "AML",
+  "municipalities": [
+    "Alcochete",
+    "Almada",
+    "Amadora",
+    "Barreiro",
+    "Cascais",
+    "Lisboa",
+    "Loures",
+    "Mafra",
+    "Moita",
+    "Montijo",
+    "Odivelas",
+    "Oeiras",
+    "Palmela",
+    "Seixal",
+    "Sesimbra",
+    "Setúbal",
+    "Sintra",
+    "Vila Franca de Xira"
+  ],
+  "categories": [
+    {
+      "id": "toilets",
+      "name": "Public toilets"
+    },
+    {
+      "id": "water_points",
+      "name": "Drinking-water points"
+    },
+    {
+      "id": "waste_recycling",
+      "name": "Waste and recycling"
+    },
+    {
+      "id": "public_wifi",
+      "name": "Public Wi-Fi"
+    },
+    {
+      "id": "benches_shelters",
+      "name": "Benches and shelters"
+    },
+    {
+      "id": "pedestrian_accessibility",
+      "name": "Pedestrian accessibility"
+    },
+    {
+      "id": "parking_mobility",
+      "name": "Parking and mobility"
+    },
+    {
+      "id": "emergency_safety",
+      "name": "Emergency and safety"
+    },
+    {
+      "id": "trees_green",
+      "name": "Trees and green infrastructure"
+    },
+    {
+      "id": "play_recreation",
+      "name": "Play and recreation"
+    },
+    {
+      "id": "public_services",
+      "name": "Public services"
+    }
+  ],
+  "sources": [
+    {
+      "id": "alcochete-valbom",
+      "title": "Espaços Verdes e Desporto ao Ar Livre",
+      "publisher": "Câmara Municipal de Alcochete",
+      "url": "https://www.cm-alcochete.pt/Detalhe/espacos-verdes",
+      "municipalities": [
+        "Alcochete"
+      ],
+      "categories": [
+        "play_recreation"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Valbom park has tennis courts, bate-bolas, acceleration tracks and youth facilities. No complete spatial inventory."
+    },
+    {
+      "id": "almada-parks",
+      "title": "Desporto e Aventura, municipal parks directory",
+      "publisher": "Câmara Municipal de Almada",
+      "url": "https://www.cm-almada.pt/visitar/experimentar/desporto-e-aventura",
+      "municipalities": [
+        "Almada"
+      ],
+      "categories": [
+        "play_recreation"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Named sites include playgrounds, beach sports, outdoor fitness, skate and adventure facilities. No complete municipal inventory."
+    },
+    {
+      "id": "amadora-parks",
+      "title": "Municipal parks and recreation facilities",
+      "publisher": "Câmara Municipal da Amadora",
+      "url": "https://www.cm-amadora.pt/pt/desporto-lazer/parques-e-jardins.html",
+      "municipalities": [
+        "Amadora"
+      ],
+      "categories": [
+        "play_recreation"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Municipal pages document playgrounds, inclusive equipment, sports courts, skate/cycle facilities and outdoor fitness. No complete reusable inventory."
+    },
+    {
+      "id": "barreiro-city-park",
+      "title": "Parque da Cidade",
+      "publisher": "Câmara Municipal do Barreiro",
+      "url": "https://www.cm-barreiro.pt/locais/parque-da-cidade/",
+      "municipalities": [
+        "Barreiro"
+      ],
+      "categories": [
+        "play_recreation"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Municipal page describes tennis courts, playground, skate/BMX tracks and climbing wall. Not a geospatial inventory.",
+      "document_date": "2023-08-17"
+    },
+    {
+      "id": "cascais-sports",
+      "title": "Equipamentos Desportivos",
+      "publisher": "Câmara Municipal de Cascais / GeoCascais",
+      "url": "https://dadosabertos.cascais.pt/pt_BR/dataset/geocascais-equipamentodesportivo",
+      "municipalities": [
+        "Cascais"
+      ],
+      "categories": [
+        "play_recreation"
+      ],
+      "source_type": "dataset",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "open",
+        "name": "Creative Commons Attribution (version not specified)"
+      },
+      "operational_status": "unknown",
+      "limitations": "Exact sports dataset record; no underlying last-update date. Does not establish playground completeness or public access.",
+      "resource_id": "GeoCascais sports-equipment record; GeoPackage, KML, Shapefile, DXF, CSV, JSON and GeoJSON listed",
+      "crs": "WGS84 / EPSG:4326 as declared"
+    },
+    {
+      "id": "lisboa-playgrounds",
+      "title": "Parques Infantis",
+      "publisher": "Município de Lisboa",
+      "url": "https://dados.cm-lisboa.pt/pt_PT/dataset/parques-infantis",
+      "municipalities": [
+        "Lisboa"
+      ],
+      "categories": [
+        "play_recreation"
+      ],
+      "source_type": "dataset",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "open",
+        "name": "Creative Commons CC0"
+      },
+      "operational_status": "unknown",
+      "limitations": "GeoJSON listed; catalogue CRS label WGS84 (WKID 3857) is contradictory. Feature dates and completeness unverified.",
+      "resource_id": "Parques Infantis GeoJSON dataset",
+      "crs": "Catalogue says WGS84 (WKID:3857), internally inconsistent",
+      "metadata_updated": "2026-11-18"
+    },
+    {
+      "id": "lisboa-fitness",
+      "title": "Equipamentos de Fitness ao Ar Livre",
+      "publisher": "Município de Lisboa",
+      "url": "https://dados.cm-lisboa.pt/dataset/",
+      "municipalities": [
+        "Lisboa"
+      ],
+      "categories": [
+        "play_recreation"
+      ],
+      "source_type": "portal",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Catalogue lists GeoJSON outdoor-fitness dataset. Exact record URL and resource metadata not separately verified."
+    },
+    {
+      "id": "loures-equipment-gis",
+      "title": "Municipal public-equipment GIS service",
+      "publisher": "Câmara Municipal de Loures",
+      "url": "https://geo.cm-loures.pt/arcgis/rest/services/",
+      "municipalities": [
+        "Loures"
+      ],
+      "categories": [
+        "play_recreation"
+      ],
+      "source_type": "service",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Prior audit identified sport and recreation/green-space layers. Exact play-layer IDs and dates not rechecked; licence unknown.",
+      "resource_id": "Public equipment ArcGIS REST service; sport and recreation layers referenced in Priority A audit",
+      "crs": "EPSG:3763 as recorded in prior audit"
+    },
+    {
+      "id": "mafra-sports-park",
+      "title": "Parque Desportivo Municipal and Parque de Jogo e Recreio",
+      "publisher": "Câmara Municipal de Mafra",
+      "url": "https://www.cm-mafra.pt/pages/972?poi_id=23",
+      "municipalities": [
+        "Mafra"
+      ],
+      "categories": [
+        "play_recreation"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Municipal directory describes sports complex, skatepark, playground and outdoor recreation. Not a complete spatial inventory."
+    },
+    {
+      "id": "moita-playgrounds",
+      "title": "Requalificação de Parques Infantis",
+      "publisher": "Câmara Municipal da Moita",
+      "url": "https://www.portaldaeducacao.cm-moita.pt/noticias/51149/requalificacao-de-parque-infantis",
+      "municipalities": [
+        "Moita"
+      ],
+      "categories": [
+        "play_recreation"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "2021 maintenance report identifies two playground interventions and annual safety-surface replacement. Not a current inventory.",
+      "document_date": "2021-11-03"
+    },
+    {
+      "id": "moita-park-guide",
+      "title": "Guia do Explorador, Parque Municipal da Moita",
+      "publisher": "Câmara Municipal da Moita",
+      "url": "https://www.cm-moita.pt/cmmoita/uploads/writer_file/document/9807/guia_do_explorador_cmmoita_parq_mun_alt2.pdf",
+      "municipalities": [
+        "Moita"
+      ],
+      "categories": [
+        "play_recreation"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Municipal guide identifies playground and fitness equipment at one park. No municipal-wide asset register."
+    },
+    {
+      "id": "montijo-playgrounds",
+      "title": "Municipal playgrounds listed in Assembly minutes",
+      "publisher": "Município do Montijo",
+      "url": "https://www.mun-montijo.pt/cmmontijo/uploads/document/file/18941/ata_6_de_25_de_junho___3a_ordinaria.pdf",
+      "municipalities": [
+        "Montijo"
+      ],
+      "categories": [
+        "play_recreation"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Minutes list multiple named playgrounds. Current status, coordinates and reusable GIS layer unverified."
+    },
+    {
+      "id": "odivelas-sports-charter",
+      "title": "Carta dos Equipamentos Desportivos do Concelho de Odivelas",
+      "publisher": "Câmara Municipal de Odivelas",
+      "url": "https://www.cm-odivelas.pt/cmodivelas/uploads/writer_file/document/331/carta_desportiva.pdf",
+      "municipalities": [
+        "Odivelas"
+      ],
+      "categories": [
+        "play_recreation"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Sports charter documents playgrounds, sports facilities and outdoor exercise. Current downloadable inventory not verified."
+    },
+    {
+      "id": "oeiras-recreation",
+      "title": "Equipamentos de Utilização Coletiva: Espaços Verdes e Recreio",
+      "publisher": "Câmara Municipal de Oeiras",
+      "url": "https://dados.gov.pt/pt/datasets/equipamentos-de-utilizacao-coletiva-espacos-verdes-e-recreio",
+      "municipalities": [
+        "Oeiras"
+      ],
+      "categories": [
+        "play_recreation"
+      ],
+      "source_type": "dataset",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "open",
+        "name": "Creative Commons Attribution 4.0 - CC BY 4.0"
+      },
+      "operational_status": "unknown",
+      "limitations": "Exact record; no resource distributions, temporal coverage or update frequency populated; metadata quality 56%.",
+      "resource_id": "Exact dados.gov.pt dataset record; resource distributions missing",
+      "metadata_updated": "2026-07-29"
+    },
+    {
+      "id": "oeiras-play-equipment",
+      "title": "Equipamentos de Jogo e Recreio",
+      "publisher": "Câmara Municipal de Oeiras",
+      "url": "https://dados.gov.pt/pt/datasets/equipamentos-jogo-recreio",
+      "municipalities": [
+        "Oeiras"
+      ],
+      "categories": [
+        "play_recreation"
+      ],
+      "source_type": "dataset",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "open",
+        "name": "Creative Commons Attribution 4.0 - CC BY 4.0"
+      },
+      "operational_status": "unknown",
+      "limitations": "Exact record; description, resource distributions, temporal coverage and update frequency missing; metadata quality 44%.",
+      "resource_id": "Exact dados.gov.pt dataset record; resource distributions missing",
+      "metadata_updated": "2026-07-29"
+    },
+    {
+      "id": "palmela-infobase",
+      "title": "InfoBase municipal geographic service",
+      "publisher": "Câmara Municipal de Palmela",
+      "url": "https://geoportal.cm-palmela.pt/arcgis/rest/services/InfoBase/MapServer/legend",
+      "municipalities": [
+        "Palmela"
+      ],
+      "categories": [
+        "play_recreation"
+      ],
+      "source_type": "service",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Legend includes sport-equipment classes, but no dedicated playground layer, schema, dates or reuse terms verified.",
+      "resource_id": "InfoBase MapServer legend includes equipamento desportivo and piscina categories"
+    },
+    {
+      "id": "seixal-recreation-gis",
+      "title": "SERV_GEST_MUNI_INTER recreation layers",
+      "publisher": "Câmara Municipal do Seixal",
+      "url": "https://sig.cm-seixal.pt/arcgis/rest/services/SERV_GEST_MUNI_INTER/MapServer/layers",
+      "municipalities": [
+        "Seixal"
+      ],
+      "categories": [
+        "play_recreation"
+      ],
+      "source_type": "service",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Prior inspection identified play areas, parks/gardens and allotment layers. Feature dates, rights and completeness unresolved.",
+      "resource_id": "Layers 786, 787 and 839: play areas, urban parks/gardens and allotments",
+      "crs": "EPSG:3763 as recorded in prior audit"
+    },
+    {
+      "id": "seixal-parks",
+      "title": "Espaços Verdes",
+      "publisher": "Câmara Municipal do Seixal",
+      "url": "https://www.cm-seixal.pt/espacos-verdes",
+      "municipalities": [
+        "Seixal"
+      ],
+      "categories": [
+        "play_recreation"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Municipal page lists playgrounds, outdoor fitness and sports courts at named sites; not a complete geospatial inventory."
+    },
+    {
+      "id": "sesimbra-augusto-polvora",
+      "title": "Parque Augusto Pólvora",
+      "publisher": "Câmara Municipal de Sesimbra",
+      "url": "https://www.sesimbra.pt/viver/espacos-verdes/parque-augusto-polvora",
+      "municipalities": [
+        "Sesimbra"
+      ],
+      "categories": [
+        "play_recreation"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Municipal page describes playground, skatepark, fitness station and EcoParque at one site; wider coverage unverified."
+    },
+    {
+      "id": "setubal-sports",
+      "title": "Municipal sports facilities directory",
+      "publisher": "Município de Setúbal",
+      "url": "https://www.mun-setubal.pt/equipamentos_desport/",
+      "municipalities": [
+        "Setúbal"
+      ],
+      "categories": [
+        "play_recreation"
+      ],
+      "source_type": "directory",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Municipal directory lists parks, sports facilities, outdoor fitness, BMX and skate facilities; not a complete geospatial inventory."
+    },
+    {
+      "id": "sintra-playgrounds",
+      "title": "Municipal playground and recreation projects",
+      "publisher": "Câmara Municipal de Sintra",
+      "url": "https://arquivo2026.cm-sintra.pt/territorial/intervencoes-no-espaco-publico/camara-de-sintra-inicia-construcao-do-parque-infantil-de-s-joao-das-lampas",
+      "municipalities": [
+        "Sintra"
+      ],
+      "categories": [
+        "play_recreation"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Municipal sources describe playgrounds and recreation in several localities. Project-specific, not a current full inventory.",
+      "document_date": "2023-05-23"
+    },
+    {
+      "id": "vfx-recreation-inventory",
+      "title": "Municipal recreation and playground inventories in ArcGIS Online",
+      "publisher": "Município de Vila Franca de Xira",
+      "url": "https://www.cm-vfxira.pt/viver/ambiente/planos-e-gestao-municipal/espacos-verdes-de-recreio-e-lazer",
+      "municipalities": [
+        "Vila Franca de Xira"
+      ],
+      "categories": [
+        "play_recreation"
+      ],
+      "source_type": "document",
+      "checked_on": "2026-12-30",
+      "licence": {
+        "status": "unknown"
+      },
+      "operational_status": "unknown",
+      "limitations": "Prior audit identifies internal ArcGIS Online playground inventories. Public sharing, layer IDs, machine-readable access and reuse licence not established."
+    }
+  ],
+  "assessments": [
+    {
+      "municipality": "Alcochete",
+      "category": "play_recreation",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "alcochete-valbom"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Municipal green-space and sports directory; named recreation and sports facilities, no reusable municipal inventory."
+    },
+    {
+      "municipality": "Almada",
+      "category": "play_recreation",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "almada-parks"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Municipal directory; playgrounds, skate, fitness and sports amenities at named sites."
+    },
+    {
+      "municipality": "Amadora",
+      "category": "play_recreation",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "amadora-parks"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Municipal park pages; playgrounds, inclusive equipment, sports courts and outdoor fitness."
+    },
+    {
+      "municipality": "Barreiro",
+      "category": "play_recreation",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "barreiro-city-park"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Official Parque da Cidade page; playground, tennis, skate, BMX and climbing facilities."
+    },
+    {
+      "municipality": "Cascais",
+      "category": "play_recreation",
+      "evidence": [
+        "R"
+      ],
+      "source_ids": [
+        "cascais-sports"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Exact sports-equipment dataset record with multiple listed formats and declared attribution licence; no playground-completeness claim."
+    },
+    {
+      "municipality": "Lisboa",
+      "category": "play_recreation",
+      "evidence": [
+        "R"
+      ],
+      "source_ids": [
+        "lisboa-playgrounds",
+        "lisboa-fitness"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Exact CC0 playground dataset with GeoJSON listed; outdoor-fitness catalogue record also found. CRS and freshness need resource checks."
+    },
+    {
+      "municipality": "Loures",
+      "category": "play_recreation",
+      "evidence": [
+        "S"
+      ],
+      "source_ids": [
+        "loures-equipment-gis"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Prior GIS audit identified sport and recreation layers; exact play-layer IDs, dates and licence unresolved."
+    },
+    {
+      "municipality": "Mafra",
+      "category": "play_recreation",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "mafra-sports-park"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Municipal directory documents playground, skatepark, sports complex and outdoor recreation."
+    },
+    {
+      "municipality": "Moita",
+      "category": "play_recreation",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "moita-playgrounds",
+        "moita-park-guide"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Municipal guide and maintenance report document playground and fitness facilities; not a current complete inventory."
+    },
+    {
+      "municipality": "Montijo",
+      "category": "play_recreation",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "montijo-playgrounds"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Municipal Assembly minutes list multiple named playgrounds; current status and GIS availability unverified."
+    },
+    {
+      "municipality": "Odivelas",
+      "category": "play_recreation",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "odivelas-sports-charter"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Sports-equipment charter and official material document playgrounds, sports and outdoor fitness."
+    },
+    {
+      "municipality": "Oeiras",
+      "category": "play_recreation",
+      "evidence": [
+        "R"
+      ],
+      "source_ids": [
+        "oeiras-recreation",
+        "oeiras-play-equipment"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Two exact catalogue records with CC BY 4.0 labels; resource distributions and temporal metadata missing."
+    },
+    {
+      "municipality": "Palmela",
+      "category": "play_recreation",
+      "evidence": [
+        "S"
+      ],
+      "source_ids": [
+        "palmela-infobase"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Municipal GIS legend identifies sport-equipment feature classes; no dedicated playground layer or feature metadata verified."
+    },
+    {
+      "municipality": "Seixal",
+      "category": "play_recreation",
+      "evidence": [
+        "S"
+      ],
+      "source_ids": [
+        "seixal-recreation-gis",
+        "seixal-parks"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Municipal ArcGIS service has play-area, park/garden and allotment layers; municipal directory confirms named recreation assets."
+    },
+    {
+      "municipality": "Sesimbra",
+      "category": "play_recreation",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "sesimbra-augusto-polvora"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Official municipal source documents playground, skatepark and fitness equipment at Parque Augusto Pólvora; wider coverage unverified."
+    },
+    {
+      "municipality": "Setúbal",
+      "category": "play_recreation",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "setubal-sports"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Official municipal sports directory documents public parks, outdoor sports and recreation facilities."
+    },
+    {
+      "municipality": "Sintra",
+      "category": "play_recreation",
+      "evidence": [
+        "P"
+      ],
+      "source_ids": [
+        "sintra-playgrounds"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Official municipal sources document playgrounds and recreation projects in multiple localities; not a current full inventory."
+    },
+    {
+      "municipality": "Vila Franca de Xira",
+      "category": "play_recreation",
+      "evidence": [
+        "H"
+      ],
+      "source_ids": [
+        "vfx-recreation-inventory"
+      ],
+      "reviewed_on": "2026-12-30",
+      "search_scope": "Prior audit records internal ArcGIS Online playground inventories; public sharing and reuse rights remain unverified."
+    }
+  ],
+  "profile_id": "aml"
+}
