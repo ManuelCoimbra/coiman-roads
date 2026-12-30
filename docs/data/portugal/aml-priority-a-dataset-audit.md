@@ -30,7 +30,7 @@ This document records exact dataset and service evidence for the first five AML 
 - Declared metadata update cadence: bimonthly.
 - Creation date: 6 June 2016.
 - Source: municipal GeoDados ArcGIS dataset.
-- CRS metadata: the record labels the reference system “WGS84 (WKID: 3857)”. This is internally inconsistent: EPSG/WKID 3857 denotes Web Mercator, not geographic WGS84 (EPSG:4326). Do not rely on this label for transformation. Inspect the resource/service spatial reference before any technical use.
+- CRS metadata: the record labels the reference system “WGS84 (WKID: 3857)”. WKID 3857 identifies WGS 84 / Pseudo-Mercator, a projected CRS in metres. It is distinct from geographic WGS84 / EPSG:4326. Record the actual service-layer CRS and any GeoJSON export CRS separately before technical use.
 - Actual last update of the underlying data: the catalogue points to GeoDados but does not state a date in the inspected metadata.
 
 **Assessment:** strong candidate for public-toilet discovery. CC0 is explicitly declared on this dataset page. The portal metadata update date and bimonthly cadence must not be interpreted as proof that the underlying facilities were checked or updated on that date.
@@ -56,7 +56,7 @@ This document records exact dataset and service evidence for the first five AML 
 
 ### 2.3 Lisboa decision
 
-Keep both datasets separate. Do not combine them into one generic “water” category. The toilets record has a CRS metadata contradiction that must be resolved from the actual resource. Both datasets require field/schema inspection and current operational validation before public-facing availability claims.
+Keep both datasets separate. Do not combine them into one generic “water” category. The toilets record's WKID 3857 label is imprecise but not inherently contradictory; exact source-layer metadata and export behaviour remain to be verified. Both datasets require field/schema inspection and current operational validation before public-facing availability claims.
 
 ## 3. Cascais
 
@@ -294,7 +294,7 @@ A dataset may be suitable for one CMR product and unsuitable for another. Accept
 
 ## 9. Next research actions
 
-1. **Lisboa:** inspect the actual GeoJSON resource metadata and source ArcGIS layer to resolve the WKID 3857/WGS84 contradiction; identify underlying data edit dates and fields. Determine which water-point types are potable.
+1. **Lisboa:** record the source ArcGIS layer CRS and GeoJSON export CRS separately; identify underlying data edit dates and fields. Determine which water-point types are potable.
 2. **Cascais:** inspect each resource's licence target, attribution requirements, resource timestamps and schema. Confirm whether licence version and reuse conditions are stated in linked metadata or municipal terms.
 3. **Almada:** retrieve exact GeoNetwork records for hygiene, green spaces/arboriculture, public equipment, parking and mobility. Record dataset identifiers, resource URLs, CRS, update dates and exact licences.
 4. **Loures:** inspect the health, civil-protection, green-space, sport and administrative layers individually. Determine populated Data_Atualizacao values from metadata only where accessible without bulk extraction; confirm licence and query restrictions with published terms.
