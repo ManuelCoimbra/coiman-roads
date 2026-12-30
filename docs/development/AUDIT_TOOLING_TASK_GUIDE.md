@@ -8,6 +8,7 @@ Use the [Shared Audit Toolkit Architecture and Delivery Plan](SHARED_AUDIT_TOOLK
 | Structured source research or AML coverage | [Research Audit Toolkit](RESEARCH_AUDIT_TOOLKIT.md) | Relevant research profile and category evidence |
 | Phase 0 compatibility baseline or Phase 1 research migration | [Phase 0 Compatibility Baseline](AUDIT_TOOLKIT_PHASE_0_COMPATIBILITY_BASELINE.md) | Shared architecture and only the relevant phase/module details |
 | Shared audit framework or toolkit implementation | [Shared Audit Toolkit Architecture](SHARED_AUDIT_TOOLKIT_ARCHITECTURE_AND_DELIVERY_PLAN.md) | Only the phase and module being implemented |
+| Shared research CLI or region profile | [Research Audit Toolkit](RESEARCH_AUDIT_TOOLKIT.md) and `cmr_audit/` | The selected profile, compatibility baseline and focused tests |
 | Claude task routing, context plans or handovers | [Claude Task Guides](task-guides/README.md) | Shared audit architecture, context module phase |
 | Data or geospatial validation | [Data Foundation](../CMR_DATA_FOUNDATION_SPECIFICATION.md) | Relevant data schema and approved synthetic fixtures |
 | Network or mobility validation | [Routing and Journey Engine](../ROUTING_AND_JOURNEY_ENGINE_SPECIFICATION.md) | Mode-specific topology, access and safety requirements |
