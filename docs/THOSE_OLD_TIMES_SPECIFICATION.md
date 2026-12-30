@@ -89,6 +89,12 @@ Example for research validation, not a finished Wiki article:
 - **Azeitão:** the novel refers to the king recovering in “naqueles felizes campos de Azeitão”. A source citing the 27th Caminho edition (1998) gives page 113. Confirm the bibliographic details and passage against the exact copy used by CMR before publication.
 - These references demonstrate two distinct place relationships in the same novel. They do not prove every narrative detail as historical fact.
 
+## 3.2 Historical research methods and names
+
+Build historical records from dated primary sources, historical maps and aerial photographs, newspapers, archaeological and architectural reports, academic research, legislation, oral testimony and field evidence. Compare independent sources and preserve uncertainty, conflicting accounts and failed searches. Oral testimony must retain attribution, consent and access conditions; it is evidence of a person's recollection, not automatic proof of every date or event.
+
+Record historical place names and spellings with language, source, date or period, geographic entity and confidence. Keep historical names separate from current official names. See `docs/RESEARCH_AND_DATA_SOURCES.md` for the concise method list, source starting points and multilingual-name classifications.
+
 ## 4. Historical map
 
 The map is a central feature, not a decorative illustration.
