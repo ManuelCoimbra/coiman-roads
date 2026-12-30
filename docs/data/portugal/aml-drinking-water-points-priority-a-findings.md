@@ -4,16 +4,16 @@ Research group: Lisboa, Cascais, Almada, Loures and Seixal.
 
 ## Lisboa — Georeferenced water features and public drinking fountains
 
-The existing Priority A dataset audit identifies a municipal GeoJSON dataset of water features, declared CC0. Its description does not establish that every feature is a drinking fountain.
+The municipal open-data record **Elementos de Água** is declared CC0 and provides a GeoJSON resource. Its description says it identifies water-point locations by type. The underlying ArcGIS source is linked from the catalogue. A cartographic project document describes selecting the Bebedouro typology from this layer, confirming that drinking fountains are a subset of the broader water-feature dataset.
 
-A 2024 investigation citing municipal open data reported 411 georeferenced public drinking fountains, including approximately 200 installed through the Rede de Bebedouros de Lisboa. It reported that 49% were suitable for reduced mobility. The investigation also noted that the dataset did not expose working/failed status or enough detail to distinguish equipment models. A September 2026 Assembleia Municipal recommendation confirms that geospatial information exists through CML Geodados and third-party tools, while calling for a clearer public map and operational-status information.
+A 2024 investigation citing municipal open data reported 411 georeferenced public drinking fountains, including approximately 200 installed through the Rede de Bebedouros de Lisboa. It reported that 49% were suitable for reduced mobility. The investigation also noted that the data did not expose working/failed status or enough detail to distinguish equipment models. A September 2026 Assembleia Municipal recommendation confirms that geospatial information exists through CML Geodados and third-party tools, while calling for a clearer public map and operational-status information.
 
 - Dataset rights: CC0 declared for the water-feature dataset in the existing municipal audit.
 - Resource: GeoJSON identified; exact feature-to-fountain classification and field semantics need inspection.
 - Potability: the public drinking-fountain network is described as supplied by EPAL's public network. Do not assume every generic water feature is potable.
 - Freshness: feature survey/edit dates and operational status remain unresolved.
 - Accessibility: secondary reporting gives an approximate 49% reduced-mobility figure; verify field definitions and current state.
-- Sources: [Lisboa public-data dataset, Instalações Sanitárias / water-feature context](https://dados.cm-lisboa.pt/dataset/instalacoes-sanitarias); [2024 investigation of Lisboa and Cascais fountains](https://lisboaparapessoas.pt/2024/08/27/bebedouros-cidade-lisboa-cascais/); [Assembleia Municipal recommendation, 16 September 2026](https://www.am-lisboa.pt/503500/1/029011,000159/index.htm); [community interface using CML Geodados](https://bebedouros.pt/).
+- Sources: [Elementos de Água dataset, CC0 and GeoJSON](https://dados.cm-lisboa.pt/dataset/elementos-de-agua); [cartographic project documenting selection of the Bebedouro typology](https://dados.cm-lisboa.pt/dataset/c9699bc1-bbd5-49c7-a234-3fdeeff0b738/resource/b576c939-11bf-4c4b-8a3a-435e942081f9/download/2---relatoriociclisboa.pdf); [2024 investigation of Lisboa and Cascais fountains](https://lisboaparapessoas.pt/2024/08/27/bebedouros-cidade-lisboa-cascais/); [Assembleia Municipal recommendation, 16 September 2026](https://www.am-lisboa.pt/503500/1/029011,000159/index.htm); [community interface using CML Geodados](https://bebedouros.pt/).
 
 **Assessment:** strong candidate for later resource-level verification. Keep ornamental water features separate from potable public drinking fountains. The public dataset's actual layer identity, schema, coordinates, feature dates and operational status need confirmation.
 
