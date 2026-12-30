@@ -101,6 +101,21 @@ Until those checks pass, treat this dataset as a high-priority source candidate,
 
 ### 2.2.4 Technical metadata and service-access audit
 
+#### Current public metadata catalogue entry point
+
+A current Oeiras Interativa metadata-catalogue entry point is independently linked by the United Nations University Operating Unit on Policy-Driven Electronic Governance (UNU-EGOV) in its Portuguese open-government data repository:
+
+- [Metadados Oeiras – UNU-EGOV](https://www.unu-egov.org/repositories/padt/pt-pt/open-data/metadados-oeiras/)
+- Linked municipal catalogue: [Oeiras Interativa GeoNetwork, Portuguese catalogue interface](https://oeirasinterativa.oeiras.pt/geonetwork/srv/por/catalog.search;jsessionid=B974D122F93291BE7888AD240EA02FBF#/home)
+
+This is stronger evidence for the current catalogue entry point than the older Oeiras30Mais GeoNetwork URL recorded in third-party registry metadata. The current landing-page link is independently documented, but this audit could not retrieve the municipal GeoNetwork application or inspect its live API responses through the available public page reader. Therefore:
+- The catalogue's current public landing URL is identified.
+- Its live search API, CSW GetCapabilities response, record identifiers, service endpoints and authentication behaviour remain unverified.
+- Do not use the older Oeiras30Mais endpoints as if they were confirmed current production endpoints.
+- Do not infer that every catalogue record links to a publicly downloadable resource or that every service is externally accessible.
+
+The municipal metadata catalogue should be the next discovery entry point for each selected Oeiras dataset. Record the metadata identifier and canonical record URL, responsible organisation, resource links, service protocol, CRS, temporal extent, maintenance frequency, access constraints, licence and attribution exactly as stated by the record.
+
 #### Municipal geographic infrastructure
 
 The official [Oeiras Interativa platform description](https://ecoxxi.abaae.pt/boa-pratica/plataforma-oeiras-interativa/) describes three distinct public-facing components:
