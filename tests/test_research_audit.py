@@ -1,4 +1,4 @@
-import copy,sys,unittest
+import copy, json, subprocess, sys, tempfile, unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
 from research_audit import CATEGORIES,MUNICIPALITIES,gaps,render_matrix,validate
@@ -26,13 +26,6 @@ class Tests(unittest.TestCase):
   self.assertTrue(validate(d)[0])
  def test_matrix_marks_unassessed(self):
   text=render_matrix(reg()); self.assertIn("Not assessed",text); self.assertIn("Emergency and safety",text)
-if __name__=="__main__": unittest.main()
-
-# Phase 0 command-line compatibility checks. These tests intentionally exercise
-# the public wrapper scripts rather than importing their shared implementation.
-import json
-import subprocess
-import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 TEMPLATE = ROOT / "data" / "research" / "aml-register.template.json"
@@ -91,3 +84,5 @@ class ResearchCliCompatibilityTests(unittest.TestCase):
    self.assertEqual(result.returncode,1)
    self.assertIn("Register has validation errors",result.stderr)
    self.assertFalse(output.exists())
+
+if __name__=="__main__": unittest.main()
