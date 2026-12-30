@@ -10,7 +10,8 @@ sys.path.insert(0, str(ROOT))
 
 from cmr_audit.cli import main
 from cmr_audit.reporting import render_json
-from cmr_audit.source_validation import (SourceValidationError, load_source_schema,\n                                          validate_source_document, validate_source_files)
+from cmr_audit.source_validation import (SourceValidationError, load_source_schema,
+                                          validate_source_document, validate_source_files)
 
 
 SCHEMA_PATH = ROOT / "config/audit/schemas/lisboa-source-schemas.v1.json"
