@@ -126,6 +126,17 @@ The current metadata catalogue UI is now confirmed at [Oeiras Interativa Metadad
 
 **Result of this stage:** no exact machine-readable endpoint has been verified for roadworks or cycling infrastructure. The next valid step is a manual inspection of the public Oeiras Interativa metadata and service links in a normal browser, recording the exact metadata record identifier, service URL, GetCapabilities response, layer name, CRS, output formats and access terms. This remains metadata inspection only. Do not query or download feature records, automate harvesting, cache or import data until separately authorised.
 
+#### Current catalogue record recheck (30 December 2026)
+
+A fresh public search of the national catalogue reconfirmed the two exact Oeiras records:
+
+- [Obras Municipais](https://dados.gov.pt/pt/datasets/obras-municipais): catalogue record states that georeferenced works in progress, completed and upcoming are made available in the GeoPortal's public-space section, and that road restrictions are reported to Waze. The record displays CC BY 4.0 and a catalogue update date of 29 July 2026. Its metadata-quality panel remains at 56% and identifies missing resource distributions, temporal coverage and update frequency.
+- [Rede Viária: Ciclovias](https://dados.gov.pt/pt/datasets/rede-viaria-ciclovias): catalogue record describes existing cycling routes and spaces as well as those in project phase. It displays CC BY 4.0 and the same catalogue update date, 29 July 2026. Its metadata-quality panel remains at 44% and identifies missing dataset description, resource distributions, temporal coverage and update frequency.
+
+The catalogue update date is not a feature-survey date. The displayed CC BY 4.0 label is evidence of the catalogue's declared licence, but the absence of an actual resource distribution prevents checking the licence notice, attribution and any third-party components attached to the downloadable service payload.
+
+The works description supports the existence of a public GeoPortal presentation and an operational municipal-to-Waze reporting process. It does not expose a CMR-accessible feed, prove real-time public API availability, or define the status and validity semantics needed for routing. The cycling description explicitly mixes existing and planned infrastructure. Until a feature-level status field is verified, planned sections must not be treated as open cycling routes.
+
 #### What the available format evidence proves
 
 The publisher catalogue index lists WFS and/or GeoJSON distributions for the selected roadworks, cycling, railway, parking, taxi, health, civil-protection, tree and public-space datasets. This confirms declared distribution formats in the catalogue mirror. It does not expose a verified current service URL, feature type name, schema, CRS, service version, pagination behaviour or query limit for each resource.
