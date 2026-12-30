@@ -1,4 +1,4 @@
-# 2027-H1 parent milestone index
+# 2027 Jan–Apr parent milestone index
 
 This index owns the target window, workstream and expected outcome for each parent milestone in this period. Each ID links directly to its detailed task section. Load the relevant row and linked section only. Do not load the entire group file when one parent is sufficient.
 

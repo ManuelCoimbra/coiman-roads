@@ -87,6 +87,8 @@ Research checked on 29 December 2026. These findings refine the initial candidat
 
 ### 10.9 Next verification tasks
 
+**Approval boundary:** The actions below are research proposals, not authorisations. Dataset downloads, feature queries, local storage, transformations and provider contact require separate, explicit project-owner approval for the exact scope before they begin. Use metadata-only checks until that approval exists.
+
 1. Test CE-SIG searches and exports for hospitals, primary care, pharmacies, schools, universities, libraries, social facilities and emergency services. Record the exact geography and year for each category.
 2. Test the BNM download and schema, then identify equivalent official address sources for the Azores and Madeira.
 3. Inspect the Base Geográfica de Edifícios resources and obtain a licence decision before use.
@@ -147,6 +149,8 @@ Additional catalogue and official-source checks completed on 29 December 2026.
 - **Still unresolved:** nationwide address and building geometry for all islands; current nationwide facility points for health, education and social support; water/wastewater service-area geometry including the autonomous regions; national current beaches and recreation facilities; current workplace locations; consistent hazard datasets across mainland, Azores and Madeira.
 
 ### 11.6 Contact preparation triggers
+
+**Approval boundary:** The actions below are research proposals, not authorisations. Dataset downloads, feature queries, local storage, transformations and provider contact require separate, explicit project-owner approval for the exact scope before they begin. Use metadata-only checks until that approval exists.
 
 No contact is required merely to continue this research. If later technical tests confirm a blocking gap:
 - Ask INE about CE-SIG underlying datasets, machine-readable access, export completeness and resource-level reuse.

@@ -47,6 +47,8 @@ Research checked on 29 December 2026.
 
 ### 19.5 Next verification tasks
 
+**Approval boundary:** The actions below are research proposals, not authorisations. Dataset downloads, feature queries, local storage, transformations and provider contact require separate, explicit project-owner approval for the exact scope before they begin. Use metadata-only checks until that approval exists.
+
 1. Download the RNAP, Natura 2000, Ramsar and other relevant ICNF layers. Compare geometry coverage with DGT SRUP, autonomous-region portals and the legal designation records.
 2. Inspect ICNF nature-trail attributes and compare trail geometry with Turismo de Portugal route layers. Identify duplicate routes, stale routes and missing access restrictions.
 3. Use RNET as the national baseline for licensed camping/caravan establishments. Search municipal and regional registers specifically for motorhome service and overnight areas, picnic sites and mountain shelters. Record source and coverage municipality by municipality.
@@ -98,6 +100,8 @@ A valid tourism opening title does not guarantee that a site is open today, has 
 **Assessment:** national energy statistics and APA's hydraulic-concession inventory improve coverage of energy and water infrastructure context. They do not replace a validated, point-level inventory of operating power stations. Distinguish licensed, under-construction, commissioned, operating, decommissioned and proposed facilities. Do not infer generation from a concession or planning approval.
 
 ### 20.4 Verification tasks
+
+**Approval boundary:** The actions below are research proposals, not authorisations. Dataset downloads, feature queries, local storage, transformations and provider contact require separate, explicit project-owner approval for the exact scope before they begin. Use metadata-only checks until that approval exists.
 
 1. Download the RNET CC0 JSON resource and inspect schema, record count, coordinate reference, update timestamp, typology values, operating-period fields and closure fields.
 2. Compare the RNET dataset against the live public RNET search and SIGTUR feature service. Quantify missing records, duplicate registration IDs and coordinate-reliability categories.

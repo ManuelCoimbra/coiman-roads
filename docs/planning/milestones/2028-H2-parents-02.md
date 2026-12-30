@@ -13,7 +13,7 @@ This file contains 50 detailed tasks across 5 parent milestones. It is part of t
 | CMR-0495 | **Define canonical mapping.** Map source fields and identifiers to the CMR canonical model | A field-mapping specification covers transformations, nulls and rejected values. |
 | CMR-0496 | **Build a controlled import prototype.** If approved, create a repeatable non-production import, retaining source and transformation provenance. | A sample import can be repeated and produces the same validated output. |
 | CMR-0497 | **Validate records.** Run schema, identifier, relationship, geometry and date checks | Validation output lists pass rates, rejected records and actionable defect examples. |
-| CMR-0498 | **Test change handling.** Test additions, corrections, removals and superseded facts affecting | A change test demonstrates traceability from source revision to resulting CMR record. |
+| CMR-0498 | **Test change handling.** Test additions, corrections, removals and superseded facts that affect the CMR records. | A change test demonstrates traceability from source revision to resulting CMR record. |
 | CMR-0499 | **Document uncertainty.** Record missing, disputed, inferred, stale and low-confidence information | Uncertainty states are explicit and cannot be mistaken for verified facts. |
 | CMR-0500 | **Review publication readiness.** Assess whether the validated dataset meets its intended use and publication boundary. | A signed review records coverage, known gaps, rights and release recommendation. |
 
@@ -51,7 +51,7 @@ This file contains 50 detailed tasks across 5 parent milestones. It is part of t
 
 | ID | Task | Completion evidence |
 |---|---|---|
-| CMR-0521 | **Define coverage units.** Choose the geographic and subject units used to measure | A coverage schema defines units and inclusion rules. |
+| CMR-0521 | **Define coverage units.** Choose the geographic and subject units used to measure coverage. | A coverage schema defines units and inclusion rules. |
 | CMR-0522 | **Build geographic inventory.** List the relevant mainland, island, regional, municipal and local coverage units | The inventory includes identifiers and boundary/source references. |
 | CMR-0523 | **Map source availability.** Record which authoritative sources cover each unit and domain | Coverage matrix distinguishes available, partial, missing and restricted data. |
 | CMR-0524 | **Measure completeness.** Calculate required-field and feature coverage using a documented denominator. | Coverage metrics can be reproduced from the dataset snapshot. |

@@ -66,10 +66,10 @@ Load only the period index and parent task section relevant to the current work.
 
 ## Parent milestone schedule
 
-- [2027 first half](planning/milestones/2027-H1.md)
-- [2027 second half](planning/milestones/2027-H2.md)
-- [2028 first half](planning/milestones/2028-H1.md)
-- [2028 second half](planning/milestones/2028-H2.md)
+- [2027 Jan–Apr](planning/milestones/2027-Jan-Apr.md)
+- [2027 Apr–Sep](planning/milestones/2027-Apr-Sep.md)
+- [2027 Q3–Q4](planning/milestones/2027-Q3-Q4.md)
+- [2028 Q1–Q2](planning/milestones/2028-Q1-Q2.md)
 - [2028–2029](planning/milestones/2028-2029.md)
 - [2029–2030](planning/milestones/2029-2030.md)
 - [2030 onward](planning/milestones/2030-onwards.md)

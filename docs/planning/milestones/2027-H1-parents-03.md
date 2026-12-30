@@ -73,6 +73,6 @@ This file contains 50 detailed tasks across 5 parent milestones. It is part of t
 | CMR-0145 | **Define canonical mapping.** Map source fields and identifiers to the CMR canonical model | A field-mapping specification covers transformations, nulls and rejected values. |
 | CMR-0146 | **Build a controlled import prototype.** If approved, create a repeatable non-production import, retaining source and transformation provenance. | A sample import can be repeated and produces the same validated output. |
 | CMR-0147 | **Validate records.** Run schema, identifier, relationship, geometry and date checks | Validation output lists pass rates, rejected records and actionable defect examples. |
-| CMR-0148 | **Test change handling.** Test additions, corrections, removals and superseded facts affecting | A change test demonstrates traceability from source revision to resulting CMR record. |
+| CMR-0148 | **Test change handling.** Test additions, corrections, removals and superseded facts that affect the CMR records. | A change test demonstrates traceability from source revision to resulting CMR record. |
 | CMR-0149 | **Document uncertainty.** Record missing, disputed, inferred, stale and low-confidence information | Uncertainty states are explicit and cannot be mistaken for verified facts. |
 | CMR-0150 | **Review publication readiness.** Assess whether the validated dataset meets its intended use and publication boundary. | A signed review records coverage, known gaps, rights and release recommendation. |

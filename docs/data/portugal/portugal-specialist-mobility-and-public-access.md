@@ -70,6 +70,8 @@ Research checked on 30 December 2026.
 
 ### 21.7 Next verification tasks
 
+**Approval boundary:** The actions below are research proposals, not authorisations. Dataset downloads, feature queries, local storage, transformations and provider contact require separate, explicit project-owner approval for the exact scope before they begin. Use metadata-only checks until that approval exists.
+
 1. Ask Turismo de Portugal and the Federação de Campismo e Montanhismo de Portugal whether Outdoor Routes exposes an authorised API, bulk export, update schedule, licence and redistribution permission for ASA locations and service attributes.
 2. Ask CampingCar Portugal for its data licence, bulk-use terms, API availability, source provenance, update process, correction workflow and permission for public display and redistribution. Do not copy its photos, comments or POI files before permission is established.
 3. Build a municipal legal-rule matrix for motorhome parking and overnight stays. Link regulations to their effective dates, mapped zones and competent authorities. Do not encode the national 48-hour default without checking municipal rules and protected/coastal-area restrictions.

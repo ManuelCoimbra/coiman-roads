@@ -80,6 +80,8 @@ Research checked on 29 December 2026.
 
 ### 17.5 Next verification tasks
 
+**Approval boundary:** The actions below are research proposals, not authorisations. Dataset downloads, feature queries, local storage, transformations and provider contact require separate, explicit project-owner approval for the exact scope before they begin. Use metadata-only checks until that approval exists.
+
 1. Inspect the DGEG PACVR downloadable resource and ArcGIS layer fields, compare feature counts and dates, and confirm whether CC BY 4.0 covers the exact service endpoint and attributes.
 2. Test the DGEG CSV export for station identifiers, fuel types, price timestamps, opening hours and available services. Confirm permitted automated retrieval and update frequency before building an integration.
 3. Identify equivalent official fuel-station registers for the Azores and Madeira, including municipal licensing responsibilities and public access.
