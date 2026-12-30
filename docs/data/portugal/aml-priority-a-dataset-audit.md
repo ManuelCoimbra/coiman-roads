@@ -56,7 +56,7 @@ This document records exact dataset and service evidence for the first five AML 
 
 ### 2.3 Lisboa decision
 
-Keep both datasets separate. Do not combine them into one generic “water” category. The toilets record's WKID 3857 label is imprecise but not inherently contradictory; exact source-layer metadata and export behaviour remain to be verified. Both datasets require field/schema inspection and current operational validation before public-facing availability claims.
+Keep both datasets separate. Do not combine them into one generic “water” category. The toilets record's WKID 3857 label is imprecise but not inherently contradictory. Its GeoJSON resource metadata reports data last updated unknown, metadata last updated 6 June 2016, datastore inactive and source-file completeness unconfirmed; exact source-layer metadata and export behaviour remain to be verified. Both datasets require field/schema inspection and current operational validation before public-facing availability claims.
 
 ## 3. Cascais
 
