@@ -32,7 +32,7 @@ The municipality describes public toilets at Parque Marechal Carmona. The offici
 
 Lisboa has two separate public-toilet catalogue records:
 
-1. **Instalações Sanitárias:** a GeoJSON resource with declared CC0. The catalogue metadata was updated 18 November 2026, but its separate resource metadata has an unknown data-update date, a 2016 metadata date and inactive datastore. Geocortex layer 21 metadata identifies a point layer with address, parish, owner, conservation-state and record-date fields. The service CRS, edit date and exact linkage to the catalogue resource remain unresolved.
+1. **Instalações Sanitárias:** a GeoJSON resource with declared CC0. The catalogue metadata was updated 18 November 2026, but its separate resource metadata has an unknown data-update date, a 2016 metadata date and inactive datastore. Geocortex layer 21 metadata identifies a point layer with address, parish, owner, conservation-state and record-date fields. The service CRS, edit date and exact linkage to the catalogue resource remain unresolved. Its `WS_EquipamentoPrivado` service grouping and owner field require explicit public/private access verification.
 2. **Instalações Sanitárias Públicas Automáticas:** a separate CC0 dataset with stale/incomplete catalogue resource metadata. Its ArcGIS layer 1 is a point layer in EPSG:3857, supports GeoJSON, has a 2,000-record limit and reports a 21 September 2026 data/schema edit. Feature survey dates, completeness, access and operation remain unknown.
 
 - Evidence: two exact municipal dataset records and GeoJSON resource references.
