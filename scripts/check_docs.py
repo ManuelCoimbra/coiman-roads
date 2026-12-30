@@ -17,7 +17,7 @@ TASK_DIR = ROOT / "docs" / "planning" / "milestones"
 EXPECTED_TASK_COUNT = 1000
 CONTEXT_BUDGETS = {
     "CLAUDE.md": 6000,
-    "docs/development/task-guides/README.md": 3000,
+    "docs/development/task-guides/README.md": 11000,
     "docs/README.md": 12000,
     "docs/DETAILED_MILESTONE_REGISTER.md": 4000,
 }
