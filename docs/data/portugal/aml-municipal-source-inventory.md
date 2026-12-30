@@ -61,7 +61,7 @@ Current findings:
 - **Loures:** the public equipment ArcGIS service exposes 12 facility layers, query formats and EPSG:3763. No licence was found in the inspected service metadata.
 - **Seixal:** the municipal ArcGIS service exposes public facilities, parks, waste, trees and a municipal Wi-Fi layer. Tree-layer metadata states 2024; service-level reuse rights remain unresolved.
 
-Do not treat technical access as permission to acquire or reuse data. Do not treat portal metadata dates as proof of source-data freshness. Read the dedicated audit before continuing these five municipalities.
+Do not treat technical access as permission to acquire or reuse data. Do not treat portal metadata dates as proof of source-data freshness. Read the dedicated municipal audits before selecting datasets for resource-level validation.
 
 The remaining AML municipalities retain the discovery order below:
 - **Priority B:** Odivelas, Palmela, Mafra, Sintra, Barreiro, Montijo and Alcochete. Their detailed audit is in [AML Priority B: Municipal Source Audit](aml-priority-b-dataset-audit.md).
