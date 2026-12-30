@@ -202,7 +202,7 @@
       "resource_id": "Arvoredo GeoJSON, catalogue version 1.1",
       "crs": "WGS84 as declared in catalogue",
       "licence": {
-        "status": "known",
+        "status": "open",
         "name": "Creative Commons CC0"
       },
       "operational_status": "unknown",
@@ -340,7 +340,7 @@
       "source_type": "dataset",
       "checked_on": "2026-12-30",
       "licence": {
-        "status": "known",
+        "status": "open",
         "name": "Creative Commons Attribution 4.0 - CC BY 4.0"
       },
       "operational_status": "unknown",
