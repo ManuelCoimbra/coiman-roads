@@ -24,26 +24,33 @@ A cell can contain more than one code where evidence types differ. An asterisk m
 
 | Municipality | Toilets | Water points | Waste / recycling | Public Wi-Fi | Benches / shelters | Play / recreation | Public services | Trees / green | Pedestrian | Parking / mobility | Emergency / safety |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Alcochete | — | — | P | — | — | P | P | — | — | — | — |
-| Almada | — | — | — | — | — | — | P | — | — | R | — |
-| Amadora | — | — | P | — | — | P | P | P | P | — | — |
-| Barreiro | — | — | — | — | — | P | P | — | — | — | — |
-| Cascais | — | R | — | — | — | R* | R | — | — | — | R |
+| Alcochete | P | — | P | — | — | P | P | — | — | — | — |
+| Almada | P | — | — | — | — | — | P | — | — | R | — |
+| Amadora | P | — | P | — | — | P | P | P | P | — | — |
+| Barreiro | H | — | — | — | — | P | P | — | — | — | — |
+| Cascais | P | R | — | — | — | R* | R | — | — | — | R |
 | Lisboa | R | R* | — | — | — | — | — | — | — | — | — |
-| Loures | — | — | — | — | — | S | S | S | — | — | S |
-| Mafra | — | — | — | — | — | — | P | — | — | — | — |
-| Moita | — | — | — | — | — | — | H | — | — | — | — |
+| Loures | P* | — | — | — | — | S | S | S | — | — | S |
+| Mafra | P | — | — | — | — | — | P | — | — | — | — |
+| Moita | P | — | — | — | — | — | H | — | — | — | — |
 | Montijo | — | — | — | — | — | S | P | S | — | S | — |
-| Odivelas | — | — | — | — | — | P | S | S | S | S | — |
+| Odivelas | P | — | — | — | — | P | S | S | S | S | — |
 | Oeiras | — | — | R | — | R* | R | R | R | — | R | R* |
-| Palmela | — | — | — | — | S | — | P | — | S | S | — |
-| Seixal | — | — | S | S | — | S | S | S | — | — | — |
-| Sesimbra | — | — | — | — | — | — | H | — | — | — | H |
-| Setúbal | — | — | — | — | — | P | P | H | — | — | — |
-| Sintra | — | — | — | — | — | — | — | S | S | S | — |
-| Vila Franca de Xira | — | — | — | P | — | H | — | S | — | — | — |
+| Palmela | P | — | — | — | S | — | P | — | S | S | — |
+| Seixal | P | — | S | S | — | S | S | S | — | — | — |
+| Sesimbra | P | — | — | — | — | — | H | — | — | — | H |
+| Setúbal | P | — | — | — | — | P | P | H | — | — | — |
+| Sintra | P | — | — | — | — | — | — | S | S | S | — |
+| Vila Franca de Xira | H | — | — | P | — | H | — | S | — | — | — |
 
 ### Qualifications
+
+- **Public toilets:** see the [AML Public Toilets Category Audit](aml-public-toilets-category-audit.md) for municipality-by-municipality source evidence, dates and limitations.
+- **Loures, toilets (P*):** the identified facilities are inside a cafeteria/concession building in Parque Urbano do Infantado. Unrestricted public access is not established.
+- **Odivelas, toilets (P):** the 2025–2030 municipal health strategy identifies a need to increase access to sanitary facilities. It does not confirm existing locations or provide an inventory.
+- **Barreiro, toilets (H):** public facilities at Coina are identified in an older municipal source. Current operation is unverified.
+- **Vila Franca de Xira, toilets (H):** the municipal garden listing is dated 2017. Current operation is unverified.
+- **Montijo and Oeiras, toilets (—):** no category-specific facility record was identified in the reviewed pass. This does not establish that either municipality lacks public toilets.
 
 - **Lisboa, water points (R*):** the identified record concerns water features. Potability and public drinking-water status have not been established.
 - **Cascais, play/recreation (R*):** the record covers sports facilities. It does not establish a complete playground inventory.
