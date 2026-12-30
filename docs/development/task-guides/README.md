@@ -49,5 +49,5 @@ For Claude model selection, effort, escalation and handovers, see [Claude Code m
 - When splitting a document, preserve its existing path as an index or explicit compatibility pointer where practical. Update inbound links and the canonical documentation index.
 - Load only the relevant child specification from a split index. Do not load every child document by default.
 - Preserve requirement meaning, approval status, legal conditions, provenance and safety constraints.
-- Before implementation, confirm that the exact task and its dependencies have explicit owner approval. Concept approval alone is insufficient.
+- Before implementation, verify that the exact task, dependencies and acceptance criteria satisfy the conditional approval gates in [Supervised Development Workflow](../../SUPERVISED_DEVELOPMENT_WORKFLOW.md). Concept or documentation approval alone is insufficient.
 - Structural documentation changes do not change product scope or authorise implementation.
