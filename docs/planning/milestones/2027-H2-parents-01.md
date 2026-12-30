@@ -25,7 +25,7 @@ This file contains 50 detailed tasks across 5 parent milestones. It is part of t
 | CMR-0172 | **Set acceptance criteria.** Define measurable functional, quality, privacy, security and operational criteria | Every criterion has a test or evidence source and pass threshold. |
 | CMR-0173 | **Prepare test data.** Prepare synthetic or explicitly authorised data, avoiding unapproved personal or medical data. | Test-data provenance and permitted use are recorded. |
 | CMR-0174 | **Complete functional checks.** Run the agreed functional test suite | Results identify software version, environment, passed tests and failures. |
-| CMR-0175 | **Complete non-functional checks.** Run performance, accessibility, security, reliability and recovery checks relevant to | Reports include thresholds, measured results and unresolved exceptions. |
+| CMR-0175 | **Complete non-functional checks.** Run performance, accessibility, security, reliability and recovery checks | Reports include thresholds, measured results and unresolved exceptions. |
 | CMR-0176 | **Review user-facing limitations.** Write the known limitations, coverage gaps, freshness and unsupported scenarios | Limitations are visible, specific and consistent with actual test evidence. |
 | CMR-0177 | **Prepare operations.** Check monitoring, backups, restore, support ownership, incident handling and rollback | An operational readiness checklist is complete with named owners. |
 | CMR-0178 | **Conduct release review.** Present test results, risk status and unresolved defects | A recorded release review gives a go, defer or reject recommendation. |
