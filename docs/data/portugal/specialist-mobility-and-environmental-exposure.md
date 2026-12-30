@@ -2,7 +2,7 @@
 
 ## 21. Motorhome service areas, religious directories, DGEG facility layers and public river access
 
-Research checked on 29 December 2026.
+Research checked on 30 December 2026.
 
 ### 21.1 Motorhome service areas and overnight facilities
 
@@ -110,6 +110,11 @@ Potential inputs include tree-cover density, land cover, imperviousness, weather
 - **Infraestruturas de Portugal conservation context:** https://infraestruturasdeportugal.pt/pt-pt/conservacao
 
 The identified national flood datasets cover mainland Portugal. Confirm resource-level licence, format, update frequency and service availability. Flood-risk and historical extent layers do not establish current road flooding. Detailed drainage asset inventories and maintenance records may require agreements with municipalities and road operators. Research Azores and Madeira separately.
+
+### Supporting geology and hydrogeology sources
+
+- **LNEG Open Data and OGC API:** LNEG publishes high-value geological and hydrogeological datasets with CC BY 4.0, including harmonised geological maps at 1:1,000,000, 1:200,000 and 1:50,000 scales, the Portuguese Hydrogeological Map, groundwater-resource records and borehole data. The OGC API exposes selected collections, including geological mapping, boreholes, hydrogeological resources, mineral occurrences and onshore wind-potential products. Coverage differs by dataset: several detailed products cover mainland Portugal, while the 1:1,000,000 geological map is listed for Portugal. Verify the exact collection metadata, geometry, date and coverage before use. https://geoportal.lneg.pt/pt/dados_abertos/dadoselevadovalor/ and https://ogcapi.lneg.pt
+- **Use boundary:** these datasets provide geological and hydrogeological context. They do not establish current water availability, potable-water access, groundwater safety, active extraction, flood conditions or operational energy facilities. Preserve scale, reference date, uncertainty and the distinction between observed geology and modelled potential.
 
 ### 22.5 Roadside vegetation and visibility management
 
