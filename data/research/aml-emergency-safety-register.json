@@ -166,19 +166,19 @@
       ],
       "source_type": "dataset",
       "checked_on": "2026-12-30",
-      "resource_id": "POISocorro ArcGIS FeatureServer layer 1; GeoJSON query endpoint linked from catalogue",
-      "crs": "POISocorro FeatureServer service spatial reference 102100 (3857), WGS 84 / Pseudo-Mercator; layer-level CRS not independently inspected.",
+      "resource_id": "POISocorro FeatureServer layer 1 (Bombeiros); catalogue GeoJSON resource",
+      "crs": "Layer spatial reference 102100 (3857), WGS 84 / Pseudo-Mercator.",
       "licence": {
         "status": "open",
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/"
       },
       "operational_status": "unknown",
-      "limitations": "Feature survey date and freshness are not stated. The service metadata identifies a Bombeiros layer and service spatial reference 102100 (3857). The catalogue's WGS84 (WKID:3857) wording is imprecise, not inherently contradictory. A full GeoJSON collection request was inadvertently triggered by opening the catalogue Transferir link; no local file was saved or imported. Public location data does not establish operational readiness.",
+      "limitations": "Metadata-only layer page confirms point geometry, GeoJSON support, maximum record count 1,000, and fields COD_SIG, CODIGO, NOME, MORADA, FREGUESIA, TELEFONES, CODIGO_POS and TIPO. Data and schema last edit: 2026-10-30. Catalogue record declares CC0 and was updated 2026-11-17. Service edit timestamp is not a feature survey date. Completeness and current public-facing status remain unknown. Public locations do not establish staffing, vehicle deployment or response readiness.",
       "metadata_updated": "2026-11-17",
       "format": "GeoJSON",
-      "resource_url": "https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/POISocorro/FeatureServer/1/query?f=geojson&outFields=*&where=1%3D1",
-      "access_method": "Single public ArcGIS REST GeoJSON endpoint preview"
+      "resource_url": "https://services.arcgis.com/1dSrzEWVQn5kHHyK/ArcGIS/rest/services/POISocorro/FeatureServer/1",
+      "access_method": "Metadata-only ArcGIS REST layer page; catalogue lists GeoJSON. No feature query in this follow-up."
     },
     {
       "id": "cascais-dae-dataset",
