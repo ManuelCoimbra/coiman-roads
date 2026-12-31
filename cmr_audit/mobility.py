@@ -189,7 +189,9 @@ def validate_bundle(data, fixture_path):
             elif collection == "scheduled_services":
                 _enum(item.get("service_type"), {"ferry", "flight"}, loc, "service_type", c)
             access = item.get("access")
-            if isinstance(access, dict):
+            if not isinstance(access, dict):
+                c.add("mobility.schema.root_invalid", "error", loc + ":access", "Access must be an object.", ident)
+            else:
                 if access.keys() - {"status", "condition_ref", "legal_basis_ref"}:
                     c.add("mobility.schema.root_invalid", "error", loc + ":access", "Access object contains unsupported fields.", ident)
                 status = access.get("status")
