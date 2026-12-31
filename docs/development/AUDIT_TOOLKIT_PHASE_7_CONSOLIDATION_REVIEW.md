@@ -62,6 +62,8 @@ PR #98 added direct context-planner CLI error-path coverage. Its workflow ran 13
 
 PRs #101 and #102 added and expanded wrapper parity checks across all AML registers. The PR #102 workflow ran 139 tests in 3.829 seconds, all passing. This total includes subprocess comparisons and is not a per-command benchmark.
 
+The later PR #107 workflow also passed all 139 tests, in 3.315 seconds. This is a separate CI observation, not a per-command benchmark or target.
+
 The workflow also validates the empty AML template and runs coverage and draft matrix/report generation for the populated AML registers. These checks exercise real repository register structures while preserving read-only source behaviour.
 
 **Remaining measurement gap:** add repeatable per-command timing only where it answers a practical maintenance or performance question. Record environment, input size, repetitions and median duration. Do not add a benchmark framework or dependency without evidence that it is needed.
