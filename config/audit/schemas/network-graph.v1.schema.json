@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://cmr.example/schemas/network-graph.v1.schema.json",
+  "$id": "urn:cmr:schemas:network-graph:v1",
   "title": "CMR Network Bundle v1",
   "description": "Contract baseline for synthetic network and mobility fixtures. Not a production routing schema.",
   "type": "object",
