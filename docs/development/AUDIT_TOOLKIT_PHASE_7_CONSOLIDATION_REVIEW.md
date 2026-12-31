@@ -56,6 +56,8 @@ This is one CI observation, not a stable performance benchmark. It does not esta
 
 After the Phase 7 CLI integration-test additions in PRs #92–#96, the PR #96 workflow ran 135 tests in 0.467 seconds. All tests passed. This is another single CI observation, not a stable performance benchmark or a per-toolkit runtime measurement.
 
+PR #98 added direct context-planner CLI error-path coverage. Its workflow ran 136 tests in 0.766 seconds, all passing. The elapsed time remains a single CI observation.
+
 The workflow also validates the empty AML template and runs coverage and draft matrix/report generation for the populated AML registers. These checks exercise real repository register structures while preserving read-only source behaviour.
 
 **Remaining measurement gap:** add repeatable per-command timing only where it answers a practical maintenance or performance question. Record environment, input size, repetitions and median duration. Do not add a benchmark framework or dependency without evidence that it is needed.
@@ -98,7 +100,7 @@ This matrix records the current test evidence. CLI tests exercise the public par
 |---|---|---|---|---|
 | Research: validate, coverage, matrix, report | All four JSON commands and all four legacy wrappers have valid-input coverage. | Invalid register JSON is reported; derived matrix output is blocked for invalid registers. | JSON summaries are asserted for all four commands; output files and non-zero exit behaviour are verified. | Root and research subcommand help are covered. |
 | Documentation: check | CLI JSON and text rendering are tested with isolated checker results; ownership and conflict logic have separate tests. | Markdown failure exit behaviour and missing --base for changed-only mode are tested. | Combined JSON fields, text summaries and exit code 1 are asserted. Checker backend dispatch is isolated in CLI tests. | Root and documentation subcommand help are covered. |
-| Context: plan, handover | A real canonical task-guide route is exercised through JSON; handover JSON and text output are covered. | Invalid routes, unsafe links and missing documents are tested at planner level. CLI parser errors for invalid routes are not directly covered. | JSON serialization for plan and handover is asserted; token estimates remain null. | Root and context subcommand help are covered. |
+| Context: plan, handover | A real canonical task-guide route is exercised through JSON; handover JSON and text output are covered. | Invalid routes, unsafe links and missing documents are tested at planner level; invalid CLI routes return exit code 2. | JSON serialization for plan and handover is asserted; token estimates remain null. | Root and context subcommand help are covered. |
 | Requirements: trace | Valid empty-manifest trace output is tested through the CLI. | Trace findings produce exit code 1; missing manifests produce exit code 2. Invalid mappings and unsafe references have domain tests. | JSON and text summaries, findings and completion-authority wording are asserted. | Root and requirements subcommand help are covered. |
 | Data: validate, validate-source | Generic and Lisboa source validators have valid fixture CLI coverage. | Generic invalid geometry returns 1; missing schema returns 2. Source validation covers invalid fixtures and path restrictions. | Generic validation covers JSON and text output. Source validation covers JSON and text output plus non-zero invalid-fixture behaviour. | Root and data subcommand help are covered. |
 | Mobility: validate | Positive bundles and manifest path validation are tested. | Negative bundles are checked for expected finding codes. | End-to-end tests cover JSON aggregate output, error exit code, invalid manifest exit code and warning-only success. | Root and mobility subcommand help are covered. |
@@ -122,13 +124,12 @@ End-to-end CLI tests cover JSON output, the aggregate error exit code, invalid-m
 
 ## 9. Remaining Phase 7 work
 
-1. Add direct CLI error-path coverage for context planner failures where it adds value beyond the existing planner-level tests.
-2. Measure representative command runtimes only where input size or observed latency warrants it.
-3. Keep compatibility wrappers until their references and parity are fully reviewed.
-4. Reassess context efficiency with multiple representative task routes. Keep token estimates null until actual calibration is defensible.
-5. Review findings from real development use before setting false-positive, missed-finding or maintenance targets.
+1. Measure representative command runtimes only where input size or observed latency warrants it.
+2. Keep compatibility wrappers until their references and parity are fully reviewed.
+3. Reassess context efficiency with multiple representative task routes. Keep token estimates null until actual calibration is defensible.
+4. Review findings from real development use before setting false-positive, missed-finding or maintenance targets.
 
-The main CLI integration gaps identified in the original matrix are now covered by PRs #92–#96. The remaining items are calibration and observed-use work, not permission to change toolkit behaviour. Each still requires a bounded task and evidence. Phase 7 remains open.
+The main CLI integration gaps identified in the original matrix are now covered by PRs #92–#96 and #98. The remaining items are calibration and observed-use work, not permission to change toolkit behaviour. Each still requires a bounded task and evidence. Phase 7 remains open.
 
 ## 10. Explicit exclusions
 
