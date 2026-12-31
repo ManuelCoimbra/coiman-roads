@@ -223,7 +223,7 @@ def validate_bundle(data, fixture_path):
             c.add("mobility.node.reference_unresolved", "error", loc, "Edge endpoint node does not resolve.", ident)
             continue
         allowed = ALLOWED_ENDPOINTS.get(mode, set()) if isinstance(mode, str) else set()
-        if a.get("mode") not in allowed or b.get("mode") not in allowed:
+        if not isinstance(a.get("mode"), str) or a.get("mode") not in allowed or not isinstance(b.get("mode"), str) or b.get("mode") not in allowed:
             c.add("mobility.edge.endpoint_mode_mismatch", "error", loc, "Endpoint node modes are incompatible with the edge mode.", ident)
         if edge.get("level_from") != a.get("level") or edge.get("level_to") != b.get("level"):
             c.add("mobility.edge.level_mismatch", "error", loc, "Edge endpoint levels differ from referenced node levels.", ident)
@@ -274,7 +274,7 @@ def validate_bundle(data, fixture_path):
         ident = str(service.get("id", "service")); loc = f"{fixture_path}:scheduled_services:{ident}"
         for field in ("from_facility", "to_facility"):
             node = _lookup(nodes, service.get(field))
-            if node is None or node.get("node_type") not in {"facility", "berth", "terminal"}:
+            if node is None or not isinstance(node.get("node_type"), str) or node.get("node_type") not in {"facility", "berth", "terminal"}:
                 c.add("mobility.service.facility_invalid", "error", loc, f"{field} must reference a facility, berth or terminal node.", ident)
                 break
         c.add("mobility.service.scheduled_only", "info", loc, "Scheduled service is not a geometric edge, confirmed booking or real-time operation.", ident)
