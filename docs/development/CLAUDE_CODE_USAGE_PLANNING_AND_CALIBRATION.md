@@ -74,13 +74,20 @@ For comparable tasks, record:
 
 - Exact model identifier and effort.
 - Task category and complexity.
+- Exact task-guide filename and route label, when a context plan is used.
+- Required and selected optional document paths.
+- Planner-reported character count.
+- Observed input/context token count, only when Claude Code exposes it.
 - Whether the result met acceptance criteria.
 - Factual and technical accuracy.
 - Number and severity of corrections.
 - Test outcomes.
 - Time to a validated result.
-- Context or usage consumption where visible.
 - Whether escalation was needed.
+
+Compare runs only when task scope, route, selected documents, model identifier and effort are sufficiently similar. Use repeated observations across more than one task category. Report the sample size, median and range. Do not derive a universal token-per-character factor from one task or one model.
+
+**Privacy and collection boundary:** record metadata and aggregate outcomes only. Do not copy prompts, conversation transcripts, source text, credentials, personal information or sensitive data into measurement records. If exact token/context usage is not visible, record it as unavailable and keep token estimates null. Do not add telemetry, background collection, external services or tracking to the context planner. Measurement remains manual and opt-in.
 
 Prefer validated outcomes over raw output volume, commit count or apparent speed.
 
