@@ -26,6 +26,7 @@ class MobilityValidatorTests(unittest.TestCase):
         data["edges"][0]["to_node"] = []
         data["edges"][0]["source_ref"] = {}
         data["nodes"][0]["access"]["status"] = []
+        data["nodes"][0]["mode"] = []
         found = set(codes(validate_bundle(data, "fixture.json")))
         self.assertIn("mobility.schema.root_invalid", found)
         self.assertIn("mobility.edge.mode.unsupported", found)
