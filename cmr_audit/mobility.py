@@ -10,6 +10,7 @@ from .models import AuditResult, Finding
 FIXTURE_ROOT = Path("tests/fixtures/network")
 COLLECTIONS = ("source_records", "nodes", "edges", "turn_restrictions", "crossings", "transfers", "scheduled_services")
 ROOT_KEYS = {"schema_version", "fixture_only", "network_id", "network_state", "effective_period", *COLLECTIONS, "fixture_expectation"}
+ROOT_REQUIRED = ROOT_KEYS - {"fixture_expectation"}
 ALLOWED = {
     "source_records": {"id", "source_type", "source_identifier", "licence_status", "retrieved_at"},
     "nodes": {"id", "node_type", "mode", "level", "position", "access", "verification_status", "source_ref"},
@@ -83,7 +84,7 @@ def validate_bundle(data, fixture_path):
     if not isinstance(data, dict):
         c.add("mobility.schema.root_invalid", "error", fixture_path, "Bundle root must be a JSON object.")
         return c.findings
-    missing = ROOT_KEYS - data.keys()
+    missing = ROOT_REQUIRED - data.keys()
     extra = data.keys() - ROOT_KEYS
     if missing or extra:
         c.add("mobility.schema.root_invalid", "error", fixture_path,
