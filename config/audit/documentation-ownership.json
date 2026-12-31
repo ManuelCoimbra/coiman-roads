@@ -37,6 +37,10 @@
     {
       "canonical_path": "docs/development/NETWORK_AND_MOBILITY_CONTRACTS.md",
       "index_path": "docs/README.md"
+    },
+    {
+      "canonical_path": "docs/development/AUDIT_TOOLKIT_PHASE_7_CONSOLIDATION_REVIEW.md",
+      "index_path": "docs/README.md"
     }
   ]
 }
