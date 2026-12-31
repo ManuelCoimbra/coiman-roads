@@ -63,7 +63,8 @@ Open only the canonical files required for the task. Do not load every specifica
 ## Quality, operations and governance
 - [Documentation quality gates](development/DOCUMENTATION_QUALITY_GATES.md). Automated link, anchor, milestone-ID and context-budget checks.
 - [Research audit toolkit](development/RESEARCH_AUDIT_TOOLKIT.md). Structured source metadata, evidence registers and regional coverage validation.
-- [Shared audit toolkit architecture and delivery plan](development/SHARED_AUDIT_TOOLKIT_ARCHITECTURE_AND_DELIVERY_PLAN.md). Six-toolkit architecture, shared interfaces, implementation phases and acceptance criteria.\n- [Phase 7 consolidation review](development/AUDIT_TOOLKIT_PHASE_7_CONSOLIDATION_REVIEW.md). Initial review of module ownership, compatibility wrappers, test/runtime evidence and context-efficiency measurement.
+- [Shared audit toolkit architecture and delivery plan](development/SHARED_AUDIT_TOOLKIT_ARCHITECTURE_AND_DELIVERY_PLAN.md). Six-toolkit architecture, shared interfaces, implementation phases and acceptance criteria.
+- [Phase 7 consolidation review](development/AUDIT_TOOLKIT_PHASE_7_CONSOLIDATION_REVIEW.md). Initial review of module ownership, compatibility wrappers, test/runtime evidence and context-efficiency measurement.
 - [Audit tooling task guide](development/task-guides/audit-tooling.md). Focused document routing for audit tooling work.
 - [Audit toolkit Phase 0 compatibility baseline](development/AUDIT_TOOLKIT_PHASE_0_COMPATIBILITY_BASELINE.md). Current research CLI contract, ownership map, regression coverage and Phase 1 migration risks.
 - [Claude Context and Workflow Toolkit](development/CLAUDE_CONTEXT_AND_WORKFLOW_TOOLKIT.md). Read-only task context plans, optional dependency selection, character counts and compact handovers.
