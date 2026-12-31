@@ -84,7 +84,7 @@ For the AML route, the optional municipal source inventory is 22,042 characters.
 
 Counts use Unicode code points in UTF-8-decoded file contents, matching the planner's documented Python `len()` metric. The reduction is measured against the all-linked-optional baseline above, not against a prior planner version or observed model token usage. The routes have different specifications, so their totals are not directly comparable as efficiency scores.
 
-The current context planner deliberately leaves token estimates uncalibrated. No repository evidence establishes a representative token conversion factor or measured token savings across all task routes.
+The current context planner deliberately leaves token estimates uncalibrated. No repository evidence establishes a representative token conversion factor or measured token savings across all task routes. The manual, privacy-respecting collection method is defined in [Claude Code Usage Planning and Calibration](CLAUDE_CODE_USAGE_PLANNING_AND_CALIBRATION.md#9-evaluation-and-calibration). Actual observations have not yet been collected.
 
 **Decision:** preserve character counts as the current deterministic metric. Do not publish token savings or extrapolate the parking result to other tasks. Further token calibration requires observed Claude Code usage and a repeatable, privacy-respecting measurement method. The three current route samples provide character-count evidence only.
 
@@ -143,7 +143,7 @@ End-to-end CLI tests cover JSON output, the aggregate error exit code, invalid-m
 ## 9. Remaining Phase 7 work
 
 1. Measure representative command runtimes only where input size or observed latency warrants it.
-2. Calibrate token estimates only after collecting observed Claude Code usage with a repeatable, privacy-respecting method. Keep estimates null until that evidence is available.
+2. Collect repeated, opt-in Claude Code usage observations under the privacy-respecting method. Calibrate token estimates only when the sample supports it. Keep estimates null until then.
 3. Review findings from real development use before setting false-positive, missed-finding or maintenance targets.
 
 The main CLI integration gaps are covered by PRs #92–#96 and #98. Wrapper references and parity are verified by PRs #101–#102; all four wrappers remain active and are retained. The remaining items are calibration and observed-use work, not permission to change toolkit behaviour. Each still requires a bounded task and evidence. Phase 7 remains open.
