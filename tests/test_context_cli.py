@@ -51,7 +51,7 @@ class ContextCliIntegrationTests(unittest.TestCase):
         self.assertEqual(payload["summary"]["task"], "Verify CLI contracts")
         self.assertEqual(payload["summary"]["validation_evidence"], ["python -m unittest: passed"])
         self.assertIn("CLAUDE.md", payload["summary"]["canonical_documents_read"])
-        self.assertIn("Keep token estimates uncalibrated", payload["summary"]["decisions"])
+        self.assertIn("Keep token estimates uncalibrated", payload["summary"]["decisions_and_authority"])
 
     def test_root_help_and_version_exit_successfully(self):
         help_output = StringIO()
