@@ -2,9 +2,14 @@
 import copy
 import json
 import unittest
+from contextlib import redirect_stdout, redirect_stderr
+from io import StringIO
 from pathlib import Path
+from unittest.mock import patch
 
-from cmr_audit.mobility import MobilityValidationError, validate_bundle, validate_manifest
+from cmr_audit.cli import main as cli_main
+from cmr_audit.models import AuditResult, Finding
+from cmr_audit.mobility import MobilityValidationError, main as mobility_main, validate_bundle, validate_manifest
 
 ROOT = Path(__file__).resolve().parents[1]
 FIXTURES = ROOT / "tests" / "fixtures" / "network"
@@ -226,6 +231,43 @@ class MobilityValidatorTests(unittest.TestCase):
         findings = validate_bundle(data, "fixture.json")
         self.assertIn(("mobility.network.state.historical", "info"), {(f.code, f.severity) for f in findings})
         self.assertIn("mobility.service.scheduled_only", codes(findings))
+
+    def test_cli_reports_expected_negative_fixtures_as_aggregate_errors(self):
+        output = StringIO()
+        with redirect_stdout(output):
+            code = cli_main([
+                "mobility", "validate", "--manifest",
+                "tests/fixtures/network/manifest.json", "--format", "json",
+            ])
+        payload = json.loads(output.getvalue())
+        self.assertEqual(code, 1)
+        self.assertEqual(payload["toolkit"], "network_mobility")
+        self.assertEqual(payload["summary"]["fixtures_checked"], 9)
+        self.assertGreater(payload["summary"]["errors"], 0)
+
+    def test_cli_returns_two_for_invalid_manifest_argument(self):
+        errors = StringIO()
+        with redirect_stderr(errors):
+            code = cli_main(["mobility", "validate", "--manifest", "../manifest.json"])
+        self.assertEqual(code, 2)
+        self.assertIn("Manifest must be tests/fixtures/network/manifest.json", errors.getvalue())
+
+    def test_cli_returns_zero_when_aggregate_has_warnings_only(self):
+        result = AuditResult(
+            "network_mobility", "mobility validate", {},
+            [Finding("mobility.access.unknown", "warning", "Unknown access.", "fixture.json",
+                     "mobility:mobility.access.unknown:node-1")],
+            {"fixtures_checked": 1, "errors": 0, "warnings": 1, "info": 0},
+        )
+        with patch("cmr_audit.mobility.validate_manifest", return_value=result):
+            with redirect_stdout(StringIO()):
+                code = mobility_main(["--manifest", "manifest.json"])
+        self.assertEqual(code, 0)
+
+    def test_mobility_subcommand_help_exits_successfully(self):
+        with self.assertRaises(SystemExit) as raised:
+            cli_main(["mobility", "validate", "--help"])
+        self.assertEqual(raised.exception.code, 0)
 
     def test_repeated_manifest_runs_render_identically(self):
         from cmr_audit.reporting import render_json
