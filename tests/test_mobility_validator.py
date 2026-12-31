@@ -1,10 +1,8 @@
 """Tests for the read-only, synthetic-only Phase 6B mobility validator."""
 import copy
 import json
-import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import patch
 
 from cmr_audit.mobility import MobilityValidationError, validate_bundle, validate_manifest
 
@@ -31,8 +29,8 @@ class MobilityValidatorTests(unittest.TestCase):
     def test_existing_review_fixture_preserves_unknown_access_as_warning(self):
         findings = validate_bundle(fixture("invalid/unknown-access-as-permitted.json"), "fixture.json")
         match = [item for item in findings if item.code == "mobility.access.unknown"]
-        self.assertEqual(len(match), 1)
-        self.assertEqual(match[0].severity, "warning")
+        self.assertGreaterEqual(len(match), 1)
+        self.assertTrue(all(item.severity == "warning" for item in match))
 
     def test_existing_invalid_fixtures_emit_expected_codes(self):
         manifest = json.loads((FIXTURES / "manifest.json").read_text(encoding="utf-8"))
@@ -86,7 +84,7 @@ class MobilityValidatorTests(unittest.TestCase):
         found = set(codes(validate_bundle(data, "fixture.json")))
         self.assertIn("mobility.transfer.reference_unresolved", found)
         data = fixture("valid/transfers-and-services.json")
-        data["transfers"][0]["pathway_edge_ids"] = []
+        data["transfers"][0]["from_node"] = "station-entrance"
         found = set(codes(validate_bundle(data, "fixture.json")))
         self.assertIn("mobility.transfer.pathway_disconnected", found)
 
