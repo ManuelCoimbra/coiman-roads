@@ -70,13 +70,15 @@ The workflow also validates the empty AML template and runs coverage and draft m
 
 PR #78 reduced the required context for one representative parking task from 25,627 to 6,622 characters, a 74.2% reduction. This was a character-count comparison, not a token measurement.
 
-A follow-up sample measured three current task-guide routes using the planner's inclusion rules. Each route includes the repository instructions, task-guide index, selected focused guide and its single canonical `Start with` document. Optional `Add when needed` documents remain excluded.
+A follow-up sample measured three current task-guide routes using the planner's inclusion rules. Each route includes the repository instructions, task-guide index, selected focused guide and its single canonical `Start with` document. Optional `Add when needed` documents remain excluded by default.
 
-| Representative route | Required documents | Selected characters |
-|---|---:|---:|
-| AML municipal source comparison and amenity coverage | 4 | 28,402 |
-| Synthetic geospatial source-schema validation | 4 | 14,845 |
-| Network or mobility validator implementation and tests | 4 | 13,741 |
+| Representative route | Required documents | Required characters | Linked optional documents | Optional characters if all are selected |
+|---|---:|---:|---:|---:|
+| AML municipal source comparison and amenity coverage | 4 | 28,402 | 1 | 22,042 |
+| Synthetic geospatial source-schema validation | 4 | 14,845 | 0 | 0 |
+| Network or mobility validator implementation and tests | 4 | 13,741 | 2 | 22,285 |
+
+For the AML route, the optional municipal source inventory is 22,042 characters. For the network route, the optional Phase 6B proposal and network contracts total 22,285 characters. The geospatial route has no linked Markdown optional dependency in its selected task-guide row. These figures show the additional context available through explicit optional links. The hypothetical core-plus-all-optionals totals are 50,444 characters for AML and 36,026 for network work. The planner does not load those optional files unless they are selected.
 
 Counts use Unicode code points in UTF-8-decoded file contents, matching the planner's documented Python `len()` metric. These are current route-size measurements, not before-and-after savings. The routes have different specifications, so their totals are not directly comparable as efficiency scores.
 
