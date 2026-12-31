@@ -54,6 +54,8 @@ The PR #87 validation workflow ran the complete discovered Python test suite:
 
 This is one CI observation, not a stable performance benchmark. It does not establish per-toolkit runtime, scaling behaviour or laptop performance.
 
+After the Phase 7 CLI integration-test additions in PRs #92–#96, the PR #96 workflow ran 135 tests in 0.467 seconds. All tests passed. This is another single CI observation, not a stable performance benchmark or a per-toolkit runtime measurement.
+
 The workflow also validates the empty AML template and runs coverage and draft matrix/report generation for the populated AML registers. These checks exercise real repository register structures while preserving read-only source behaviour.
 
 **Remaining measurement gap:** add repeatable per-command timing only where it answers a practical maintenance or performance question. Record environment, input size, repetitions and median duration. Do not add a benchmark framework or dependency without evidence that it is needed.
@@ -90,17 +92,17 @@ Maintenance effort, defect rates, false-positive rates and missed-finding rates 
 
 ## 8. Command-level verification matrix
 
-This matrix records test evidence found in the current suite. “Partial” means helper or mocked dispatch coverage exists, but the complete command contract is not exercised end to end.
+This matrix records the current test evidence. CLI tests exercise the public parser, output rendering and exit behaviour. Where a backend is mocked, its underlying domain logic is covered separately by focused tests.
 
 | Toolkit and command surface | Valid input | Invalid input | JSON and exit behaviour | Help |
 |---|---|---|---|---|
-| Research: validate, coverage, matrix, report | All four legacy wrappers have subprocess compatibility tests. | Wrapper tests cover invalid JSON and block derived output from invalid registers. | Shared CLI JSON tests cover validate success and invalid input. JSON coverage, matrix and report are not directly covered. | No dedicated help/version tests found. |
-| Documentation: check | Ownership, Markdown adapter and mocked CLI dispatch are tested. | Missing index links and conflict candidates are tested at helper level. | JSON dispatch is tested with a mocked backend. Full CLI output and exit behaviour are not covered end to end. | No dedicated help test found. |
-| Context: plan, handover | Route planning and text handover dispatch are tested. | Invalid routes, unsafe links and missing documents are tested at helper level. | Plan JSON dispatch uses a mocked planner. Actual JSON serialization and parser error exit behaviour are not fully covered. | No dedicated help test found. |
-| Requirements: trace | Valid trace data and CLI registration are tested. | Invalid mappings and unsafe references are tested at helper level. | CLI JSON path is invoked with a valid empty manifest, but output and failure exit behaviour are not asserted. | No dedicated help test found. |
-| Data: validate, validate-source | Both commands have valid fixture coverage. | Source validation covers invalid fixtures, invalid paths and non-zero CLI behaviour. Generic data CLI invalid-input behaviour is not directly covered. | Source validation covers JSON and text paths. Generic data has a valid JSON CLI test only. | No dedicated help test found. |
-| Mobility: validate | Positive bundles and manifest path validation are tested through Python functions. | Negative bundles are checked for expected finding codes through Python functions. | End-to-end tests cover JSON aggregate output, error exit code, invalid manifest exit code and warning-only success. | Subcommand help is tested. |
-| Shared root CLI | Research subprocess tests exercise the package entry point. | Research invalid JSON is tested. | No broad contract test covers all six toolkit command families. | Root help and version are not explicitly tested. |
+| Research: validate, coverage, matrix, report | All four JSON commands and all four legacy wrappers have valid-input coverage. | Invalid register JSON is reported; derived matrix output is blocked for invalid registers. | JSON summaries are asserted for all four commands; output files and non-zero exit behaviour are verified. | Root and research subcommand help are covered. |
+| Documentation: check | CLI JSON and text rendering are tested with isolated checker results; ownership and conflict logic have separate tests. | Markdown failure exit behaviour and missing --base for changed-only mode are tested. | Combined JSON fields, text summaries and exit code 1 are asserted. Checker backend dispatch is isolated in CLI tests. | Root and documentation subcommand help are covered. |
+| Context: plan, handover | A real canonical task-guide route is exercised through JSON; handover JSON and text output are covered. | Invalid routes, unsafe links and missing documents are tested at planner level. CLI parser errors for invalid routes are not directly covered. | JSON serialization for plan and handover is asserted; token estimates remain null. | Root and context subcommand help are covered. |
+| Requirements: trace | Valid empty-manifest trace output is tested through the CLI. | Trace findings produce exit code 1; missing manifests produce exit code 2. Invalid mappings and unsafe references have domain tests. | JSON and text summaries, findings and completion-authority wording are asserted. | Root and requirements subcommand help are covered. |
+| Data: validate, validate-source | Generic and Lisboa source validators have valid fixture CLI coverage. | Generic invalid geometry returns 1; missing schema returns 2. Source validation covers invalid fixtures and path restrictions. | Generic validation covers JSON and text output. Source validation covers JSON and text output plus non-zero invalid-fixture behaviour. | Root and data subcommand help are covered. |
+| Mobility: validate | Positive bundles and manifest path validation are tested. | Negative bundles are checked for expected finding codes. | End-to-end tests cover JSON aggregate output, error exit code, invalid manifest exit code and warning-only success. | Root and mobility subcommand help are covered. |
+| Shared root CLI | Package entry point is exercised across all six toolkits. | Research, requirements and data input failures have explicit exit coverage. | Root help and version are tested; shared JSON serialization is exercised by each applicable command. | Root help/version and all six toolkit subcommand help routes are covered. |
 
 ### 8.1 Mobility manifest command contract
 
@@ -120,14 +122,13 @@ End-to-end CLI tests cover JSON output, the aggregate error exit code, invalid-m
 
 ## 9. Remaining Phase 7 work
 
-1. Add focused CLI integration tests for the verified gaps in research JSON modes, documentation, context, requirements and generic data validation.
-2. Add root and subcommand help/version checks where they protect the public command interface.
-3. Measure representative command runtimes only where input size or observed latency warrants it.
-4. Keep compatibility wrappers until their references and parity are fully reviewed.
-5. Reassess context efficiency with multiple representative task routes. Keep token estimates null until actual calibration is defensible.
-6. Review findings from real development use before setting false-positive, missed-finding or maintenance targets.
+1. Add direct CLI error-path coverage for context planner failures where it adds value beyond the existing planner-level tests.
+2. Measure representative command runtimes only where input size or observed latency warrants it.
+3. Keep compatibility wrappers until their references and parity are fully reviewed.
+4. Reassess context efficiency with multiple representative task routes. Keep token estimates null until actual calibration is defensible.
+5. Review findings from real development use before setting false-positive, missed-finding or maintenance targets.
 
-Each item should become a bounded task with its own acceptance criteria. Phase 7 is not complete merely because the architecture has six modules or the test suite passes.
+The main CLI integration gaps identified in the original matrix are now covered by PRs #92–#96. The remaining items are calibration and observed-use work, not permission to change toolkit behaviour. Each still requires a bounded task and evidence. Phase 7 remains open.
 
 ## 10. Explicit exclusions
 
