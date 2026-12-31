@@ -106,9 +106,9 @@ All fixture coordinates, identifiers, schedules and source records are invented.
 
 The manifest at `tests/fixtures/network/manifest.json` lists:
 - Positive examples for road, pedestrian, cycling, rail and transfers.
-- Negative examples for cross-level edge construction, unknown access treated as permitted, ferry service represented as a geometric edge, and mixed temporal states.
+- Non-acceptance examples for a cross-level edge without a connector, unknown access requiring review, ferry service represented as a geometric edge, and a node-level temporal-state field that is not part of schema version 1.
 
-Negative fixtures remain schema-shaped where possible so they can document semantic rules that a future validator must detect. The ferry-as-edge and mixed-state examples intentionally violate the contract shape. The manifest records the expected finding codes for future validation; no current command emits those findings.
+Non-acceptance fixtures document contract errors and review conditions for a future validator. Unknown access is valid uncertainty and must produce a review warning, not a rejected bundle. The ferry-as-edge and unsupported node-level temporal-state examples violate the contract shape. The manifest records expected findings; no current command emits them.
 
 ## Phase 6A acceptance criteria
 
