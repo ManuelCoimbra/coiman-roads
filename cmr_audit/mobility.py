@@ -64,7 +64,7 @@ def _is_date(value):
 
 
 def _enum(value, allowed, location, field, collector):
-    if value not in allowed:
+    if not isinstance(value, str) or value not in allowed:
         collector.add("mobility.schema.root_invalid", "error", location, f"{field} has an unsupported value.")
 
 
@@ -84,6 +84,10 @@ def _records(data, collection):
     return value if isinstance(value, list) else []
 
 
+def _lookup(mapping, key):
+    return mapping.get(key) if isinstance(key, str) else None
+
+
 def validate_bundle(data, fixture_path):
     c = Collector()
     if not isinstance(data, dict):
@@ -101,7 +105,7 @@ def validate_bundle(data, fixture_path):
     if not isinstance(data.get("network_id"), str) or not data.get("network_id"):
         c.add("mobility.schema.root_invalid", "error", fixture_path, "network_id must be a non-empty string.")
     state = data.get("network_state")
-    if state in {"historical", "planned", "hypothetical"}:
+    if isinstance(state, str) and state in {"historical", "planned", "hypothetical"}:
         c.add("mobility.network.state." + state, "info", fixture_path, f"Bundle state is {state}; it must not be presented as current.")
     elif state != "current":
         c.add("mobility.schema.root_invalid", "error", fixture_path, "network_state is invalid.")
@@ -146,7 +150,7 @@ def validate_bundle(data, fixture_path):
             loc = f"{fixture_path}:{collection}:{ident}"
             if collection != "source_records":
                 source_ref = item.get("source_ref")
-                if source_ref not in sources:
+                if not isinstance(source_ref, str) or source_ref not in sources:
                     c.add("mobility.provenance.source_unresolved", "error", loc, f"Source reference {source_ref!r} does not resolve.", ident)
             if collection == "source_records":
                 _enum(item.get("source_type"), {"synthetic_fixture", "official_record", "operator_record", "survey", "other"}, loc, "source_type", c)
@@ -189,7 +193,7 @@ def validate_bundle(data, fixture_path):
                 if access.keys() - {"status", "condition_ref", "legal_basis_ref"}:
                     c.add("mobility.schema.root_invalid", "error", loc + ":access", "Access object contains unsupported fields.", ident)
                 status = access.get("status")
-                if status not in VALID_ACCESS:
+                if not isinstance(status, str) or status not in VALID_ACCESS:
                     c.add("mobility.schema.root_invalid", "error", loc + ":access", "Access status is invalid.", ident)
                 elif status == "unknown":
                     c.add("mobility.access.unknown", "warning", loc, "Unknown access must not be treated as permission.", ident)
@@ -199,7 +203,7 @@ def validate_bundle(data, fixture_path):
                     c.add("mobility.access.conditional", "warning", loc, "Conditional access requires separate authoritative evaluation.", ident)
             verification = item.get("verification_status")
             if verification is not None:
-                if verification not in VALID_VERIFICATION:
+                if not isinstance(verification, str) or verification not in VALID_VERIFICATION:
                     c.add("mobility.schema.root_invalid", "error", loc, "Verification status is invalid.", ident)
                 elif verification in {"unverified", "disputed", "stale", "unknown"}:
                     c.add("mobility.verification." + verification, "warning", loc, f"Verification status is {verification}.", ident)
@@ -210,9 +214,9 @@ def validate_bundle(data, fixture_path):
             continue
         ident = str(edge.get("id", "edge")); loc = f"{fixture_path}:edges:{ident}"
         mode = edge.get("mode")
-        if mode not in VALID_MODES:
+        if not isinstance(mode, str) or mode not in VALID_MODES:
             c.add("mobility.edge.mode.unsupported", "error", loc, f"Unsupported edge mode {mode!r}.", ident)
-        a, b = nodes.get(edge.get("from_node")), nodes.get(edge.get("to_node"))
+        a, b = _lookup(nodes, edge.get("from_node")), _lookup(nodes, edge.get("to_node"))
         if a is None or b is None:
             c.add("mobility.node.reference_unresolved", "error", loc, "Edge endpoint node does not resolve.", ident)
             continue
@@ -226,8 +230,8 @@ def validate_bundle(data, fixture_path):
     for turn in records["turn_restrictions"]:
         if not isinstance(turn, dict): continue
         ident = str(turn.get("id", "turn")); loc = f"{fixture_path}:turn_restrictions:{ident}"
-        incoming, outgoing = edges.get(turn.get("incoming_edge")), edges.get(turn.get("outgoing_edge"))
-        via = nodes.get(turn.get("via_node"))
+        incoming, outgoing = _lookup(edges, turn.get("incoming_edge")), _lookup(edges, turn.get("outgoing_edge"))
+        via = _lookup(nodes, turn.get("via_node"))
         if incoming is None or outgoing is None or via is None:
             c.add("mobility.turn.reference_unresolved", "error", loc, "Incoming edge, outgoing edge or via node does not resolve.", ident)
         elif incoming.get("to_node") != turn.get("via_node") or outgoing.get("from_node") != turn.get("via_node"):
@@ -236,7 +240,7 @@ def validate_bundle(data, fixture_path):
         if not isinstance(crossing, dict): continue
         ident = str(crossing.get("id", "crossing")); loc = f"{fixture_path}:crossings:{ident}"
         a, b = crossing.get("feature_a"), crossing.get("feature_b")
-        if a not in by_id or b not in by_id or (crossing.get("connector_ref") and crossing["connector_ref"] not in by_id):
+        if not isinstance(a, str) or not isinstance(b, str) or a not in by_id or b not in by_id or (crossing.get("connector_ref") and (not isinstance(crossing["connector_ref"], str) or crossing["connector_ref"] not in by_id)):
             c.add("mobility.crossing.reference_unresolved", "error", loc, "Crossing feature or connector reference does not resolve.", ident)
         if crossing.get("physical_connection") is True and not crossing.get("connector_ref"):
             c.add("mobility.crossing.connector_missing", "error", loc, "A physical crossing connection requires a connector reference.", ident)
@@ -245,7 +249,7 @@ def validate_bundle(data, fixture_path):
         ident = str(transfer.get("id", "transfer")); loc = f"{fixture_path}:transfers:{ident}"
         start, end = transfer.get("from_node"), transfer.get("to_node")
         path_ids = transfer.get("pathway_edge_ids")
-        if start not in nodes or end not in nodes or not isinstance(path_ids, list) or any(pid not in edges for pid in path_ids):
+        if not isinstance(start, str) or not isinstance(end, str) or start not in nodes or end not in nodes or not isinstance(path_ids, list) or any(not isinstance(pid, str) or pid not in edges for pid in path_ids):
             c.add("mobility.transfer.reference_unresolved", "error", loc, "Transfer endpoint or pathway edge reference does not resolve.", ident)
             continue
         if transfer.get("accessibility") == "unknown":
@@ -267,7 +271,7 @@ def validate_bundle(data, fixture_path):
         if not isinstance(service, dict): continue
         ident = str(service.get("id", "service")); loc = f"{fixture_path}:scheduled_services:{ident}"
         for field in ("from_facility", "to_facility"):
-            node = nodes.get(service.get(field))
+            node = _lookup(nodes, service.get(field))
             if node is None or node.get("node_type") not in {"facility", "berth", "terminal"}:
                 c.add("mobility.service.facility_invalid", "error", loc, f"{field} must reference a facility, berth or terminal node.", ident)
                 break
