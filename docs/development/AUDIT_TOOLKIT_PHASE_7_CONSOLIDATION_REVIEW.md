@@ -66,9 +66,19 @@ The workflow also validates the empty AML template and runs coverage and draft m
 
 PR #78 reduced the required context for one representative parking task from 25,627 to 6,622 characters, a 74.2% reduction. This was a character-count comparison, not a token measurement.
 
+A follow-up sample measured three current task-guide routes using the planner's inclusion rules. Each route includes the repository instructions, task-guide index, selected focused guide and its single canonical `Start with` document. Optional `Add when needed` documents remain excluded.
+
+| Representative route | Required documents | Selected characters |
+|---|---:|---:|
+| AML municipal source comparison and amenity coverage | 4 | 28,402 |
+| Synthetic geospatial source-schema validation | 4 | 14,845 |
+| Network or mobility validator implementation and tests | 4 | 13,741 |
+
+Counts use Unicode code points in UTF-8-decoded file contents, matching the planner's documented Python `len()` metric. These are current route-size measurements, not before-and-after savings. The routes have different specifications, so their totals are not directly comparable as efficiency scores.
+
 The current context planner deliberately leaves token estimates uncalibrated. No repository evidence establishes a representative token conversion factor or measured token savings across all task routes.
 
-**Decision:** preserve character counts as the current deterministic metric. Do not publish token savings or extrapolate the parking result to other tasks. Further calibration requires a repeatable, privacy-respecting measurement method and multiple representative routes.
+**Decision:** preserve character counts as the current deterministic metric. Do not publish token savings or extrapolate the parking result to other tasks. Further calibration requires a repeatable, privacy-respecting measurement method and broader representative routes.
 
 ## 6. Dependency and maintenance review
 
