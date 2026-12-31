@@ -72,15 +72,17 @@ PR #78 reduced the required context for one representative parking task from 25,
 
 A follow-up sample measured three current task-guide routes using the planner's inclusion rules. Each route includes the repository instructions, task-guide index, selected focused guide and its single canonical `Start with` document. Optional `Add when needed` documents remain excluded by default.
 
-| Representative route | Required documents | Required characters | Linked optional documents | Optional characters if all are selected |
-|---|---:|---:|---:|---:|
-| AML municipal source comparison and amenity coverage | 4 | 28,402 | 1 | 22,042 |
-| Synthetic geospatial source-schema validation | 4 | 14,845 | 0 | 0 |
-| Network or mobility validator implementation and tests | 4 | 13,741 | 2 | 22,285 |
+The comparison baseline is deliberately explicit: load the required documents plus every Markdown document linked in that route's `Add when needed` cell. This is a conservative all-linked-optional baseline, not a claim about actual Claude Code usage.
 
-For the AML route, the optional municipal source inventory is 22,042 characters. For the network route, the optional Phase 6B proposal and network contracts total 22,285 characters. The geospatial route has no linked Markdown optional dependency in its selected task-guide row. These figures show the additional context available through explicit optional links. The hypothetical core-plus-all-optionals totals are 50,444 characters for AML and 36,026 for network work. The planner does not load those optional files unless they are selected.
+| Representative route | Required documents | Required characters | Linked optional documents | Optional characters | All-linked baseline | Reduction vs baseline |
+|---|---:|---:|---:|---:|---:|---:|
+| AML municipal source comparison and amenity coverage | 4 | 28,402 | 1 | 22,042 | 50,444 | 43.7% |
+| Synthetic geospatial source-schema validation | 4 | 14,845 | 0 | 0 | 14,845 | 0% |
+| Network or mobility validator implementation and tests | 4 | 13,741 | 2 | 22,285 | 36,026 | 61.9% |
 
-Counts use Unicode code points in UTF-8-decoded file contents, matching the planner's documented Python `len()` metric. These are current route-size measurements, not before-and-after savings. The routes have different specifications, so their totals are not directly comparable as efficiency scores.
+For the AML route, the optional municipal source inventory is 22,042 characters. For the network route, the optional Phase 6B proposal and network contracts total 22,285 characters. The geospatial route has no linked Markdown optional dependency in its selected task-guide row. The planner loads these optional files only when explicitly selected.
+
+Counts use Unicode code points in UTF-8-decoded file contents, matching the planner's documented Python `len()` metric. The reduction is measured against the all-linked-optional baseline above, not against a prior planner version or observed model token usage. The routes have different specifications, so their totals are not directly comparable as efficiency scores.
 
 The current context planner deliberately leaves token estimates uncalibrated. No repository evidence establishes a representative token conversion factor or measured token savings across all task routes.
 
