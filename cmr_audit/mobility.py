@@ -63,6 +63,11 @@ def _is_date(value):
         return False
 
 
+def _enum(value, allowed, location, field, collector):
+    if value not in allowed:
+        collector.add("mobility.schema.root_invalid", "error", location, f"{field} has an unsupported value.")
+
+
 def _period(period, location, collector):
     if not isinstance(period, dict) or set(period) != {"valid_from", "valid_to"}:
         collector.add("mobility.period.invalid", "error", location, "Effective period must contain valid_from and valid_to.")
@@ -93,6 +98,8 @@ def validate_bundle(data, fixture_path):
         c.add("mobility.schema.version_unsupported", "error", fixture_path, "Only network bundle schema version 1 is supported.")
     if data.get("fixture_only") is not True:
         c.add("mobility.fixture.synthetic_required", "error", fixture_path, "fixture_only must be true.")
+    if not isinstance(data.get("network_id"), str) or not data.get("network_id"):
+        c.add("mobility.schema.root_invalid", "error", fixture_path, "network_id must be a non-empty string.")
     state = data.get("network_state")
     if state in {"historical", "planned", "hypothetical"}:
         c.add("mobility.network.state." + state, "info", fixture_path, f"Bundle state is {state}; it must not be presented as current.")
@@ -141,8 +148,46 @@ def validate_bundle(data, fixture_path):
                 source_ref = item.get("source_ref")
                 if source_ref not in sources:
                     c.add("mobility.provenance.source_unresolved", "error", loc, f"Source reference {source_ref!r} does not resolve.", ident)
+            if collection == "source_records":
+                _enum(item.get("source_type"), {"synthetic_fixture", "official_record", "operator_record", "survey", "other"}, loc, "source_type", c)
+                _enum(item.get("licence_status"), {"synthetic", "declared", "review_required", "unknown"}, loc, "licence_status", c)
+                retrieved = item.get("retrieved_at")
+                try:
+                    if not isinstance(retrieved, str) or datetime.fromisoformat(retrieved.replace("Z", "+00:00")).tzinfo is None:
+                        raise ValueError
+                except ValueError:
+                    c.add("mobility.schema.root_invalid", "error", loc, "retrieved_at must be an ISO 8601 date-time with a timezone.", ident)
+            elif collection == "nodes":
+                _enum(item.get("node_type"), {"junction", "access_point", "facility", "platform", "stop", "berth", "terminal", "crossing", "connector"}, loc, "node_type", c)
+                _enum(item.get("mode"), {"road", "pedestrian", "cycling", "rail", "facility"}, loc, "node mode", c)
+                position = item.get("position")
+                if not isinstance(position, dict) or set(position) != {"x", "y"} or any(not isinstance(position.get(axis), (int, float)) or isinstance(position.get(axis), bool) for axis in ("x", "y")):
+                    c.add("mobility.schema.root_invalid", "error", loc, "position must contain numeric x and y coordinates.", ident)
+                if not isinstance(item.get("level"), int) or isinstance(item.get("level"), bool):
+                    c.add("mobility.schema.root_invalid", "error", loc, "Node level must be an integer.", ident)
+            elif collection == "edges":
+                if item.get("connector_type") is not None:
+                    _enum(item.get("connector_type"), {"ramp", "stairs", "lift", "vertical_link", "none"}, loc, "connector_type", c)
+            elif collection == "turn_restrictions":
+                _enum(item.get("restriction"), {"prohibited", "only"}, loc, "restriction", c)
+            elif collection == "crossings":
+                _enum(item.get("crossing_type"), {"bridge", "tunnel", "overpass", "underpass", "at_grade", "other"}, loc, "crossing_type", c)
+                if not isinstance(item.get("physical_connection"), bool):
+                    c.add("mobility.schema.root_invalid", "error", loc, "physical_connection must be a boolean.", ident)
+            elif collection == "transfers":
+                _enum(item.get("from_mode"), {"road", "pedestrian", "cycling", "rail", "facility"}, loc, "from_mode", c)
+                _enum(item.get("to_mode"), {"road", "pedestrian", "cycling", "rail", "facility"}, loc, "to_mode", c)
+                _enum(item.get("accessibility"), {"step_free", "steps", "partial", "unknown"}, loc, "accessibility", c)
+                for seconds_field in ("published_minimum_seconds", "estimated_seconds"):
+                    seconds = item.get(seconds_field)
+                    if seconds is not None and (not isinstance(seconds, int) or isinstance(seconds, bool) or seconds < 0):
+                        c.add("mobility.schema.root_invalid", "error", loc, f"{seconds_field} must be a non-negative integer or null.", ident)
+            elif collection == "scheduled_services":
+                _enum(item.get("service_type"), {"ferry", "flight"}, loc, "service_type", c)
             access = item.get("access")
             if isinstance(access, dict):
+                if access.keys() - {"status", "condition_ref", "legal_basis_ref"}:
+                    c.add("mobility.schema.root_invalid", "error", loc + ":access", "Access object contains unsupported fields.", ident)
                 status = access.get("status")
                 if status not in VALID_ACCESS:
                     c.add("mobility.schema.root_invalid", "error", loc + ":access", "Access status is invalid.", ident)
