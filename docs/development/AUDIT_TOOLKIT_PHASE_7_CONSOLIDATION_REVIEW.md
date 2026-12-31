@@ -1,0 +1,112 @@
+# Shared Audit Toolkit Phase 7: Consolidation and Calibration Review
+
+**Status:** Initial consolidation review completed. Phase 7 remains open.
+**Scope:** Static architecture, ownership, compatibility, test and measurement review of the six shared audit toolkits.
+**Authority:** This review records evidence and recommendations. It does not authorise removal of compatibility interfaces, new dependencies, data acquisition or changes to domain validation rules.
+
+## 1. Executive assessment
+
+The six-toolkit architecture is implemented on one shared Python package and command entry point. The current structure has clear domain ownership and uses shared result and finding models. The repository retains the standard-library dependency baseline.
+
+The review found no justified reason to merge the six domain modules into one module or remove the four legacy research wrappers. The wrappers remain referenced by the research guide and CI workflow. Their removal would change a documented compatibility surface before a usage and parity review.
+
+The main consolidation opportunity is measurement and test discoverability, not code deletion. Runtime, false-positive rates, maintenance effort and token-level context savings are not yet measured across representative tasks.
+
+## 2. Architecture and ownership
+
+| Toolkit | Current implementation owner | Review |
+|---|---|---|
+| Documentation Integrity | `cmr_audit/documentation.py`, canonical Markdown checks remain in `scripts/check_docs.py` | Appropriate split. The shared module wraps the existing checker and adds ownership/advisory checks. Keep one Markdown checker implementation. |
+| Research and Evidence | `cmr_audit/research.py`, profiles and research registers | Appropriate domain module. AML semantics remain profile-driven. |
+| Data Quality and Geospatial | `cmr_audit/data_quality.py` and `cmr_audit/source_validation.py` | Keep separate validators for the generic GeoJSON contract and the Lisboa source-family contract. Both reuse shared findings and reporting. |
+| Network and Mobility | `cmr_audit/mobility.py` | Appropriate separate domain module. It remains synthetic-fixture-only and does not compute topology or routes. |
+| Requirements and Delivery | `cmr_audit/requirements.py` | Appropriate separate traceability module. It reports links and gaps, not completion approval. |
+| Claude Context and Workflow | `cmr_audit/context.py` | Appropriate separate task-context module. It consumes canonical task-guide routes and does not inject context or call external models. |
+
+Shared responsibilities remain in `cmr_audit/models.py`, `cmr_audit/reporting.py` and `cmr_audit/cli.py`. The common `AuditResult` and `Finding` contracts avoid six competing report formats.
+
+No domain module should be merged solely to reduce the file count. Their input contracts, evidence semantics and failure modes differ.
+
+## 3. Compatibility and wrapper decision
+
+The four legacy research wrappers remain:
+- `scripts/validate_sources.py`
+- `scripts/check_coverage.py`
+- `scripts/generate_matrix.py`
+- `scripts/generate_audit_report.py`
+
+They are explicitly documented in `docs/development/RESEARCH_AUDIT_TOOLKIT.md` and remain part of the CI workflow's path filters and execution steps. The Phase 0 compatibility baseline also records their arguments and observable behaviour.
+
+**Decision:** retain all four wrappers. Do not delete, rename or silently redirect their public arguments in this phase.
+
+A future removal proposal must first establish:
+1. Repository-wide references in documentation, workflows, scripts and task guides.
+2. Equivalent CLI behaviour, output and exit-code tests.
+3. A migration path for any remaining callers.
+4. A separate owner-reviewed compatibility change.
+
+## 4. Test and runtime evidence
+
+The PR #87 validation workflow ran the complete discovered Python test suite:
+- 100 tests.
+- 0.406 seconds reported by that GitHub Actions run.
+- All tests passed.
+
+This is one CI observation, not a stable performance benchmark. It does not establish per-toolkit runtime, scaling behaviour or laptop performance.
+
+The workflow also validates the empty AML template and runs coverage and draft matrix/report generation for the populated AML registers. These checks exercise real repository register structures while preserving read-only source behaviour.
+
+**Remaining measurement gap:** add repeatable per-command timing only where it answers a practical maintenance or performance question. Record environment, input size, repetitions and median duration. Do not add a benchmark framework or dependency without evidence that it is needed.
+
+## 5. Context efficiency evidence
+
+PR #78 reduced the required context for one representative parking task from 25,627 to 6,622 characters, a 74.2% reduction. This was a character-count comparison, not a token measurement.
+
+The current context planner deliberately leaves token estimates uncalibrated. No repository evidence establishes a representative token conversion factor or measured token savings across all task routes.
+
+**Decision:** preserve character counts as the current deterministic metric. Do not publish token savings or extrapolate the parking result to other tasks. Further calibration requires a repeatable, privacy-respecting measurement method and multiple representative routes.
+
+## 6. Dependency and maintenance review
+
+The shared toolkit implementation continues to use Python's standard library. No additional dependency is justified by the reviewed responsibilities.
+
+The six domain modules have distinct schemas and semantics. A universal domain schema would increase coupling and weaken ownership boundaries. Continue sharing identifiers, severity, provenance references, result models and serialization conventions while keeping domain-specific contracts local.
+
+Maintenance effort, defect rates, false-positive rates and missed-finding rates have no established baseline. Do not invent numerical targets from the current test count.
+
+## 7. Consolidation decisions
+
+| Area | Decision | Reason |
+|---|---|---|
+| Shared result and finding models | Retain | Common output contract is already used across toolkits. |
+| Shared CLI entry point | Retain | One discoverable command surface. |
+| Markdown checker | Keep `scripts/check_docs.py` as canonical | Avoid duplicate parsing and link-validation logic. |
+| Research wrappers | Retain | Documented and used by CI. |
+| Generic geospatial and Lisboa source validators | Keep separate | Different input contracts and validation semantics. |
+| Six domain modules | Retain | Distinct responsibilities and approval boundaries. |
+| Third-party dependencies | Add none | Current scope is met by the standard library. |
+| Token calibration | Defer | No validated measurement source or representative baseline. |
+| Runtime optimisation | Defer | Current CI observation shows no demonstrated bottleneck. |
+
+## 8. Remaining Phase 7 work
+
+1. Build a command-level verification matrix covering help, valid input, invalid input, JSON output and exit codes for each toolkit.
+2. Identify any missing CLI integration tests from the existing suite before adding tests.
+3. Measure representative command runtimes only where input size or observed latency warrants it.
+4. Keep compatibility wrappers until their references and parity are fully reviewed.
+5. Reassess context efficiency with multiple representative task routes. Keep token estimates null until actual calibration is defensible.
+6. Review findings from real development use before setting false-positive, missed-finding or maintenance targets.
+
+Each item should become a bounded task with its own acceptance criteria. Phase 7 is not complete merely because the architecture has six modules or the test suite passes.
+
+## 9. Explicit exclusions
+
+This review does not authorise:
+- Removing compatibility wrappers or changing their public behaviour.
+- Merging domain modules or introducing a universal schema.
+- Adding third-party dependencies or benchmark infrastructure.
+- Acquiring, downloading, importing or publishing real datasets.
+- Contacting providers or connecting external services.
+- Implementing topology computation, route generation or Navigation.
+- Deployment, pilots or releases.
+- Automatic approvals, evidence upgrades or canonical requirement changes.
