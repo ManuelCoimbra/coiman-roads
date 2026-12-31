@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "fixture_only": true,
+  "network_id": "synthetic-pedestrian-steps",
+  "network_state": "current",
+  "effective_period": {"valid_from": "2026-01-01", "valid_to": null},
+  "source_records": [{"id": "src-walk", "source_type": "synthetic_fixture", "source_identifier": "fixture:pedestrian:01", "licence_status": "synthetic", "retrieved_at": "2026-01-01T00:00:00Z"}],
+  "nodes": [
+    {"id": "walk-low", "node_type": "access_point", "mode": "pedestrian", "level": 0, "position": {"x": 0, "y": 0}, "access": {"status": "permitted"}, "verification_status": "provisional", "source_ref": "src-walk"},
+    {"id": "walk-high", "node_type": "access_point", "mode": "pedestrian", "level": 1, "position": {"x": 0, "y": 5}, "access": {"status": "permitted"}, "verification_status": "provisional", "source_ref": "src-walk"}
+  ],
+  "edges": [
+    {"id": "walk-stairs", "mode": "pedestrian", "from_node": "walk-low", "to_node": "walk-high", "level_from": 0, "level_to": 1, "connector_type": "stairs", "access": {"status": "permitted"}, "verification_status": "provisional", "source_ref": "src-walk"}
+  ],
+  "turn_restrictions": [],
+  "crossings": [],
+  "transfers": [],
+  "scheduled_services": []
+}
