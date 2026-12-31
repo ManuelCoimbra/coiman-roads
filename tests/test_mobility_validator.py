@@ -19,6 +19,19 @@ def codes(findings):
 
 
 class MobilityValidatorTests(unittest.TestCase):
+    def test_malformed_reference_and_enum_types_report_findings_without_crashing(self):
+        data = fixture()
+        data["network_state"] = []
+        data["edges"][0]["mode"] = []
+        data["edges"][0]["to_node"] = []
+        data["edges"][0]["source_ref"] = {}
+        data["nodes"][0]["access"]["status"] = []
+        found = set(codes(validate_bundle(data, "fixture.json")))
+        self.assertIn("mobility.schema.root_invalid", found)
+        self.assertIn("mobility.edge.mode.unsupported", found)
+        self.assertIn("mobility.node.reference_unresolved", found)
+        self.assertIn("mobility.provenance.source_unresolved", found)
+
     def test_existing_positive_fixtures_have_no_errors(self):
         manifest = json.loads((FIXTURES / "manifest.json").read_text(encoding="utf-8"))
         for entry in manifest["positive"]:
