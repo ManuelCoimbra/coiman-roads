@@ -1,0 +1,171 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cmr.example/schemas/network-graph.v1.schema.json",
+  "title": "CMR Network Bundle v1",
+  "description": "Contract baseline for synthetic network and mobility fixtures. Not a production routing schema.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "fixture_only", "network_id", "network_state", "effective_period", "source_records", "nodes", "edges", "turn_restrictions", "crossings", "transfers", "scheduled_services"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "fixture_only": {"const": true},
+    "network_id": {"$ref": "#/$defs/id"},
+    "network_state": {"enum": ["current", "historical", "planned", "hypothetical"]},
+    "effective_period": {"$ref": "#/$defs/period"},
+    "source_records": {"type": "array", "items": {"$ref": "#/$defs/source"}, "minItems": 1},
+    "nodes": {"type": "array", "items": {"$ref": "#/$defs/node"}},
+    "edges": {"type": "array", "items": {"$ref": "#/$defs/edge"}},
+    "turn_restrictions": {"type": "array", "items": {"$ref": "#/$defs/turnRestriction"}},
+    "crossings": {"type": "array", "items": {"$ref": "#/$defs/crossing"}},
+    "transfers": {"type": "array", "items": {"$ref": "#/$defs/transfer"}},
+    "scheduled_services": {"type": "array", "items": {"$ref": "#/$defs/service"}},
+    "fixture_expectation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["expected_result", "expected_findings"],
+      "properties": {
+        "expected_result": {"enum": ["accept", "reject", "review"]},
+        "expected_findings": {"type": "array", "items": {"type": "string"}, "uniqueItems": true}
+      }
+    }
+  },
+  "$defs": {
+    "id": {"type": "string", "minLength": 1, "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:-]*$"},
+    "period": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["valid_from", "valid_to"],
+      "properties": {
+        "valid_from": {"type": ["string", "null"], "format": "date"},
+        "valid_to": {"type": ["string", "null"], "format": "date"}
+      }
+    },
+    "access": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status"],
+      "properties": {
+        "status": {"enum": ["permitted", "prohibited", "conditional", "unknown"]},
+        "condition_ref": {"type": "string"},
+        "legal_basis_ref": {"type": "string"}
+      }
+    },
+    "sourceRef": {"$ref": "#/$defs/id"},
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "source_type", "source_identifier", "licence_status", "retrieved_at"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "source_type": {"enum": ["synthetic_fixture", "official_record", "operator_record", "survey", "other"]},
+        "source_identifier": {"type": "string", "minLength": 1},
+        "licence_status": {"enum": ["synthetic", "declared", "review_required", "unknown"]},
+        "retrieved_at": {"type": "string", "format": "date-time"}
+      }
+    },
+    "period": {"$ref": "#/$defs/period"},
+    "node": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "node_type", "mode", "level", "position", "access", "verification_status", "source_ref"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "node_type": {"enum": ["junction", "access_point", "facility", "platform", "stop", "berth", "terminal", "crossing", "connector"]},
+        "mode": {"enum": ["road", "pedestrian", "cycling", "rail", "facility"]},
+        "level": {"type": "integer"},
+        "position": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["x", "y"],
+          "properties": {"x": {"type": "number"}, "y": {"type": "number"}}
+        },
+        "access": {"$ref": "#/$defs/access"},
+        "verification_status": {"$ref": "#/$defs/verification"},
+        "source_ref": {"$ref": "#/$defs/sourceRef"}
+      }
+    },
+    "edge": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "mode", "from_node", "to_node", "level_from", "level_to", "access", "verification_status", "source_ref"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "mode": {"enum": ["road", "pedestrian", "cycling", "rail"]},
+        "from_node": {"$ref": "#/$defs/id"},
+        "to_node": {"$ref": "#/$defs/id"},
+        "level_from": {"type": "integer"},
+        "level_to": {"type": "integer"},
+        "connector_type": {"enum": ["ramp", "stairs", "lift", "vertical_link", "none"]},
+        "access": {"$ref": "#/$defs/access"},
+        "verification_status": {"$ref": "#/$defs/verification"},
+        "source_ref": {"$ref": "#/$defs/sourceRef"}
+      }
+    },
+    "turnRestriction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "incoming_edge", "via_node", "outgoing_edge", "restriction", "effective_period", "source_ref"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "incoming_edge": {"$ref": "#/$defs/id"},
+        "via_node": {"$ref": "#/$defs/id"},
+        "outgoing_edge": {"$ref": "#/$defs/id"},
+        "restriction": {"enum": ["prohibited", "only"]},
+        "effective_period": {"$ref": "#/$defs/period"},
+        "source_ref": {"$ref": "#/$defs/sourceRef"}
+      }
+    },
+    "crossing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "crossing_type", "feature_a", "feature_b", "level_a", "level_b", "physical_connection", "source_ref"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "crossing_type": {"enum": ["bridge", "tunnel", "overpass", "underpass", "at_grade", "other"]},
+        "feature_a": {"$ref": "#/$defs/id"},
+        "feature_b": {"$ref": "#/$defs/id"},
+        "level_a": {"type": "integer"},
+        "level_b": {"type": "integer"},
+        "physical_connection": {"type": "boolean"},
+        "connector_ref": {"type": "string"},
+        "source_ref": {"$ref": "#/$defs/sourceRef"}
+      }
+    },
+    "transfer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "from_node", "to_node", "from_mode", "to_mode", "pathway_edge_ids", "access", "accessibility", "effective_period", "source_ref"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "from_node": {"$ref": "#/$defs/id"},
+        "to_node": {"$ref": "#/$defs/id"},
+        "from_mode": {"enum": ["road", "pedestrian", "cycling", "rail", "facility"]},
+        "to_mode": {"enum": ["road", "pedestrian", "cycling", "rail", "facility"]},
+        "pathway_edge_ids": {"type": "array", "items": {"$ref": "#/$defs/id"}},
+        "access": {"$ref": "#/$defs/access"},
+        "accessibility": {"enum": ["step_free", "steps", "partial", "unknown"]},
+        "published_minimum_seconds": {"type": ["integer", "null"], "minimum": 0},
+        "estimated_seconds": {"type": ["integer", "null"], "minimum": 0},
+        "effective_period": {"$ref": "#/$defs/period"},
+        "source_ref": {"$ref": "#/$defs/sourceRef"}
+      }
+    },
+    "service": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "service_type", "from_facility", "to_facility", "schedule_ref", "operating_calendar_ref", "time_zone", "verification_status", "source_ref"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "service_type": {"enum": ["ferry", "flight"]},
+        "from_facility": {"$ref": "#/$defs/id"},
+        "to_facility": {"$ref": "#/$defs/id"},
+        "schedule_ref": {"type": "string", "minLength": 1},
+        "operating_calendar_ref": {"type": "string", "minLength": 1},
+        "time_zone": {"type": "string", "minLength": 1},
+        "verification_status": {"$ref": "#/$defs/verification"},
+        "source_ref": {"$ref": "#/$defs/sourceRef"}
+      }
+    },
+    "verification": {"enum": ["unverified", "provisional", "verified", "disputed", "stale", "unknown"]}
+  }
+}
