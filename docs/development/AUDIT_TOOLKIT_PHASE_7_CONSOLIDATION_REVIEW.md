@@ -88,18 +88,45 @@ Maintenance effort, defect rates, false-positive rates and missed-finding rates 
 | Token calibration | Defer | No validated measurement source or representative baseline. |
 | Runtime optimisation | Defer | Current CI observation shows no demonstrated bottleneck. |
 
-## 8. Remaining Phase 7 work
+## 8. Command-level verification matrix
 
-1. Build a command-level verification matrix covering help, valid input, invalid input, JSON output and exit codes for each toolkit.
-2. Identify any missing CLI integration tests from the existing suite before adding tests.
-3. Measure representative command runtimes only where input size or observed latency warrants it.
-4. Keep compatibility wrappers until their references and parity are fully reviewed.
-5. Reassess context efficiency with multiple representative task routes. Keep token estimates null until actual calibration is defensible.
-6. Review findings from real development use before setting false-positive, missed-finding or maintenance targets.
+This matrix records test evidence found in the current suite. “Partial” means helper or mocked dispatch coverage exists, but the complete command contract is not exercised end to end.
+
+| Toolkit and command surface | Valid input | Invalid input | JSON and exit behaviour | Help |
+|---|---|---|---|---|
+| Research: validate, coverage, matrix, report | All four legacy wrappers have subprocess compatibility tests. | Wrapper tests cover invalid JSON and block derived output from invalid registers. | Shared CLI JSON tests cover validate success and invalid input. JSON coverage, matrix and report are not directly covered. | No dedicated help/version tests found. |
+| Documentation: check | Ownership, Markdown adapter and mocked CLI dispatch are tested. | Missing index links and conflict candidates are tested at helper level. | JSON dispatch is tested with a mocked backend. Full CLI output and exit behaviour are not covered end to end. | No dedicated help test found. |
+| Context: plan, handover | Route planning and text handover dispatch are tested. | Invalid routes, unsafe links and missing documents are tested at helper level. | Plan JSON dispatch uses a mocked planner. Actual JSON serialization and parser error exit behaviour are not fully covered. | No dedicated help test found. |
+| Requirements: trace | Valid trace data and CLI registration are tested. | Invalid mappings and unsafe references are tested at helper level. | CLI JSON path is invoked with a valid empty manifest, but output and failure exit behaviour are not asserted. | No dedicated help test found. |
+| Data: validate, validate-source | Both commands have valid fixture coverage. | Source validation covers invalid fixtures, invalid paths and non-zero CLI behaviour. Generic data CLI invalid-input behaviour is not directly covered. | Source validation covers JSON and text paths. Generic data has a valid JSON CLI test only. | No dedicated help test found. |
+| Mobility: validate | Positive bundles and manifest path validation are tested through Python functions. | Negative bundles are checked for expected finding codes through Python functions. | No CLI integration test currently covers output, exit codes or dispatch. | No dedicated help test found. |
+| Shared root CLI | Research subprocess tests exercise the package entry point. | Research invalid JSON is tested. | No broad contract test covers all six toolkit command families. | Root help and version are not explicitly tested. |
+
+### 8.1 Mobility manifest command issue
+
+The canonical network manifest contains five positive fixtures and four negative/review fixtures. Each negative entry records an expected result and expected finding codes.
+
+The current `validate_manifest` implementation aggregates findings from every fixture but does not compare them with `expected_result` or `expected_findings`. The CLI then returns exit code 1 whenever any aggregated error exists. Therefore, expected negative fixtures make the manifest command report errors instead of reporting whether the fixture suite behaved as expected.
+
+This is a command-contract defect, not merely a missing test. Before adding a CLI success test, define whether `mobility validate` is:
+- A fixture-suite runner that passes when actual findings match each fixture's expectations; or
+- A raw aggregate report that intentionally exits 1 when any included negative fixture is invalid.
+
+The current manifest structure and test names imply the first interpretation, but the command's current behaviour implements the second. Resolve this explicitly before changing exit semantics.
+
+## 9. Remaining Phase 7 work
+
+1. Resolve the mobility manifest command contract before adding its CLI acceptance tests.
+2. Add focused CLI integration tests for the verified gaps in research JSON modes, documentation, context, requirements and generic data validation.
+3. Add root and subcommand help/version checks where they protect the public command interface.
+4. Measure representative command runtimes only where input size or observed latency warrants it.
+5. Keep compatibility wrappers until their references and parity are fully reviewed.
+6. Reassess context efficiency with multiple representative task routes. Keep token estimates null until actual calibration is defensible.
+7. Review findings from real development use before setting false-positive, missed-finding or maintenance targets.
 
 Each item should become a bounded task with its own acceptance criteria. Phase 7 is not complete merely because the architecture has six modules or the test suite passes.
 
-## 9. Explicit exclusions
+## 10. Explicit exclusions
 
 This review does not authorise:
 - Removing compatibility wrappers or changing their public behaviour.
