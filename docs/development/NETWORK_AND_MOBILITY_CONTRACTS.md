@@ -34,7 +34,7 @@ Phase 6B must be separately scoped and approved after review of these contracts 
 
 Each bundle has one `network_state`: `current`, `historical`, `planned` or `hypothetical`. Do not mix states in one bundle. Use separate bundles and explicit relationships when comparing versions.
 
-The bundle carries an effective period and provenance references. A date range describes the period represented, not proof that the network was active or legally valid. Preserve unknown dates as unknown. Do not silently substitute retrieval dates for observation or effective dates.
+The bundle carries an effective period and provenance references. The bundle period applies to its nodes and edges unless a relationship type, such as a turn restriction or transfer, defines its own effective period. Use separate bundle snapshots when individual network elements belong to different temporal states. A date range describes the period represented, not proof that the network was active or legally valid. Preserve unknown dates as unknown. Do not silently substitute retrieval dates for observation or effective dates.
 
 ### Nodes
 
@@ -52,7 +52,7 @@ The initial surface-network modes are:
 - `cycling`
 - `rail`
 
-Each edge identifies its mode, endpoint nodes, level transition, access state, verification state, effective period and source. A graph edge may connect only endpoints that are valid for that mode and relationship.
+Each edge identifies its mode, endpoint nodes, level transition, access state, verification state and source. It inherits the bundle's temporal state and effective period. A graph edge may connect only endpoints that are valid for that mode and relationship.
 
 Ferries and flights are not geometric edges. They are scheduled service relationships, described below. Other public transport services require an explicit service model and must not be forced into road or rail edge semantics.
 
