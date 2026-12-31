@@ -1,7 +1,7 @@
 """End-to-end tests for context commands and the shared CLI surface."""
 import json
 import unittest
-from contextlib import redirect_stdout
+from contextlib import redirect_stderr, redirect_stdout
 from io import StringIO
 
 from cmr_audit.cli import main
@@ -28,6 +28,19 @@ class ContextCliIntegrationTests(unittest.TestCase):
         paths = {item["path"] for item in payload["summary"]["required_documents"]}
         self.assertIn("CLAUDE.md", paths)
         self.assertIn("docs/data/portugal/aml-municipal-category-coverage-matrix.md", paths)
+
+    def test_invalid_plan_route_uses_cli_input_error_exit_code(self):
+        errors = StringIO()
+        with redirect_stderr(errors):
+            with self.assertRaises(SystemExit) as raised:
+                main([
+                    "context", "plan",
+                    "--task", "Compare AML municipality coverage",
+                    "--guide", "data-and-research.md",
+                    "--route", "This route does not exist",
+                ])
+        self.assertEqual(raised.exception.code, 2)
+        self.assertIn("error:", errors.getvalue().lower())
 
     def test_handover_json_preserves_supplied_task_state(self):
         output = StringIO()
