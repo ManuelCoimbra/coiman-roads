@@ -89,6 +89,8 @@ Compare runs only when task scope, route, selected documents, model identifier a
 
 **Privacy and collection boundary:** record metadata and aggregate outcomes only. Do not copy prompts, conversation transcripts, source text, credentials, personal information or sensitive data into measurement records. If exact token/context usage is not visible, record it as unavailable and keep token estimates null. Do not add telemetry, background collection, external services or tracking to the context planner. Measurement remains manual and opt-in.
 
+Use the [manual calibration observation template](CLAUDE_CODE_CALIBRATION_OBSERVATION_TEMPLATE.md) to record task metadata and visible usage indicators. Keep it blank until real observations are available. The same template includes a separate review record for confirmed findings, false positives and independently identified omissions.
+
 Prefer validated outcomes over raw output volume, commit count or apparent speed.
 
 Change the model matrix only when repeated evidence supports the change. Reassess after significant model updates because capability and effort behaviour may change.

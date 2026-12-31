@@ -148,7 +148,7 @@ End-to-end CLI tests cover JSON output, the aggregate error exit code, invalid-m
 2. Collect repeated, opt-in Claude Code usage observations under the privacy-respecting method. Calibrate token estimates only when the sample supports it. Keep estimates null until then.
 3. Review findings from real development use before setting false-positive, missed-finding or maintenance targets.
 
-The main CLI integration gaps are covered by PRs #92–#96 and #98. Wrapper references and parity are verified by PRs #101–#102; all four wrappers remain active and are retained. The remaining items are calibration and observed-use work, not permission to change toolkit behaviour. Each still requires a bounded task and evidence. Phase 7 remains open.
+The main CLI integration gaps are covered by PRs #92–#96 and #98. Wrapper references and parity are verified by PRs #101–#102; all four wrappers remain active and are retained. A blank [manual calibration observation template](CLAUDE_CODE_CALIBRATION_OBSERVATION_TEMPLATE.md) now defines the metadata to collect for Claude Code usage and audit finding quality. No actual observations have been recorded. The remaining items are calibration and observed-use work, not permission to change toolkit behaviour. Each still requires a bounded task and evidence. Phase 7 remains open.
 
 ## 10. Explicit exclusions
 
