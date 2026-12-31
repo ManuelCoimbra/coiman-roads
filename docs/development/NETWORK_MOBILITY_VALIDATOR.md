@@ -19,6 +19,10 @@ Informational findings identify historical, planned and hypothetical bundles and
 
 Finding IDs use `mobility:<finding-code>:<entity-id-or-fixture-path>`. Results are sorted by fixture path, severity, code and finding ID. JSON output is deterministic.
 
+## Command behaviour
+
+The canonical manifest contains positive examples and intentionally invalid examples. The command reports all findings as a raw aggregate. It does not treat the manifest as a test-suite pass/fail file. The manifest's `expected_result` and `expected_findings` values are checked by the unit tests, which verify that each fixture produces its declared outcome. Expected negative findings remain visible in aggregate output and cause exit code 1, as required by the approved contract.
+
 ## Exit codes
 
 | Code | Meaning |

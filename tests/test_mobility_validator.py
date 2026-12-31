@@ -2,9 +2,14 @@
 import copy
 import json
 import unittest
+from contextlib import redirect_stdout, redirect_stderr
+from io import StringIO
 from pathlib import Path
+from unittest.mock import patch
 
-from cmr_audit.mobility import MobilityValidationError, validate_bundle, validate_manifest
+from cmr_audit.cli import main as cli_main
+from cmr_audit.models import AuditResult, Finding
+from cmr_audit.mobility import MobilityValidationError, main as mobility_main, validate_bundle, validate_manifest
 
 ROOT = Path(__file__).resolve().parents[1]
 FIXTURES = ROOT / "tests" / "fixtures" / "network"
@@ -33,6 +38,86 @@ class MobilityValidatorTests(unittest.TestCase):
         self.assertIn("mobility.node.reference_unresolved", found)
         self.assertIn("mobility.provenance.source_unresolved", found)
 
+    def test_schema_version_rejects_boolean_and_non_integer_values(self):
+        for version in (True, 1.0, "1", 2):
+            data = fixture()
+            data["schema_version"] = version
+            with self.subTest(version=version):
+                self.assertIn("mobility.schema.version_unsupported",
+                              codes(validate_bundle(data, "fixture.json")))
+
+    def test_manifest_version_rejects_boolean(self):
+        manifest_path = FIXTURES / "manifest.json"
+        original = manifest_path.read_text(encoding="utf-8")
+        try:
+            manifest = json.loads(original)
+            manifest["manifest_version"] = True
+            manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
+            with self.assertRaises(MobilityValidationError):
+                validate_manifest("tests/fixtures/network/manifest.json")
+        finally:
+            manifest_path.write_text(original, encoding="utf-8")
+
+    def test_non_finite_coordinates_are_rejected(self):
+        for value in (float("inf"), float("-inf"), float("nan")):
+            data = fixture()
+            data["nodes"][0]["position"]["x"] = value
+            with self.subTest(value=value):
+                self.assertIn("mobility.schema.root_invalid",
+                              codes(validate_bundle(data, "fixture.json")))
+
+    def test_period_and_retrieval_timestamps_require_canonical_formats(self):
+        data = fixture()
+        data["effective_period"]["valid_from"] = "20270101"
+        data["source_records"][0]["retrieved_at"] = "2026-01-01 00:00:00+00:00"
+        found = set(codes(validate_bundle(data, "fixture.json")))
+        self.assertIn("mobility.period.invalid", found)
+        self.assertIn("mobility.schema.root_invalid", found)
+
+    def test_duplicate_identifier_emits_one_stable_finding(self):
+        data = fixture()
+        duplicate = copy.deepcopy(data["nodes"][0])
+        data["nodes"].extend([duplicate, copy.deepcopy(duplicate)])
+        findings = [item for item in validate_bundle(data, "fixture.json")
+                    if item.code == "mobility.id.duplicate"]
+        self.assertEqual(len(findings), 1)
+        self.assertEqual(findings[0].finding_id, "mobility:mobility.id.duplicate:road-a")
+
+    def test_crossing_references_must_be_network_features_and_connectors(self):
+        data = fixture()
+        data["crossings"] = [{
+            "id": "cross-1", "crossing_type": "bridge", "feature_a": "src-road",
+            "feature_b": "road-b", "level_a": 0, "level_b": 0,
+            "physical_connection": True, "connector_ref": "road-a",
+            "source_ref": "src-road",
+        }]
+        self.assertIn("mobility.crossing.reference_unresolved",
+                      codes(validate_bundle(data, "fixture.json")))
+
+    def test_declared_connector_node_resolves_crossing_reference(self):
+        data = fixture()
+        data["nodes"].append({
+            "id": "connector-1", "node_type": "connector", "mode": "facility",
+            "level": 0, "position": {"x": 1, "y": 1},
+            "access": {"status": "permitted"}, "verification_status": "provisional",
+            "source_ref": "src-road",
+        })
+        data["crossings"] = [{
+            "id": "cross-1", "crossing_type": "bridge", "feature_a": "road-a",
+            "feature_b": "road-b", "level_a": 0, "level_b": 0,
+            "physical_connection": True, "connector_ref": "connector-1",
+            "source_ref": "src-road",
+        }]
+        findings = validate_bundle(data, "fixture.json")
+        self.assertNotIn("mobility.crossing.reference_unresolved", codes(findings))
+        self.assertNotIn("mobility.crossing.connector_missing", codes(findings))
+
+    def test_scheduled_service_endpoints_must_use_facility_mode(self):
+        data = fixture("valid/transfers-and-services.json")
+        data["nodes"][2]["mode"] = "road"
+        found = set(codes(validate_bundle(data, "fixture.json")))
+        self.assertIn("mobility.service.facility_invalid", found)
+
     def test_existing_positive_fixtures_have_no_errors(self):
         manifest = json.loads((FIXTURES / "manifest.json").read_text(encoding="utf-8"))
         for entry in manifest["positive"]:
@@ -54,6 +139,26 @@ class MobilityValidatorTests(unittest.TestCase):
             for expected in entry["expected_findings"]:
                 with self.subTest(path=entry["path"], expected=expected):
                     self.assertIn(expected, codes(findings))
+
+    def test_manifest_expected_results_match_fixture_outcomes(self):
+        manifest = json.loads((FIXTURES / "manifest.json").read_text(encoding="utf-8"))
+        for group in ("positive", "negative"):
+            for entry in manifest[group]:
+                findings = validate_bundle(
+                    fixture(entry["path"]),
+                    "tests/fixtures/network/" + entry["path"],
+                )
+                errors = [item for item in findings if item.severity == "error"]
+                warnings = [item for item in findings if item.severity == "warning"]
+                with self.subTest(path=entry["path"]):
+                    if entry["expected_result"] == "accept":
+                        self.assertFalse(errors)
+                    elif entry["expected_result"] == "review":
+                        self.assertFalse(errors)
+                        self.assertTrue(warnings)
+                    else:
+                        self.assertTrue(errors)
+                    self.assertTrue(set(entry.get("expected_findings", [])).issubset(set(codes(findings))))
 
     def test_duplicate_entity_id_is_error_with_stable_identity(self):
         data = fixture()
@@ -146,6 +251,43 @@ class MobilityValidatorTests(unittest.TestCase):
         findings = validate_bundle(data, "fixture.json")
         self.assertIn(("mobility.network.state.historical", "info"), {(f.code, f.severity) for f in findings})
         self.assertIn("mobility.service.scheduled_only", codes(findings))
+
+    def test_cli_reports_expected_negative_fixtures_as_aggregate_errors(self):
+        output = StringIO()
+        with redirect_stdout(output):
+            code = cli_main([
+                "mobility", "validate", "--manifest",
+                "tests/fixtures/network/manifest.json", "--format", "json",
+            ])
+        payload = json.loads(output.getvalue())
+        self.assertEqual(code, 1)
+        self.assertEqual(payload["toolkit"], "network_mobility")
+        self.assertEqual(payload["summary"]["fixtures_checked"], 9)
+        self.assertGreater(payload["summary"]["errors"], 0)
+
+    def test_cli_returns_two_for_invalid_manifest_argument(self):
+        errors = StringIO()
+        with redirect_stderr(errors):
+            code = cli_main(["mobility", "validate", "--manifest", "../manifest.json"])
+        self.assertEqual(code, 2)
+        self.assertIn("Manifest must be tests/fixtures/network/manifest.json", errors.getvalue())
+
+    def test_cli_returns_zero_when_aggregate_has_warnings_only(self):
+        result = AuditResult(
+            "network_mobility", "mobility validate", {},
+            [Finding("mobility.access.unknown", "warning", "Unknown access.", "fixture.json",
+                     "mobility:mobility.access.unknown:node-1")],
+            {"fixtures_checked": 1, "errors": 0, "warnings": 1, "info": 0},
+        )
+        with patch("cmr_audit.mobility.validate_manifest", return_value=result):
+            with redirect_stdout(StringIO()):
+                code = mobility_main(["--manifest", "manifest.json"])
+        self.assertEqual(code, 0)
+
+    def test_mobility_subcommand_help_exits_successfully(self):
+        with self.assertRaises(SystemExit) as raised:
+            cli_main(["mobility", "validate", "--help"])
+        self.assertEqual(raised.exception.code, 0)
 
     def test_repeated_manifest_runs_render_identically(self):
         from cmr_audit.reporting import render_json

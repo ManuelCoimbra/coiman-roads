@@ -1,6 +1,8 @@
 """Read-only validator for synthetic Phase 6B network bundles."""
 import argparse
 import json
+import math
+import re
 import sys
 from datetime import date, datetime
 from pathlib import Path
@@ -57,9 +59,29 @@ def _is_date(value):
     if not isinstance(value, str):
         return False
     try:
-        date.fromisoformat(value)
-        return True
+        return date.fromisoformat(value).isoformat() == value
     except ValueError:
+        return False
+
+
+def _is_datetime(value):
+    if not isinstance(value, str) or not re.fullmatch(
+        r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})",
+        value,
+    ):
+        return False
+    try:
+        return datetime.fromisoformat(value.replace("Z", "+00:00")).tzinfo is not None
+    except ValueError:
+        return False
+
+
+def _finite_number(value):
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        return False
+    try:
+        return math.isfinite(value)
+    except OverflowError:
         return False
 
 
@@ -98,7 +120,7 @@ def validate_bundle(data, fixture_path):
     if missing or extra:
         c.add("mobility.schema.root_invalid", "error", fixture_path,
               f"Root fields invalid. Missing: {sorted(missing)}; unexpected: {sorted(extra)}.")
-    if data.get("schema_version") != 1:
+    if not isinstance(data.get("schema_version"), int) or isinstance(data.get("schema_version"), bool) or data.get("schema_version") != 1:
         c.add("mobility.schema.version_unsupported", "error", fixture_path, "Only network bundle schema version 1 is supported.")
     if data.get("fixture_only") is not True:
         c.add("mobility.fixture.synthetic_required", "error", fixture_path, "fixture_only must be true.")
@@ -115,9 +137,9 @@ def validate_bundle(data, fixture_path):
     for name in COLLECTIONS:
         if not isinstance(data.get(name), list):
             c.add("mobility.schema.root_invalid", "error", fixture_path + ":" + name, f"{name} must be an array.")
-    by_id = {}
     for collection, items in records.items():
         seen = set()
+        duplicate_reported = set()
         for index, item in enumerate(items):
             loc = f"{fixture_path}:{collection}[{index}]"
             if not isinstance(item, dict):
@@ -129,16 +151,19 @@ def validate_bundle(data, fixture_path):
                 c.add("mobility.schema.root_invalid", "error", loc, f"Missing required fields: {sorted(absent)}; unexpected fields: {sorted(unexpected)}.")
             identifier = item.get("id")
             if isinstance(identifier, str):
-                if identifier in seen:
+                if identifier in seen and identifier not in duplicate_reported:
                     c.add("mobility.id.duplicate", "error", loc, f"Duplicate identifier {identifier}.", identifier)
-                else:
-                    seen.add(identifier)
-                    by_id.setdefault(identifier, (collection, item))
+                    duplicate_reported.add(identifier)
+                seen.add(identifier)
             else:
                 c.add("mobility.schema.root_invalid", "error", loc, "Entity id must be a string.")
     sources = {item.get("id"): item for item in records["source_records"] if isinstance(item, dict) and isinstance(item.get("id"), str)}
     nodes = {item.get("id"): item for item in records["nodes"] if isinstance(item, dict) and isinstance(item.get("id"), str)}
     edges = {item.get("id"): item for item in records["edges"] if isinstance(item, dict) and isinstance(item.get("id"), str)}
+    feature_ids = set(nodes) | set(edges)
+    connector_ids = {key for key, value in nodes.items() if value.get("node_type") == "connector"} | {
+        key for key, value in edges.items() if value.get("connector_type") in {"ramp", "stairs", "lift", "vertical_link"}
+    }
     for source in records["source_records"]:
         if isinstance(source, dict) and (source.get("source_type") != "synthetic_fixture" or source.get("licence_status") != "synthetic"):
             c.add("mobility.fixture.synthetic_required", "error", fixture_path + ":source_records", "Every source record must be synthetic_fixture with synthetic licence status.", str(source.get("id", "source")))
@@ -155,27 +180,32 @@ def validate_bundle(data, fixture_path):
             if collection == "source_records":
                 _enum(item.get("source_type"), {"synthetic_fixture", "official_record", "operator_record", "survey", "other"}, loc, "source_type", c)
                 _enum(item.get("licence_status"), {"synthetic", "declared", "review_required", "unknown"}, loc, "licence_status", c)
-                retrieved = item.get("retrieved_at")
-                try:
-                    if not isinstance(retrieved, str) or datetime.fromisoformat(retrieved.replace("Z", "+00:00")).tzinfo is None:
-                        raise ValueError
-                except ValueError:
-                    c.add("mobility.schema.root_invalid", "error", loc, "retrieved_at must be an ISO 8601 date-time with a timezone.", ident)
+                source_identifier = item.get("source_identifier")
+                if not isinstance(source_identifier, str) or not source_identifier.strip():
+                    c.add("mobility.schema.root_invalid", "error", loc, "source_identifier must be a non-empty string.", ident)
+                if not _is_datetime(item.get("retrieved_at")):
+                    c.add("mobility.schema.root_invalid", "error", loc, "retrieved_at must be an RFC 3339 date-time with a timezone.", ident)
             elif collection == "nodes":
                 _enum(item.get("node_type"), {"junction", "access_point", "facility", "platform", "stop", "berth", "terminal", "crossing", "connector"}, loc, "node_type", c)
                 _enum(item.get("mode"), {"road", "pedestrian", "cycling", "rail", "facility"}, loc, "node mode", c)
                 position = item.get("position")
-                if not isinstance(position, dict) or set(position) != {"x", "y"} or any(not isinstance(position.get(axis), (int, float)) or isinstance(position.get(axis), bool) for axis in ("x", "y")):
-                    c.add("mobility.schema.root_invalid", "error", loc, "position must contain numeric x and y coordinates.", ident)
+                if not isinstance(position, dict) or set(position) != {"x", "y"} or any(not _finite_number(position.get(axis)) for axis in ("x", "y")):
+                    c.add("mobility.schema.root_invalid", "error", loc, "position must contain finite numeric x and y coordinates.", ident)
                 if not isinstance(item.get("level"), int) or isinstance(item.get("level"), bool):
                     c.add("mobility.schema.root_invalid", "error", loc, "Node level must be an integer.", ident)
             elif collection == "edges":
+                for field in ("level_from", "level_to"):
+                    if not isinstance(item.get(field), int) or isinstance(item.get(field), bool):
+                        c.add("mobility.schema.root_invalid", "error", loc, f"{field} must be an integer.", ident)
                 if item.get("connector_type") is not None:
                     _enum(item.get("connector_type"), {"ramp", "stairs", "lift", "vertical_link", "none"}, loc, "connector_type", c)
             elif collection == "turn_restrictions":
                 _enum(item.get("restriction"), {"prohibited", "only"}, loc, "restriction", c)
             elif collection == "crossings":
                 _enum(item.get("crossing_type"), {"bridge", "tunnel", "overpass", "underpass", "at_grade", "other"}, loc, "crossing_type", c)
+                for field in ("level_a", "level_b"):
+                    if not isinstance(item.get(field), int) or isinstance(item.get(field), bool):
+                        c.add("mobility.schema.root_invalid", "error", loc, f"{field} must be an integer.", ident)
                 if not isinstance(item.get("physical_connection"), bool):
                     c.add("mobility.schema.root_invalid", "error", loc, "physical_connection must be a boolean.", ident)
             elif collection == "transfers":
@@ -188,6 +218,10 @@ def validate_bundle(data, fixture_path):
                         c.add("mobility.schema.root_invalid", "error", loc, f"{seconds_field} must be a non-negative integer or null.", ident)
             elif collection == "scheduled_services":
                 _enum(item.get("service_type"), {"ferry", "flight"}, loc, "service_type", c)
+                for field in ("schedule_ref", "operating_calendar_ref", "time_zone"):
+                    value = item.get(field)
+                    if not isinstance(value, str) or not value.strip():
+                        c.add("mobility.schema.root_invalid", "error", loc, f"{field} must be a non-empty string.", ident)
             if collection in {"nodes", "edges", "transfers"}:
                 access = item.get("access")
                 if not isinstance(access, dict):
@@ -243,8 +277,10 @@ def validate_bundle(data, fixture_path):
         if not isinstance(crossing, dict): continue
         ident = str(crossing.get("id", "crossing")); loc = f"{fixture_path}:crossings:{ident}"
         a, b = crossing.get("feature_a"), crossing.get("feature_b")
-        if not isinstance(a, str) or not isinstance(b, str) or a not in by_id or b not in by_id or (crossing.get("connector_ref") and (not isinstance(crossing["connector_ref"], str) or crossing["connector_ref"] not in by_id)):
-            c.add("mobility.crossing.reference_unresolved", "error", loc, "Crossing feature or connector reference does not resolve.", ident)
+        connector_ref = crossing.get("connector_ref")
+        if (not isinstance(a, str) or not isinstance(b, str) or a not in feature_ids or b not in feature_ids
+                or (connector_ref is not None and (not isinstance(connector_ref, str) or connector_ref not in connector_ids))):
+            c.add("mobility.crossing.reference_unresolved", "error", loc, "Crossing features must resolve to network nodes or edges and connector_ref must resolve to a declared connector.", ident)
         if crossing.get("physical_connection") is True and not crossing.get("connector_ref"):
             c.add("mobility.crossing.connector_missing", "error", loc, "A physical crossing connection requires a connector reference.", ident)
     for transfer in records["transfers"]:
@@ -275,7 +311,8 @@ def validate_bundle(data, fixture_path):
         ident = str(service.get("id", "service")); loc = f"{fixture_path}:scheduled_services:{ident}"
         for field in ("from_facility", "to_facility"):
             node = _lookup(nodes, service.get(field))
-            if node is None or not isinstance(node.get("node_type"), str) or node.get("node_type") not in {"facility", "berth", "terminal"}:
+            if (node is None or node.get("mode") != "facility" or not isinstance(node.get("node_type"), str)
+                    or node.get("node_type") not in {"facility", "berth", "terminal"}):
                 c.add("mobility.service.facility_invalid", "error", loc, f"{field} must reference a facility, berth or terminal node.", ident)
                 break
         c.add("mobility.service.scheduled_only", "info", loc, "Scheduled service is not a geometric edge, confirmed booking or real-time operation.", ident)
@@ -293,7 +330,8 @@ def validate_manifest(manifest_path):
         manifest = json.loads(resolved_manifest.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as exc:
         raise MobilityValidationError(f"Cannot read valid network fixture manifest: {exc}") from exc
-    if not isinstance(manifest, dict) or manifest.get("manifest_version") != 1:
+    if (not isinstance(manifest, dict) or not isinstance(manifest.get("manifest_version"), int)
+            or isinstance(manifest.get("manifest_version"), bool) or manifest.get("manifest_version") != 1):
         raise MobilityValidationError("Manifest must be a version 1 object.")
     if manifest.get("schema") != "config/audit/schemas/network-graph.v1.schema.json":
         raise MobilityValidationError("Manifest schema path is not the canonical network schema.")
