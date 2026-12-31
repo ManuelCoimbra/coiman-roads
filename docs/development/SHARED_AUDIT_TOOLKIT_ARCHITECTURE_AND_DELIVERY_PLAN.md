@@ -297,9 +297,14 @@ Implement in dependency order. Each phase is a separate bounded task with its ow
 - Do not create or approve production routes, infer legal access or certify operational readiness.
 
 ### Phase 7 — Consolidation and calibration
-- Review overlap, runtime, test quality, maintenance cost and context savings across all modules.
-- Remove redundant wrappers only after compatibility and usage checks.
-- Retain only toolkits that demonstrate measurable value.
+- [Phase 7 Consolidation Review](AUDIT_TOOLKIT_PHASE_7_CONSOLIDATION_REVIEW.md) records the initial ownership, compatibility, test, runtime and context-efficiency assessment.
+- Keep the six domain modules separate because their schemas and evidence semantics differ.
+- Retain all four research compatibility wrappers. They remain documented and used by CI. Removal requires repository-wide reference checks, parity tests and a separate reviewed change.
+- Preserve the standard-library dependency baseline. Do not add benchmark infrastructure without a demonstrated need.
+- Treat the 100-test, 0.406-second CI result as one observation, not a performance target.
+- Keep token estimates uncalibrated. The measured 74.2% context reduction applies only to the documented parking-task character-count comparison.
+- Complete the command-level verification matrix and gather representative measurements before setting maintenance, false-positive or performance targets.
+- Phase 7 remains open until the remaining work has evidence and separate acceptance.
 
 ## 9. Acceptance criteria
 
