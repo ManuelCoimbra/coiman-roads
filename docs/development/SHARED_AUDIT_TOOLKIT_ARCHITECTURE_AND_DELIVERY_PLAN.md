@@ -282,10 +282,18 @@ Implement in dependency order. Each phase is a separate bounded task with its ow
 - Add geometry and attribute checks using the lightest suitable dependencies.
 - Evaluate external libraries separately before adding them.
 
-### Phase 6 — Network and Mobility Validation
-- Define mode-specific graph contracts from the canonical data and routing specifications.
-- Build synthetic graph fixtures for road, pedestrian, cycling, rail and transfers.
-- Add validation only after the relevant contracts and thresholds are approved.
+### Phase 6A — Network Contracts and Synthetic Fixtures
+- Define the versioned mode-specific graph contract from the canonical data and routing specifications.
+- Define node, directed-edge, turn-restriction, crossing, access, temporal-state, provenance, transfer and scheduled-service semantics.
+- Build synthetic positive and negative fixtures for road, pedestrian, cycling, rail and multimodal transfers.
+- Review contract coverage, expected findings, limitations and acceptance criteria before implementation.
+- Do not implement a validator or routing engine in Phase 6A.
+
+### Phase 6B — Network and Mobility Validation
+- Begin only after Phase 6A contracts, fixtures, thresholds, finding IDs and validator scope are explicitly reviewed and approved.
+- Implement read-only, deterministic validation within the approved contract and profile boundaries.
+- Keep ferry and flight services as scheduled relationships, not geometric network edges.
+- Do not create or approve production routes, infer legal access or certify operational readiness.
 
 ### Phase 7 — Consolidation and calibration
 - Review overlap, runtime, test quality, maintenance cost and context savings across all modules.

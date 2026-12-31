@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "fixture_only": true,
+  "network_id": "synthetic-invalid-ferry-edge",
+  "network_state": "current",
+  "effective_period": {"valid_from": "2026-01-01", "valid_to": null},
+  "source_records": [{"id": "src-ferry", "source_type": "synthetic_fixture", "source_identifier": "fixture:invalid-ferry:01", "licence_status": "synthetic", "retrieved_at": "2026-01-01T00:00:00Z"}],
+  "nodes": [
+    {"id": "ferry-origin", "node_type": "berth", "mode": "facility", "level": 0, "position": {"x": 0, "y": 0}, "access": {"status": "permitted"}, "verification_status": "provisional", "source_ref": "src-ferry"},
+    {"id": "ferry-destination", "node_type": "berth", "mode": "facility", "level": 0, "position": {"x": 50, "y": 0}, "access": {"status": "permitted"}, "verification_status": "provisional", "source_ref": "src-ferry"}
+  ],
+  "edges": [
+    {"id": "ferry-as-edge", "mode": "ferry", "from_node": "ferry-origin", "to_node": "ferry-destination", "level_from": 0, "level_to": 0, "access": {"status": "permitted"}, "verification_status": "provisional", "source_ref": "src-ferry"}
+  ],
+  "turn_restrictions": [],
+  "crossings": [],
+  "transfers": [],
+  "scheduled_services": [],
+  "fixture_expectation": {"expected_result": "reject", "expected_findings": ["mobility.service.ferry_not_edge"]}
+}

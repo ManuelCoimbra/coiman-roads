@@ -69,6 +69,7 @@ Open only the canonical files required for the task. Do not load every specifica
 - [Claude Context and Workflow Toolkit](development/CLAUDE_CONTEXT_AND_WORKFLOW_TOOLKIT.md). Read-only task context plans, optional dependency selection, character counts and compact handovers.
 - [Requirements and Delivery Toolkit](development/REQUIREMENTS_AND_DELIVERY_TOOLKIT.md). Read-only traceability between existing milestone tasks, requirements, designs, tests and completion evidence.
 - [Data Quality and Geospatial Toolkit](development/DATA_QUALITY_AND_GEOSPATIAL_TOOLKIT.md). Structural geometry, identifier, metadata and provenance checks using synthetic fixtures.
+- [Network and Mobility Contracts](development/NETWORK_AND_MOBILITY_CONTRACTS.md). Phase 6A versioned graph contract, mode semantics, synthetic fixtures and Phase 6B entry gate.
 - [Testing and quality assurance](TESTING_ACCEPTANCE_AND_QUALITY_ASSURANCE_SPECIFICATION.md)
 - [Performance and resource management](PERFORMANCE_AND_RESOURCE_MANAGEMENT_SPECIFICATION.md)
 - [Storage budget and capacity planning](STORAGE_BUDGET_AND_CAPACITY_PLANNING_SPECIFICATION.md)

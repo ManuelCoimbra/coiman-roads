@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "fixture_only": true,
+  "network_id": "synthetic-interchange-services",
+  "network_state": "current",
+  "effective_period": {"valid_from": "2026-01-01", "valid_to": null},
+  "source_records": [{"id": "src-transfer", "source_type": "synthetic_fixture", "source_identifier": "fixture:transfer:01", "licence_status": "synthetic", "retrieved_at": "2026-01-01T00:00:00Z"}],
+  "nodes": [
+    {"id": "station-platform", "node_type": "platform", "mode": "rail", "level": 0, "position": {"x": 0, "y": 0}, "access": {"status": "permitted"}, "verification_status": "provisional", "source_ref": "src-transfer"},
+    {"id": "station-entrance", "node_type": "facility", "mode": "facility", "level": 0, "position": {"x": 2, "y": 0}, "access": {"status": "permitted"}, "verification_status": "provisional", "source_ref": "src-transfer"},
+    {"id": "harbour-berth", "node_type": "berth", "mode": "facility", "level": 0, "position": {"x": 20, "y": 0}, "access": {"status": "permitted"}, "verification_status": "provisional", "source_ref": "src-transfer"},
+    {"id": "airport-terminal", "node_type": "terminal", "mode": "facility", "level": 0, "position": {"x": 40, "y": 0}, "access": {"status": "permitted"}, "verification_status": "provisional", "source_ref": "src-transfer"}
+  ],
+  "edges": [
+    {"id": "station-walk", "mode": "pedestrian", "from_node": "station-platform", "to_node": "station-entrance", "level_from": 0, "level_to": 0, "access": {"status": "permitted"}, "verification_status": "provisional", "source_ref": "src-transfer"}
+  ],
+  "turn_restrictions": [],
+  "crossings": [],
+  "transfers": [
+    {"id": "rail-exit", "from_node": "station-platform", "to_node": "station-entrance", "from_mode": "rail", "to_mode": "pedestrian", "pathway_edge_ids": ["station-walk"], "access": {"status": "permitted"}, "accessibility": "step_free", "published_minimum_seconds": null, "estimated_seconds": 90, "effective_period": {"valid_from": "2026-01-01", "valid_to": null}, "source_ref": "src-transfer"}
+  ],
+  "scheduled_services": [
+    {"id": "ferry-service", "service_type": "ferry", "from_facility": "harbour-berth", "to_facility": "station-entrance", "schedule_ref": "synthetic:timetable:ferry", "operating_calendar_ref": "synthetic:calendar:daily", "time_zone": "Etc/UTC", "verification_status": "provisional", "source_ref": "src-transfer"},
+    {"id": "flight-service", "service_type": "flight", "from_facility": "airport-terminal", "to_facility": "station-entrance", "schedule_ref": "synthetic:timetable:flight", "operating_calendar_ref": "synthetic:calendar:weekly", "time_zone": "Etc/UTC", "verification_status": "provisional", "source_ref": "src-transfer"}
+  ]
+}
