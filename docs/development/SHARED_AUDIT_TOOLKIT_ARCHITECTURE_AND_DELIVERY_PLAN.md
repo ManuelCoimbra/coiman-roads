@@ -290,8 +290,9 @@ Implement in dependency order. Each phase is a separate bounded task with its ow
 - Do not implement a validator or routing engine in Phase 6A.
 
 ### Phase 6B — Network and Mobility Validation
-- Begin only after Phase 6A contracts, fixtures, thresholds, finding IDs and validator scope are explicitly reviewed and approved.
-- Implement read-only, deterministic validation within the approved contract and profile boundaries.
+- [Phase 6B Validator Proposal](NETWORK_MOBILITY_VALIDATOR_PHASE_6B_PROPOSAL.md) defines the proposed rule catalogue, severities, stable finding identity, fixture-only command boundary, exit behaviour and acceptance criteria.
+- Implementation remains blocked until the project owner approves that exact proposal.
+- If approved, implement read-only, deterministic validation within the approved contract and synthetic fixture boundary.
 - Keep ferry and flight services as scheduled relationships, not geometric network edges.
 - Do not create or approve production routes, infer legal access or certify operational readiness.
 
