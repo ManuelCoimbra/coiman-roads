@@ -1,8 +1,8 @@
 # Phase 6B: Network and Mobility Validator Proposal
 
-**Status:** Proposed implementation scope. Owner approval required before validator code is written.
+**Status:** Approved implementation scope. The bounded Phase 6B validator is implemented in a separate pull request.
 **Depends on:** [Phase 6A Network and Mobility Contracts](NETWORK_AND_MOBILITY_CONTRACTS.md).
-**Implementation status:** No validator implementation is included in this proposal.
+**Implementation status:** See [Network and Mobility Validator](NETWORK_MOBILITY_VALIDATOR.md) for the implemented command and limits.
 
 ## Purpose
 
