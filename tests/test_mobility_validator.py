@@ -1,0 +1,160 @@
+"""Tests for the read-only, synthetic-only Phase 6B mobility validator."""
+import copy
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+from cmr_audit.mobility import MobilityValidationError, validate_bundle, validate_manifest
+
+ROOT = Path(__file__).resolve().parents[1]
+FIXTURES = ROOT / "tests" / "fixtures" / "network"
+
+
+def fixture(name="valid/road.json"):
+    return json.loads((FIXTURES / name).read_text(encoding="utf-8"))
+
+
+def codes(findings):
+    return [item.code for item in findings]
+
+
+class MobilityValidatorTests(unittest.TestCase):
+    def test_existing_positive_fixtures_have_no_errors(self):
+        manifest = json.loads((FIXTURES / "manifest.json").read_text(encoding="utf-8"))
+        for entry in manifest["positive"]:
+            with self.subTest(path=entry["path"]):
+                findings = validate_bundle(fixture(entry["path"]), "tests/fixtures/network/" + entry["path"])
+                self.assertNotIn("error", [item.severity for item in findings])
+
+    def test_existing_review_fixture_preserves_unknown_access_as_warning(self):
+        findings = validate_bundle(fixture("invalid/unknown-access-as-permitted.json"), "fixture.json")
+        match = [item for item in findings if item.code == "mobility.access.unknown"]
+        self.assertEqual(len(match), 1)
+        self.assertEqual(match[0].severity, "warning")
+
+    def test_existing_invalid_fixtures_emit_expected_codes(self):
+        manifest = json.loads((FIXTURES / "manifest.json").read_text(encoding="utf-8"))
+        for entry in manifest["negative"]:
+            data = fixture(entry["path"])
+            findings = validate_bundle(data, "tests/fixtures/network/" + entry["path"])
+            for expected in entry["expected_findings"]:
+                with self.subTest(path=entry["path"], expected=expected):
+                    self.assertIn(expected, codes(findings))
+
+    def test_duplicate_entity_id_is_error_with_stable_identity(self):
+        data = fixture()
+        data["nodes"].append(copy.deepcopy(data["nodes"][0]))
+        findings = validate_bundle(data, "fixture.json")
+        item = next(f for f in findings if f.code == "mobility.id.duplicate")
+        self.assertEqual(item.severity, "error")
+        self.assertEqual(item.finding_id, "mobility:mobility.id.duplicate:road-a")
+
+    def test_missing_source_and_node_references_are_reported(self):
+        data = fixture()
+        data["edges"][0]["source_ref"] = "missing-source"
+        data["edges"][0]["to_node"] = "missing-node"
+        found = set(codes(validate_bundle(data, "fixture.json")))
+        self.assertIn("mobility.provenance.source_unresolved", found)
+        self.assertIn("mobility.node.reference_unresolved", found)
+
+    def test_endpoint_modes_and_levels_are_checked(self):
+        data = fixture()
+        data["edges"][0]["mode"] = "cycling"
+        data["edges"][0]["level_from"] = 9
+        found = set(codes(validate_bundle(data, "fixture.json")))
+        self.assertIn("mobility.edge.endpoint_mode_mismatch", found)
+        self.assertIn("mobility.edge.level_mismatch", found)
+
+    def test_level_change_requires_explicit_connector(self):
+        data = fixture()
+        data["nodes"][1]["level"] = 1
+        data["edges"][0]["level_to"] = 1
+        found = set(codes(validate_bundle(data, "fixture.json")))
+        self.assertIn("mobility.edge.level.connector_missing", found)
+
+    def test_turn_sequence_must_be_directed_and_contiguous(self):
+        data = fixture()
+        data["turn_restrictions"][0]["via_node"] = "road-c"
+        found = set(codes(validate_bundle(data, "fixture.json")))
+        self.assertIn("mobility.turn.sequence_disconnected", found)
+
+    def test_transfer_path_must_be_pedestrian_and_connected(self):
+        data = fixture("valid/transfers-and-services.json")
+        data["transfers"][0]["pathway_edge_ids"] = ["missing-edge"]
+        found = set(codes(validate_bundle(data, "fixture.json")))
+        self.assertIn("mobility.transfer.reference_unresolved", found)
+        data = fixture("valid/transfers-and-services.json")
+        data["transfers"][0]["pathway_edge_ids"] = []
+        found = set(codes(validate_bundle(data, "fixture.json")))
+        self.assertIn("mobility.transfer.pathway_disconnected", found)
+
+    def test_transfer_rejects_non_pedestrian_path(self):
+        data = fixture("valid/transfers-and-services.json")
+        data["edges"][0]["mode"] = "rail"
+        found = set(codes(validate_bundle(data, "fixture.json")))
+        self.assertIn("mobility.transfer.pathway_mode_invalid", found)
+
+    def test_invalid_effective_period_is_reported(self):
+        data = fixture()
+        data["effective_period"] = {"valid_from": "2027-01-02", "valid_to": "2027-01-01"}
+        found = set(codes(validate_bundle(data, "fixture.json")))
+        self.assertIn("mobility.period.invalid", found)
+
+    def test_crossing_requires_resolvable_features_and_connector(self):
+        data = fixture()
+        data["crossings"] = [{
+            "id": "cross-1", "crossing_type": "bridge", "feature_a": "road-a",
+            "feature_b": "missing-feature", "level_a": 0, "level_b": 1,
+            "physical_connection": True, "source_ref": "src-road"
+        }]
+        found = set(codes(validate_bundle(data, "fixture.json")))
+        self.assertIn("mobility.crossing.reference_unresolved", found)
+        self.assertIn("mobility.crossing.connector_missing", found)
+
+    def test_service_endpoints_must_be_facility_nodes(self):
+        data = fixture("valid/transfers-and-services.json")
+        data["scheduled_services"][0]["from_facility"] = "station-platform"
+        found = set(codes(validate_bundle(data, "fixture.json")))
+        self.assertIn("mobility.service.facility_invalid", found)
+
+    def test_verification_and_transfer_uncertainty_are_warnings(self):
+        data = fixture("valid/transfers-and-services.json")
+        data["nodes"][0]["verification_status"] = "stale"
+        data["transfers"][0]["accessibility"] = "unknown"
+        found = {(item.code, item.severity) for item in validate_bundle(data, "fixture.json")}
+        self.assertIn(("mobility.verification.stale", "warning"), found)
+        self.assertIn(("mobility.transfer.accessibility.unknown", "warning"), found)
+        self.assertIn(("mobility.transfer.duration.estimated", "warning"), found)
+
+    def test_scheduled_service_and_temporal_state_are_context_only(self):
+        data = fixture("valid/transfers-and-services.json")
+        data["network_state"] = "historical"
+        findings = validate_bundle(data, "fixture.json")
+        self.assertIn(("mobility.network.state.historical", "info"), {(f.code, f.severity) for f in findings})
+        self.assertIn("mobility.service.scheduled_only", codes(findings))
+
+    def test_repeated_manifest_runs_render_identically(self):
+        from cmr_audit.reporting import render_json
+        first = render_json(validate_manifest("tests/fixtures/network/manifest.json"))
+        second = render_json(validate_manifest("tests/fixtures/network/manifest.json"))
+        self.assertEqual(first.encode("utf-8"), second.encode("utf-8"))
+
+    def test_manifest_rejects_external_and_traversal_paths(self):
+        with self.assertRaises(MobilityValidationError):
+            validate_manifest("../manifest.json")
+        manifest_path = FIXTURES / "manifest.json"
+        original = manifest_path.read_text(encoding="utf-8")
+        try:
+            manifest = json.loads(original)
+            manifest["positive"][0]["path"] = "../../outside.json"
+            manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
+            with self.assertRaises(MobilityValidationError):
+                validate_manifest("tests/fixtures/network/manifest.json")
+        finally:
+            manifest_path.write_text(original, encoding="utf-8")
+
+
+if __name__ == "__main__":
+    unittest.main()
