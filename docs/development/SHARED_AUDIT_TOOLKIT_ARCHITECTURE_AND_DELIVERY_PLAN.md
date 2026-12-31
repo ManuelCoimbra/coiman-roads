@@ -297,14 +297,15 @@ Implement in dependency order. Each phase is a separate bounded task with its ow
 - Do not create or approve production routes, infer legal access or certify operational readiness.
 
 ### Phase 7 — Consolidation and calibration
-- [Phase 7 Consolidation Review](AUDIT_TOOLKIT_PHASE_7_CONSOLIDATION_REVIEW.md) records the initial ownership, compatibility, test, runtime and context-efficiency assessment.
+- [Phase 7 Consolidation Review](AUDIT_TOOLKIT_PHASE_7_CONSOLIDATION_REVIEW.md) is the evidence record for ownership, compatibility, command verification, runtime observations and context efficiency.
 - Keep the six domain modules separate because their schemas and evidence semantics differ.
-- Retain all four research compatibility wrappers. They remain documented and used by CI. Removal requires repository-wide reference checks, parity tests and a separate reviewed change.
+- Retain all four research compatibility wrappers. Repository references and parity are verified; documentation, tests and CI still invoke them. Removal requires a complete caller migration and a separate reviewed change.
 - Preserve the standard-library dependency baseline. Do not add benchmark infrastructure without a demonstrated need.
-- Treat the 100-test, 0.406-second CI result as one observation, not a performance target.
-- Keep token estimates uncalibrated. The measured 74.2% context reduction applies only to the documented parking-task character-count comparison.
-- Complete the command-level verification matrix and gather representative measurements before setting maintenance, false-positive or performance targets.
-- Phase 7 remains open until the remaining work has evidence and separate acceptance.
+- The latest recorded CI observation is 139 tests in 3.829 seconds. It includes subprocess parity checks and is not a per-command benchmark or performance target. Do not add per-command profiling until a practical latency or scaling question warrants it.
+- Three representative task-guide routes have documented character counts. Against a reproducible baseline of required documents plus every linked optional Markdown document, the current required-only context is 43.7% smaller for AML research, 0% smaller for synthetic geospatial validation, and 61.9% smaller for network/mobility work. These are character-count comparisons, not measured Claude Code token savings or a comparison with a prior planner version.
+- Keep token estimates uncalibrated until observed Claude Code usage supports a defensible method.
+- The command-level verification matrix and wrapper parity checks are complete. False-positive, missed-finding and maintenance targets remain deferred until reviewed real-development use provides evidence.
+- Phase 7 remains open until token calibration and observed-use review have evidence and separate acceptance.
 
 ## 9. Acceptance criteria
 
