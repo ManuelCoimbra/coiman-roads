@@ -188,21 +188,22 @@ def validate_bundle(data, fixture_path):
                         c.add("mobility.schema.root_invalid", "error", loc, f"{seconds_field} must be a non-negative integer or null.", ident)
             elif collection == "scheduled_services":
                 _enum(item.get("service_type"), {"ferry", "flight"}, loc, "service_type", c)
-            access = item.get("access")
-            if not isinstance(access, dict):
-                c.add("mobility.schema.root_invalid", "error", loc + ":access", "Access must be an object.", ident)
-            else:
-                if access.keys() - {"status", "condition_ref", "legal_basis_ref"}:
-                    c.add("mobility.schema.root_invalid", "error", loc + ":access", "Access object contains unsupported fields.", ident)
-                status = access.get("status")
-                if not isinstance(status, str) or status not in VALID_ACCESS:
-                    c.add("mobility.schema.root_invalid", "error", loc + ":access", "Access status is invalid.", ident)
-                elif status == "unknown":
-                    c.add("mobility.access.unknown", "warning", loc, "Unknown access must not be treated as permission.", ident)
-                elif status == "conditional":
-                    if not access.get("condition_ref"):
-                        c.add("mobility.schema.root_invalid", "error", loc + ":access", "Conditional access requires condition_ref.", ident)
-                    c.add("mobility.access.conditional", "warning", loc, "Conditional access requires separate authoritative evaluation.", ident)
+            if collection in {"nodes", "edges", "transfers"}:
+                access = item.get("access")
+                if not isinstance(access, dict):
+                    c.add("mobility.schema.root_invalid", "error", loc + ":access", "Access must be an object.", ident)
+                else:
+                    if access.keys() - {"status", "condition_ref", "legal_basis_ref"}:
+                        c.add("mobility.schema.root_invalid", "error", loc + ":access", "Access object contains unsupported fields.", ident)
+                    status = access.get("status")
+                    if not isinstance(status, str) or status not in VALID_ACCESS:
+                        c.add("mobility.schema.root_invalid", "error", loc + ":access", "Access status is invalid.", ident)
+                    elif status == "unknown":
+                        c.add("mobility.access.unknown", "warning", loc, "Unknown access must not be treated as permission.", ident)
+                    elif status == "conditional":
+                        if not access.get("condition_ref"):
+                            c.add("mobility.schema.root_invalid", "error", loc + ":access", "Conditional access requires condition_ref.", ident)
+                        c.add("mobility.access.conditional", "warning", loc, "Conditional access requires separate authoritative evaluation.", ident)
             verification = item.get("verification_status")
             if verification is not None:
                 if not isinstance(verification, str) or verification not in VALID_VERIFICATION:
