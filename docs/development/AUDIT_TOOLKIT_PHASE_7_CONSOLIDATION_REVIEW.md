@@ -99,30 +99,33 @@ This matrix records test evidence found in the current suite. “Partial” mean
 | Context: plan, handover | Route planning and text handover dispatch are tested. | Invalid routes, unsafe links and missing documents are tested at helper level. | Plan JSON dispatch uses a mocked planner. Actual JSON serialization and parser error exit behaviour are not fully covered. | No dedicated help test found. |
 | Requirements: trace | Valid trace data and CLI registration are tested. | Invalid mappings and unsafe references are tested at helper level. | CLI JSON path is invoked with a valid empty manifest, but output and failure exit behaviour are not asserted. | No dedicated help test found. |
 | Data: validate, validate-source | Both commands have valid fixture coverage. | Source validation covers invalid fixtures, invalid paths and non-zero CLI behaviour. Generic data CLI invalid-input behaviour is not directly covered. | Source validation covers JSON and text paths. Generic data has a valid JSON CLI test only. | No dedicated help test found. |
-| Mobility: validate | Positive bundles and manifest path validation are tested through Python functions. | Negative bundles are checked for expected finding codes through Python functions. | No CLI integration test currently covers output, exit codes or dispatch. | No dedicated help test found. |
+| Mobility: validate | Positive bundles and manifest path validation are tested through Python functions. | Negative bundles are checked for expected finding codes through Python functions. | End-to-end tests cover JSON aggregate output, error exit code, invalid manifest exit code and warning-only success. | Subcommand help is tested. |
 | Shared root CLI | Research subprocess tests exercise the package entry point. | Research invalid JSON is tested. | No broad contract test covers all six toolkit command families. | Root help and version are not explicitly tested. |
 
-### 8.1 Mobility manifest command issue
+### 8.1 Mobility manifest command contract
 
-The canonical network manifest contains five positive fixtures and four negative/review fixtures. Each negative entry records an expected result and expected finding codes.
+The canonical network manifest contains five positive fixtures and four negative or review fixtures. Negative entries record expected findings for the fixture tests.
 
-The current `validate_manifest` implementation aggregates findings from every fixture but does not compare them with `expected_result` or `expected_findings`. The CLI then returns exit code 1 whenever any aggregated error exists. Therefore, expected negative fixtures make the manifest command report errors instead of reporting whether the fixture suite behaved as expected.
+**Decision:** \`mobility validate\` is a raw aggregate validator, not a fixture-suite pass/fail runner. It reports findings from every listed fixture and follows the approved Phase 6B exit contract:
 
-This is a command-contract defect, not merely a missing test. Before adding a CLI success test, define whether `mobility validate` is:
-- A fixture-suite runner that passes when actual findings match each fixture's expectations; or
-- A raw aggregate report that intentionally exits 1 when any included negative fixture is invalid.
+- 0 when the aggregate contains no errors. Warnings and informational findings may remain.
+- 1 when at least one fixture produces a contract error.
+- 2 when invocation, manifest or fixture boundary validation fails.
 
-The current manifest structure and test names imply the first interpretation, but the command's current behaviour implements the second. Resolve this explicitly before changing exit semantics.
+The manifest's \`expected_result\` and \`expected_findings\` fields are test expectations. The unit tests verify them against each fixture. The command does not suppress expected negative findings or convert the aggregate into a successful test-suite result.
+
+The canonical manifest therefore returns 1 because it intentionally includes invalid fixtures. This is expected behaviour under the approved exit contract. CI verifies the expected finding codes separately.
+
+End-to-end CLI tests cover JSON output, the aggregate error exit code, invalid-manifest exit code, warning-only success and subcommand help.
 
 ## 9. Remaining Phase 7 work
 
-1. Resolve the mobility manifest command contract before adding its CLI acceptance tests.
-2. Add focused CLI integration tests for the verified gaps in research JSON modes, documentation, context, requirements and generic data validation.
-3. Add root and subcommand help/version checks where they protect the public command interface.
-4. Measure representative command runtimes only where input size or observed latency warrants it.
-5. Keep compatibility wrappers until their references and parity are fully reviewed.
-6. Reassess context efficiency with multiple representative task routes. Keep token estimates null until actual calibration is defensible.
-7. Review findings from real development use before setting false-positive, missed-finding or maintenance targets.
+1. Add focused CLI integration tests for the verified gaps in research JSON modes, documentation, context, requirements and generic data validation.
+2. Add root and subcommand help/version checks where they protect the public command interface.
+3. Measure representative command runtimes only where input size or observed latency warrants it.
+4. Keep compatibility wrappers until their references and parity are fully reviewed.
+5. Reassess context efficiency with multiple representative task routes. Keep token estimates null until actual calibration is defensible.
+6. Review findings from real development use before setting false-positive, missed-finding or maintenance targets.
 
 Each item should become a bounded task with its own acceptance criteria. Phase 7 is not complete merely because the architecture has six modules or the test suite passes.
 
