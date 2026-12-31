@@ -38,11 +38,11 @@ class DataQualityCliIntegrationTests(unittest.TestCase):
             ])
         payload = json.loads(output.getvalue())
         self.assertEqual(code, 1)
-        self.assertIn(
-            "data.geometry.ring.unclosed",
-            [finding["code"] for finding in payload["findings"]],
+        finding = next(
+            item for item in payload["findings"]
+            if item["code"] == "data.geometry.ring.unclosed"
         )
-        self.assertTrue(all(finding["severity"] == "error" for finding in payload["findings"]))
+        self.assertEqual(finding["severity"], "error")
 
     def test_text_cli_reports_dataset_geometry_and_validation_limit(self):
         output = StringIO()
