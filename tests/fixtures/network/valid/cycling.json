@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "fixture_only": true,
+  "network_id": "synthetic-cycle-link",
+  "network_state": "current",
+  "effective_period": {"valid_from": "2026-01-01", "valid_to": null},
+  "source_records": [{"id": "src-cycle", "source_type": "synthetic_fixture", "source_identifier": "fixture:cycling:01", "licence_status": "synthetic", "retrieved_at": "2026-01-01T00:00:00Z"}],
+  "nodes": [
+    {"id": "cycle-a", "node_type": "junction", "mode": "cycling", "level": 0, "position": {"x": 0, "y": 0}, "access": {"status": "permitted"}, "verification_status": "provisional", "source_ref": "src-cycle"},
+    {"id": "cycle-b", "node_type": "junction", "mode": "cycling", "level": 0, "position": {"x": 4, "y": 3}, "access": {"status": "conditional", "condition_ref": "synthetic:push-bike"}, "verification_status": "provisional", "source_ref": "src-cycle"}
+  ],
+  "edges": [
+    {"id": "cycle-ab", "mode": "cycling", "from_node": "cycle-a", "to_node": "cycle-b", "level_from": 0, "level_to": 0, "access": {"status": "conditional", "condition_ref": "synthetic:push-bike"}, "verification_status": "provisional", "source_ref": "src-cycle"}
+  ],
+  "turn_restrictions": [],
+  "crossings": [],
+  "transfers": [],
+  "scheduled_services": []
+}
