@@ -100,6 +100,9 @@ def validate_bundle(data, fixture_path):
     _period(data.get("effective_period"), fixture_path + ":effective_period", c)
 
     records = {name: _records(data, name) for name in COLLECTIONS}
+    for name in COLLECTIONS:
+        if not isinstance(data.get(name), list):
+            c.add("mobility.schema.root_invalid", "error", fixture_path + ":" + name, f"{name} must be an array.")
     by_id = {}
     for collection, items in records.items():
         seen = set()
@@ -145,6 +148,8 @@ def validate_bundle(data, fixture_path):
                 elif status == "unknown":
                     c.add("mobility.access.unknown", "warning", loc, "Unknown access must not be treated as permission.", ident)
                 elif status == "conditional":
+                    if not access.get("condition_ref"):
+                        c.add("mobility.schema.root_invalid", "error", loc + ":access", "Conditional access requires condition_ref.", ident)
                     c.add("mobility.access.conditional", "warning", loc, "Conditional access requires separate authoritative evaluation.", ident)
             verification = item.get("verification_status")
             if verification is not None:
