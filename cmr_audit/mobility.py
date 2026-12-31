@@ -220,7 +220,7 @@ def validate_bundle(data, fixture_path):
         if a is None or b is None:
             c.add("mobility.node.reference_unresolved", "error", loc, "Edge endpoint node does not resolve.", ident)
             continue
-        allowed = ALLOWED_ENDPOINTS.get(mode, set())
+        allowed = ALLOWED_ENDPOINTS.get(mode, set()) if isinstance(mode, str) else set()
         if a.get("mode") not in allowed or b.get("mode") not in allowed:
             c.add("mobility.edge.endpoint_mode_mismatch", "error", loc, "Endpoint node modes are incompatible with the edge mode.", ident)
         if edge.get("level_from") != a.get("level") or edge.get("level_to") != b.get("level"):
