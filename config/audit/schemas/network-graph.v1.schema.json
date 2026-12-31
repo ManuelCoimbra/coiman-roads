@@ -46,9 +46,15 @@
       "required": ["status"],
       "properties": {
         "status": {"enum": ["permitted", "prohibited", "conditional", "unknown"]},
-        "condition_ref": {"type": "string"},
-        "legal_basis_ref": {"type": "string"}
-      }
+        "condition_ref": {"type": "string", "minLength": 1},
+        "legal_basis_ref": {"type": "string", "minLength": 1}
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"status": {"const": "conditional"}}, "required": ["status"]},
+          "then": {"required": ["condition_ref"]}
+        }
+      ]
     },
     "sourceRef": {"$ref": "#/$defs/id"},
     "source": {
@@ -127,9 +133,15 @@
         "level_a": {"type": "integer"},
         "level_b": {"type": "integer"},
         "physical_connection": {"type": "boolean"},
-        "connector_ref": {"type": "string"},
+        "connector_ref": {"type": "string", "minLength": 1},
         "source_ref": {"$ref": "#/$defs/sourceRef"}
-      }
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"physical_connection": {"const": true}}, "required": ["physical_connection"]},
+          "then": {"required": ["connector_ref"]}
+        }
+      ]
     },
     "transfer": {
       "type": "object",
