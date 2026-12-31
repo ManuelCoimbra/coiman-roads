@@ -33,6 +33,86 @@ class MobilityValidatorTests(unittest.TestCase):
         self.assertIn("mobility.node.reference_unresolved", found)
         self.assertIn("mobility.provenance.source_unresolved", found)
 
+    def test_schema_version_rejects_boolean_and_non_integer_values(self):
+        for version in (True, 1.0, "1", 2):
+            data = fixture()
+            data["schema_version"] = version
+            with self.subTest(version=version):
+                self.assertIn("mobility.schema.version_unsupported",
+                              codes(validate_bundle(data, "fixture.json")))
+
+    def test_manifest_version_rejects_boolean(self):
+        manifest_path = FIXTURES / "manifest.json"
+        original = manifest_path.read_text(encoding="utf-8")
+        try:
+            manifest = json.loads(original)
+            manifest["manifest_version"] = True
+            manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
+            with self.assertRaises(MobilityValidationError):
+                validate_manifest("tests/fixtures/network/manifest.json")
+        finally:
+            manifest_path.write_text(original, encoding="utf-8")
+
+    def test_non_finite_coordinates_are_rejected(self):
+        for value in (float("inf"), float("-inf"), float("nan")):
+            data = fixture()
+            data["nodes"][0]["position"]["x"] = value
+            with self.subTest(value=value):
+                self.assertIn("mobility.schema.root_invalid",
+                              codes(validate_bundle(data, "fixture.json")))
+
+    def test_period_and_retrieval_timestamps_require_canonical_formats(self):
+        data = fixture()
+        data["effective_period"]["valid_from"] = "20270101"
+        data["source_records"][0]["retrieved_at"] = "2026-01-01 00:00:00+00:00"
+        found = set(codes(validate_bundle(data, "fixture.json")))
+        self.assertIn("mobility.period.invalid", found)
+        self.assertIn("mobility.schema.root_invalid", found)
+
+    def test_duplicate_identifier_emits_one_stable_finding(self):
+        data = fixture()
+        duplicate = copy.deepcopy(data["nodes"][0])
+        data["nodes"].extend([duplicate, copy.deepcopy(duplicate)])
+        findings = [item for item in validate_bundle(data, "fixture.json")
+                    if item.code == "mobility.id.duplicate"]
+        self.assertEqual(len(findings), 1)
+        self.assertEqual(findings[0].finding_id, "mobility:mobility.id.duplicate:road-a")
+
+    def test_crossing_references_must_be_network_features_and_connectors(self):
+        data = fixture()
+        data["crossings"] = [{
+            "id": "cross-1", "crossing_type": "bridge", "feature_a": "src-road",
+            "feature_b": "road-b", "level_a": 0, "level_b": 0,
+            "physical_connection": True, "connector_ref": "road-a",
+            "source_ref": "src-road",
+        }]
+        self.assertIn("mobility.crossing.reference_unresolved",
+                      codes(validate_bundle(data, "fixture.json")))
+
+    def test_declared_connector_node_resolves_crossing_reference(self):
+        data = fixture()
+        data["nodes"].append({
+            "id": "connector-1", "node_type": "connector", "mode": "facility",
+            "level": 0, "position": {"x": 1, "y": 1},
+            "access": {"status": "permitted"}, "verification_status": "provisional",
+            "source_ref": "src-road",
+        })
+        data["crossings"] = [{
+            "id": "cross-1", "crossing_type": "bridge", "feature_a": "road-a",
+            "feature_b": "road-b", "level_a": 0, "level_b": 0,
+            "physical_connection": True, "connector_ref": "connector-1",
+            "source_ref": "src-road",
+        }]
+        findings = validate_bundle(data, "fixture.json")
+        self.assertNotIn("mobility.crossing.reference_unresolved", codes(findings))
+        self.assertNotIn("mobility.crossing.connector_missing", codes(findings))
+
+    def test_scheduled_service_endpoints_must_use_facility_mode(self):
+        data = fixture("valid/transfers-and-services.json")
+        data["nodes"][2]["mode"] = "road"
+        found = set(codes(validate_bundle(data, "fixture.json")))
+        self.assertIn("mobility.service.facility_invalid", found)
+
     def test_existing_positive_fixtures_have_no_errors(self):
         manifest = json.loads((FIXTURES / "manifest.json").read_text(encoding="utf-8"))
         for entry in manifest["positive"]:
