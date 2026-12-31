@@ -43,7 +43,8 @@ class RequirementsCliIntegrationTests(unittest.TestCase):
              "reference_counts": {}, "completion_authority": "No completion is inferred."},
         )
         output = StringIO()
-        with patch("cmr_audit.cli.trace_requirements", return_value=expected), \
+        with patch("cmr_audit.cli.load_requirements_manifest", return_value={"schema_version": 1, "records": []}), \
+             patch("cmr_audit.cli.trace_requirements", return_value=expected), \
              redirect_stdout(output):
             code = main([
                 "requirements", "trace", "--manifest", "unused.json",
@@ -66,7 +67,8 @@ class RequirementsCliIntegrationTests(unittest.TestCase):
             },
         )
         output = StringIO()
-        with patch("cmr_audit.cli.trace_requirements", return_value=expected), \
+        with patch("cmr_audit.cli.load_requirements_manifest", return_value={"schema_version": 1, "records": []}), \
+             patch("cmr_audit.cli.trace_requirements", return_value=expected), \
              redirect_stdout(output):
             code = main([
                 "requirements", "trace", "--manifest", "unused.json", "--scope", "27-09",
