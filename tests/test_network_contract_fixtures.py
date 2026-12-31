@@ -14,6 +14,16 @@ class NetworkContractFixtureTests(unittest.TestCase):
     def setUp(self):
         self.manifest = json.loads((FIXTURES / "manifest.json").read_text(encoding="utf-8"))
 
+    def test_schema_is_valid_json_and_declares_closed_versioned_contract(self):
+        schema_path = ROOT / self.manifest["schema"]
+        schema = json.loads(schema_path.read_text(encoding="utf-8"))
+        self.assertEqual(schema["$schema"], "https://json-schema.org/draft/2020-12/schema")
+        self.assertEqual(schema["$defs"]["edge"]["additionalProperties"], False)
+        self.assertEqual(
+            set(schema["$defs"]["edge"]["properties"]["mode"]["enum"]),
+            {"road", "pedestrian", "cycling", "rail"},
+        )
+
     def test_manifest_has_five_positive_and_four_negative_fixtures(self):
         self.assertEqual(len(self.manifest["positive"]), 5)
         self.assertEqual(len(self.manifest["negative"]), 4)
