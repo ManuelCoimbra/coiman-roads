@@ -1,0 +1,18 @@
+{
+  "manifest_version": 1,
+  "description": "Synthetic-only Phase 6A network contract fixtures. No entry represents a real place, network or service.",
+  "schema": "config/audit/schemas/network-graph.v1.schema.json",
+  "positive": [
+    {"path": "valid/road.json", "expected_result": "accept"},
+    {"path": "valid/pedestrian.json", "expected_result": "accept"},
+    {"path": "valid/cycling.json", "expected_result": "accept"},
+    {"path": "valid/rail.json", "expected_result": "accept"},
+    {"path": "valid/transfers-and-services.json", "expected_result": "accept"}
+  ],
+  "negative": [
+    {"path": "invalid/cross-level-edge.json", "expected_result": "reject", "expected_findings": ["mobility.edge.level.connector_missing"]},
+    {"path": "invalid/unknown-access-as-permitted.json", "expected_result": "reject", "expected_findings": ["mobility.access.unknown_not_permitted"]},
+    {"path": "invalid/ferry-as-geometric-edge.json", "expected_result": "reject", "expected_findings": ["mobility.service.ferry_not_edge"]},
+    {"path": "invalid/mixed-temporal-states.json", "expected_result": "reject", "expected_findings": ["mobility.network.temporal_state_mixed"]}
+  ]
+}
