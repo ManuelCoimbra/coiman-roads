@@ -35,15 +35,17 @@ The four legacy research wrappers remain:
 - `scripts/generate_matrix.py`
 - `scripts/generate_audit_report.py`
 
-They are explicitly documented in `docs/development/RESEARCH_AUDIT_TOOLKIT.md` and remain part of the CI workflow's path filters and execution steps. The Phase 0 compatibility baseline also records their arguments and observable behaviour.
+The reference audit found active uses in:
+- `docs/development/RESEARCH_AUDIT_TOOLKIT.md`, which documents all four commands.
+- `tests/test_research_audit.py` and `tests/test_research_wrapper_parity.py`, which exercise the wrappers.
+- `.github/workflows/docs-quality.yml`, which invokes all four wrappers against the empty template and populated registers.
+- `docs/development/AUDIT_TOOLKIT_PHASE_0_COMPATIBILITY_BASELINE.md`, which records the original arguments and observable behaviour.
 
-**Decision:** retain all four wrappers. Do not delete, rename or silently redirect their public arguments in this phase.
+PRs #101 and #102 establish parity with the shared CLI. The tests compare exact validate/coverage output and exit behaviour, byte-identical matrix/report files, and matching failures for invalid JSON and structurally invalid registers. They cover the empty AML template and all four populated AML registers.
 
-A future removal proposal must first establish:
-1. Repository-wide references in documentation, workflows, scripts and task guides.
-2. Equivalent CLI behaviour, output and exit-code tests.
-3. A migration path for any remaining callers.
-4. A separate owner-reviewed compatibility change.
+**Decision:** retain all four wrappers. They remain active compatibility entry points and CI dependencies. Removing them now would require migrating documentation, tests and workflow commands without reducing meaningful maintenance cost. Do not delete, rename or silently redirect their public arguments in this phase.
+
+A future removal proposal must include a complete caller migration and a separate owner-reviewed compatibility change.
 
 ## 4. Test and runtime evidence
 
@@ -57,6 +59,8 @@ This is one CI observation, not a stable performance benchmark. It does not esta
 After the Phase 7 CLI integration-test additions in PRs #92–#96, the PR #96 workflow ran 135 tests in 0.467 seconds. All tests passed. This is another single CI observation, not a stable performance benchmark or a per-toolkit runtime measurement.
 
 PR #98 added direct context-planner CLI error-path coverage. Its workflow ran 136 tests in 0.766 seconds, all passing. The elapsed time remains a single CI observation.
+
+PRs #101 and #102 added and expanded wrapper parity checks across all AML registers. The PR #102 workflow ran 139 tests in 3.829 seconds, all passing. This total includes subprocess comparisons and is not a per-command benchmark.
 
 The workflow also validates the empty AML template and runs coverage and draft matrix/report generation for the populated AML registers. These checks exercise real repository register structures while preserving read-only source behaviour.
 
@@ -135,11 +139,10 @@ End-to-end CLI tests cover JSON output, the aggregate error exit code, invalid-m
 ## 9. Remaining Phase 7 work
 
 1. Measure representative command runtimes only where input size or observed latency warrants it.
-2. Keep compatibility wrappers until their references and parity are fully reviewed.
-3. Reassess context efficiency with multiple representative task routes. Keep token estimates null until actual calibration is defensible.
-4. Review findings from real development use before setting false-positive, missed-finding or maintenance targets.
+2. Reassess context efficiency with broader representative task routes and a defensible before/after baseline. Keep token estimates null until actual calibration is available.
+3. Review findings from real development use before setting false-positive, missed-finding or maintenance targets.
 
-The main CLI integration gaps identified in the original matrix are now covered by PRs #92–#96 and #98. The remaining items are calibration and observed-use work, not permission to change toolkit behaviour. Each still requires a bounded task and evidence. Phase 7 remains open.
+The main CLI integration gaps are covered by PRs #92–#96 and #98. Wrapper references and parity are verified by PRs #101–#102; all four wrappers remain active and are retained. The remaining items are calibration and observed-use work, not permission to change toolkit behaviour. Each still requires a bounded task and evidence. Phase 7 remains open.
 
 ## 10. Explicit exclusions
 
