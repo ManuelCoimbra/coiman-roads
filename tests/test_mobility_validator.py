@@ -140,6 +140,26 @@ class MobilityValidatorTests(unittest.TestCase):
                 with self.subTest(path=entry["path"], expected=expected):
                     self.assertIn(expected, codes(findings))
 
+    def test_manifest_expected_results_match_fixture_outcomes(self):
+        manifest = json.loads((FIXTURES / "manifest.json").read_text(encoding="utf-8"))
+        for group in ("positive", "negative"):
+            for entry in manifest[group]:
+                findings = validate_bundle(
+                    fixture(entry["path"]),
+                    "tests/fixtures/network/" + entry["path"],
+                )
+                errors = [item for item in findings if item.severity == "error"]
+                warnings = [item for item in findings if item.severity == "warning"]
+                with self.subTest(path=entry["path"]):
+                    if entry["expected_result"] == "accept":
+                        self.assertFalse(errors)
+                    elif entry["expected_result"] == "review":
+                        self.assertFalse(errors)
+                        self.assertTrue(warnings)
+                    else:
+                        self.assertTrue(errors)
+                    self.assertTrue(set(entry.get("expected_findings", [])).issubset(set(codes(findings))))
+
     def test_duplicate_entity_id_is_error_with_stable_identity(self):
         data = fixture()
         data["nodes"].append(copy.deepcopy(data["nodes"][0]))
