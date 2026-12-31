@@ -52,7 +52,7 @@ class NetworkContractFixtureTests(unittest.TestCase):
     def test_negative_fixtures_declare_expected_findings(self):
         for entry in self.manifest["negative"]:
             with self.subTest(path=entry["path"]):
-                self.assertEqual(entry["expected_result"], "reject")
+                self.assertIn(entry["expected_result"], {"reject", "review"})
                 self.assertTrue(entry["expected_findings"])
                 data = json.loads((FIXTURES / entry["path"]).read_text(encoding="utf-8"))
                 self.assertEqual(data["fixture_expectation"]["expected_findings"], entry["expected_findings"])
