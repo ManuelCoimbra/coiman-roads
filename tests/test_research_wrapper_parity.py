@@ -9,6 +9,9 @@ ROOT = Path(__file__).resolve().parents[1]
 REGISTERS = (
     ROOT / "data/research/aml-register.template.json",
     ROOT / "data/research/aml-emergency-safety-register.json",
+    ROOT / "data/research/aml-trees-green-infrastructure-register.json",
+    ROOT / "data/research/aml-play-recreation-register.json",
+    ROOT / "data/research/aml-public-services-register.json",
 )
 
 
