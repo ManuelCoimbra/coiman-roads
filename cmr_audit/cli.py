@@ -11,6 +11,7 @@ from .context import ContextPlanError, build_context_plan, build_handover, rende
 from .requirements import TraceabilityError, load_manifest as load_requirements_manifest, trace as trace_requirements
 from .data_quality import DataQualityError, validate_files as validate_data_files
 from .source_validation import SourceValidationError, validate_source_files
+from .mobility import main as mobility_main
 
 
 def main(argv=None):
@@ -74,7 +75,15 @@ def main(argv=None):
     source_validate.add_argument("--input", required=True)
     source_validate.add_argument("--format", choices=("text", "json"), default="text")
 
+    mobility = sub.add_parser("mobility", help="Synthetic network and mobility contract validation")
+    mobility_commands = mobility.add_subparsers(dest="mobility_command", required=True)
+    mobility_validate = mobility_commands.add_parser("validate", help="Validate the synthetic Phase 6A network fixtures")
+    mobility_validate.add_argument("--manifest", required=True)
+    mobility_validate.add_argument("--format", choices=("text", "json"), default="text")
+
     args = parser.parse_args(argv)
+    if args.toolkit == "mobility":
+        return mobility_main(["--manifest", args.manifest, "--format", args.format])
     if args.toolkit == "research":
         if args.format == "text":
             forwarded = [args.command, "--profile", args.profile, "--register", args.register]
