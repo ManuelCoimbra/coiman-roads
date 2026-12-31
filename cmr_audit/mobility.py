@@ -10,6 +10,15 @@ from .models import AuditResult, Finding
 FIXTURE_ROOT = Path("tests/fixtures/network")
 COLLECTIONS = ("source_records", "nodes", "edges", "turn_restrictions", "crossings", "transfers", "scheduled_services")
 ROOT_KEYS = {"schema_version", "fixture_only", "network_id", "network_state", "effective_period", *COLLECTIONS, "fixture_expectation"}
+ALLOWED = {
+    "source_records": {"id", "source_type", "source_identifier", "licence_status", "retrieved_at"},
+    "nodes": {"id", "node_type", "mode", "level", "position", "access", "verification_status", "source_ref"},
+    "edges": {"id", "mode", "from_node", "to_node", "level_from", "level_to", "connector_type", "access", "verification_status", "source_ref"},
+    "turn_restrictions": {"id", "incoming_edge", "via_node", "outgoing_edge", "restriction", "effective_period", "source_ref"},
+    "crossings": {"id", "crossing_type", "feature_a", "feature_b", "level_a", "level_b", "physical_connection", "connector_ref", "source_ref"},
+    "transfers": {"id", "from_node", "to_node", "from_mode", "to_mode", "pathway_edge_ids", "access", "accessibility", "published_minimum_seconds", "estimated_seconds", "effective_period", "source_ref"},
+    "scheduled_services": {"id", "service_type", "from_facility", "to_facility", "schedule_ref", "operating_calendar_ref", "time_zone", "verification_status", "source_ref"},
+}
 REQUIRED = {
     "source_records": {"id", "source_type", "source_identifier", "licence_status", "retrieved_at"},
     "nodes": {"id", "node_type", "mode", "level", "position", "access", "verification_status", "source_ref"},
@@ -100,8 +109,9 @@ def validate_bundle(data, fixture_path):
                 c.add("mobility.schema.root_invalid", "error", loc, "Entity must be an object.")
                 continue
             absent = REQUIRED[collection] - item.keys()
-            if absent:
-                c.add("mobility.schema.root_invalid", "error", loc, f"Missing required fields: {sorted(absent)}.")
+            unexpected = item.keys() - ALLOWED[collection]
+            if absent or unexpected:
+                c.add("mobility.schema.root_invalid", "error", loc, f"Missing required fields: {sorted(absent)}; unexpected fields: {sorted(unexpected)}.")
             identifier = item.get("id")
             if isinstance(identifier, str):
                 if identifier in seen:
