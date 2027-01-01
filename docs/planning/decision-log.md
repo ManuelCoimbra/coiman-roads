@@ -154,3 +154,33 @@ Note on DEC-011: this changes the order of work in DEC-006, but no target window
 - **Status:** Approved
 
 Note on DEC-012: the map is a drawing of an invented area. This decision approves no map data, map library, CMR Maps work, real image, new package or publication.
+
+### DEC-013: First six product boundaries
+
+- **ID:** DEC-013
+- **Date:** 2027-01-01
+- **Decision:** Accept the recommended option for PB1 to PB6:
+  - **PB1:** The Wiki owns every article, also about the past. Those Old Times owns the dated map, timeline and events, and shows those articles.
+  - **PB2:** What If? owns the one record of an unbuilt project until the work is verified as open. Wiki articles link to it, and the same editorial rules apply.
+  - **PB3:** In the pilot, the Wiki describes a service and links to the operator's official page. It shows no timetables, fares or alerts of its own.
+  - **PB4:** Data Standards owns three separate lists for every area: evidence quality, state in time, and project status. The Wiki keeps its own editorial steps. The exact words are proposed in 27-04.
+  - **PB5:** The Data Foundation and Data Standards stay proposals. Their approval is decided after the 27-04 gap list and its corrections.
+  - **PB6:** Use three named groups: foundations, shared subjects and later capabilities. Later capabilities wait for their own approval.
+- **Reason:** Work in January and February depends on these six boundaries. Each subject gets one owner, and first-quarter work stays small.
+- **Approver:** CMR project owner
+- **Evidence:** [27-02 product boundaries](27-02-product-boundaries.md), section 3
+- **Status:** Approved
+
+Note on DEC-013: PB7 to PB10 are still open. No specification has been changed, and those changes are a separate task. This decision approves no implementation, real data, provider contact or release.
+
+### DEC-014: 27-02 records and two new risks
+
+- **ID:** DEC-014
+- **Date:** 2027-01-01
+- **Decision:** Approve the record of differences from 27-01 and the product boundary document. Add proposals P11 and P12 to the risk register as RISK-011 and RISK-012. PB7 to PB10 stay open, with no decision made yet.
+- **Reason:** Tasks CMR-0011 to CMR-0015 require reviewed records, and a risk enters the register only after the owner has reviewed it.
+- **Approver:** CMR project owner
+- **Evidence:** [27-02 differences from 27-01](27-02-differences-from-27-01.md), [27-02 product boundaries](27-02-product-boundaries.md) and the [risk register](risk-register.md)
+- **Status:** Approved
+
+Note on DEC-014: this does not close 27-02, which still needs W7. It changes no existing risk and no specification.
