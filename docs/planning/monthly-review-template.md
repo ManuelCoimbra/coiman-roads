@@ -105,7 +105,7 @@ These are questions, not answers. Do not copy this section into later reviews.
 | Estimates | Which January estimates were wrong? | [Estimate register](estimate-register.md) |
 | Hours | How many hours are available each week after January? | [First-quarter tasks](27-03-first-quarter-tasks.md), A12 |
 | Assumptions | What is the state of A1 to A12? | [27-01 records](27-01-assumptions-dependencies-risks.md), [27-02 differences](27-02-differences-from-27-01.md) |
-| Risks | What is the state of RISK-001 to RISK-013? | [Risk register](risk-register.md) |
+| Risks | What is the state of RISK-001 to RISK-014? | [Risk register](risk-register.md) |
 | RISK-003 | Did 27-04 start by today? | [Risk register](risk-register.md) |
 | RISK-006 | Should its text and status change, now that licences are published? | [27-02 differences](27-02-differences-from-27-01.md) |
 | Blockers | What is the state of BL1 to BL5 and the deferred tasks? | [27-01 checkpoint](27-01-checkpoint-and-next-stage.md) |
