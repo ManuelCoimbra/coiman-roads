@@ -16,6 +16,8 @@
 - [Monthly review template](monthly-review-template.md) gives the blank form for each monthly review.
 - [Estimate register](estimate-register.md) keeps baseline estimates to compare with actual time.
 - [27-03 checkpoint and next stage](27-03-checkpoint-and-next-stage.md) records the closing checkpoint, open items and the approval to start 27-04 and 27-05.
+- [27-04 data gap list](27-04-data-gap-list.md) lists gaps in the shared data rules and sets the approved status words.
+- [27-04 test area and sources](27-04-extent-and-sources.md) sets the approved test area, lists sources from existing audits and defers the map release.
 - [Wiki reader prototype brief](wiki-prototype-brief.md) sets the scope and pass criteria approved as DEC-011 and extended by DEC-012.
 
 Load only the index that contains the milestone. Years and months in milestone IDs and file names are labels only, not predictions.
