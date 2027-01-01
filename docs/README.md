@@ -33,6 +33,8 @@ Open only the canonical files required for the task. Do not load every specifica
 - [27-03 checkpoint and next stage](planning/27-03-checkpoint-and-next-stage.md). Closing checkpoint, open items and the approval to start 27-04 and 27-05.
 - [27-04 data gap list](planning/27-04-data-gap-list.md). Approved list of gaps in the shared data rules, and the approved status words.
 - [27-04 test area and sources](planning/27-04-extent-and-sources.md). Approved test area, sources from existing audits and the map deferral.
+- [Source evaluation template](planning/source-evaluation-template.md). One form for checking a source and what CMR may do with it.
+- [27-05 source evaluations](planning/27-05-source-evaluations.md). Licences, limits and rights decisions for six sources.
 - [Wiki reader prototype brief](planning/wiki-prototype-brief.md). Purpose, scope, pass criteria and conditions for the first local prototype.
 
 ## Architecture and data foundations

@@ -34,8 +34,8 @@ The estimates come from the [27-01 work breakdown](27-01-work-breakdown-and-capa
 | W10 | 27-03 close | 5–10 | 10–15 | Done | Not recorded | Not recorded |
 | W11 | 27-04 data gap list | 20–30 | 30–60 | Done | Not recorded | Not recorded |
 | W12 | 27-04 extent and sources | 15–20 | 20–30 | Done | Not recorded | Not recorded |
-| W13 | 27-05 source evaluation template | 10–15 | 15–30 | Not started | | |
-| W14 | 27-05 desk evaluation | 20–40 | 30–60 | Not started | | |
+| W13 | 27-05 source evaluation template | 10–15 | 15–30 | Done | Not recorded | Not recorded |
+| W14 | 27-05 desk evaluation | 20–40 | 30–60 | Done | Not recorded | Not recorded |
 | W15 | 27-06 start | 15–20 | 20–40 | Not started | | |
 | W16 | First monthly review | 10–15 | 20–30 | Not started | | |
 | | **Total** | **185–295** | **285–515** | | | |

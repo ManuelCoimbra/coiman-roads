@@ -18,6 +18,8 @@
 - [27-03 checkpoint and next stage](27-03-checkpoint-and-next-stage.md) records the closing checkpoint, open items and the approval to start 27-04 and 27-05.
 - [27-04 data gap list](27-04-data-gap-list.md) lists gaps in the shared data rules and sets the approved status words.
 - [27-04 test area and sources](27-04-extent-and-sources.md) sets the approved test area, lists sources from existing audits and defers the map release.
+- [Source evaluation template](source-evaluation-template.md) is the 27-05 form for checking one source: publisher, licence, coverage, dates, quality and permitted use.
+- [27-05 source evaluations](27-05-source-evaluations.md) checks six sources with the template and records a rights decision for each.
 - [Wiki reader prototype brief](wiki-prototype-brief.md) sets the scope and pass criteria approved as DEC-011 and extended by DEC-012.
 
 Load only the index that contains the milestone. Years and months in milestone IDs and file names are labels only, not predictions.
