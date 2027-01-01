@@ -22,6 +22,9 @@ Proposed, cancelled, delayed, modified and unbuilt infrastructure belongs in CMR
 ## Scope
 The initial geographical focus is mainland Portugal, the Azores and Madeira, including Porto Santo. International expansion is outside the first planned release.
 
+## Licence of contributions
+By submitting a contribution, you agree to license it under the licence of the part you change: Apache License 2.0 for code, and CC BY 4.0 for documentation and research records. See [LICENSING.md](LICENSING.md). Submit only material that you created or have the right to license this way. Identify any third-party material, with its source and licence.
+
 ## Project decisions
 Major decisions about scope, branding, architecture, data licensing and implementation gates require approval from the project owner. Discussion and alternatives are welcome.
 

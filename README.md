@@ -24,3 +24,6 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) and the relevant specifications before p
 
 ## Languages
 Technical documentation is maintained in English. Public-facing documentation may also be provided in European Portuguese.
+
+## Licence
+Code is licensed under the [Apache License 2.0](LICENSE). Documentation and research records are licensed under [CC BY 4.0](LICENSE-CC-BY-4.0.txt). Third-party material keeps its own terms. [LICENSING.md](LICENSING.md) states which folders each licence covers.
