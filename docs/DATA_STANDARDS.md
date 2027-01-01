@@ -1,6 +1,6 @@
 # Data Standards and Research Rules
 
-**Status: Initial policy proposal.** The project owner has not yet decided on its approval. The [status words](#status-words) are decided (DEC-013 and DEC-019 in the [decision log](planning/decision-log.md)).
+**Status: Approved concept-stage requirements** (DEC-028 in the [decision log](planning/decision-log.md)). This document does not authorise implementation.
 
 ## Source traceability
 For each imported or manually added dataset, record where applicable: source name and publisher, original URL or identifier, licence and usage conditions, geographic coverage, publication or capture date, import date, transformations and known limitations.

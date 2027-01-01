@@ -376,3 +376,22 @@ Note on DEC-026: no technology has been chosen or changed. This decision approve
 - **Status:** Approved
 
 Note on DEC-027: 27-07 is documentation only, with made-up examples. This decision approves no real data, prototype, technology, implementation or release.
+
+### DEC-028: First data slice and the two data documents
+
+- **ID:** DEC-028
+- **Date:** 2027-01-01
+- **Decision:** Accept the recommended answers to Q1 to Q7:
+  - **Q1:** Accept the data slice and its 26 rules as version 1.
+  - **Q2:** Propose the short random code as the form of the identifier. 27-10 decides.
+  - **Q3:** Propose storing a full copy of each changed claim. 27-10 decides.
+  - **Q4:** Test assumption A11 in 27-11, with one real article of each type on paper.
+  - **Q5:** Approve the Data Foundation and Data Standards as concept-stage requirements. This replaces PB5 in DEC-013.
+  - **Q6:** Keep the slice rules in their own document until 27-15 has tested them. The Data Foundation links to them.
+  - **Q7:** Close milestone 27-07 and start 27-08.
+- **Reason:** The slice answers most gaps from 27-04, and other approved documents already depend on the two data documents.
+- **Approver:** CMR project owner
+- **Evidence:** [First data slice](27-07-data-slice.md) and [made-up examples](27-07-made-up-examples.md)
+- **Status:** Approved
+
+Note on DEC-028: PB7 to PB9 stay open. 27-08 is documentation only. This decision approves no real data, database, prototype, technology, implementation or release.

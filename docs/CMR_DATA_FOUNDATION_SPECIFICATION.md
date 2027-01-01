@@ -1,6 +1,8 @@
 # CMR Data Foundation Specification
 
-**Status: Architecture proposal.** The canonical schema and data workflows remain under design. The selected storage and application baseline is defined in [Technology Stack and Frameworks](TECHNOLOGY_STACK_AND_FRAMEWORKS.md). This document does not authorise implementation. It stays a proposal until the project owner decides on its approval.
+**Status: Approved concept-stage requirements** (DEC-028 in the [decision log](planning/decision-log.md)). The canonical schema and data workflows remain under design. The selected storage and application baseline is defined in [Technology Stack and Frameworks](TECHNOLOGY_STACK_AND_FRAMEWORKS.md). This document does not authorise implementation. Whether Maps may show historical or hypothetical layers is still open (PB8 in the [product boundaries](planning/27-02-product-boundaries.md)).
+
+The [first data slice](planning/27-07-data-slice.md) gives exact rules for the first Wiki work. They move here after the test in 27-15.
 
 ## 1. Purpose
 
