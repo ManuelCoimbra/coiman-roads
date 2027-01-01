@@ -19,13 +19,13 @@ Open only the canonical files required for the task. Do not load every specifica
 - [Planning folder guide](planning/README.md)
 - [Decision log](planning/decision-log.md). Project decisions approved by the project owner.
 - [Risk register](planning/risk-register.md). Owner-reviewed project risks, reviewed monthly.
-- [27-01 scope note](planning/27-01-scope-note.md). Decision boundary and approval authority for the project governance milestone.
-- [27-01 assumptions, dependencies and risks](planning/27-01-assumptions-dependencies-risks.md). Approved planning evidence for the project governance milestone.
+- [27-01 scope note](planning/27-01-scope-note.md). Decision boundary and approval authority.
+- [27-01 assumptions, dependencies and risks](planning/27-01-assumptions-dependencies-risks.md). Approved planning evidence.
 - [27-01 licence options](planning/27-01-licence-options.md). Comparison and approved choice of project licences. [LICENSING.md](../LICENSING.md) states the licences that apply.
 - [27-01 work breakdown and capacity](planning/27-01-work-breakdown-and-capacity.md). Approved January work items, estimates and deferred tasks.
-- [27-01 checkpoint and next stage](planning/27-01-checkpoint-and-next-stage.md). Closing checkpoint, blockers, deferred tasks and the approval to start 27-02.
+- [27-01 checkpoint and next stage](planning/27-01-checkpoint-and-next-stage.md). Closing checkpoint and approval to start 27-02.
 - [27-02 differences from 27-01](planning/27-02-differences-from-27-01.md). Approved changes in scope, assumptions, dependencies and risks.
-- [27-02 product boundaries](planning/27-02-product-boundaries.md). Approved table of product areas, shared foundations, owning documents and boundary decisions.
+- [27-02 product boundaries](planning/27-02-product-boundaries.md). Product areas, owning documents and boundary decisions.
 - [27-02 checkpoint and next stage](planning/27-02-checkpoint-and-next-stage.md). Closing checkpoint, open items and the approval to start 27-03.
 - [27-03 first-quarter tasks](planning/27-03-first-quarter-tasks.md). Approved tasks, outputs and gates for 27-06 to 27-15.
 - [Monthly review template](planning/monthly-review-template.md). Blank form for each monthly review.
@@ -38,6 +38,7 @@ Open only the canonical files required for the task. Do not load every specifica
 - [W17 specification changes](planning/w17-specification-changes.md). Each change made to apply the approved boundaries and words.
 - [27-06 technology review](planning/27-06-technology-review.md). Technology decisions that need a record or a test.
 - [27-06 checkpoint and next stage](planning/27-06-checkpoint-and-next-stage.md). Closing checkpoint and the approval to start 27-07.
+- [27-07 first data slice](planning/27-07-data-slice.md). What the first Wiki work stores, and its rules, with [made-up examples](planning/27-07-made-up-examples.md).
 - [Wiki reader prototype brief](planning/wiki-prototype-brief.md). Purpose, scope, pass criteria and conditions for the first local prototype.
 
 ## Architecture and data foundations

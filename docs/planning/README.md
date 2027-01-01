@@ -23,6 +23,7 @@
 - [W17 specification changes](w17-specification-changes.md) lists each change made to the specifications to apply the approved boundaries and words.
 - [27-06 technology review](27-06-technology-review.md) lists the technology decisions that need a decision record or a test.
 - [27-06 checkpoint and next stage](27-06-checkpoint-and-next-stage.md) records the closing checkpoint, open items and the approval to start 27-07.
+- [27-07 first data slice](27-07-data-slice.md) says what the first Wiki work stores and by which rules. Its [made-up examples](27-07-made-up-examples.md) show each rule.
 - [Wiki reader prototype brief](wiki-prototype-brief.md) sets the scope and pass criteria approved as DEC-011 and extended by DEC-012.
 
 Load only the index that contains the milestone. Years and months in milestone IDs and file names are labels only, not predictions.

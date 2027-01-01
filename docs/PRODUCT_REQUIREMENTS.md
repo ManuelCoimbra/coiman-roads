@@ -18,7 +18,7 @@ The ecosystem covers road, rail, public transport, aviation, maritime, walking, 
 
 ## Shared foundations
 
-Foundations are what the first release of any area needs. The Data Foundation and Data Standards are the working reference, but both are still proposals until the project owner decides on their approval.
+Foundations are what the first release of any area needs. The Data Foundation and Data Standards are approved as concept-stage requirements (DEC-028).
 
 | Foundation | Canonical specification |
 |---|---|
