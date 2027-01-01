@@ -5,6 +5,7 @@
 - [Decision log](decision-log.md) records decisions approved by the project owner.
 - [Risk register](risk-register.md) records owner-reviewed risks for the monthly review.
 - [27-01 scope note](27-01-scope-note.md) sets the decision boundary and approval authority for milestone 27-01.
+- [27-01 assumptions, dependencies and risks](27-01-assumptions-dependencies-risks.md) records the approved planning evidence for CMR-0002 to CMR-0004.
 
 Load only the period relevant to the task:
 - [2027 Jan–Apr](milestones/2027-Jan-Apr.md)
