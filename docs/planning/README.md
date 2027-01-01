@@ -7,6 +7,8 @@
 - [27-01 scope note](27-01-scope-note.md) sets the decision boundary and approval authority for milestone 27-01.
 - [27-01 assumptions, dependencies and risks](27-01-assumptions-dependencies-risks.md) records the approved planning evidence for CMR-0002 to CMR-0004.
 - [27-01 licence options](27-01-licence-options.md) compares the project licences approved as DEC-008.
+- [27-01 work breakdown and capacity](27-01-work-breakdown-and-capacity.md) lists the approved January work, estimates and deferred tasks.
+- [27-01 checkpoint and next stage](27-01-checkpoint-and-next-stage.md) records the closing checkpoint, blockers and the approval to start 27-02.
 
 Load only the period relevant to the task:
 - [2027 Jan–Apr](milestones/2027-Jan-Apr.md)
