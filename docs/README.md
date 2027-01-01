@@ -30,6 +30,7 @@ Open only the canonical files required for the task. Do not load every specifica
 - [27-03 first-quarter tasks](planning/27-03-first-quarter-tasks.md). Approved tasks, outputs and gates for 27-06 to 27-15.
 - [Monthly review template](planning/monthly-review-template.md). Blank form for each monthly review.
 - [Estimate register](planning/estimate-register.md). Baseline estimates to compare with actual time.
+- [27-03 checkpoint and next stage](planning/27-03-checkpoint-and-next-stage.md). Closing checkpoint, open items and the approval to start 27-04 and 27-05.
 - [Wiki reader prototype brief](planning/wiki-prototype-brief.md). Purpose, scope, pass criteria and conditions for the first local prototype.
 
 ## Architecture and data foundations

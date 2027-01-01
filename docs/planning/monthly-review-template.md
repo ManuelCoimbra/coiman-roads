@@ -2,6 +2,8 @@
 
 **Status:** Approved by the project owner on 1 January 2027. See DEC-016 in the [decision log](decision-log.md). This is a blank template. No review has been recorded.
 
+**Updated:** predicted months are removed. See DEC-017.
+
 **Task:** CMR-0027 in the [27-03 task list](milestones/2027-H1-parents-01.md#parent-27-03). This is part of work item W9 in the [work breakdown](27-01-work-breakdown-and-capacity.md).
 
 The points to review come from the [roadmap](../ROADMAP.md), under "Recurring monthly and quarterly control points".
@@ -81,7 +83,7 @@ New risks proposed:
 |---|---|---|---|
 | 1 | | | |
 
-Does any target window need to move? If yes, prepare an owner-reviewed roadmap update.
+Does the order of milestones or a release condition need to change? If yes, prepare an owner-reviewed roadmap update.
 
 ## 8. Decisions
 
@@ -101,12 +103,11 @@ These are questions, not answers. Do not copy this section into later reviews.
 |---|---|---|
 | Order of work | Does the provisional first-quarter order stay? | DEC-006 |
 | Estimates | Which January estimates were wrong? | [Estimate register](estimate-register.md) |
-| Hours | How many hours are available in February and March? | [First-quarter tasks](27-03-first-quarter-tasks.md), A12 |
+| Hours | How many hours are available each week after January? | [First-quarter tasks](27-03-first-quarter-tasks.md), A12 |
 | Assumptions | What is the state of A1 to A12? | [27-01 records](27-01-assumptions-dependencies-risks.md), [27-02 differences](27-02-differences-from-27-01.md) |
 | Risks | What is the state of RISK-001 to RISK-013? | [Risk register](risk-register.md) |
 | RISK-003 | Did 27-04 start by today? | [Risk register](risk-register.md) |
 | RISK-006 | Should its text and status change, now that licences are published? | [27-02 differences](27-02-differences-from-27-01.md) |
 | Blockers | What is the state of BL1 to BL5 and the deferred tasks? | [27-01 checkpoint](27-01-checkpoint-and-next-stage.md) |
 | PB9 | When will the scope of Those Old Times be decided? | [27-02 checkpoint](27-02-checkpoint-and-next-stage.md) |
-| PB10 | Is the text clean-up done together with the DEC-013 task? | [27-02 checkpoint](27-02-checkpoint-and-next-stage.md) |
-| Wiki alpha | Which window is right: February to March, or April to May? | [Estimate register](estimate-register.md), section 3 |
+| PB10 | If still open, is the text clean-up done together with W17? | [27-02 checkpoint](27-02-checkpoint-and-next-stage.md) |

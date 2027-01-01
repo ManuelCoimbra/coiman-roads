@@ -1,6 +1,6 @@
 # CMR Detailed Milestones 27-11
 
-This file contains 50 detailed tasks across 5 parent milestones. It is part of the [detailed milestone register](../../DETAILED_MILESTONE_REGISTER.md). The period index owns each parent title, target window and workstream. Common dependencies and approval gates are defined once in the register. Read only the required parent section.
+This file contains 50 detailed tasks across 5 parent milestones. It is part of the [detailed milestone register](../../DETAILED_MILESTONE_REGISTER.md). The period index owns the order, workstream and expected outcome of each parent. Common dependencies and approval gates are defined once in the register. Read only the required parent section.
 
 ## Parent 27-11
 
@@ -21,46 +21,46 @@ This file contains 50 detailed tasks across 5 parent milestones. It is part of t
 
 | ID | Task | Completion evidence |
 |---|---|---|
-| CMR-0111 | **Define geographic extent.** Specify the test area, boundary, scale range, feature classes and excluded geography | A versioned extent and feature-scope file is reviewed. |
-| CMR-0112 | **Audit geographic sources.** Inventory road, boundary, address, building and place sources | Source records include licence, positional accuracy, update frequency and coverage. |
-| CMR-0113 | **Check geometry integrity.** Profile coordinate reference systems, invalid shapes, duplicate features and positional anomalies | A reproducible geometry report quantifies defects and rejected features. |
-| CMR-0114 | **Model spatial relationships.** Define identifiers, topology, grade separation, direction, access and temporal validity | Representative entities and relationships pass schema and topology checks. |
-| CMR-0115 | **Prototype map presentation.** Prototype MapLibre rendering, labels, symbols, layer order and interaction | A bounded prototype renders the sample data at agreed scales and devices. |
-| CMR-0116 | **Build approved pipeline.** If approved, implement the CMR-owned ingestion, validation and tile pipeline | A repeatable non-production pipeline creates versioned outputs from authorised inputs. |
-| CMR-0117 | **Test interaction and search.** Test selection, feature details, search hand-off and Wiki linking | Defined user journeys complete with correct feature identity and fallback states. |
-| CMR-0118 | **Test offline behaviour.** Measure package creation, storage, updates, interrupted downloads and recovery | Offline tests report package size, integrity and recovery results. |
-| CMR-0119 | **Benchmark quality and performance.** Measure rendering, query latency, tile delivery, memory and geometry quality | Benchmark results meet or document gaps against approved thresholds. |
-| CMR-0120 | **Review map release scope.** Assess geography, data freshness, visual defects, accessibility and known limitations | A map-readiness report supports a bounded go or defer decision. |
+| CMR-0111 | **Collect results.** List completed, blocked and deferred work from 27-01 to 27-15. | A dated report with a link for each result. |
+| CMR-0112 | **Compare estimates with actual time.** | The estimate register shows actual time or "unknown". |
+| CMR-0113 | **Review capacity.** Include other projects and tool limits. | Stated hours for the second quarter. |
+| CMR-0114 | **Review risks, assumptions and open decisions.** | Each has a state, an action and a review date. |
+| CMR-0115 | **Review scope and quality.** Include dependencies, coverage and product maturity. | Each quarterly point in the [roadmap](../../ROADMAP.md) has an answer. |
+| CMR-0116 | **Check the 27-16 gates.** | Each of the ten gates is met or has a next action. |
+| CMR-0117 | **Re-estimate the Wiki alpha.** | A new estimate with its basis. |
+| CMR-0118 | **Re-estimate Maps research.** This does not start Maps work. | A new estimate with its basis. |
+| CMR-0119 | **Re-estimate shared-foundation work.** | A new estimate with its basis. |
+| CMR-0120 | **Decide the next quarter.** Present any change to the order. | A recorded decision, and an approved roadmap update if the order changes. |
 
 ## Parent 27-13
 
 | ID | Task | Completion evidence |
 |---|---|---|
-| CMR-0121 | **Define supported journeys.** Specify road classes, modes, vehicle profiles, geography and route types | A test-case catalogue defines supported and explicitly unsupported journeys. |
-| CMR-0122 | **Verify network prerequisites.** Check routable connectivity, direction, turn restrictions, access, levels and temporal validity | Network validation reports coverage and critical topology defects. |
-| CMR-0123 | **Model legal constraints.** Map applicable tolls, vehicle restrictions, access windows and legal effective dates | Each rule has jurisdiction, source, effective interval and test cases. |
-| CMR-0124 | **Prepare reference routes.** Create representative expected routes and edge cases | Reference cases include expected feasibility and documented reasoning. |
-| CMR-0125 | **Prototype route calculation.** Run non-operational routing simulations on validated network subsets. | Simulation output is reproducible and includes route explanations. |
-| CMR-0126 | **Implement approved routing.** Only after the relevant implementation gate, implement the bounded routing capability. | The approved scope passes functional route feasibility tests. |
-| CMR-0127 | **Test recovery and rerouting.** Test missed turns, closures, diversions, GPS loss, stale feeds and route oscillation | Each scenario has an expected recovery result and recorded test outcome. |
-| CMR-0128 | **Test driver interaction.** Evaluate manoeuvre clarity, lane context, audio priority, parked mode and distraction limits | Usability and distraction reviews record findings and blocking defects. |
-| CMR-0129 | **Run safety and legal review.** Review foreseeable misuse, false guidance, data uncertainty and applicable legal obligations | A documented review identifies residual risks and required mitigations. |
-| CMR-0130 | **Gate operational exposure.** Assess monitoring, incident response, rollback, coverage limits and user-facing status | No live or public exposure proceeds without explicit recorded approval. |
+| CMR-0121 | **Write the prototype brief.** State what the first prototype did not test. | A brief that meets all eight conditions, approved before any code. |
+| CMR-0122 | **Prepare content.** Use made-up or specifically approved test content. | The origin and permitted use of each item are recorded. |
+| CMR-0123 | **Prototype article rendering.** Cover each approved article family, including a long article. | Each family shows its required fields. |
+| CMR-0124 | **Prototype navigation.** | Reader tasks finish with no dead end. |
+| CMR-0125 | **Prototype references.** Show claims without a source clearly. | Every claim shows a source or "no source". |
+| CMR-0126 | **Prototype revision history.** | Two versions can be compared, with the reason for the change. |
+| CMR-0127 | **Prototype correction and disputed states.** | Each state from 27-07 is shown and explained. |
+| CMR-0128 | **Test accessibility and language.** Check keyboard, screen reader, contrast, text size and PT-PT labels. | Results with every open problem listed. |
+| CMR-0129 | **Record results.** Include limits, clean-up and rollback. | A result for every pass criterion, including failures. |
+| CMR-0130 | **Ask for the next decision.** | A recorded decision. No implementation is inferred. |
 
 ## Parent 27-14
 
 | ID | Task | Completion evidence |
 |---|---|---|
-| CMR-0131 | **Define article scope.** List the article families, geographic boundaries and content fields required | An article scope matrix identifies mandatory, optional and out-of-scope content. |
-| CMR-0132 | **Specify editorial structure.** Define page structure, navigation, references, revision history and correction states | A reviewed content specification includes examples for each relevant article type. |
-| CMR-0133 | **Prepare source evidence.** Collect permitted source references and record publisher, date, licence and claim coverage | Every sample factual claim links to dated source evidence. |
-| CMR-0134 | **Design content relationships.** Specify canonical links, parent-child relationships, aliases and cross-references | Relationship examples pass uniqueness and broken-link checks. |
-| CMR-0135 | **Prototype reader workflow.** Prototype the reader path through search, article, references and related entities | A testable prototype supports the defined reader tasks without dead ends. |
-| CMR-0136 | **Implement approved workflow.** If implementation is approved, build the bounded workflow without making Maps a prerequisite. | The workflow passes its agreed functional acceptance tests. |
-| CMR-0137 | **Test editorial operations.** Test creation, review, correction, rollback, attribution and moderation paths | Test records demonstrate auditable handling of each editorial state. |
-| CMR-0138 | **Test accessibility and localisation.** Check keyboard use, screen readers, text scaling, language labels and PT-PT editorial consistency | A documented accessibility and localisation checklist has no unresolved release-blocking issue. |
-| CMR-0139 | **Audit factual quality.** Sample-check for unsupported claims, outdated facts, ambiguous wording and missing citations. | An editorial audit records sample size, defects and remediation status. |
-| CMR-0140 | **Prepare publication evidence.** Compile coverage, source quality, correction process and known limitations | A publication dossier supports a clear go, defer or reject decision. |
+| CMR-0131 | **Write the search brief.** List article types, entity types, reader tasks and exclusions. | A brief that meets all eight conditions, approved before any code. |
+| CMR-0132 | **Define matching rules.** Cover names, aliases, codes, accents and spaces. | Each rule has an example. |
+| CMR-0133 | **Prepare a test set.** Include similar names and searches with no result. | Made-up searches with expected results. |
+| CMR-0134 | **Define results and order.** Show the type and context of each result. | Similar names can be told apart. |
+| CMR-0135 | **Prototype the search.** | It runs locally with the approved test content. |
+| CMR-0136 | **Run the test set.** | Passed and failed searches are listed. |
+| CMR-0137 | **Test failures.** Cover empty, unclear and very long searches. | Each case gives a clear message. |
+| CMR-0138 | **Test accessibility.** Check keyboard, screen reader and text size. | Results with every open problem listed. |
+| CMR-0139 | **Measure speed at pilot size.** | Time, number of articles and laptop are recorded. |
+| CMR-0140 | **Record results and ask for the next decision.** | Results, limits and a recorded decision. |
 
 ## Parent 27-15
 

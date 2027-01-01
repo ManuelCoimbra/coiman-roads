@@ -213,3 +213,31 @@ Note on DEC-015: 27-03 is documentation only. PB7 to PB10 stay open. This decisi
 - **Status:** Approved
 
 Note on DEC-016: this does not close 27-03, which still needs W10. The deferred tasks keep their IDs and are not cancelled. This decision approves no prototype, implementation, real data, provider contact, deployment or release.
+
+### DEC-017: Roadmap update without predicted months
+
+- **ID:** DEC-017
+- **Date:** 2027-01-01
+- **Decision:** Approve the roadmap update:
+  - Replace the task text for 27-07, 27-12, 27-13 and 27-14 with the corrected lists from DEC-016.
+  - Remove predicted months from the plan. The order of milestones, their dependencies and their approval gates now carry it. This replaces the months in DEC-006 and the dates for W17 in DEC-016.
+  - Do W17 after 27-05 and before 27-06 is finished.
+  - Decide PB7 before 27-11 starts, and check source rights (RISK-001) before 27-15 starts. If 26 February 2027 comes first, that date applies. The first monthly review stays on 29 January 2027.
+- **Reason:** The work did not follow the predicted months, and two documents gave different months for the Wiki alpha. Four task lists did not match their expected outcomes.
+- **Approver:** CMR project owner
+- **Evidence:** [Roadmap](../ROADMAP.md), [milestone register](../DETAILED_MILESTONE_REGISTER.md) and [27-03 checkpoint and next stage](27-03-checkpoint-and-next-stage.md)
+- **Status:** Approved
+
+Note on DEC-017: IDs and file names keep their years and months as labels. Effort estimates stay. Earlier decisions and closed records keep their dates, because they show what was approved at the time. This decision approves no specification change, implementation, real data or release.
+
+### DEC-018: Close 27-03 and start 27-04 and 27-05
+
+- **ID:** DEC-018
+- **Date:** 2027-01-01
+- **Decision:** Close milestone 27-03 and start milestones 27-04 and 27-05, limited to work items W11 to W14. Accept the checkpoint and the next actions for the open items. Keep working without a project board, and look again in 27-12 or earlier if a second person joins or issues are opened.
+- **Reason:** Every expected result of 27-03 exists, and no open item blocks 27-04 or 27-05. The reasons in DEC-005 for working without a board are still true.
+- **Approver:** CMR project owner
+- **Evidence:** [27-03 checkpoint and next stage](27-03-checkpoint-and-next-stage.md)
+- **Status:** Approved
+
+Note on DEC-018: 27-04 and 27-05 are documentation only. W14 reads published web pages only. The deferred tasks stay deferred. This decision approves no specification change, prototype, implementation, data download or use, provider contact, deployment or release.
