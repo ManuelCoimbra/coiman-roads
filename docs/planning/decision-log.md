@@ -275,3 +275,35 @@ Note on DEC-019: no specification has been changed. W17 applies the words later.
 - **Status:** Approved
 
 Note on DEC-020: no source has confirmed rights yet, so blocker BL1 stays open. The six map and data tasks deferred in DEC-009 stay deferred. This decision approves no download, real data, provider contact, map, implementation or release.
+
+### DEC-021: Source evaluation template
+
+- **ID:** DEC-021
+- **Date:** 2027-01-01
+- **Decision:** Accept the recommended answers to Q1 to Q4:
+  - **Q1:** Use the source evaluation template. Look again after W14 has used it five times.
+  - **Q2:** Rights are confirmed only when the five conditions in section 3 are met. Sources that CMR cites but does not copy can have the result "Cite only".
+  - **Q3:** Use the readiness states of the AML inventory. W17 changes the older list in the source register.
+  - **Q4:** Check a source again before each download, import or publication, and at least once a year.
+- **Reason:** Seven documents have their own list of source fields, and two use different readiness states. One form with clear conditions lowers the risk of a misread licence (RISK-001).
+- **Approver:** CMR project owner
+- **Evidence:** [Source evaluation template](source-evaluation-template.md)
+- **Status:** Approved
+
+Note on DEC-021: a rights decision is a project decision, not legal advice. No source has been evaluated, so blocker BL1 stays open, and so does milestone 27-05. No specification or source register has been changed. This decision approves no download, real data, provider contact, implementation or release.
+
+### DEC-022: First rights decisions and close 27-05
+
+- **ID:** DEC-022
+- **Date:** 2027-01-01
+- **Decision:** Accept the recommended answers to Q1 to Q4:
+  - **Q1:** Rights are confirmed for five sources: population (SE-001), boundaries (SE-002), railways (SE-003), roads (SE-004), and national stations and halts (SE-006). The Oeiras station list (SE-005) is not usable, review pending.
+  - **Q2:** Add the national station list to the source list as S15, and use it instead of the Oeiras list.
+  - **Q3:** Propose the slice "Oeiras, names and population" for the import test in 27-15. 27-11 and 27-15 can still change it.
+  - **Q4:** Defer publication of any data, and close milestone 27-05.
+- **Reason:** The five sources meet the conditions in DEC-021. The licence version and origin of SE-005 are not clear. The slice is small, needs no map and contains no personal data.
+- **Approver:** CMR project owner
+- **Evidence:** [27-05 source evaluations](27-05-source-evaluations.md) and [source evaluation template](source-evaluation-template.md)
+- **Status:** Approved
+
+Note on DEC-022: the rights cover only the intended use in the evaluations: facts for articles in the first Wiki work, and a possible import test in 27-15. For these five sources, missing rights no longer block 27-15 (BL1). It still needs the prototype conditions and approval for each exact download. RISK-001 stays in the register for the review on 29 January 2027. The tasks deferred in DEC-009 stay deferred. This decision approves no download, real data, provider contact, map, prototype, specification change, implementation or release, and does not start 27-06.

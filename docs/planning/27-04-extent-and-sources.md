@@ -2,6 +2,8 @@
 
 **Status:** Approved by the project owner on 1 January 2027, with all four recommendations. Milestone 27-04 is closed. See DEC-020 in the [decision log](decision-log.md).
 
+**Updated:** S15 is added. Five sources now have confirmed rights, and S15 is used instead of S12. See DEC-022 and the [source evaluations](27-05-source-evaluations.md), which are newer than the source facts below.
+
 **Tasks:** CMR-0031, CMR-0032 and CMR-0040 in the [27-04 task list](milestones/2027-H1-parents-01.md#parent-27-04), as documentation only. This is work item W12 in the [work breakdown](27-01-work-breakdown-and-capacity.md).
 
 **Prepared:** 1 January 2027 by Claude Code, only from audits already in this repository. No website was opened and no data was downloaded. The source facts were recorded on 29 and 30 December 2026 and were not checked again.
@@ -59,6 +61,7 @@ This is a test area. It promises no coverage and does not replace the approval o
 | S9 | [Cultural Heritage Geoportal](https://www.patrimoniocultural.gov.pt/geoportal-do-patrimonio-cultural/) | Protected heritage, mainly on the mainland | **None for reuse** | Said to be updated daily | Not recorded | Permission to reuse text, pictures and shapes |
 | S10 | [Digitarq](https://digitarq.arquivos.pt/en) and other archives | Historical documents, maps and photographs | **Not recorded** | Does not apply | Does not apply | Rights must be checked for each item |
 | S11 | [Road network statute](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2015-105652086), Diário da República | Legal rules for the road network | **Not recorded** | Not recorded | Does not apply | Reuse terms, and the version that applies |
+| S15 | [Stations and halts](https://dados.gov.pt/pt/datasets/estacoes-e-apeadeiros), Infraestruturas de Portugal | Places of stations and halts in Portugal. Added by DEC-022. | CC BY 4.0 | 15 April 2026 | Not recorded | Date of the facts, and completeness |
 
 ### Oeiras sources
 
