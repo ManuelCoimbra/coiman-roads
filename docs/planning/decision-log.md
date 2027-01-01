@@ -106,3 +106,27 @@ Note on DEC-007: approving a risk does not approve its mitigation. No licence, b
 - **Status:** Approved
 
 Note on DEC-008: confirm the code licence again before the first product code in 27-13. Wiki articles are licensed separately in 27-08 or 27-11. This decision approves no dataset, source use, app store distribution or release.
+
+### DEC-009: January work, capacity and deferred tasks
+
+- **ID:** DEC-009
+- **Date:** 2027-01-01
+- **Decision:** Approve the January work breakdown and capacity estimate, with four hours a week for owner review and decisions. Defer ten tasks: CMR-0033, CMR-0035 to CMR-0039, CMR-0044 and CMR-0046 to CMR-0048. Milestones 27-02, 27-03 and 27-06 reuse the 27-01 governance records and state only the differences.
+- **Reason:** The ten tasks need sample data, a runnable prototype or a data pipeline, which the January outcomes do not require and which have no approval. Repeating the same governance records would use time needed for the Wiki pilot. Four hours a week is above the highest estimate of 3.2 hours.
+- **Approver:** CMR project owner
+- **Evidence:** [27-01 work breakdown and capacity](27-01-work-breakdown-and-capacity.md)
+- **Status:** Approved
+
+Note on DEC-009: the deferred tasks keep their IDs and are not cancelled. CMR-0009 will record the owner, next action and review date for each one. This decision approves no data, prototype or pipeline.
+
+### DEC-010: Close 27-01 and start 27-02
+
+- **ID:** DEC-010
+- **Date:** 2027-01-01
+- **Decision:** Close milestone 27-01 and start milestone 27-02, limited to work items W5, W6 and W7. Accept the checkpoint, the five blockers and the next actions for the ten deferred tasks.
+- **Reason:** Every expected outcome of 27-01 is confirmed or decided, every blocker has an owner, a next action and a review date, and none of them affects 27-02.
+- **Approver:** CMR project owner
+- **Evidence:** [27-01 checkpoint and next stage](27-01-checkpoint-and-next-stage.md)
+- **Status:** Approved
+
+Note on DEC-010: 27-02 is documentation only. This decision approves no prototype, implementation, data use, provider contact or release.
