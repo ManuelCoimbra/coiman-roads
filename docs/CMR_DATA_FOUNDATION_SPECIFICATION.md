@@ -1,6 +1,6 @@
 # CMR Data Foundation Specification
 
-**Status: Architecture proposal.** The canonical schema and data workflows remain under design. The selected storage and application baseline is defined in the Platform Architecture and API Contracts specification. This document does not authorise implementation.
+**Status: Architecture proposal.** The canonical schema and data workflows remain under design. The selected storage and application baseline is defined in the Platform Architecture and API Contracts specification. This document does not authorise implementation. It stays a proposal until the project owner decides on its approval.
 
 ## 1. Purpose
 
@@ -15,7 +15,7 @@ The map renderer must consume this foundation. It must not become the owner of t
 - One canonical identity for each real-world entity, regardless of which CMR product displays it.
 - Separate entities from names, geometries, observations, source documents and rendered representations.
 - Preserve historical states and effective dates. Do not overwrite the past when an asset changes.
-- Distinguish operational, temporarily unavailable, closed, historical, proposed, cancelled, reconstructed and hypothetical states.
+- Keep state in time, project status and the label for reconstructed or hypothetical material separate. Use the words in [Data Standards](DATA_STANDARDS.md#status-words), and give every state its dates.
 - Keep source evidence and derived values inspectable.
 - Allow a feature to have multiple geometries for different purposes, such as a road centreline, carriageway, lane, boundary or entrance.
 - Preserve uncertainty and conflicting evidence.

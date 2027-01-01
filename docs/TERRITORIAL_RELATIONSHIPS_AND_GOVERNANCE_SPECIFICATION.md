@@ -20,11 +20,11 @@ Relationships must state type, direction, effective dates, source and confidence
 
 ## 15. Cross-product responsibilities
 
-- CMR Wiki owns explanatory articles about places, services, geography, environment, infrastructure, history and public planning records.
+- CMR Wiki owns every explanatory article about places, services, geography, environment, infrastructure, history and public planning records, also about the past.
 - CMR Maps owns appropriate geographic layers, public entrances, destinations, paths, boundaries and public-facing infrastructure.
 - CMR Navigation owns journeys to places and services, with opening hours, access rules, disruptions and mode availability where verified.
-- CMR What If? owns proposed, cancelled, modified and hypothetical changes, kept separate from current reality.
-- CMR Those Old Times owns dated historical geography, land use, services, settlements and infrastructure.
+- CMR What If? owns proposed, cancelled, modified and hypothetical changes, kept separate from current reality. It keeps the one record of an unbuilt project until the work is verified as open.
+- CMR Those Old Times owns the dated map, timeline and events for historical geography, land use, services, settlements and infrastructure, and shows the related Wiki articles.
 - CMR Data Foundation owns stable identities, typed relationships, provenance, licences, temporal states and quality controls.
 - Mobility Observatory and advanced systems own aggregate access, resilience, dependency, environmental and policy analysis.
 

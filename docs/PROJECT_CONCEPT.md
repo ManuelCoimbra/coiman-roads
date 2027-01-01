@@ -41,20 +41,26 @@ The conceptual data schema and entity relationships still require detailed desig
 ## Data quality
 Important records should support source, source licence, publication or capture date, last verification date, confidence status, validation history, reviewer status and known limitations.
 
-Initial statuses:
-- **Verified** — supported by authoritative data or reliable direct measurement and reviewed.
-- **Provisional** — supported by sources but requiring confirmation.
-- **Unverified** — incomplete, inferred or inadequately supported.
-- **Disputed** — credible sources disagree.
-- **Historical** — describes a past state with an appropriate date or period.
-- **Hypothetical** — belongs to a proposal or reconstruction, not operational infrastructure.
+[Data Standards](DATA_STANDARDS.md#status-words) owns the status words for every area. It has three separate lists: evidence quality, state in time and project status. A fourth label says how a picture or shape was made.
+
+"Historical" and "hypothetical" are not evidence words. Dates show that something is in the past. The label shows that a design is hypothetical, and hypothetical material is never operational infrastructure.
 
 ## Project status
 This is a public planning repository. It does not announce that the products are implemented or available. Active project work began on **1 January 2027 at 13:00 WET (Europe/Lisbon)**. The order and conditions of product releases are maintained in `docs/ROADMAP.md`. Product readiness and release acceptance requirements are maintained in `docs/MVP_AND_RELEASE_ACCEPTANCE_CRITERIA.md`. They are plans, not deadlines or public launch commitments. Plans, features, technical choices and release targets may change after research and review. Each implementation scope, pilot, beta and stable release remains subject to its own acceptance criteria and explicit project-owner approval.
 
+## Shared foundations, shared subjects and later capabilities
+
+Everything outside the four product areas and Those Old Times belongs to one of three groups:
+
+- **Foundations** are what the first release of any area needs, such as identity, evidence, search and security.
+- **Shared subjects** are places, public transport and territorial context.
+- **Later capabilities** are everything else that crosses areas. They wait for their own approval.
+
+[Product Requirements](PRODUCT_REQUIREMENTS.md#shared-foundations) lists the members of each group.
+
 ## Wider CMR ecosystem
 
-Alongside the four product areas and shared foundations, CMR may develop shared capabilities that make the geographical foundation useful to travellers, researchers, developers and public-interest organisations:
+Alongside the four product areas and shared foundations, CMR may develop later capabilities that make the geographical foundation useful to travellers, researchers, developers and public-interest organisations:
 
 - Journey simulation for comparing routes, departure times, modes, vehicles, costs and clearly labelled hypothetical scenarios.
 - Infrastructure condition and maintenance records based on authorised inspections, published assessments and traceable observations.

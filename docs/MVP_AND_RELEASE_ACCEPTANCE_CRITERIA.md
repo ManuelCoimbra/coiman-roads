@@ -42,7 +42,7 @@ Require validated routing topology, legal restrictions, representative reference
 CMR What If? may progress through alpha, pilot, closed beta, public beta and stable release independently when its own evidence and the shared foundation gates pass. Its release scope must include:
 
 - A bounded set of projects, places, modes and time periods, with excluded coverage stated.
-- A dated project-status history supported by authoritative sources. Distinguish proposed, under assessment, approved, delayed, modified, cancelled, under construction, completed and never built where the canonical specification supports those states.
+- A dated project-status history supported by authoritative sources. Use the project status words in [Data Standards](DATA_STANDARDS.md#project-status), and show delays and modifications as dated events.
 - Evidence class kept separate from project status. Label documented, reconstructed and hypothetical content explicitly.
 - Source title, publisher, publication date, relevant event/effective date, access date, licence or rights status, claim coverage and unresolved uncertainty for every material claim.
 - Geometry provenance, date, precision, confidence and whether it is exact, approximate, reconstructed or hypothetical. Preserve competing alignments and design revisions separately.
@@ -62,7 +62,7 @@ CMR Those Old Times may progress through alpha, pilot, closed beta, public beta 
 - Source provenance for each material historical claim, including creator or authority, publication date, source date, archive or repository, relevant passage or record, rights status and confidence.
 - Historical geometry stored as a dated state. It must not overwrite current geometry or appear as current operational infrastructure.
 - Separate dates for the historical network state and any aerial or satellite image capture. Never imply that an image date and network date are identical unless evidence establishes that relationship.
-- Clear distinctions between documented originals, corroborated claims, reconstructions, disputed interpretations and hypothetical illustrations.
+- Clear distinctions between documented originals, reconstructions, hypothetical designs and illustrations, and between verified, provisional and disputed claims, using the words in [Data Standards](DATA_STANDARDS.md#status-words).
 - Rights review for maps, aerial and satellite imagery, photographs, archival documents, literary extracts and other media. Public availability alone does not establish reuse permission.
 - Editorial review of chronology, historical names, geographic relationships, source conflicts and sensitive historical context.
 - Tests proving that historical roads, facilities, signs and services cannot enter current destination search or active routing, and that historical signage is never presented as current legal guidance.

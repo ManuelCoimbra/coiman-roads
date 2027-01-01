@@ -7,7 +7,7 @@
 CMR Those Old Times is the historical road-infrastructure experience within Coiman Roads. It lets users explore how roads, routes, bridges, crossings, transport corridors, signage and related infrastructure developed over time.
 
 It combines three connected experiences:
-- Historical Wiki articles and structured records.
+- Historical articles, which the Wiki owns, and structured records.
 - A historical map that displays the network and infrastructure for a selected date or period.
 - A curated timeline of important events, projects, changes and milestones.
 
@@ -34,7 +34,9 @@ Suggested periods and themes:
 
 These are research categories, not a claim that every period has complete surviving evidence. Dates, names and political or administrative labels must follow credible historical sources.
 
-## 3. Historical Wiki
+## 3. Historical articles
+
+CMR Wiki owns every article, also about the past. Those Old Times owns the dated map, timeline and events, and shows those articles. The [Wiki specification](WIKI_EDITORIAL_AND_CONTENT_GOVERNANCE_SPECIFICATION.md) sets the editorial rules. This section says what historical articles need in addition.
 
 Historical articles should cover:
 - Roads and route corridors.
@@ -181,7 +183,7 @@ Each mappable sign should retain geographic position or area, positional accurac
 
 Historical signage visibility must follow the selected historical date and the sign's supported validity interval. Approximate dates must be shown as approximate. Reconstructed signs must be visually distinct from documented surviving originals and documented historical depictions.
 
-The product may eventually include signage from:
+The experience may eventually include signage from:
 - Portugal across different historical periods.
 - Spain for Iberian comparisons and any separately approved geographic scope.
 - Portuguese overseas territories, including Angola and Mozambique, where reliable evidence exists.
@@ -198,7 +200,7 @@ Every sign record should identify whether it is:
 
 Never present a reconstruction as an original artefact. Never present historical signage as current legal guidance.
 
-## 7. Data model and relationship to other CMR products
+## 7. Data model and relationship to CMR product areas
 
 Use stable identifiers to connect historical records with present-day entities.
 
@@ -214,7 +216,7 @@ A historical feature should support:
 
 Historical geometry must be stored as a dated state. It must not overwrite current geometry.
 
-CMR Those Old Times may link to CMR What If? when a historical proposal, unrealised plan or cancelled project is relevant. The two products have different purposes:
+CMR Those Old Times may link to CMR What If? when a historical proposal, unrealised plan or cancelled project is relevant. They have different purposes:
 - Those Old Times documents what existed or is historically evidenced.
 - What If? documents proposals, cancelled projects, modified plans and other unrealised infrastructure.
 
@@ -222,13 +224,12 @@ A proposal that was never built must not be represented as an existing historica
 
 ## 8. Evidence, uncertainty and source policy
 
-Use explicit evidence labels:
-- **Documented** — supported by direct primary evidence or strong authoritative sources.
-- **Corroborated** — supported by multiple independent credible sources.
-- **Reconstructed** — geometry or appearance recreated from historical evidence.
-- **Approximate** — location, date or extent is known only within a stated margin.
-- **Disputed** — credible sources disagree.
-- **Unknown** — evidence is insufficient.
+Use the words in [Data Standards](DATA_STANDARDS.md#status-words):
+- **For each claim:** the evidence words. The citations show how many independent sources agree.
+- **For each feature:** its state in time, with dates.
+- **For pictures, signs and reconstructed geometry:** the label that says how they were made. In this document, "evidence class" means this label for visual material and the evidence words for claims.
+
+"Approximate" describes how exact a location, date or extent is. Show the stated margin. The claim keeps its own evidence word.
 
 Record source title, creator or authority, publication date, source date, archive or repository, licence or rights status, access date and relevant page or reference.
 

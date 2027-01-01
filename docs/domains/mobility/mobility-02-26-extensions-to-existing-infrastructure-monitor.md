@@ -95,7 +95,7 @@ Use applicable European data standards and National Access Point datasets where 
 
 ## 32. Infrastructure Project Observatory
 
-Extend CMR What If?, Infrastructure Lifecycle and Mobility Observatory with a public, evidence-led record of transport infrastructure projects and their documented progress.
+Extend CMR What If?, Infrastructure Lifecycle and Mobility Observatory with a public, evidence-led record of transport infrastructure projects and their documented progress. [What If?](../../WHAT_IF_SPECIFICATION.md#one-project-record) owns the one record of an unbuilt project. The observatory adds progress and public evidence to that record and does not keep a second one.
 
 Where public and licensed records exist, capture project identity, location, scope, sponsoring authority, responsible entities, public consultation, environmental assessment, approval decisions, funding and budget figures, procurement notices, contract awards, planned milestones, actual milestones, construction progress, delays, modifications, cancellation, commissioning and opening.
 

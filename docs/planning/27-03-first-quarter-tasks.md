@@ -181,7 +181,7 @@ The ten gates come from the [supervised workflow](../SUPERVISED_DEVELOPMENT_WORK
 
 ## 7. Applying DEC-013 to the specifications
 
-This is the task added in the [27-02 checkpoint](27-02-checkpoint-and-next-stage.md). Its label is **W17**. No specification has been changed.
+This is the task added in the [27-02 checkpoint](27-02-checkpoint-and-next-stage.md). Its label is **W17**. It is done: see [W17 specification changes](w17-specification-changes.md) and DEC-024.
 
 - **Place in the order:** after 27-05 and before 27-06 is finished. It needs the status words from 27-04, and 27-06 uses the groups in PB6. It must end before 27-07. Placing it after 27-05 does not delay the source rights work. PB10 should be answered before it starts. DEC-017 replaced the dates in DEC-016.
 - **Estimate:** 30–50 minutes for Claude Code and 30–60 minutes for the owner, before contingency. The basis is W6, which covered the same documents, plus time for edits. The work has not been tried, so this is a rough estimate.
