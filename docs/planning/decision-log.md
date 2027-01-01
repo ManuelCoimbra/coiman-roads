@@ -433,3 +433,20 @@ Note on DEC-029: publication stays deferred. 27-09 defines checks only, and new 
 - **Status:** Approved
 
 Note on DEC-030: the quality of real data is still unknown. The review periods are judgements, to be looked at again after the first real articles. This decision approves no check code, real data, import, prototype or publication.
+
+### DEC-031: First architecture decisions and PB7
+
+- **ID:** DEC-031
+- **Date:** 2027-01-01
+- **Decision:** Accept the recommended answers to Q1 to Q5:
+  - **Q1:** Approve ADR-0001 to ADR-0007. ADR-0001 and ADR-0006 are accepted. The other five are accepted, to be confirmed by test.
+  - **Q2:** Add RISK-015 and the new estimate for 27-11.
+  - **Q3:** Keep real drafts in a folder outside the repository, with a copy on a second device. The device is not named yet.
+  - **Q4:** Every map of a real place needs the approval for Maps (PB7). Simple locator maps stay as the fallback.
+  - **Q5:** Close milestone 27-10 and start 27-11.
+- **Reason:** The records follow the approved technology baseline and keep the first Wiki small. Each uncertain choice has a test that can change it.
+- **Approver:** CMR project owner
+- **Evidence:** [27-10 architecture decisions](27-10-architecture-decisions.md), which links to each record
+- **Status:** Approved
+
+Note on DEC-031: PB8 and PB9 stay open. In 27-11, the owner approves the list of articles and sources before any real article is written. This decision approves no installation, prototype, test, download, real data, spending, implementation or release.

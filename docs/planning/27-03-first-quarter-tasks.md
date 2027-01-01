@@ -154,7 +154,7 @@ Three more points must be settled before code is written:
 
 - Confirm the code licence again before the first product code (note on DEC-008).
 - Decide whether to extend the first prototype or start again. Reusing it triggers RISK-011, and its packages must be scanned for known vulnerabilities first.
-- Decide PB7 before 27-11 starts or by 26 February 2027, whichever comes first. It settles whether an article may show a map of a real place.
+- Decide PB7 before 27-11 starts or by 26 February 2027, whichever comes first. It settles whether an article may show a map of a real place. Decided in DEC-031: every map of a real place needs the Maps approval.
 
 ## 6. Missing gates for 27-16 (BL3)
 

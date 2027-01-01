@@ -26,6 +26,7 @@
 - [27-07 first data slice](27-07-data-slice.md) says what the first Wiki work stores and by which rules. Its [made-up examples](27-07-made-up-examples.md) show each rule.
 - [27-08 article families](27-08-article-families.md) says which articles the first Wiki can have, and how they are written, reviewed and corrected. It has [example articles](27-08-example-articles.md).
 - [27-09 quality checks](27-09-quality-checks.md) defines the minimum checks, the review periods and what happens when something goes wrong. It has [good and bad examples](27-09-good-and-bad-examples.md).
+- [27-10 architecture decisions](27-10-architecture-decisions.md) lists the first seven decision records, their tests and what 27-11 needs.
 - [Wiki reader prototype brief](wiki-prototype-brief.md) sets the scope and pass criteria approved as DEC-011 and extended by DEC-012.
 
 Load only the index that contains the milestone. Years and months in milestone IDs and file names are labels only, not predictions.

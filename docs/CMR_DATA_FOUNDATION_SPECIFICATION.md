@@ -106,7 +106,7 @@ Keep renderer, database and routing engine replaceable. Do not expose private da
 
 ## 12. Map-independent development
 
-CMR Wiki must be able to launch and operate before CMR Maps is available. It should use canonical entity identifiers, text, tables, sourced facts and optional basic locator maps. Do not build a temporary detailed map that must later be discarded.
+CMR Wiki must be able to launch and operate before CMR Maps is available. It should use canonical entity identifiers, text, tables, sourced facts and optional basic locator maps. Every map of a real place needs the Maps approval first (PB7, DEC-031). Do not build a temporary detailed map that must later be discarded.
 
 CMR Maps is an independent implementation built on this canonical data foundation. It is not a port of the FR map renderer and does not depend on FR completion. Reuse selected FR source datasets or administrative geography only after reviewing original provenance, licence compatibility, positional accuracy, simplification and fitness for the intended CMR use. Do not use FR's simplified presentation geometry for routing, measurement or network topology.
 

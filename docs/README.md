@@ -21,10 +21,10 @@ Open only the canonical files required for the task. Do not load every specifica
 - [Risk register](planning/risk-register.md). Owner-reviewed project risks, reviewed monthly.
 - [27-01 scope note](planning/27-01-scope-note.md). Decision boundary and approval authority.
 - [27-01 assumptions, dependencies and risks](planning/27-01-assumptions-dependencies-risks.md). Approved planning evidence.
-- [27-01 licence options](planning/27-01-licence-options.md). Comparison and approved choice of project licences. [LICENSING.md](../LICENSING.md) states the licences that apply.
+- [27-01 licence options](planning/27-01-licence-options.md). Comparison and choice of licences. [LICENSING.md](../LICENSING.md) states the licences that apply.
 - [27-01 work breakdown and capacity](planning/27-01-work-breakdown-and-capacity.md). January work items and estimates.
 - [27-01 checkpoint and next stage](planning/27-01-checkpoint-and-next-stage.md). Closing checkpoint and approval to start 27-02.
-- [27-02 differences from 27-01](planning/27-02-differences-from-27-01.md). Approved changes in scope, assumptions, dependencies and risks.
+- [27-02 differences from 27-01](planning/27-02-differences-from-27-01.md). Changes in scope and risks.
 - [27-02 product boundaries](planning/27-02-product-boundaries.md). Product areas, owning documents and boundary decisions.
 - [27-02 checkpoint and next stage](planning/27-02-checkpoint-and-next-stage.md). Closing checkpoint.
 - [27-03 first-quarter tasks](planning/27-03-first-quarter-tasks.md). Approved tasks, outputs and gates for 27-06 to 27-15.
@@ -41,7 +41,8 @@ Open only the canonical files required for the task. Do not load every specifica
 - [27-07 first data slice](planning/27-07-data-slice.md). Data rules for the first Wiki, with [made-up examples](planning/27-07-made-up-examples.md).
 - [27-08 article families](planning/27-08-article-families.md). Articles of the first Wiki and editorial rules, with [examples](planning/27-08-example-articles.md).
 - [27-09 quality checks](planning/27-09-quality-checks.md). Minimum checks and review periods, with [test cases](planning/27-09-good-and-bad-examples.md).
-- [Wiki reader prototype brief](planning/wiki-prototype-brief.md). Purpose, scope, pass criteria and conditions for the first local prototype.
+- [27-10 architecture decisions](planning/27-10-architecture-decisions.md). The first seven decision records.
+- [Wiki reader prototype brief](planning/wiki-prototype-brief.md). Scope and pass criteria of the first prototype.
 
 ## Architecture and data foundations
 - [Platform architecture and API contracts](PLATFORM_ARCHITECTURE_AND_API_CONTRACTS_SPECIFICATION.md)
