@@ -40,7 +40,7 @@ DEC-010 limits 27-02 to documentation. The separate approvals in section 5 of th
 | A6 | TypeScript, React and Vite worked for a small local reader. The database, backend and mobile parts were not tested. | Partly tested. Still unverified until 27-06. |
 | A9 | The prototype used only made-up content, and the tasks that need real data are deferred (DEC-009). | Supported |
 | A10 | The project now has licences (DEC-008). | Closed |
-| A11, new | What the prototype showed with five short made-up articles also holds for real articles. | Unverified. Test it with the data slice in 27-07. If it is wrong, the article model changes. |
+| A11, new | What the prototype showed with five short made-up articles also holds for real articles. | Supported, with limits (DEC-035). Eight real articles fit the templates. Six of them are still to be reviewed in the pilot. |
 
 A2, A3, A5, A7 and A8 have not changed.
 

@@ -27,6 +27,10 @@
 - [27-08 article families](27-08-article-families.md) says which articles the first Wiki can have, and how they are written, reviewed and corrected. It has [example articles](27-08-example-articles.md).
 - [27-09 quality checks](27-09-quality-checks.md) defines the minimum checks, the review periods and what happens when something goes wrong. It has [good and bad examples](27-09-good-and-bad-examples.md).
 - [27-10 architecture decisions](27-10-architecture-decisions.md) lists the first seven decision records, their tests and what 27-11 needs.
+- [27-11 articles and sources](27-11-articles-and-sources.md) proposes the first real articles for a test on paper, and their sources.
+- [27-11 first two articles](27-11-first-two-articles.md) gives the results of the first two drafts and three source forms.
+- [27-11 eight articles](27-11-eight-articles.md) gives the results of all eight drafts and four more source forms.
+- [27-11 pilot scope](27-11-pilot-scope.md) proposes the size, content and limits of the Wiki pilot.
 - [Wiki reader prototype brief](wiki-prototype-brief.md) sets the scope and pass criteria approved as DEC-011 and extended by DEC-012.
 
 Load only the index that contains the milestone. Years and months in milestone IDs and file names are labels only, not predictions.

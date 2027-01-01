@@ -450,3 +450,70 @@ Note on DEC-030: the quality of real data is still unknown. The review periods a
 - **Status:** Approved
 
 Note on DEC-031: PB8 and PB9 stay open. In 27-11, the owner approves the list of articles and sources before any real article is written. This decision approves no installation, prototype, test, download, real data, spending, implementation or release.
+
+### DEC-032: Articles and sources for the paper test
+
+- **ID:** DEC-032
+- **Date:** 2027-01-01
+- **Decision:** Accept the recommended answers to Q1 to Q6:
+  - **Q1:** Write the eight listed articles on paper. Numbers 4 and 7 come first, and the owner reviews them before the rest.
+  - **Q2:** Use the Rossio tunnel in Lisboa for this test only. The test area does not change.
+  - **Q3:** Claude Code may fetch the DGT records for Oeiras and its parishes, the INE population for Oeiras, and the linked laws and studies as PDF. They stay outside the repository.
+  - **Q4:** Write the eight articles in European Portuguese only.
+  - **Q5:** Article text gets the licence CC BY 4.0.
+  - **Q6:** Keep a copy of the drafts on an external disk or USB stick. The owner has not named the device yet.
+- **Reason:** Real articles are the only way to test assumption A11. Eight short ones show the limits of the rules at a low cost.
+- **Approver:** CMR project owner
+- **Evidence:** [Articles and sources](27-11-articles-and-sources.md)
+- **Status:** Approved
+
+Note on DEC-032: RISK-015 stays open until the device is named. This decision approves no other download, publication, map, import, provider contact, prototype or implementation.
+
+### DEC-033: First two articles and three sources
+
+- **ID:** DEC-033
+- **Date:** 2027-01-01
+- **Decision:** Accept the recommended answers to Q7 and Q8, and "Yes" to Q9:
+  - **Q7:** SE-007, SE-008 and SE-009 get the rights decision "Cite only".
+  - **Q8:** Claude Code may download the station list SE-006 as an Excel file, and keep it outside the repository.
+  - **Q9:** The first two drafts are good enough. The other six are written in the same way.
+- **Reason:** The drafts follow the approved templates, and their gaps are shown openly.
+- **Approver:** CMR project owner
+- **Evidence:** [First two articles, results and source forms](27-11-first-two-articles.md)
+- **Status:** Approved
+
+Note on DEC-033: no claim is verified by this decision. The backup device of DEC-032 is still not named. This decision approves no other download, publication, map, import, provider contact, prototype or implementation.
+
+### DEC-034: Results of the eight articles
+
+- **ID:** DEC-034
+- **Date:** 2027-01-01
+- **Decision:** Accept the recommended answers to Q10 to Q12:
+  - **Q10:** SE-010 to SE-013 get the rights decision "Cite only". It also covers the extra pages of SE-008 and SE-009 that the drafts use.
+  - **Q11:** The answers to findings T9 to T15 are accepted. The data slice does not change.
+  - **Q12:** The owner first reviews the drafts of the Viaduto da Fonte de Ouro and the Túnel do Rossio, and notes the time.
+- **Reason:** The templates fit the eight real things with small gaps. The size of the pilot needs a measured review time.
+- **Approver:** CMR project owner
+- **Evidence:** [Results of the eight articles](27-11-eight-articles.md)
+- **Status:** Approved
+
+Note on DEC-034: no claim is verified by this decision, assumption A11 stays open, and the backup device is still not named. This decision approves no download, purchase, publication, map, import, provider contact, prototype or implementation.
+
+Update, 2027-01-01: the owner named a USB stick as the backup device of DEC-032 (Q6). The first copy of the drafts was made and compared on the same day.
+
+### DEC-035: Wiki pilot scope
+
+- **ID:** DEC-035
+- **Date:** 2027-01-01
+- **Decision:** Accept the recommended answers to Q13 to Q17, and close 27-11:
+  - **Q13:** The pilot has 20 articles about Oeiras. Seven drafts exist and 13 are new.
+  - **Q14:** Both dates for the start of the Rossio tunnel works stay, as "Disputed".
+  - **Q15:** One person may verify statements alone. The answers are "yes", "no" with the correct value, or "cannot tell".
+  - **Q16:** The pilot rules are accepted. Portuguese comes first, and English before any public release. Publication is deferred and looked at again after 27-16.
+  - **Q17:** Milestone 27-11 is closed. Assumption A11 is "supported, with limits". The other six drafts are reviewed in the pilot. This replaces the part of DEC-034 that kept A11 open.
+- **Reason:** The measured review time shows that one person can check 20 articles. The sample is small, so the time may change.
+- **Approver:** CMR project owner
+- **Evidence:** [Pilot scope](27-11-pilot-scope.md)
+- **Status:** Approved
+
+Note on DEC-035: the 13 new drafts need a separate go-ahead. This decision approves no publication, download, map, import, provider contact, prototype or implementation.
