@@ -196,3 +196,20 @@ Note on DEC-014: this does not close 27-02, which still needs W7. It changes no 
 - **Status:** Approved
 
 Note on DEC-015: 27-03 is documentation only. PB7 to PB10 stay open. This decision approves no change to specifications, prototype, implementation, data use, provider contact or release.
+
+### DEC-016: First-quarter tasks, review template and estimates
+
+- **ID:** DEC-016
+- **Date:** 2027-01-01
+- **Decision:** Approve the first-quarter tasks (W8), and the monthly review template and estimate register (W9), with these five answers:
+  - **Q1:** Replace the task text for 27-07, 27-12, 27-13 and 27-14 with the corrected lists, through one separate roadmap update that the owner reviews. IDs and target windows stay.
+  - **Q2:** Defer 13 more tasks: CMR-0076 to CMR-0079, CMR-0085, CMR-0086, CMR-0088, CMR-0089 and CMR-0105 to CMR-0109.
+  - **Q3:** Use the short governance form from DEC-009 for 27-10 too.
+  - **Q4:** Apply DEC-013 to the specifications as W17, planned for 1 to 5 February 2027.
+  - **Q5:** Add proposal P13 to the risk register as RISK-013.
+- **Reason:** Four task lists do not match their expected outcomes. The deferred tasks have no approval yet or nothing to test. February work needs the decided boundaries in the specifications first.
+- **Approver:** CMR project owner
+- **Evidence:** [27-03 first-quarter tasks](27-03-first-quarter-tasks.md), [monthly review template](monthly-review-template.md) and [estimate register](estimate-register.md)
+- **Status:** Approved
+
+Note on DEC-016: this does not close 27-03, which still needs W10. The deferred tasks keep their IDs and are not cancelled. This decision approves no prototype, implementation, real data, provider contact, deployment or release.
