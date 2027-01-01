@@ -44,7 +44,7 @@ The Wiki reader prototype was not in this plan. Its [brief](wiki-prototype-brief
 
 ## 2. W17 and 27-06 to 27-15: new estimates
 
-**These are estimates by Claude Code, made on 1 January 2027 and approved as a baseline in DEC-016.** W17, 27-06 and 27-07 are done, and their actual time was not recorded. Most figures add up W1 to W16 estimates for similar work, and those have not been checked against actual time either.
+**These are estimates by Claude Code, made on 1 January 2027 and approved as a baseline in DEC-016.** W17 and 27-06 to 27-08 are done, and their actual time was not recorded. Most figures add up W1 to W16 estimates for similar work, and those have not been checked against actual time either.
 
 | Work | Claude Code (min) | Owner (min) | Basis |
 |---|---|---|---|
