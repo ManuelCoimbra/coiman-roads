@@ -36,7 +36,7 @@ The estimates come from the [27-01 work breakdown](27-01-work-breakdown-and-capa
 | W12 | 27-04 extent and sources | 15–20 | 20–30 | Done | Not recorded | Not recorded |
 | W13 | 27-05 source evaluation template | 10–15 | 15–30 | Done | Not recorded | Not recorded |
 | W14 | 27-05 desk evaluation | 20–40 | 30–60 | Done | Not recorded | Not recorded |
-| W15 | 27-06 start | 15–20 | 20–40 | Not started | | |
+| W15 | 27-06 start | 15–20 | 20–40 | Done | Not recorded | Not recorded |
 | W16 | First monthly review | 10–15 | 20–30 | Not started | | |
 | | **Total** | **185–295** | **285–515** | | | |
 
@@ -44,7 +44,7 @@ The Wiki reader prototype was not in this plan. Its [brief](wiki-prototype-brief
 
 ## 2. W17 and 27-06 to 27-15: new estimates
 
-**These are estimates by Claude Code, made on 1 January 2027 and approved as a baseline in DEC-016.** None of this work has started. Most figures add up W1 to W16 estimates for similar work, and those have not been checked against actual time either.
+**These are estimates by Claude Code, made on 1 January 2027 and approved as a baseline in DEC-016.** W17 and 27-06 are done, and their actual time was not recorded. Most figures add up W1 to W16 estimates for similar work, and those have not been checked against actual time either.
 
 | Work | Claude Code (min) | Owner (min) | Basis |
 |---|---|---|---|

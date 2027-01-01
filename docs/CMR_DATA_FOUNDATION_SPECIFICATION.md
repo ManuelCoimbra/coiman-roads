@@ -1,6 +1,6 @@
 # CMR Data Foundation Specification
 
-**Status: Architecture proposal.** The canonical schema and data workflows remain under design. The selected storage and application baseline is defined in the Platform Architecture and API Contracts specification. This document does not authorise implementation. It stays a proposal until the project owner decides on its approval.
+**Status: Architecture proposal.** The canonical schema and data workflows remain under design. The selected storage and application baseline is defined in [Technology Stack and Frameworks](TECHNOLOGY_STACK_AND_FRAMEWORKS.md). This document does not authorise implementation. It stays a proposal until the project owner decides on its approval.
 
 ## 1. Purpose
 
@@ -110,7 +110,7 @@ CMR Maps is an independent implementation built on this canonical data foundatio
 
 ## 13. Implementation gates
 
-Before implementation, approve the conceptual entity model, identifier strategy, temporal model, geometry standards, evidence model, licensing policy, migration plan, backups, security and maintenance responsibilities. The selected technology baseline is documented in the Platform Architecture and API Contracts specification: PostgreSQL/PostGIS, MapLibre, TypeScript, React, Node.js/NestJS, Kotlin, Swift, Python and selective Rust. Component-level choices still require validation and architecture decision records.
+Before implementation, approve the conceptual entity model, identifier strategy, temporal model, geometry standards, evidence model, licensing policy, migration plan, backups, security and maintenance responsibilities. The selected technology baseline is documented in [Technology Stack and Frameworks](TECHNOLOGY_STACK_AND_FRAMEWORKS.md): PostgreSQL/PostGIS, MapLibre, TypeScript, React, Node.js/NestJS, Kotlin, Swift, Python and selective Rust. Component-level choices still require validation and architecture decision records.
 
 ## Territorial context entity families
 

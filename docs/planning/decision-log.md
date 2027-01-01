@@ -335,3 +335,44 @@ Note on DEC-023: the owner reviews the specification changes separately. PB7 to 
 - **Status:** Approved
 
 Note on DEC-024: W17 is done. The Data Foundation and Data Standards stay proposals. This decision approves no implementation, real data, provider contact or release, and does not start 27-06.
+
+### DEC-025: Start 27-06
+
+- **ID:** DEC-025
+- **Date:** 2027-01-01
+- **Decision:** Start milestone 27-06, the technology review.
+- **Reason:** W17 is done, so its inputs are ready.
+- **Approver:** CMR project owner
+- **Evidence:** [First-quarter tasks](27-03-first-quarter-tasks.md), section 2
+- **Status:** Approved
+
+Note on DEC-025: 27-06 is review only. It approves no prototype, technology change, implementation or release.
+
+### DEC-026: Technology review
+
+- **ID:** DEC-026
+- **Date:** 2027-01-01
+- **Decision:** Accept the recommended answers to Q1 to Q5:
+  - **Q1:** Accept the list of technology decisions and its order.
+  - **Q2:** Try the database first in 27-15, by importing the one source into a local PostgreSQL. The backend waits for 27-16.
+  - **Q3:** Keep each architecture decision record in its own file in `docs/architecture/`, with a short entry here.
+  - **Q4:** Add proposal P14 to the risk register as RISK-014.
+  - **Q5:** Correct the two references to the technology baseline in the Data Foundation.
+- **Reason:** The first Wiki work needs a few technology decisions, and the rest can wait. 27-15 is already a data test.
+- **Approver:** CMR project owner
+- **Evidence:** [27-06 technology review](27-06-technology-review.md)
+- **Status:** Approved
+
+Note on DEC-026: no technology has been chosen or changed. This decision approves no test, installation, prototype, real data or implementation. 27-15 keeps its own conditions.
+
+### DEC-027: Close 27-06 and start 27-07
+
+- **ID:** DEC-027
+- **Date:** 2027-01-01
+- **Decision:** Accept the 27-06 checkpoint. Close milestone 27-06 and start 27-07. Split this log into smaller files at the monthly review on 29 January 2027.
+- **Reason:** The expected result of 27-06 exists, and nothing blocks 27-07.
+- **Approver:** CMR project owner
+- **Evidence:** [27-06 checkpoint and next stage](27-06-checkpoint-and-next-stage.md)
+- **Status:** Approved
+
+Note on DEC-027: 27-07 is documentation only, with made-up examples. This decision approves no real data, prototype, technology, implementation or release.

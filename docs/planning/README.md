@@ -21,6 +21,8 @@
 - [Source evaluation template](source-evaluation-template.md) is the 27-05 form for checking one source: publisher, licence, coverage, dates, quality and permitted use.
 - [27-05 source evaluations](27-05-source-evaluations.md) checks six sources with the template and records a rights decision for each.
 - [W17 specification changes](w17-specification-changes.md) lists each change made to the specifications to apply the approved boundaries and words.
+- [27-06 technology review](27-06-technology-review.md) lists the technology decisions that need a decision record or a test.
+- [27-06 checkpoint and next stage](27-06-checkpoint-and-next-stage.md) records the closing checkpoint, open items and the approval to start 27-07.
 - [Wiki reader prototype brief](wiki-prototype-brief.md) sets the scope and pass criteria approved as DEC-011 and extended by DEC-012.
 
 Load only the index that contains the milestone. Years and months in milestone IDs and file names are labels only, not predictions.

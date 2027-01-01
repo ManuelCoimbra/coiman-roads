@@ -36,6 +36,8 @@ Open only the canonical files required for the task. Do not load every specifica
 - [Source evaluation template](planning/source-evaluation-template.md). One form for checking a source and what CMR may do with it.
 - [27-05 source evaluations](planning/27-05-source-evaluations.md). Licences, limits and rights decisions for six sources.
 - [W17 specification changes](planning/w17-specification-changes.md). Each change made to apply the approved boundaries and words.
+- [27-06 technology review](planning/27-06-technology-review.md). Technology decisions that need a record or a test.
+- [27-06 checkpoint and next stage](planning/27-06-checkpoint-and-next-stage.md). Closing checkpoint and the approval to start 27-07.
 - [Wiki reader prototype brief](planning/wiki-prototype-brief.md). Purpose, scope, pass criteria and conditions for the first local prototype.
 
 ## Architecture and data foundations
