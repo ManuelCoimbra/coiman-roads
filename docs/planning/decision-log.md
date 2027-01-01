@@ -1,0 +1,84 @@
+# CMR Decision Log
+
+This log records project decisions made by the CMR project owner. It was created under milestone [27-01](milestones/2027-Jan-Apr.md). The [27-01 scope note](27-01-scope-note.md) states who may approve what.
+
+## How to use this log
+
+- Each entry has seven fields: ID, date, decision, reason, approver, evidence and status.
+- Only the project owner approves an entry. Claude Code may draft entries, but a draft is not a decision.
+- Status is one of: proposed, approved, deferred, superseded or withdrawn. Use deferred when the owner explicitly makes no decision.
+- Keep old entries. When a decision changes, add a new entry and mark the old one as superseded.
+- [Architecture](../PLATFORM_ARCHITECTURE_AND_API_CONTRACTS_SPECIFICATION.md), [cost](../OPERATIONAL_COST_AND_SUSTAINABILITY_SPECIFICATION.md) and [release](../MVP_AND_RELEASE_ACCEPTANCE_CRITERIA.md) decisions keep their own required fields. Link to those records from here instead of copying them.
+- An entry grants only what it states. It does not replace the [supervised-development gates](../SUPERVISED_DEVELOPMENT_WORKFLOW.md) or any separate approval.
+
+## Entries
+
+### DEC-001: Decision log location, fields and approval rule
+
+- **ID:** DEC-001
+- **Date:** 2027-01-01
+- **Decision:** Keep one decision log at `docs/planning/decision-log.md` with the seven fields listed above. Only the project owner approves entries. Claude Code may draft them. Architecture, cost and release decisions keep their own required fields and are linked from the log.
+- **Reason:** No general log existed, and the other 27-01 decisions need one place to be recorded.
+- **Approver:** CMR project owner
+- **Evidence:** Decision S3 in the [27-01 scope note](27-01-scope-note.md)
+- **Status:** Approved
+
+### DEC-002: Conditional merge authority for Claude Code
+
+- **ID:** DEC-002
+- **Date:** 2027-01-01
+- **Decision:** Claude Code may merge a CMR pull request when all of these conditions are met: the change has been thoroughly reviewed, it stays within approved scope, the pull request is mergeable, all required checks pass, and no review issue is unresolved. If any condition fails, it must not merge. This authority does not allow the approved scope to grow.
+- **Reason:** The rule existed only in session instructions. Recording it makes the authority and its limits visible. The owner remains responsible for merges under the [Claude Code workflow](../development/CLAUDE_CODE_MODEL_AND_EFFORT_WORKFLOW.md).
+- **Approver:** CMR project owner
+- **Evidence:** Question Q3 in the [27-01 scope note](27-01-scope-note.md). First merge recorded under this rule: [pull request 110](https://github.com/ManuelCoimbra/coiman-roads/pull/110), which the owner also authorised directly.
+- **Status:** Approved
+
+Note on DEC-002: on 1 January 2027, `main` had no required checks configured in GitHub. GitHub therefore does not enforce the checks condition, and it must be verified before each merge.
+
+### DEC-003: Canonical repository and working copy
+
+- **ID:** DEC-003
+- **Date:** 2027-01-01
+- **Decision:** `ManuelCoimbra/coiman-roads` on GitHub, branch `main`, is the single canonical CMR repository. The clone on the project owner's laptop is the working copy.
+- **Reason:** Project work needs one agreed source of truth. Work in the local copy becomes canonical only when it is merged into `main`.
+- **Approver:** CMR project owner
+- **Evidence:** Decision S1 in the [27-01 scope note](27-01-scope-note.md). When this was recorded, the working copy's last commit matched `main` at `f04f87a`, and CI had passed on that commit.
+- **Status:** Approved
+
+### DEC-004: Risk register location, fields and review rhythm
+
+- **ID:** DEC-004
+- **Date:** 2027-01-01
+- **Decision:** Keep one risk register at `docs/planning/risk-register.md` with ten fields: ID, risk, likelihood, impact, detection, mitigation, owner, trigger, review date and status. Review it every month. It starts empty, and a risk is added only after the project owner has reviewed it.
+- **Reason:** No register existed. Task CMR-0004 requires an entry, with an owner and a trigger, for each material failure mode, and the roadmap already requires a monthly review that includes risks.
+- **Approver:** CMR project owner
+- **Evidence:** Decision S4 in the [27-01 scope note](27-01-scope-note.md) and the [risk register](risk-register.md)
+- **Status:** Approved
+
+### DEC-005: No project board for now
+
+- **ID:** DEC-005
+- **Date:** 2027-01-01
+- **Decision:** Work without a project board for now. Reconsider this in milestone [27-03](milestones/2027-H1-parents-01.md#parent-27-03), which splits the first quarter into small tasks.
+- **Reason:** One person runs the project, there are no open issues, and the milestone files already list the tasks. A board would be a second place to keep up to date.
+- **Approver:** CMR project owner
+- **Evidence:** Decision S2 in the [27-01 scope note](27-01-scope-note.md). Whether an unused GitHub board already exists could not be checked with the access available.
+- **Status:** Approved
+
+### DEC-006: First-quarter order of work, January to March 2027
+
+- **ID:** DEC-006
+- **Date:** 2027-01-01
+- **Decision:** Work on the first-quarter milestones in the order below. The order is provisional until the first monthly review. It changes no target window in the [period index](milestones/2027-Jan-Apr.md). Audit toolkit Phase 7 has no slot of its own, and its usage observations are recorded during normal tasks.
+- **Reason:** Boundaries, tasks, data rules and source rules come before the Wiki design that depends on them. The pilot scope is approved before prototyping, and the quarter is reviewed last. The [risk register](risk-register.md) is still empty, so risks have not yet informed this order.
+- **Approver:** CMR project owner
+- **Evidence:** Decision S5 in the [27-01 scope note](27-01-scope-note.md)
+- **Status:** Approved
+
+| Month | Order of work after 27-01 |
+|---|---|
+| January | 27-02, 27-03, 27-04, 27-05, then start 27-06 |
+| February | Finish 27-06, then 27-07, 27-08, 27-09, 27-10 |
+| March | 27-11, 27-13, 27-14, 27-15, then 27-12 |
+
+Note on DEC-006: this order authorises no prototype, implementation or data use. The March prototypes must meet their own gates, and 27-15 also needs separate approval for its data source.
