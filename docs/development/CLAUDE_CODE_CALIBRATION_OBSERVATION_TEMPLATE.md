@@ -109,4 +109,4 @@ Before proposing calibration or quality targets, confirm that:
 5. Finding reviews distinguish confirmed, false-positive, missed and unassessable cases.
 6. Any proposed change has a bounded scope, tests and separate owner approval where required.
 
-**Current status:** No actual Claude Code token observations or real-development false-positive/missed-finding review batches have been added. This template does not supply those missing measurements.
+**Current status:** As of 1 January 2027, [one finding review batch](2027-01-01-play-recreation-finding-review-batch.md) has been recorded in a separate file. It covers one register and does not support a quality rate. No actual Claude Code token observations have been added. This template does not supply the missing measurements.
