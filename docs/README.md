@@ -31,6 +31,8 @@ Open only the canonical files required for the task. Do not load every specifica
 - [Monthly review template](planning/monthly-review-template.md). Blank form for each monthly review.
 - [Estimate register](planning/estimate-register.md). Baseline estimates to compare with actual time.
 - [27-03 checkpoint and next stage](planning/27-03-checkpoint-and-next-stage.md). Closing checkpoint, open items and the approval to start 27-04 and 27-05.
+- [27-04 data gap list](planning/27-04-data-gap-list.md). Approved list of gaps in the shared data rules, and the approved status words.
+- [27-04 test area and sources](planning/27-04-extent-and-sources.md). Approved test area, sources from existing audits and the map deferral.
 - [Wiki reader prototype brief](planning/wiki-prototype-brief.md). Purpose, scope, pass criteria and conditions for the first local prototype.
 
 ## Architecture and data foundations

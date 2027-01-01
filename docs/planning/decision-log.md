@@ -241,3 +241,37 @@ Note on DEC-017: IDs and file names keep their years and months as labels. Effor
 - **Status:** Approved
 
 Note on DEC-018: 27-04 and 27-05 are documentation only. W14 reads published web pages only. The deferred tasks stay deferred. This decision approves no specification change, prototype, implementation, data download or use, provider contact, deployment or release.
+
+### DEC-019: 27-04 data gap list and status words
+
+- **ID:** DEC-019
+- **Date:** 2027-01-01
+- **Decision:** Accept the 27-04 data gap list and the recommended answers to Q1 to Q6:
+  - **Q1:** Use the three lists of status words in section 3: evidence quality, state in time, and project status.
+  - **Q2:** Keep a separate label for pictures, signs and reconstructed shapes: documented, reconstructed, hypothetical or illustration. This adds to PB4 in DEC-013.
+  - **Q3:** Something from the past gets its own identifier only when it is a different thing.
+  - **Q4:** Do not use a confidence value in the first Wiki work.
+  - **Q5:** One person may mark something as verified at first. The record says who checked it and when. Claude Code never marks anything as verified. Look again in 27-11.
+  - **Q6:** Each gap goes to the task named in the list. Decide on the approval of the Data Foundation and Data Standards at the end of 27-07.
+- **Reason:** The documents mixed several questions in one list of words, and the shared data rules lacked exact details. The first Wiki work needs 18 of the 24 gaps answered.
+- **Approver:** CMR project owner
+- **Evidence:** [27-04 data gap list](27-04-data-gap-list.md)
+- **Status:** Approved
+
+Note on DEC-019: no specification has been changed. W17 applies the words later. The other proposed answers in the list stay recommendations until the named task decides. This decision approves no implementation, real data, provider contact or release.
+
+### DEC-020: Test area, first sources and close 27-04
+
+- **ID:** DEC-020
+- **Date:** 2027-01-01
+- **Decision:** Accept the recommended answers to Q1 to Q4:
+  - **Q1:** Use the municipality of Oeiras as the test area for the first Wiki work, with the extent in section 2. 27-11 checks whether it has a good example of each type of article, and can choose another area.
+  - **Q2:** In W14, first evaluate the population, boundary, railway, road and Oeiras station sources in section 4.
+  - **Q3:** Defer the map release. Look again in 27-26, and decide at the Maps gate in 27-32.
+  - **Q4:** Close milestone 27-04.
+- **Reason:** One municipality keeps the review small. Of the three options, only Oeiras has a recorded open licence for railway stations. There is no map to assess, and Maps is not approved.
+- **Approver:** CMR project owner
+- **Evidence:** [27-04 test area, sources and map deferral](27-04-extent-and-sources.md) and [27-04 data gap list](27-04-data-gap-list.md)
+- **Status:** Approved
+
+Note on DEC-020: no source has confirmed rights yet, so blocker BL1 stays open. The six map and data tasks deferred in DEC-009 stay deferred. This decision approves no download, real data, provider contact, map, implementation or release.
