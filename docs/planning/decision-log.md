@@ -94,3 +94,15 @@ Note on DEC-006: this order authorises no prototype, implementation or data use.
 - **Status:** Approved
 
 Note on DEC-007: approving a risk does not approve its mitigation. No licence, branch protection or data use is approved here.
+
+### DEC-008: Project licences
+
+- **ID:** DEC-008
+- **Date:** 2027-01-01
+- **Decision:** License the code under Apache-2.0, and the documentation and research records under CC BY 4.0, with `ManuelCoimbra` as copyright holder. Choose no licence for map data yet. Keep each source in its own layer with its licence recorded, publish any layer derived from OpenStreetMap under ODbL 1.0, and decide the licence for CMR's own data before the first dataset is published.
+- **Reason:** The repository was described as open source but had no licence. These licences allow wide reuse, keep credit for the documentation and set clear contribution terms. Map data depends on sources that have not been chosen.
+- **Approver:** CMR project owner
+- **Evidence:** [27-01 licence options](27-01-licence-options.md) and [LICENSING.md](../../LICENSING.md)
+- **Status:** Approved
+
+Note on DEC-008: confirm the code licence again before the first product code in 27-13. Wiki articles are licensed separately in 27-08 or 27-11. This decision approves no dataset, source use, app store distribution or release.

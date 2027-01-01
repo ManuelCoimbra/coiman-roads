@@ -21,3 +21,6 @@ Consultar o [índice da documentação](docs/README.md). As instruções para Cl
 
 ## Contribuir
 Consultar [CONTRIBUTING.md](CONTRIBUTING.md) e as especificações relevantes antes de propor alterações. A aprovação de um conceito não autoriza a sua implementação, integrações externas, contacto com fornecedores, aquisição de dados, pilotos ou lançamentos. Estas actividades exigem aprovação separada e as respectivas revisões legais, de licenciamento, privacidade, segurança e protecção.
+
+## Licença
+O código está disponível sob a [Apache License 2.0](LICENSE). A documentação e os registos de investigação estão disponíveis sob a licença [CC BY 4.0](LICENSE-CC-BY-4.0.txt). O material de terceiros mantém as suas próprias condições. O ficheiro [LICENSING.md](LICENSING.md), em inglês, indica as pastas abrangidas por cada licença.
