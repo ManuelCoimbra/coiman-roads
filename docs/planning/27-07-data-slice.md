@@ -98,7 +98,7 @@ The two lists are **points along a road** (start, exits, end) and **stations alo
 - **R24.** There are two kinds of change, and they are not the same:
   - **Correction:** CMR was wrong. The claim changes, and the earlier wording stays in the history.
   - **Update:** the world changed. The old claim gets an end date, and a new claim starts.
-- **R25.** Every earlier version can be shown exactly as it was.
+- **R25.** Every earlier version can be shown exactly as it was. The only exception is text removed for privacy or legal reasons, under rule E24 in the [editorial rules](27-08-article-families.md) (DEC-029).
 
 ### How versions are stored: proposal for 27-10 (TD2)
 

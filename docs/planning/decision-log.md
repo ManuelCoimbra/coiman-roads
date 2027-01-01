@@ -395,3 +395,23 @@ Note on DEC-027: 27-07 is documentation only, with made-up examples. This decisi
 - **Status:** Approved
 
 Note on DEC-028: PB7 to PB9 stay open. 27-08 is documentation only. This decision approves no real data, database, prototype, technology, implementation or release.
+
+### DEC-029: Article families and editorial rules
+
+- **ID:** DEC-029
+- **Date:** 2027-01-01
+- **Decision:** Accept the recommended answers to Q1 to Q8:
+  - **Q1:** Accept five article families with seven templates, and rules E1 to E24, as version 1.
+  - **Q2:** Things from the past use the template of their type. This replaces the "historical subject" template in gap DG1 (27-04).
+  - **Q3:** A claim without a source is not published.
+  - **Q4:** The word "Corrected" opens the earlier wording when the meaning was wrong.
+  - **Q5:** Text can be removed from old versions for privacy or legal reasons. This is an exception to rule R25 in DEC-028.
+  - **Q6:** Readers see when AI tools helped to write an article, and that a person reviewed it.
+  - **Q7:** Decide the licence of article text in 27-11, before the first real article.
+  - **Q8:** Close milestone 27-08 and start 27-09.
+- **Reason:** The rules cover every type of thing in the slice, and the made-up articles follow them. Real articles test them in 27-11.
+- **Approver:** CMR project owner
+- **Evidence:** [Article families and editorial rules](27-08-article-families.md) and [example articles](27-08-example-articles.md)
+- **Status:** Approved
+
+Note on DEC-029: publication stays deferred. 27-09 defines checks only, and new check code needs the prototype conditions. This decision approves no real article, source use, publication, prototype or implementation.

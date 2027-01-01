@@ -2,6 +2,8 @@
 
 **Status: Approved concept-stage requirements.** Editorial tooling and publication workflows require separate implementation approval.
 
+The [first article families and editorial rules](planning/27-08-article-families.md) make these requirements exact for the first Wiki work (DEC-029). They move here after the test in 27-13.
+
 ## 1. Purpose
 
 Define how CMR Wiki content is researched, authored, reviewed, translated, published, corrected and maintained. Wiki content must remain evidence-led and linked to canonical entities without becoming an uncontrolled source of operational facts.
