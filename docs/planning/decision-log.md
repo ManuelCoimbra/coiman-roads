@@ -130,3 +130,27 @@ Note on DEC-009: the deferred tasks keep their IDs and are not cancelled. CMR-00
 - **Status:** Approved
 
 Note on DEC-010: 27-02 is documentation only. This decision approves no prototype, implementation, data use, provider contact or release.
+
+### DEC-011: Build the Wiki reader prototype first
+
+- **ID:** DEC-011
+- **Date:** 2027-01-01
+- **Decision:** Build the local Wiki reader prototype described in the brief before starting 27-02. Download the packages listed there from the npm registry. License the prototype code under Apache-2.0. Keep the result uncommitted until the owner has reviewed it.
+- **Reason:** A small working example tests the article model and the source display before more specification is written. It also reduces RISK-003.
+- **Approver:** CMR project owner
+- **Evidence:** [Wiki reader prototype brief](wiki-prototype-brief.md), which records how the eight prototype conditions are met
+- **Status:** Approved
+
+Note on DEC-011: this changes the order of work in DEC-006, but no target window. It approves no Wiki application, real data, deployment, public access or release.
+
+### DEC-012: Extend the Wiki reader prototype
+
+- **ID:** DEC-012
+- **Date:** 2027-01-01
+- **Decision:** Add a fifth made-up article about a town, one drawn placeholder picture for each article and one simple drawn map. Everything stays made up, local and uncommitted until the owner has reviewed it.
+- **Reason:** The owner's reference articles rely on pictures, maps and places. The prototype could not test these within the first scope.
+- **Approver:** CMR project owner
+- **Evidence:** [Wiki reader prototype brief](wiki-prototype-brief.md), section 8
+- **Status:** Approved
+
+Note on DEC-012: the map is a drawing of an invented area. This decision approves no map data, map library, CMR Maps work, real image, new package or publication.

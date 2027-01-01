@@ -1,0 +1,1586 @@
+{
+ "sources": [
+  {
+   "id": "src-a1",
+   "title": "Register of Example Roads",
+   "publisher": "Made-up Roads Office",
+   "type": "official record",
+   "reference": "urn:cmr:synthetic:roads-register",
+   "published": "2024-03-12",
+   "accessed": "2026-12-02",
+   "licence": "Made-up open licence",
+   "covers": "Roads in the fictional district of Amostra, 2024"
+  },
+  {
+   "id": "src-b2",
+   "title": "Bridge Inspection Report 17",
+   "publisher": "Made-up Bridge Service",
+   "type": "survey",
+   "reference": "urn:cmr:synthetic:inspection-17",
+   "published": "2022-09-30",
+   "accessed": "2026-12-02",
+   "licence": "Made-up open licence",
+   "covers": "Ponte de São Exemplo, 2022"
+  },
+  {
+   "id": "src-c3",
+   "title": "Municipal Minutes of Vila Amostra",
+   "publisher": "Made-up Town Archive",
+   "type": "archive record",
+   "reference": "urn:cmr:synthetic:minutes-1931",
+   "published": "1931-06-04",
+   "accessed": "2026-12-03",
+   "licence": "Made-up archive terms",
+   "covers": "Vila Amostra, 1928 to 1931"
+  },
+  {
+   "id": "src-d4",
+   "title": "New bridge opens to traffic",
+   "publisher": "Made-up Amostra Gazette",
+   "type": "news report",
+   "reference": "urn:cmr:synthetic:gazette-1934-05",
+   "published": "1934-05-21",
+   "accessed": "2026-12-03",
+   "licence": "Made-up archive terms",
+   "covers": "Vila Amostra, May 1934"
+  },
+  {
+   "id": "src-e5",
+   "title": "Station Facilities List",
+   "publisher": "Made-up Railway Operator",
+   "type": "official record",
+   "reference": "urn:cmr:synthetic:station-list",
+   "published": "2025-11-10",
+   "accessed": "2026-12-04",
+   "licence": "Made-up open licence",
+   "covers": "Stations on the fictional Amostra line, 2025"
+  },
+  {
+   "id": "src-f6",
+   "title": "River Crossings Before the Bridge",
+   "publisher": "Made-up Local History Society",
+   "type": "archive record",
+   "reference": "urn:cmr:synthetic:crossings",
+   "published": "1987-02-15",
+   "accessed": "2026-12-05",
+   "licence": "Made-up archive terms",
+   "covers": "River Inventado and Vila Amostra, 1850 to 1940"
+  },
+  {
+   "id": "src-g7",
+   "title": "Traffic Counts 2025",
+   "publisher": "Made-up Roads Office",
+   "type": "survey",
+   "reference": "urn:cmr:synthetic:counts-2025",
+   "published": "2026-02-18",
+   "accessed": "2026-12-05",
+   "licence": "Made-up open licence",
+   "covers": "Roads in the fictional district of Amostra, 2025"
+  },
+  {
+   "id": "src-i9",
+   "title": "Census Tables of Amostra",
+   "publisher": "Made-up Statistics Office",
+   "type": "official record",
+   "reference": "urn:cmr:synthetic:census-2021",
+   "published": "2022-11-23",
+   "accessed": "2026-12-07",
+   "licence": "Made-up open licence",
+   "covers": "Towns in the fictional district of Amostra, 1900 to 2021"
+  },
+  {
+   "id": "src-j1",
+   "title": "Heritage List of Amostra",
+   "publisher": "Made-up Town Hall",
+   "type": "official record",
+   "reference": "urn:cmr:synthetic:heritage",
+   "published": "2019-04-18",
+   "accessed": "2026-12-07",
+   "licence": "Made-up open licence",
+   "covers": "Listed buildings in the fictional district of Amostra, 2019"
+  },
+  {
+   "id": "src-h8",
+   "title": "Winter Train Plan",
+   "publisher": "Made-up Railway Operator",
+   "type": "official record",
+   "reference": "urn:cmr:synthetic:train-plan-2026",
+   "published": "2026-11-30",
+   "accessed": "2026-12-06",
+   "licence": "Made-up open licence",
+   "covers": "Trains on the fictional Amostra line, winter 2026"
+  }
+ ],
+ "map": {
+  "description": "Drawn map with north at the top. Vila Amostra and its station are in the north. Estrada do Exemplo runs south across the River Inventado to Porto Fictício on the west coast.",
+  "creator": "Claude Code, for this prototype",
+  "licence": "Apache-2.0",
+  "lines": [
+   {
+    "kind": "river",
+    "path": "M360 150 C300 140 260 176 205 180 S120 176 84 190"
+   },
+   {
+    "kind": "rail",
+    "path": "M352 0 C320 30 262 42 214 62 C206 90 250 110 256 140 S220 250 104 292"
+   },
+   {
+    "kind": "road",
+    "path": "M206 62 C196 90 176 120 176 150 L172 208 C168 240 130 250 98 282",
+    "articleId": "estrada-do-exemplo"
+   },
+   {
+    "kind": "ferry",
+    "path": "M160 164 L156 202",
+    "articleId": "barca-do-inventado"
+   }
+  ],
+  "places": [
+   {
+    "articleId": "vila-amostra",
+    "name": "Vila Amostra",
+    "mark": [
+     190,
+     42
+    ],
+    "label": [
+     178,
+     38
+    ],
+    "anchor": "end"
+   },
+   {
+    "articleId": "estacao-de-vila-amostra",
+    "name": "Station",
+    "mark": [
+     214,
+     62
+    ],
+    "label": [
+     228,
+     76
+    ],
+    "anchor": "start"
+   },
+   {
+    "articleId": "estrada-do-exemplo",
+    "name": "EX 101",
+    "mark": [
+     186,
+     112
+    ],
+    "label": [
+     172,
+     118
+    ],
+    "anchor": "end"
+   },
+   {
+    "articleId": "ponte-de-sao-exemplo",
+    "name": "Ponte de São Exemplo",
+    "mark": [
+     174,
+     180
+    ],
+    "label": [
+     190,
+     212
+    ],
+    "anchor": "start"
+   },
+   {
+    "articleId": "barca-do-inventado",
+    "name": "Former ferry",
+    "mark": [
+     158,
+     182
+    ],
+    "label": [
+     144,
+     160
+    ],
+    "anchor": "end"
+   },
+   {
+    "name": "Porto Fictício",
+    "mark": [
+     98,
+     284
+    ],
+    "label": [
+     114,
+     305
+    ],
+    "anchor": "start"
+   }
+  ]
+ },
+ "articles": [
+  {
+   "id": "estrada-do-exemplo",
+   "entityId": "cmr-syn-4k7p",
+   "kind": "road",
+   "title": "Estrada do Exemplo",
+   "aliases": [
+    {
+     "name": "EX 101",
+     "type": "official code"
+    },
+    {
+     "name": "Estrada da Câmara",
+     "type": "former name"
+    }
+   ],
+   "editorialState": "published",
+   "lastReviewed": "2026-12-10",
+   "related": [
+    {
+     "articleId": "ponte-de-sao-exemplo",
+     "relation": "Crosses the river on"
+    },
+    {
+     "articleId": "vila-amostra",
+     "relation": "Starts in"
+    },
+    {
+     "articleId": "estacao-de-vila-amostra",
+     "relation": "Starts at"
+    }
+   ],
+   "revisions": [
+    {
+     "number": 1,
+     "date": "2026-12-06",
+     "author": "Editor A",
+     "reviewer": "Reviewer B",
+     "reason": "First version.",
+     "changed": [
+      {
+       "id": "r1",
+       "section": "lead",
+       "state": "stated",
+       "text": "Estrada do Exemplo is a {value} road from [[vila-amostra|Vila Amostra]] to the harbour of Porto Fictício.",
+       "citations": [
+        {
+         "sourceId": "src-a1",
+         "location": "Entry 101"
+        }
+       ],
+       "fact": {
+        "label": "Length",
+        "value": "12.0 km"
+       }
+      },
+      {
+       "id": "r2",
+       "section": "lead",
+       "state": "stated",
+       "text": "It starts at [[estacao-de-vila-amostra|Vila Amostra station]] and crosses the River Inventado on [[ponte-de-sao-exemplo|Ponte de São Exemplo]].",
+       "citations": [
+        {
+         "sourceId": "src-a1",
+         "location": "Entry 101, route notes"
+        },
+        {
+         "sourceId": "src-e5",
+         "location": "Page 4, road access"
+        }
+       ]
+      },
+      {
+       "id": "k1",
+       "section": "facts",
+       "state": "stated",
+       "text": "{value}",
+       "citations": [
+        {
+         "sourceId": "src-a1",
+         "location": "Entry 101"
+        }
+       ],
+       "fact": {
+        "label": "Runs",
+        "value": "North to south"
+       }
+      },
+      {
+       "id": "k2",
+       "section": "facts",
+       "state": "stated",
+       "text": "{value}",
+       "citations": [
+        {
+         "sourceId": "src-a1",
+         "location": "Entry 101"
+        }
+       ],
+       "fact": {
+        "label": "Managed by",
+        "value": "Roads Office"
+       }
+      },
+      {
+       "id": "k3",
+       "section": "facts",
+       "state": "stated",
+       "text": "{value}",
+       "citations": [
+        {
+         "sourceId": "src-g7",
+         "location": "Table 3, row EX 101"
+        }
+       ],
+       "fact": {
+        "label": "Traffic",
+        "value": "8,400 vehicles a day in 2025"
+       }
+      },
+      {
+       "id": "k4",
+       "section": "facts",
+       "state": "stated",
+       "text": "{value}",
+       "citations": [
+        {
+         "sourceId": "src-a1",
+         "location": "Entry 101, tolls"
+        }
+       ],
+       "fact": {
+        "label": "Toll",
+        "value": "Southbound only, at km 5.6"
+       }
+      },
+      {
+       "id": "r3",
+       "section": "route",
+       "state": "stated",
+       "text": "The first three kilometres have two lanes in each direction, and the rest has one.",
+       "citations": [
+        {
+         "sourceId": "src-a1",
+         "location": "Entry 101, lanes"
+        }
+       ]
+      },
+      {
+       "id": "r6",
+       "section": "route",
+       "state": "stated",
+       "text": "South of the river, the road follows the coast to the harbour.",
+       "citations": [
+        {
+         "sourceId": "src-a1",
+         "location": "Entry 101, route notes"
+        }
+       ]
+      },
+      {
+       "id": "x0",
+       "section": "exits",
+       "state": "stated",
+       "text": "[[estacao-de-vila-amostra|Vila Amostra station]]",
+       "citations": [
+        {
+         "sourceId": "src-a1",
+         "location": "Entry 101, distance table"
+        }
+       ],
+       "stop": {
+        "km": 0,
+        "type": "start",
+        "joins": []
+       }
+      },
+      {
+       "id": "x1",
+       "section": "exits",
+       "state": "stated",
+       "text": "Vila Amostra centre, hospital",
+       "citations": [
+        {
+         "sourceId": "src-a1",
+         "location": "Entry 101, distance table"
+        }
+       ],
+       "stop": {
+        "km": 1.8,
+        "type": "exit",
+        "number": "1",
+        "joins": [
+         "EX 12"
+        ]
+       }
+      },
+      {
+       "id": "x2",
+       "section": "exits",
+       "state": "stated",
+       "text": "Monte Falso",
+       "citations": [
+        {
+         "sourceId": "src-a1",
+         "location": "Entry 101, distance table"
+        }
+       ],
+       "stop": {
+        "km": 4.1,
+        "type": "service area",
+        "joins": []
+       }
+      },
+      {
+       "id": "x3",
+       "section": "exits",
+       "state": "stated",
+       "text": "Southbound only",
+       "citations": [
+        {
+         "sourceId": "src-a1",
+         "location": "Entry 101, distance table"
+        }
+       ],
+       "stop": {
+        "km": 5.6,
+        "type": "toll",
+        "joins": []
+       }
+      },
+      {
+       "id": "x4",
+       "section": "exits",
+       "state": "stated",
+       "text": "[[ponte-de-sao-exemplo|Ponte de São Exemplo]]",
+       "citations": [
+        {
+         "sourceId": "src-a1",
+         "location": "Entry 101, distance table"
+        }
+       ],
+       "stop": {
+        "km": 5.9,
+        "type": "bridge",
+        "joins": []
+       }
+      },
+      {
+       "id": "x5",
+       "section": "exits",
+       "state": "stated",
+       "text": "Quinta Imaginária. The exit was built, but it has never been used.",
+       "citations": [
+        {
+         "sourceId": "src-a1",
+         "location": "Entry 101, distance table"
+        }
+       ],
+       "stop": {
+        "km": 7.3,
+        "type": "never opened",
+        "joins": []
+       }
+      },
+      {
+       "id": "x6",
+       "section": "exits",
+       "state": "stated",
+       "text": "Praia do Modelo",
+       "citations": [
+        {
+         "sourceId": "src-a1",
+         "location": "Entry 101, distance table"
+        }
+       ],
+       "stop": {
+        "km": 9.4,
+        "type": "exit",
+        "number": "2",
+        "joins": [
+         "EX 7"
+        ]
+       }
+      },
+      {
+       "id": "x7",
+       "section": "exits",
+       "state": "stated",
+       "text": "Porto Fictício harbour",
+       "citations": [
+        {
+         "sourceId": "src-a1",
+         "location": "Entry 101, distance table"
+        }
+       ],
+       "stop": {
+        "km": 12.0,
+        "type": "end",
+        "joins": [
+         "EX 1"
+        ]
+       }
+      },
+      {
+       "id": "r4",
+       "section": "restrictions",
+       "state": "stated",
+       "text": "Vehicles over {value} may not cross the bridge.",
+       "citations": [
+        {
+         "sourceId": "src-b2",
+         "location": "Section 6, load limit"
+        }
+       ],
+       "fact": {
+        "label": "Weight limit",
+        "value": "10 tonnes"
+       }
+      },
+      {
+       "id": "r7",
+       "section": "history",
+       "state": "stated",
+       "text": "The Roads Office took over the road and numbered it EX 101.",
+       "citations": [
+        {
+         "sourceId": "src-a1",
+         "location": "Entry 101, history"
+        }
+       ],
+       "when": "1936"
+      },
+      {
+       "id": "r8",
+       "section": "history",
+       "state": "stated",
+       "text": "The northern section was widened to two lanes in each direction.",
+       "citations": [
+        {
+         "sourceId": "src-a1",
+         "location": "Entry 101, history"
+        }
+       ],
+       "when": "1972"
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "date": "2026-12-10",
+     "author": "Editor C",
+     "reviewer": "Reviewer B",
+     "reason": "Added the former name. No source has been found for it yet.",
+     "changed": [
+      {
+       "id": "r5",
+       "section": "history",
+       "state": "stated",
+       "text": "Residents stopped using the name Estrada da Câmara.",
+       "citations": [],
+       "when": "1950s"
+      }
+     ]
+    }
+   ],
+   "picture": {
+    "drawing": "road",
+    "description": "A road with a dashed centre line curves past hills to a harbour with a small lighthouse.",
+    "caption": "The road near the harbour",
+    "creator": "Claude Code, for this prototype",
+    "licence": "Apache-2.0"
+   }
+  },
+  {
+   "id": "ponte-de-sao-exemplo",
+   "entityId": "cmr-syn-9w2d",
+   "kind": "bridge",
+   "title": "Ponte de São Exemplo",
+   "aliases": [
+    {
+     "name": "Ponte Nova",
+     "type": "local name"
+    }
+   ],
+   "editorialState": "disputed",
+   "lastReviewed": "2026-12-14",
+   "related": [
+    {
+     "articleId": "estrada-do-exemplo",
+     "relation": "Carries"
+    },
+    {
+     "articleId": "barca-do-inventado",
+     "relation": "Replaced"
+    }
+   ],
+   "revisions": [
+    {
+     "number": 1,
+     "date": "2026-12-07",
+     "author": "Editor A",
+     "reviewer": "Reviewer B",
+     "reason": "First version.",
+     "changed": [
+      {
+       "id": "b1",
+       "section": "lead",
+       "state": "stated",
+       "text": "Ponte de São Exemplo is a stone road bridge over the River Inventado.",
+       "citations": [
+        {
+         "sourceId": "src-b2",
+         "location": "Section 1"
+        }
+       ]
+      },
+      {
+       "id": "b4",
+       "section": "lead",
+       "state": "stated",
+       "text": "It carries [[estrada-do-exemplo|Estrada do Exemplo]] and replaced a ferry, [[barca-do-inventado|Barca do Inventado]].",
+       "citations": [
+        {
+         "sourceId": "src-b2",
+         "location": "Section 1"
+        },
+        {
+         "sourceId": "src-f6",
+         "location": "Chapter 5, page 61"
+        }
+       ]
+      },
+      {
+       "id": "b2",
+       "section": "structure",
+       "state": "stated",
+       "text": "The bridge is {value} long and has three arches.",
+       "citations": [
+        {
+         "sourceId": "src-b2",
+         "location": "Section 2, measurements"
+        }
+       ],
+       "fact": {
+        "label": "Length",
+        "value": "86 m"
+       }
+      },
+      {
+       "id": "b5",
+       "section": "structure",
+       "state": "stated",
+       "text": "The roadway is {value} wide, with a footpath on the upstream side.",
+       "citations": [
+        {
+         "sourceId": "src-b2",
+         "location": "Section 2, measurements"
+        }
+       ],
+       "fact": {
+        "label": "Width",
+        "value": "7.2 m"
+       }
+      },
+      {
+       "id": "b6",
+       "section": "structure",
+       "state": "stated",
+       "text": "Vehicles may weigh up to {value}.",
+       "citations": [
+        {
+         "sourceId": "src-b2",
+         "location": "Section 6, load limit"
+        }
+       ],
+       "fact": {
+        "label": "Weight limit",
+        "value": "10 tonnes"
+       }
+      },
+      {
+       "id": "b7",
+       "section": "history",
+       "state": "stated",
+       "text": "Construction started on the north bank.",
+       "citations": [
+        {
+         "sourceId": "src-c3",
+         "location": "14 March 1928, item 7"
+        }
+       ],
+       "when": "1928"
+      },
+      {
+       "id": "b3",
+       "section": "history",
+       "state": "stated",
+       "text": "The bridge opened in {value}.",
+       "citations": [
+        {
+         "sourceId": "src-c3",
+         "location": "4 June 1931, item 3"
+        }
+       ],
+       "fact": {
+        "label": "Opened",
+        "value": "1931"
+       },
+       "when": "1931"
+      },
+      {
+       "id": "b8",
+       "section": "history",
+       "state": "stated",
+       "text": "An inspection found the arches sound and set the present weight limit.",
+       "citations": [
+        {
+         "sourceId": "src-b2",
+         "location": "Sections 4 and 6"
+        }
+       ],
+       "when": "2022"
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "date": "2026-12-14",
+     "author": "Editor C",
+     "reviewer": "Reviewer D",
+     "reason": "A newspaper report gives a different opening year, so the claim is now disputed.",
+     "changed": [
+      {
+       "id": "b3",
+       "section": "history",
+       "state": "disputed",
+       "text": "The sources disagree about when the bridge opened.",
+       "citations": [],
+       "fact": {
+        "label": "Opened",
+        "value": "1931 or 1934"
+       },
+       "when": "1931 or 1934",
+       "positions": [
+        {
+         "text": "It opened in 1931.",
+         "citations": [
+          {
+           "sourceId": "src-c3",
+           "location": "4 June 1931, item 3"
+          }
+         ]
+        },
+        {
+         "text": "It opened in May 1934.",
+         "citations": [
+          {
+           "sourceId": "src-d4",
+           "location": "Front page"
+          }
+         ]
+        }
+       ],
+       "unresolvedReason": "The minutes may record the end of construction instead of the opening to traffic. No third source has been found."
+      }
+     ]
+    }
+   ],
+   "picture": {
+    "drawing": "bridge",
+    "description": "A stone bridge with three round arches crosses a wide river.",
+    "caption": "The three arches",
+    "creator": "Claude Code, for this prototype",
+    "licence": "Apache-2.0"
+   }
+  },
+  {
+   "id": "estacao-de-vila-amostra",
+   "entityId": "cmr-syn-2m8x",
+   "kind": "station",
+   "title": "Estação de Vila Amostra",
+   "aliases": [
+    {
+     "name": "VAM",
+     "type": "official code"
+    },
+    {
+     "name": "Estação Velha",
+     "type": "local name"
+    }
+   ],
+   "editorialState": "published",
+   "lastReviewed": "2026-12-16",
+   "related": [
+    {
+     "articleId": "vila-amostra",
+     "relation": "Serves"
+    },
+    {
+     "articleId": "estrada-do-exemplo",
+     "relation": "Start of"
+    }
+   ],
+   "revisions": [
+    {
+     "number": 1,
+     "date": "2026-12-08",
+     "author": "Editor C",
+     "reviewer": "Reviewer B",
+     "reason": "First version.",
+     "changed": [
+      {
+       "id": "s1",
+       "section": "lead",
+       "state": "stated",
+       "text": "Estação de Vila Amostra is a railway station on the {value}.",
+       "citations": [
+        {
+         "sourceId": "src-e5",
+         "location": "Page 4"
+        }
+       ],
+       "fact": {
+        "label": "Line",
+        "value": "Linha da Amostra"
+       }
+      },
+      {
+       "id": "s5",
+       "section": "lead",
+       "state": "stated",
+       "text": "It serves [[vila-amostra|Vila Amostra]] and is the last stop for regional trains.",
+       "citations": [
+        {
+         "sourceId": "src-h8",
+         "location": "Page 2"
+        }
+       ]
+      },
+      {
+       "id": "k1",
+       "section": "facts",
+       "state": "stated",
+       "text": "{value}",
+       "citations": [
+        {
+         "sourceId": "src-e5",
+         "location": "Page 4"
+        }
+       ],
+       "fact": {
+        "label": "Distance",
+        "value": "Km 18.2 of the line"
+       }
+      },
+      {
+       "id": "k2",
+       "section": "facts",
+       "state": "stated",
+       "text": "{value}",
+       "citations": [
+        {
+         "sourceId": "src-e5",
+         "location": "Page 4, tickets"
+        }
+       ],
+       "fact": {
+        "label": "Ticket zone",
+        "value": "Zone 2"
+       }
+      },
+      {
+       "id": "t1",
+       "section": "services",
+       "state": "stated",
+       "text": "Suburban trains",
+       "citations": [
+        {
+         "sourceId": "src-h8",
+         "location": "Page 2, line S1"
+        }
+       ],
+       "service": {
+        "code": "S1",
+        "tone": "green",
+        "previous": {
+         "name": "Ponte Alta",
+         "towards": "Cidade Exemplar"
+        },
+        "next": {
+         "name": "Monte Falso",
+         "towards": "Porto Fictício"
+        }
+       }
+      },
+      {
+       "id": "t2",
+       "section": "services",
+       "state": "stated",
+       "text": "Regional trains",
+       "citations": [
+        {
+         "sourceId": "src-h8",
+         "location": "Page 5, line R3"
+        }
+       ],
+       "service": {
+        "code": "R3",
+        "tone": "red",
+        "previous": {
+         "name": "Campo Inventado",
+         "towards": "Cidade Exemplar"
+        },
+        "next": null
+       }
+      },
+      {
+       "id": "s2",
+       "section": "platforms",
+       "state": "stated",
+       "text": "The station has {value}.",
+       "citations": [
+        {
+         "sourceId": "src-e5",
+         "location": "Page 4, platforms"
+        }
+       ],
+       "fact": {
+        "label": "Platforms",
+        "value": "three platforms"
+       }
+      },
+      {
+       "id": "s3",
+       "section": "platforms",
+       "state": "stated",
+       "text": "Platform 1 can be reached without steps.",
+       "citations": [
+        {
+         "sourceId": "src-e5",
+         "location": "Page 5, accessibility"
+        }
+       ]
+      },
+      {
+       "id": "s6",
+       "section": "connections",
+       "state": "stated",
+       "text": "[[estrada-do-exemplo|Estrada do Exemplo]] starts in the station square.",
+       "citations": [
+        {
+         "sourceId": "src-a1",
+         "location": "Entry 101, route notes"
+        }
+       ]
+      },
+      {
+       "id": "s7",
+       "section": "connections",
+       "state": "stated",
+       "text": "Buses 4, 11 and 27 stop outside the main entrance.",
+       "citations": [
+        {
+         "sourceId": "src-e5",
+         "location": "Page 6, other transport"
+        }
+       ]
+      },
+      {
+       "id": "s8",
+       "section": "history",
+       "state": "stated",
+       "text": "The station opened with a single platform.",
+       "citations": [
+        {
+         "sourceId": "src-f6",
+         "location": "Chapter 3, page 34"
+        }
+       ],
+       "when": "1902"
+      },
+      {
+       "id": "s9",
+       "section": "history",
+       "state": "stated",
+       "text": "The main building was rebuilt after a fire.",
+       "citations": [
+        {
+         "sourceId": "src-f6",
+         "location": "Chapter 3, page 41"
+        }
+       ],
+       "when": "1938"
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "date": "2026-12-12",
+     "author": "Editor A",
+     "reviewer": "Reviewer D",
+     "reason": "Corrected the number of platforms. The list counts a closed platform separately.",
+     "changed": [
+      {
+       "id": "s2",
+       "section": "platforms",
+       "state": "corrected",
+       "text": "The station has {value}.",
+       "citations": [
+        {
+         "sourceId": "src-e5",
+         "location": "Page 4, platforms and footnote 2"
+        }
+       ],
+       "fact": {
+        "label": "Platforms",
+        "value": "two platforms in use and one closed platform"
+       },
+       "correctedIn": 2
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "date": "2026-12-16",
+     "author": "Editor A",
+     "reviewer": "Reviewer D",
+     "reason": "Added the access situation for platform 2.",
+     "changed": [
+      {
+       "id": "s4",
+       "section": "platforms",
+       "state": "stated",
+       "text": "Platform 2 can only be reached by stairs.",
+       "citations": [
+        {
+         "sourceId": "src-e5",
+         "location": "Page 5, accessibility"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "picture": {
+    "drawing": "station",
+    "description": "A green train stands beside a station building with a clock and a platform roof.",
+    "caption": "The station building and platform 1",
+    "creator": "Claude Code, for this prototype",
+    "licence": "Apache-2.0"
+   }
+  },
+  {
+   "id": "vila-amostra",
+   "entityId": "cmr-syn-7r5v",
+   "kind": "town",
+   "title": "Vila Amostra",
+   "aliases": [
+    {
+     "name": "Amostra-a-Velha",
+     "type": "former name"
+    }
+   ],
+   "editorialState": "published",
+   "lastReviewed": "2026-12-18",
+   "related": [
+    {
+     "articleId": "estacao-de-vila-amostra",
+     "relation": "Has the railway station"
+    },
+    {
+     "articleId": "estrada-do-exemplo",
+     "relation": "Start of"
+    },
+    {
+     "articleId": "ponte-de-sao-exemplo",
+     "relation": "Is north of"
+    }
+   ],
+   "revisions": [
+    {
+     "number": 1,
+     "date": "2026-12-11",
+     "author": "Editor A",
+     "reviewer": "Reviewer B",
+     "reason": "First version.",
+     "changed": [
+      {
+       "id": "v1",
+       "section": "lead",
+       "state": "stated",
+       "text": "Vila Amostra is a town in the fictional district of Amostra, on the north side of the River Inventado.",
+       "citations": [
+        {
+         "sourceId": "src-i9",
+         "location": "Table 1, Vila Amostra"
+        }
+       ]
+      },
+      {
+       "id": "v2",
+       "section": "lead",
+       "state": "stated",
+       "text": "It grew around its market and, after 1902, around the [[estacao-de-vila-amostra|railway station]].",
+       "citations": [
+        {
+         "sourceId": "src-f6",
+         "location": "Chapter 3, page 33"
+        }
+       ]
+      },
+      {
+       "id": "k1",
+       "section": "facts",
+       "state": "stated",
+       "text": "{value}",
+       "citations": [
+        {
+         "sourceId": "src-i9",
+         "location": "Table 1, Vila Amostra"
+        }
+       ],
+       "fact": {
+        "label": "District",
+        "value": "Amostra"
+       }
+      },
+      {
+       "id": "k2",
+       "section": "facts",
+       "state": "stated",
+       "text": "{value}",
+       "citations": [
+        {
+         "sourceId": "src-i9",
+         "location": "Table 1, Vila Amostra"
+        }
+       ],
+       "fact": {
+        "label": "Area",
+        "value": "31.4 km²"
+       }
+      },
+      {
+       "id": "k3",
+       "section": "facts",
+       "state": "stated",
+       "text": "{value}",
+       "citations": [
+        {
+         "sourceId": "src-c3",
+         "location": "2 May 1929, item 1"
+        }
+       ],
+       "fact": {
+        "label": "Market day",
+        "value": "Thursday"
+       }
+      },
+      {
+       "id": "v3",
+       "section": "surroundings",
+       "state": "stated",
+       "text": "The town lies between low hills and the coast. Its three parishes are {value}.",
+       "citations": [
+        {
+         "sourceId": "src-i9",
+         "location": "Table 1, parishes"
+        }
+       ],
+       "fact": {
+        "label": "Parishes",
+        "value": "Centro, Ribeira and Monte Falso"
+       }
+      },
+      {
+       "id": "v4",
+       "section": "surroundings",
+       "state": "stated",
+       "text": "The railway station is on the southern edge of the centre.",
+       "citations": [
+        {
+         "sourceId": "src-a1",
+         "location": "Entry 101, route notes"
+        }
+       ]
+      },
+      {
+       "id": "p1",
+       "section": "population",
+       "state": "stated",
+       "text": "{value}",
+       "citations": [
+        {
+         "sourceId": "src-i9",
+         "location": "Table 2, Vila Amostra"
+        }
+       ],
+       "census": {
+        "year": 1900,
+        "residents": 3260
+       }
+      },
+      {
+       "id": "p2",
+       "section": "population",
+       "state": "stated",
+       "text": "{value}",
+       "citations": [
+        {
+         "sourceId": "src-i9",
+         "location": "Table 2, Vila Amostra"
+        }
+       ],
+       "census": {
+        "year": 1940,
+        "residents": 7915
+       }
+      },
+      {
+       "id": "p3",
+       "section": "population",
+       "state": "stated",
+       "text": "{value}",
+       "citations": [
+        {
+         "sourceId": "src-i9",
+         "location": "Table 2, Vila Amostra"
+        }
+       ],
+       "census": {
+        "year": 1981,
+        "residents": 14380
+       }
+      },
+      {
+       "id": "p4",
+       "section": "population",
+       "state": "stated",
+       "text": "{value}",
+       "citations": [
+        {
+         "sourceId": "src-i9",
+         "location": "Table 2, Vila Amostra"
+        }
+       ],
+       "census": {
+        "year": 2001,
+        "residents": 17105
+       }
+      },
+      {
+       "id": "p5",
+       "section": "population",
+       "state": "stated",
+       "text": "{value}",
+       "citations": [
+        {
+         "sourceId": "src-i9",
+         "location": "Table 2, Vila Amostra"
+        }
+       ],
+       "census": {
+        "year": 2011,
+        "residents": 18760
+       }
+      },
+      {
+       "id": "p6",
+       "section": "population",
+       "state": "stated",
+       "text": "{value}",
+       "citations": [
+        {
+         "sourceId": "src-i9",
+         "location": "Table 2, Vila Amostra"
+        }
+       ],
+       "fact": {
+        "label": "Residents in 2021",
+        "value": "18,420"
+       },
+       "census": {
+        "year": 2021,
+        "residents": 18420
+       }
+      },
+      {
+       "id": "v5",
+       "section": "transport",
+       "state": "stated",
+       "text": "Trains stop at [[estacao-de-vila-amostra|Vila Amostra station]].",
+       "citations": [
+        {
+         "sourceId": "src-h8",
+         "location": "Page 2"
+        }
+       ]
+      },
+      {
+       "id": "v6",
+       "section": "transport",
+       "state": "stated",
+       "text": "[[estrada-do-exemplo|Estrada do Exemplo]] leads south to the coast, across [[ponte-de-sao-exemplo|Ponte de São Exemplo]].",
+       "citations": [
+        {
+         "sourceId": "src-a1",
+         "location": "Entry 101, route notes"
+        }
+       ]
+      },
+      {
+       "id": "v7",
+       "section": "sights",
+       "state": "stated",
+       "text": "The clock tower in the main square dates from 1874.",
+       "citations": [
+        {
+         "sourceId": "src-j1",
+         "location": "Item 4"
+        }
+       ]
+      },
+      {
+       "id": "v8",
+       "section": "history",
+       "state": "stated",
+       "text": "The Thursday market is mentioned for the first time.",
+       "citations": [
+        {
+         "sourceId": "src-f6",
+         "location": "Chapter 1, page 9"
+        }
+       ],
+       "when": "1850"
+      },
+      {
+       "id": "v9",
+       "section": "history",
+       "state": "stated",
+       "text": "The railway reached the town.",
+       "citations": [
+        {
+         "sourceId": "src-f6",
+         "location": "Chapter 3, page 34"
+        }
+       ],
+       "when": "1902"
+      },
+      {
+       "id": "v10",
+       "section": "history",
+       "state": "stated",
+       "text": "The council asked for a bridge to replace the ferry.",
+       "citations": [
+        {
+         "sourceId": "src-c3",
+         "location": "10 January 1928, item 2"
+        }
+       ],
+       "when": "1928"
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "date": "2026-12-18",
+     "author": "Editor C",
+     "reviewer": "Reviewer D",
+     "reason": "Added the market hall.",
+     "changed": [
+      {
+       "id": "v11",
+       "section": "sights",
+       "state": "stated",
+       "text": "The iron market hall is a listed building.",
+       "citations": [
+        {
+         "sourceId": "src-j1",
+         "location": "Item 9"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "picture": {
+    "drawing": "town",
+    "description": "Houses with red roofs stand around a tall clock tower, with hills behind them.",
+    "caption": "The clock tower and the old centre",
+    "creator": "Claude Code, for this prototype",
+    "licence": "Apache-2.0"
+   }
+  },
+  {
+   "id": "barca-do-inventado",
+   "entityId": "cmr-syn-6t3h",
+   "kind": "historical",
+   "title": "Barca do Inventado",
+   "aliases": [
+    {
+     "name": "Barca da Água Funda",
+     "type": "local name"
+    }
+   ],
+   "editorialState": "published",
+   "lastReviewed": "2026-12-09",
+   "related": [
+    {
+     "articleId": "ponte-de-sao-exemplo",
+     "relation": "Was replaced by"
+    }
+   ],
+   "revisions": [
+    {
+     "number": 1,
+     "date": "2026-12-09",
+     "author": "Editor C",
+     "reviewer": "Reviewer D",
+     "reason": "First version.",
+     "changed": [
+      {
+       "id": "h1",
+       "section": "lead",
+       "state": "stated",
+       "text": "Barca do Inventado was a ferry that carried people and carts across the River Inventado.",
+       "citations": [
+        {
+         "sourceId": "src-f6",
+         "location": "Chapter 2"
+        }
+       ]
+      },
+      {
+       "id": "h5",
+       "section": "lead",
+       "state": "stated",
+       "text": "It crossed where [[ponte-de-sao-exemplo|Ponte de São Exemplo]] stands today.",
+       "citations": [
+        {
+         "sourceId": "src-f6",
+         "location": "Chapter 5, page 60"
+        }
+       ]
+      },
+      {
+       "id": "k1",
+       "section": "facts",
+       "state": "stated",
+       "text": "{value}",
+       "citations": [
+        {
+         "sourceId": "src-f6",
+         "location": "Chapter 2"
+        }
+       ],
+       "fact": {
+        "label": "Crossed",
+        "value": "River Inventado"
+       }
+      },
+      {
+       "id": "k2",
+       "section": "facts",
+       "state": "stated",
+       "text": "{value}",
+       "citations": [
+        {
+         "sourceId": "src-f6",
+         "location": "Chapter 2, page 20"
+        }
+       ],
+       "fact": {
+        "label": "Used for",
+        "value": "People, carts and animals"
+       }
+      },
+      {
+       "id": "h6",
+       "section": "operation",
+       "state": "stated",
+       "text": "Two men pulled the boat along a rope fixed to both banks.",
+       "citations": [
+        {
+         "sourceId": "src-f6",
+         "location": "Chapter 2, page 19"
+        }
+       ]
+      },
+      {
+       "id": "h7",
+       "section": "operation",
+       "state": "stated",
+       "text": "It could carry {value}.",
+       "citations": [
+        {
+         "sourceId": "src-f6",
+         "location": "Chapter 2, page 20"
+        }
+       ],
+       "fact": {
+        "label": "Capacity",
+        "value": "20 people or two carts"
+       }
+      },
+      {
+       "id": "h4",
+       "section": "remains",
+       "state": "stated",
+       "text": "A stone ramp is still visible on the north bank.",
+       "citations": []
+      },
+      {
+       "id": "h2",
+       "section": "history",
+       "state": "stated",
+       "text": "The ferry is mentioned for the first time.",
+       "citations": [
+        {
+         "sourceId": "src-f6",
+         "location": "Chapter 2, page 18"
+        }
+       ],
+       "when": "1850"
+      },
+      {
+       "id": "h8",
+       "section": "history",
+       "state": "stated",
+       "text": "A flood destroyed the boat, and a larger one replaced it.",
+       "citations": [
+        {
+         "sourceId": "src-f6",
+         "location": "Chapter 4, page 47"
+        }
+       ],
+       "when": "1909"
+      },
+      {
+       "id": "h3",
+       "section": "history",
+       "state": "stated",
+       "text": "The ferry stopped after the bridge opened.",
+       "citations": [
+        {
+         "sourceId": "src-f6",
+         "location": "Chapter 5, page 61"
+        },
+        {
+         "sourceId": "src-d4",
+         "location": "Front page"
+        }
+       ],
+       "when": "1931 or 1934"
+      }
+     ]
+    }
+   ],
+   "picture": {
+    "drawing": "ferry",
+    "description": "Two men pull a flat boat with a cart across a river along a rope.",
+    "caption": "The ferry on its rope",
+    "creator": "Claude Code, for this prototype",
+    "licence": "Apache-2.0"
+   }
+  }
+ ]
+}

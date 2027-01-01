@@ -24,6 +24,7 @@ Open only the canonical files required for the task. Do not load every specifica
 - [27-01 licence options](planning/27-01-licence-options.md). Comparison and approved choice of project licences. [LICENSING.md](../LICENSING.md) states the licences that apply.
 - [27-01 work breakdown and capacity](planning/27-01-work-breakdown-and-capacity.md). Approved January work items, estimates and deferred tasks.
 - [27-01 checkpoint and next stage](planning/27-01-checkpoint-and-next-stage.md). Closing checkpoint, blockers, deferred tasks and the approval to start 27-02.
+- [Wiki reader prototype brief](planning/wiki-prototype-brief.md). Purpose, scope, pass criteria and conditions for the first local prototype.
 
 ## Architecture and data foundations
 - [Platform architecture and API contracts](PLATFORM_ARCHITECTURE_AND_API_CONTRACTS_SPECIFICATION.md)
