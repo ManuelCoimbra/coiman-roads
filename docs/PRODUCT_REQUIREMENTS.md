@@ -59,7 +59,7 @@ Portugal-specific legal rules, operator capabilities, fares, tolls and source di
 - Navigation depends on validated road, pedestrian and public transport topology, operational data and safety review.
 - Spain and other countries require separate source, language, legal and coverage assessments.
 
-See [Project Concept](PROJECT_CONCEPT.md) for the product vision, [Roadmap](ROADMAP.md) for estimated sequencing, [MVP and Release Acceptance Criteria](MVP_AND_RELEASE_ACCEPTANCE_CRITERIA.md) for release gates and the [Detailed Milestone Register](DETAILED_MILESTONE_REGISTER.md) for task-level planning.
+See [Project Concept](PROJECT_CONCEPT.md) for the product vision, [Roadmap](ROADMAP.md) for the planned order, [MVP and Release Acceptance Criteria](MVP_AND_RELEASE_ACCEPTANCE_CRITERIA.md) for release gates and the [Detailed Milestone Register](DETAILED_MILESTONE_REGISTER.md) for task-level planning.
 
 ## Approval boundary
 

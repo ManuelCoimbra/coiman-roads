@@ -50,7 +50,7 @@ Initial statuses:
 - **Hypothetical** — belongs to a proposal or reconstruction, not operational infrastructure.
 
 ## Project status
-This is a public planning repository. It does not announce that the products are implemented or available. Active project work is scheduled to begin on **1 January 2027 at 13:00 WET (Europe/Lisbon)**. Indicative product release windows are maintained in `docs/ROADMAP.md`. Product readiness and release acceptance requirements are maintained in `docs/MVP_AND_RELEASE_ACCEPTANCE_CRITERIA.md`. They are planning estimates, not deadlines or public launch commitments. Plans, features, technical choices and release targets may change after research and review. Each implementation scope, pilot, beta and stable release remains subject to its own acceptance criteria and explicit project-owner approval.
+This is a public planning repository. It does not announce that the products are implemented or available. Active project work began on **1 January 2027 at 13:00 WET (Europe/Lisbon)**. The order and conditions of product releases are maintained in `docs/ROADMAP.md`. Product readiness and release acceptance requirements are maintained in `docs/MVP_AND_RELEASE_ACCEPTANCE_CRITERIA.md`. They are plans, not deadlines or public launch commitments. Plans, features, technical choices and release targets may change after research and review. Each implementation scope, pilot, beta and stable release remains subject to its own acceptance criteria and explicit project-owner approval.
 
 ## Wider CMR ecosystem
 

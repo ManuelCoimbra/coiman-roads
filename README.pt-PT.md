@@ -14,7 +14,7 @@ As quatro áreas partilham as mesmas bases tecnológicas e de dados. **CMR Those
 A cobertura inicialmente prevista inclui Portugal continental, as nove ilhas dos Açores, a Madeira e Porto Santo.
 
 ## Estado do projecto
-O repositório contém conceitos, especificações, inventários de investigação e planeamento provisório. Estes documentos não significam que exista um serviço ou lançamento operacional. As datas do roteiro são estimativas sujeitas a revisão e aprovação.
+O repositório contém conceitos, especificações, inventários de investigação e planeamento provisório. Estes documentos não significam que exista um serviço ou lançamento operacional. O roteiro define a ordem do trabalho, não datas, e está sujeito a revisão e aprovação.
 
 ## Documentação
 Consultar o [índice da documentação](docs/README.md). As instruções para Claude Code estão em [CLAUDE.md](CLAUDE.md). A documentação está organizada por produto, domínio, dados e período de planeamento. Carregar apenas os ficheiros relevantes para cada tarefa.

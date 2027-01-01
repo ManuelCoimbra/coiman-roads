@@ -1,6 +1,6 @@
 # Planning Documentation
 
-- [Strategic roadmap](../ROADMAP.md) defines phases, dependencies and indicative release windows.
+- [Strategic roadmap](../ROADMAP.md) defines phases, dependencies, and the order and conditions of releases.
 - [Detailed milestone register](../DETAILED_MILESTONE_REGISTER.md) indexes the 1,000 detailed entries.
 - [Decision log](decision-log.md) records decisions approved by the project owner.
 - [Risk register](risk-register.md) records owner-reviewed risks for the monthly review.
@@ -15,15 +15,17 @@
 - [27-03 first-quarter tasks](27-03-first-quarter-tasks.md) sets the approved tasks, outputs and gates for 27-06 to 27-15.
 - [Monthly review template](monthly-review-template.md) gives the blank form for each monthly review.
 - [Estimate register](estimate-register.md) keeps baseline estimates to compare with actual time.
+- [27-03 checkpoint and next stage](27-03-checkpoint-and-next-stage.md) records the closing checkpoint, open items and the approval to start 27-04 and 27-05.
 - [Wiki reader prototype brief](wiki-prototype-brief.md) sets the scope and pass criteria approved as DEC-011 and extended by DEC-012.
 
-Load only the period relevant to the task:
-- [2027 Jan–Apr](milestones/2027-Jan-Apr.md)
-- [2027 Apr–Sep](milestones/2027-Apr-Sep.md)
-- [2027 Q3–Q4](milestones/2027-Q3-Q4.md)
-- [2028 Q1–Q2](milestones/2028-Q1-Q2.md)
-- [2028–2029](milestones/2028-2029.md)
-- [2029–2030](milestones/2029-2030.md)
-- [2030 onward](milestones/2030-onwards.md)
+Load only the index that contains the milestone. Years and months in milestone IDs and file names are labels only, not predictions.
 
-The register preserves all 1,000 identifiers and parent relationships. Dates remain estimates and do not authorise implementation or release.
+- [2027 Jan–Apr](milestones/2027-Jan-Apr.md): 27-01 to 27-16
+- [2027 Apr–Sep](milestones/2027-Apr-Sep.md): 27-17 to 27-32
+- [2027 Q3–Q4](milestones/2027-Q3-Q4.md): 28-01 to 28-12
+- [2028 Q1–Q2](milestones/2028-Q1-Q2.md): 28-13 to 28-23
+- [2028–2029](milestones/2028-2029.md): 29-01 to 29-19
+- [2029–2030](milestones/2029-2030.md): 30-01 to 30-17
+- [2030 onward](milestones/2030-onwards.md): 31-01 to 31-09
+
+The register preserves all 1,000 identifiers and parent relationships. The order of milestones does not authorise implementation or release.

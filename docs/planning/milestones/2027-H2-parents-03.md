@@ -1,6 +1,6 @@
 # CMR Detailed Milestones 27-27
 
-This file contains 50 detailed tasks across 5 parent milestones. It is part of the [detailed milestone register](../../DETAILED_MILESTONE_REGISTER.md). The period index owns each parent title, target window and workstream. Common dependencies and approval gates are defined once in the register. Read only the required parent section.
+This file contains 50 detailed tasks across 5 parent milestones. It is part of the [detailed milestone register](../../DETAILED_MILESTONE_REGISTER.md). The period index owns the order, workstream and expected outcome of each parent. Common dependencies and approval gates are defined once in the register. Read only the required parent section.
 
 ## Parent 27-27
 
@@ -73,6 +73,6 @@ This file contains 50 detailed tasks across 5 parent milestones. It is part of t
 | CMR-0305 | **Define decisions.** Prepare the options, evidence and decision criteria required to progress | A decision record documents the selected option or explicitly records that no decision was made. |
 | CMR-0306 | **Break down work.** Split into reviewable tasks with owners, estimates and prerequisites. | A task breakdown has measurable outputs and no hidden cross-team dependency. |
 | CMR-0307 | **Review capacity.** Estimate the available development and review capacity needed | The estimate states assumptions, tool limits, contingency and competing work. |
-| CMR-0308 | **Run a checkpoint.** Compare actual progress on with the target window and record variances. | A dated checkpoint report explains completed, blocked and deferred work. |
+| CMR-0308 | **Run a checkpoint.** Compare actual progress with the planned order and effort estimates, and record variances. | A dated checkpoint report explains completed, blocked and deferred work. |
 | CMR-0309 | **Resolve blockers.** Assign actions for the blockers affecting, or formally defer the dependent scope. | Every blocker has an owner, next action and review date. |
 | CMR-0310 | **Approve the next stage.** Present the evidence and request the specific next-stage decision. | A recorded approval or rejection exists; no approval is inferred from task completion. |

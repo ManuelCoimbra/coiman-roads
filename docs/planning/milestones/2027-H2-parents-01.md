@@ -1,6 +1,6 @@
 # CMR Detailed Milestones 27-17
 
-This file contains 50 detailed tasks across 5 parent milestones. It is part of the [detailed milestone register](../../DETAILED_MILESTONE_REGISTER.md). The period index owns each parent title, target window and workstream. Common dependencies and approval gates are defined once in the register. Read only the required parent section.
+This file contains 50 detailed tasks across 5 parent milestones. It is part of the [detailed milestone register](../../DETAILED_MILESTONE_REGISTER.md). The period index owns the order, workstream and expected outcome of each parent. Common dependencies and approval gates are defined once in the register. Read only the required parent section.
 
 ## Parent 27-17
 

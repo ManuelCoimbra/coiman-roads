@@ -1,10 +1,10 @@
 # Provisional Roadmap
 
-**Planning document only. Active project work is scheduled to begin on 1 January 2027 at 13:00 WET (Europe/Lisbon). The indicative release windows below are estimates, not delivery commitments. Major phase transitions and releases require project-owner approval.**
+**Planning document only. It sets the order and conditions of work and releases, not predicted dates. Major phase transitions and releases require project-owner approval.**
 
 ## Development strategy
 
-CMR Wiki, the shared data foundation and CMR Maps can be developed on their own schedules. CMR Maps will be an independent implementation using MapLibre and CMR-owned geographic data pipelines, not a port of the Flags Revamp renderer. FR completion is not a dependency. Selected FR source datasets and techniques may be reused after provenance, licensing, accuracy and suitability checks.
+CMR Wiki, the shared data foundation and CMR Maps can be developed independently. CMR Maps will be an independent implementation using MapLibre and CMR-owned geographic data pipelines, not a port of the Flags Revamp renderer. FR completion is not a dependency. Selected FR source datasets and techniques may be reused after provenance, licensing, accuracy and suitability checks.
 
 ## Progressive product releases and beta programme
 
@@ -31,50 +31,50 @@ Publish smaller updates between milestones when they are ready and have passed t
 
 Keep release notes and version history for every published beta update. Where products have different readiness levels, publish them independently rather than holding one product back for another.
 
-### Project start and indicative release timeline
+### Project start, release order and conditions
 
-The planned start of active CMR project work is **1 January 2027 at 13:00 WET (Europe/Lisbon)**. This is the planning baseline for the accelerated estimates below. The schedule uses parallel workstreams and shorter review cycles where dependencies permit.
+Active CMR project work began on **1 January 2027 at 13:00 WET (Europe/Lisbon)**.
 
-The accelerated estimates use the demonstrated delivery pace across Coiman IDE, CM Language, Flags Revamp, Vianum, Workstation 2006 and ETS2 Portugal Reconstruction. Recent evidence includes 100 Coiman IDE commits across 11–26 December 2026, 100 CM commits across 20–26 December, 100 Flags Revamp commits across 26–27 December, and 13 Workstation 2006 commits across 5–6 December. These projects show that concentrated, AI-assisted development sessions can produce substantial progress across several days. Commit volume is not a measure of working hours or completed product quality. The user remains responsible for architecture, implementation decisions, review, testing and maintenance. CMR planning therefore assumes a high-intensity but variable solo-led schedule, with work concentrated across available days and constrained by weekly development-tool capacity. It does not assume full-time employment or a fixed number of hours per week. CMR's geographic data acquisition, source licensing, topology validation, legal modelling, regional coverage and navigation safety work remain separate critical paths and cannot be compressed solely on the basis of software-feature velocity.
+This roadmap gives releases an order and conditions, not predicted dates. The next step starts when its conditions are met and the project owner approves it. The owner remains responsible for architecture, implementation decisions, review, testing and maintenance. The pace of software work does not shorten geographic data acquisition, source licensing, topology validation, legal modelling, regional coverage or navigation safety work.
 
-| Product or milestone | Indicative window | Expected scope |
-|---|---|---|
-| First active development cycle | January–February 2027 | Establish the working implementation plan, validate the shared data foundation, confirm the first bounded Wiki scope, and resolve the first implementation decisions. |
-| CMR Wiki internal alpha | February–March 2027 | Core article, source, search and editorial workflows using a small, reviewed dataset. |
-| CMR Wiki limited pilot | April–May 2027 | A controlled Portugal pilot with explicit geographic and content coverage. |
-| First public CMR beta | July–September 2027 | Most likely a Wiki-led release, with clearly stated coverage and limitations. Other products are not prerequisites. |
-| CMR Wiki stable release | Q2–Q3 2028 | Only after editorial governance, source quality, correction workflows, accessibility and operational requirements pass. |
-| CMR Maps internal alpha | Q4 2027–Q1 2028 | Map rendering, core geographic pipelines and a bounded test area, after the separate implementation gate is approved. |
-| CMR Maps regional beta | Q4 2028–Q1 2029 | Validated regional coverage, expanding by area and data domain. |
-| CMR Maps stable release | Q4 2029–Q2 2030 | A dependable map product with published coverage metrics. National completeness is not implied. |
-| CMR Navigation internal alpha | Q1–Q2 2029 | Routing and navigation simulations over validated networks, initially limited to suitable areas and modes. |
-| CMR Navigation closed beta | Q4 2029–Q1 2030 | Controlled real-world testing only after topology, legal restrictions, operational data and safety gates pass. |
-| CMR Navigation public beta | H2 2030 | Wider access only for regions, modes and journeys that meet the stricter acceptance criteria. |
-| Mature integrated Portugal platform | H2 2029–2030 | Progressive integration of Wiki, Maps, Navigation and shared capabilities. Coverage and maturity will vary by product and region. |
+| Release | Comes after | Related milestones | Expected scope |
+|---|---|---|---|
+| First active development cycle | Project start | 27-01 to 27-15 | Establish the working implementation plan, validate the shared data foundation, confirm the first bounded Wiki scope, and resolve the first implementation decisions. |
+| CMR Wiki internal alpha | Explicit approval and completion of the bounded Wiki implementation (27-16), and the accessibility and security reviews (27-17, 27-18) | 27-19, 27-20 | Core article, source, search and editorial workflows using a small, reviewed dataset. |
+| CMR Wiki limited pilot | The Wiki alpha gate is met (27-20), and the pilot plan is explicitly approved | 27-21 to 27-25 | A controlled Portugal pilot with explicit geographic and content coverage. |
+| First public CMR beta | Pilot findings are addressed, and the beta readiness review passes (27-27) | 27-27 to 27-30 | Most likely a Wiki-led release, with clearly stated coverage and limitations. Other products are not prerequisites. |
+| CMR Wiki stable release | The public beta, then editorial governance, source quality, correction workflows, accessibility and operational requirements pass | 28-19 | The Wiki without the beta label, for its stated coverage. |
+| CMR Maps internal alpha | The separate Maps implementation gate (27-32) is approved, and the prototype meets its test criteria | 28-08 to 28-16 | Map rendering, core geographic pipelines and a bounded test area. |
+| CMR Maps regional beta | The Maps internal alpha, a decision that it is ready for a regional pilot (28-20), and all map pilot gates | 29-01 to 29-15 | Validated regional coverage, expanding by area and data domain. |
+| CMR Maps stable release | The regional beta and its quality review (29-15) | 30-01, 30-02 | A dependable map product with published coverage metrics. National completeness is not implied. |
+| CMR Navigation internal alpha | Validated topology, legal data and simulation results justify it (29-16) | 29-04 to 29-16 | Routing and navigation simulations over validated networks, initially limited to suitable areas and modes. |
+| CMR Navigation closed beta | The internal alpha, and topology, legal restrictions, operational data and safety gates pass (30-07, 30-08) | 30-09, 30-10 | Controlled real-world testing. |
+| CMR Navigation public beta | Closed-beta evidence, support capacity, legal review and safety acceptance justify it | 31-05 | Wider access only for regions, modes and journeys that meet the stricter acceptance criteria. |
+| Mature integrated Portugal platform | Wiki and Maps have stable capabilities. Navigation joins only with scope that has passed release acceptance. | 31-01, 31-06 | Progressive integration of Wiki, Maps, Navigation and shared capabilities. Coverage and maturity will vary by product and region. |
 
-These accelerated windows are deliberately independent. Other content-led experiences may progress when their source and editorial requirements are ready; they do not need to wait for Navigation. Set their release timing when their first bounded scopes and acceptance criteria are defined.
+The order applies within each product. Wiki, Maps and Navigation have separate tracks, so the table does not rank one product's releases against another's. Other content-led experiences may progress when their source and editorial requirements are ready; they do not need to wait for Navigation. Set their place in the order when their first bounded scopes and acceptance criteria are defined.
 
-The first useful public CMR release is therefore estimated for **Q3 2027**. A meaningful multi-product Portugal platform is estimated for **H2 2029–2030**. These are planning estimates, not promises. Data licences, external provider access, geographic validation, available development time, platform approval and safety reviews may move any window.
+Data licences, external provider access, geographic validation, available development time, platform approval and safety reviews may change the order. Review it at each monthly planning milestone and whenever scope, dependencies or available development capacity changes. Beta stages and stable releases still require the acceptance criteria and explicit approvals defined in this roadmap and `docs/MVP_AND_RELEASE_ACCEPTANCE_CRITERIA.md`.
 
-Do not turn an estimated window into a release deadline. Reassess the estimates at each monthly planning milestone and whenever scope, dependencies or available development capacity changes. Beta stages and stable releases still require the acceptance criteria and explicit approvals defined in this roadmap and `docs/MVP_AND_RELEASE_ACCEPTANCE_CRITERIA.md`.
+## Detailed delivery plan
 
-## Detailed dated delivery plan
-
-The strategic release forecasts, sequencing, critical path and recurring review controls are owned by this roadmap. The 100 parent milestones are maintained in seven period-specific indexes under [the detailed milestone register](DETAILED_MILESTONE_REGISTER.md). Each period index owns its parent IDs, target windows, workstreams and expected outcomes, and links directly to the relevant task section. The 1,000 detailed tasks retain their original IDs, actions and completion evidence.
+The release order, release conditions, critical path and recurring review controls are owned by this roadmap. The 100 parent milestones are maintained in seven indexes under [the detailed milestone register](DETAILED_MILESTONE_REGISTER.md). Each period index owns its parent IDs, their order, workstreams and expected outcomes, and links directly to the relevant task section. The 1,000 detailed tasks retain their original IDs, actions and completion evidence.
 
 Load only the period index and parent task section relevant to the current work. Do not load all milestone periods or every task group by default.
 
-## Parent milestone schedule
+## Parent milestone order
 
-- [2027 Jan–Apr](planning/milestones/2027-Jan-Apr.md)
-- [2027 Apr–Sep](planning/milestones/2027-Apr-Sep.md)
-- [2027 Q3–Q4](planning/milestones/2027-Q3-Q4.md)
-- [2028 Q1–Q2](planning/milestones/2028-Q1-Q2.md)
-- [2028–2029](planning/milestones/2028-2029.md)
-- [2029–2030](planning/milestones/2029-2030.md)
-- [2030 onward](planning/milestones/2030-onwards.md)
+Years and months in milestone IDs, link names and file names are labels only. They are not predictions.
 
-Parent target windows are estimates inherited by their detailed tasks. They are review points, not guaranteed completion dates. Parent IDs remain stable when target windows change. A milestone means its stated evidence or deliverable is ready for review. It does not authorise implementation, data acquisition, external integration, public testing or release. Work may be moved, split, repeated or dropped through an owner-reviewed roadmap update.
+- [2027 Jan–Apr](planning/milestones/2027-Jan-Apr.md): 27-01 to 27-16
+- [2027 Apr–Sep](planning/milestones/2027-Apr-Sep.md): 27-17 to 27-32
+- [2027 Q3–Q4](planning/milestones/2027-Q3-Q4.md): 28-01 to 28-12
+- [2028 Q1–Q2](planning/milestones/2028-Q1-Q2.md): 28-13 to 28-23
+- [2028–2029](planning/milestones/2028-2029.md): 29-01 to 29-19
+- [2029–2030](planning/milestones/2029-2030.md): 30-01 to 30-17
+- [2030 onward](planning/milestones/2030-onwards.md): 31-01 to 31-09
+
+Detailed tasks inherit the order of their parent milestone. Parent IDs remain stable when the order changes. A milestone means its stated evidence or deliverable is ready for review. It does not authorise implementation, data acquisition, external integration, public testing or release. Work may be moved, split, repeated or dropped through an owner-reviewed roadmap update.
 
 ### Recurring monthly and quarterly control points
 
@@ -82,20 +82,20 @@ These controls apply throughout the roadmap and are not separate feature promise
 
 - **Every month:** review completed work, blocked work, source changes, data freshness, defects, available time, costs, risks and the next month's priorities.
 - **Every month during beta:** prepare a beta milestone report. Publish an update only when a useful, validated increment is ready.
-- **Every quarter:** review scope, dependencies, geographic coverage, product maturity, quality evidence and the forecast release windows.
+- **Every quarter:** review scope, dependencies, geographic coverage, product maturity, quality evidence, and the order and conditions of releases.
 - **At each alpha, pilot, beta and stable transition:** record the exact scope, exclusions, evidence, known limitations, rollback plan and owner approval.
 - **After a serious incident or material source/licence change:** reassess the affected release scope immediately rather than waiting for the next scheduled review.
-- **At each year end:** replace estimates with evidence-based forecasts, preserve missed milestones as historical records and explain any material schedule change.
+- **At each year end:** compare effort estimates with recorded evidence, preserve unfinished milestones as historical records and explain any material change to the order.
 
-### Critical path and schedule dependencies
+### Critical path and dependencies
 
 The main critical path is shared data governance and source rights, followed by a bounded Wiki implementation and validation. Maps has a separate path through licensed geographic sources, spatial data modelling, geometry validation and map rendering. Navigation depends on validated routable topology, legal restrictions, operational data and safety evidence. The three paths can overlap, but a downstream product cannot claim readiness while a required upstream gate remains open.
 
-The accelerated dates assume sustained but variable high-intensity solo development, continued access to development tools within their weekly usage limits, no major licensing dispute, and access to suitable public or authorised data. They do not assume full-time availability or a team of specialists. The forecast must be recalibrated monthly against actual available time, tool capacity, source access and review workload. The quality gates must not be reduced to preserve dates.
+The order assumes solo development with variable available time, continued access to development tools within their usage limits, no major licensing dispute, and access to suitable public or authorised data. It does not assume full-time availability or a team of specialists. Review the order and the effort estimates monthly against actual available time, tool capacity, source access and review workload. The quality gates must not be reduced to move faster.
 
 ## Delivery phases
 
-The release timeline in this roadmap and parent target windows in the period indexes are the schedule authority. The detailed milestone register contains task-level work and completion evidence. These phase labels provide orientation only; they do not create additional release commitments.
+The release order in this roadmap and the milestone order in the period indexes are the planning authority. The detailed milestone register contains task-level work and completion evidence. These phase labels provide orientation only; they do not create additional release commitments.
 
 | Phase | Focus | Main requirement owners |
 |---|---|---|

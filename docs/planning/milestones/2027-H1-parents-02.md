@@ -1,6 +1,6 @@
 # CMR Detailed Milestones 27-06
 
-This file contains 50 detailed tasks across 5 parent milestones. It is part of the [detailed milestone register](../../DETAILED_MILESTONE_REGISTER.md). The period index owns each parent title, target window and workstream. Common dependencies and approval gates are defined once in the register. Read only the required parent section.
+This file contains 50 detailed tasks across 5 parent milestones. It is part of the [detailed milestone register](../../DETAILED_MILESTONE_REGISTER.md). The period index owns the order, workstream and expected outcome of each parent. Common dependencies and approval gates are defined once in the register. Read only the required parent section.
 
 ## Parent 27-06
 
@@ -13,7 +13,7 @@ This file contains 50 detailed tasks across 5 parent milestones. It is part of t
 | CMR-0055 | **Define decisions.** Prepare the options, evidence and decision criteria required to progress | A decision record documents the selected option or explicitly records that no decision was made. |
 | CMR-0056 | **Break down work.** Split into reviewable tasks with owners, estimates and prerequisites. | A task breakdown has measurable outputs and no hidden cross-team dependency. |
 | CMR-0057 | **Review capacity.** Estimate the available development and review capacity needed | The estimate states assumptions, tool limits, contingency and competing work. |
-| CMR-0058 | **Run a checkpoint.** Compare actual progress with the target window and record variances. | A dated checkpoint report explains completed, blocked and deferred work. |
+| CMR-0058 | **Run a checkpoint.** Compare actual progress with the planned order and effort estimates, and record variances. | A dated checkpoint report explains completed, blocked and deferred work. |
 | CMR-0059 | **Resolve blockers.** Assign actions for blockers affecting the work, or formally defer the dependent scope. | Every blocker has an owner, next action and review date. |
 | CMR-0060 | **Approve the next stage.** Present the evidence and request the specific next-stage decision. | A recorded approval or rejection exists; no approval is inferred from task completion. |
 
@@ -21,16 +21,16 @@ This file contains 50 detailed tasks across 5 parent milestones. It is part of t
 
 | ID | Task | Completion evidence |
 |---|---|---|
-| CMR-0061 | **Define release boundary.** Specify the exact features, regions, platforms, user groups and exclusions | A release-scope statement is versioned and reviewable. |
-| CMR-0062 | **Set acceptance criteria.** Define measurable functional, quality, privacy, security and operational criteria | Every criterion has a test or evidence source and pass threshold. |
-| CMR-0063 | **Prepare test data.** Prepare synthetic or explicitly authorised data, avoiding unapproved personal or medical data. | Test-data provenance and permitted use are recorded. |
-| CMR-0064 | **Complete functional checks.** Run the agreed functional test suite | Results identify software version, environment, passed tests and failures. |
-| CMR-0065 | **Complete non-functional checks.** Run performance, accessibility, security, reliability and recovery checks | Reports include thresholds, measured results and unresolved exceptions. |
-| CMR-0066 | **Review user-facing limitations.** Write the known limitations, coverage gaps, freshness and unsupported scenarios | Limitations are visible, specific and consistent with actual test evidence. |
-| CMR-0067 | **Prepare operations.** Check monitoring, backups, restore, support ownership, incident handling and rollback | An operational readiness checklist is complete with named owners. |
-| CMR-0068 | **Conduct release review.** Present test results, risk status and unresolved defects | A recorded release review gives a go, defer or reject recommendation. |
-| CMR-0069 | **Obtain explicit approval.** Request owner approval for the specific release and its exact scope. | Approval is explicit, dated and tied to the reviewed build and scope. |
-| CMR-0070 | **Publish and monitor.** If approved, publish, monitor agreed indicators and retain a rollback path. | Release record includes version, notes, coverage, monitoring and rollback status. |
+| CMR-0061 | **Set the slice boundary.** List the entities, fields and exclusions. | A versioned list of what is in and out. |
+| CMR-0062 | **Define entities and identifiers.** Include names, aliases and codes. | Each entity type has an identifier rule and an example. |
+| CMR-0063 | **Define relationships.** Include ordered lists, such as exits. | Each relationship has a direction, a rule and an example. |
+| CMR-0064 | **Define references.** Keep the place in a source with each citation. | One source supports two claims in different places. |
+| CMR-0065 | **Define revisions.** Compare storing changes with storing full versions. | Options and a recommendation for 27-10. |
+| CMR-0066 | **Define claim and correction states.** Use the status words from 27-04. | Every state has a meaning and allowed changes. |
+| CMR-0067 | **Define dates and validity.** Separate event, source and review dates. | Examples with a known, an unknown and an ended date. |
+| CMR-0068 | **Prepare made-up examples.** Cover normal and difficult cases. | Examples are labelled as made up and cover every rule. |
+| CMR-0069 | **Check the slice.** Compare it with the 27-04 gaps, the prototype findings and assumption A11. | Each gap and finding is covered, or left open with a reason. |
+| CMR-0070 | **Approve the slice.** Ask for the specific decision. | A recorded approval or rejection. |
 
 ## Parent 27-08
 
@@ -73,6 +73,6 @@ This file contains 50 detailed tasks across 5 parent milestones. It is part of t
 | CMR-0095 | **Define decisions.** Prepare the options, evidence and decision criteria required to progress | A decision record documents the selected option or explicitly records that no decision was made. |
 | CMR-0096 | **Break down work.** Split into reviewable tasks with owners, estimates and prerequisites. | A task breakdown has measurable outputs and no hidden cross-team dependency. |
 | CMR-0097 | **Review capacity.** Estimate the available development and review capacity needed | The estimate states assumptions, tool limits, contingency and competing work. |
-| CMR-0098 | **Run a checkpoint.** Compare actual progress with the target window and record variances. | A dated checkpoint report explains completed, blocked and deferred work. |
+| CMR-0098 | **Run a checkpoint.** Compare actual progress with the planned order and effort estimates, and record variances. | A dated checkpoint report explains completed, blocked and deferred work. |
 | CMR-0099 | **Resolve blockers.** Assign actions for blockers affecting the work, or formally defer the dependent scope. | Every blocker has an owner, next action and review date. |
 | CMR-0100 | **Approve the next stage.** Present the evidence and request the specific next-stage decision. | A recorded approval or rejection exists; no approval is inferred from task completion. |

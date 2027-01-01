@@ -14,7 +14,7 @@ Shared platform foundations support all four areas. **CMR Those Old Times** is a
 The initial planned coverage is mainland Portugal, the nine islands of the Azores, Madeira and Porto Santo.
 
 ## Project status
-The repository contains concept documents, specifications, research inventories and provisional planning. No production service or release should be inferred from these documents. Roadmap dates are estimates and remain subject to review and approval.
+The repository contains concept documents, specifications, research inventories and provisional planning. No production service or release should be inferred from these documents. The roadmap sets an order of work, not dates, and remains subject to review and approval.
 
 ## Documentation
 For Claude Code, start with [CLAUDE.md](CLAUDE.md), then follow the task-specific reading path in [Claude Task Guides](docs/development/task-guides/README.md). For general repository browsing, use the [documentation index](docs/README.md). Load only files relevant to the task.

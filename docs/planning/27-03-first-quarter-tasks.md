@@ -2,11 +2,13 @@
 
 **Status:** Approved by the project owner on 1 January 2027, with all five recommendations. See DEC-016 in the [decision log](decision-log.md).
 
+**Updated:** predicted months are removed and W17 has a place in the order. See DEC-017.
+
 **Tasks:** CMR-0021 to CMR-0026 in the [27-03 task list](milestones/2027-H1-parents-01.md#parent-27-03). This is work item W8 in the [work breakdown](27-01-work-breakdown-and-capacity.md).
 
 **Prepared:** 1 January 2027 by Claude Code, from repository documents.
 
-This document gives every milestone from 27-06 to 27-15 its tasks, outputs and approval gates. The corrected lists and deferrals are approved. The milestone files still show the old lists until a separate roadmap update, which the owner reviews. The roadmap and the specifications have not been changed.
+This document gives every milestone from 27-06 to 27-15 its tasks, outputs and approval gates. The corrected lists and deferrals are approved. The milestone files now use these lists (DEC-017). The specifications have not been changed.
 
 ## 1. What differs from the earlier records
 
@@ -15,7 +17,7 @@ DEC-009 in the [decision log](decision-log.md) allows a short record. The [27-01
 | Task | Difference |
 |---|---|
 | CMR-0021 Scope | In scope: W8, W9 and W10, as documentation only (DEC-015). Out of scope: changing milestone files, the roadmap, specifications or target windows. |
-| CMR-0022 Assumptions | A12, new: four hours a week also applies in February and March. Unverified, because the owner stated it only for January. |
+| CMR-0022 Assumptions | A12, new: four hours a week also applies after January. Unverified, because the owner stated it only for January. |
 | CMR-0023 Dependencies | Section 2 shows the order. New: three implementation gates for 27-16 have no suitable task before it starts (section 6). |
 | CMR-0024 Risks | One new risk, P13, in section 6. It is now RISK-013 in the [risk register](risk-register.md). |
 | CMR-0025 Decisions | Section 9 |
@@ -27,18 +29,18 @@ The order follows DEC-006. Every output needs the owner's review. "Match" compar
 
 | Milestone | Match | Tasks to do | Output | Needs first | Approval gate |
 |---|---|---|---|---|---|
-| **27-06** Technology review, January to February | Partial. General governance tasks. | CMR-0051 to CMR-0060, in the short form from DEC-009 | A list of technology decisions that need a prototype or a decision record, and a checkpoint | W6, W11 | Review only. No prototype or technology change. |
-| **27-07** Data slice, February | **No.** The list describes a release. | List in section 3 | A small data slice for the pilot, with made-up examples | 27-04, and the DEC-013 task in section 7 | Owner approves the slice. The data documents stay proposals (PB5). |
-| **27-08** Article families, February | Partial. Some tasks need an application. | CMR-0071 to CMR-0075 and CMR-0080 | Article families, links between articles, source display and review steps | 27-07, PB1 to PB3 applied | Owner approves the editorial rules. No implementation. |
-| **27-09** Automated checks, February | Partial. Some tasks need something to run. | CMR-0081 to CMR-0084, CMR-0087 and CMR-0090 | A list of minimum checks with pass rules, and made-up good and bad examples | 27-04, 27-07 | Specifying checks needs review only. Running new check code needs the prototype conditions. |
-| **27-10** Architecture decisions, February | Partial. General governance tasks. | CMR-0091 to CMR-0100, in short form (DEC-016) | Decision records with alternatives, open risks and validation tasks | 27-06 | Owner approves each record. This does not authorise implementation. |
-| **27-11** Pilot scope, March | Partial. Some tasks build or test. | CMR-0101 to CMR-0104 and CMR-0110 | A list of pilot articles, with limits, sources and review effort | 27-05, 27-07, 27-08, and PB7 decided | Owner approves the scope. Real data and publication need separate approval. |
-| **27-13** Wiki prototype, March | **No.** The list describes route calculation. | List in section 3 | A local prototype and its recorded results | 27-06, 27-11, and the conditions in section 5 | All eight prototype conditions |
-| **27-14** Search, March | **Mostly no.** The list describes articles. Search appears in one task only. | List in section 3 | A local search test with recorded results | 27-07, 27-11, and the conditions in section 5 | All eight prototype conditions |
-| **27-15** Import prototype, March | Yes | CMR-0141 to CMR-0150. Four of them also serve deferred tasks (section 4). | A repeatable import of one source, with its origin and changes recorded | 27-05, 27-07, 27-09, 27-11 and BL1 | Prototype conditions, confirmed rights, and separate approval for any real data |
-| **27-12** Quarter review, March, done last | **No.** The list describes map work. | List in section 3 | A quarter review and new estimates | All the others | Moved windows need an owner-reviewed roadmap update |
+| **27-06** Technology review | Partial. General governance tasks. | CMR-0051 to CMR-0060, in the short form from DEC-009 | A list of technology decisions that need a prototype or a decision record, and a checkpoint | W6, W11 | Review only. No prototype or technology change. |
+| **27-07** Data slice | **No.** The list describes a release. | List in section 3 | A small data slice for the pilot, with made-up examples | 27-04, and the DEC-013 task in section 7 | Owner approves the slice. The data documents stay proposals (PB5). |
+| **27-08** Article families | Partial. Some tasks need an application. | CMR-0071 to CMR-0075 and CMR-0080 | Article families, links between articles, source display and review steps | 27-07, PB1 to PB3 applied | Owner approves the editorial rules. No implementation. |
+| **27-09** Automated checks | Partial. Some tasks need something to run. | CMR-0081 to CMR-0084, CMR-0087 and CMR-0090 | A list of minimum checks with pass rules, and made-up good and bad examples | 27-04, 27-07 | Specifying checks needs review only. Running new check code needs the prototype conditions. |
+| **27-10** Architecture decisions | Partial. General governance tasks. | CMR-0091 to CMR-0100, in short form (DEC-016) | Decision records with alternatives, open risks and validation tasks | 27-06 | Owner approves each record. This does not authorise implementation. |
+| **27-11** Pilot scope | Partial. Some tasks build or test. | CMR-0101 to CMR-0104 and CMR-0110 | A list of pilot articles, with limits, sources and review effort | 27-05, 27-07, 27-08, and PB7 decided | Owner approves the scope. Real data and publication need separate approval. |
+| **27-13** Wiki prototype | **No.** The list describes route calculation. | List in section 3 | A local prototype and its recorded results | 27-06, 27-11, and the conditions in section 5 | All eight prototype conditions |
+| **27-14** Search | **Mostly no.** The list describes articles. Search appears in one task only. | List in section 3 | A local search test with recorded results | 27-07, 27-11, and the conditions in section 5 | All eight prototype conditions |
+| **27-15** Import prototype | Yes | CMR-0141 to CMR-0150. Four of them also serve deferred tasks (section 4). | A repeatable import of one source, with its origin and changes recorded | 27-05, 27-07, 27-09, 27-11 and BL1 | Prototype conditions, confirmed rights, and separate approval for any real data |
+| **27-12** Quarter review, done last | **No.** The list describes map work. | List in section 3 | A quarter review and new estimates | All the others | A changed order needs an owner-reviewed roadmap update |
 
-If no source has confirmed rights by 26 February 2027, RISK-001 is triggered. The choice is then to run 27-15 with made-up data or to move it.
+If no source has confirmed rights before 27-15 starts or by 26 February 2027, whichever comes first, RISK-001 is triggered. The choice is then to run 27-15 with made-up data or to move it.
 
 Milestone [27-17](milestones/2027-Apr-Sep.md) has the same problem: it is an accessibility test with a route calculation list. Later lists were not checked in full. Each quarter's planning should check its own lists.
 
@@ -74,7 +76,7 @@ The owner approved these lists in DEC-016. Each task keeps its ID and milestone.
 | CMR-0117 | **Re-estimate the Wiki alpha.** | A new estimate with its basis |
 | CMR-0118 | **Re-estimate Maps research.** This does not start Maps work. | A new estimate with its basis |
 | CMR-0119 | **Re-estimate shared-foundation work.** | A new estimate with its basis |
-| CMR-0120 | **Decide the next quarter.** Present any change to target windows. | A recorded decision, and an approved roadmap update if windows move |
+| CMR-0120 | **Decide the next quarter.** Present any change to the order. | A recorded decision, and an approved roadmap update if the order changes |
 
 ### 27-13: Wiki reader prototype
 
@@ -152,7 +154,7 @@ Three more points must be settled before code is written:
 
 - Confirm the code licence again before the first product code (note on DEC-008).
 - Decide whether to extend the first prototype or start again. Reusing it triggers RISK-011, and its packages must be scanned for known vulnerabilities first.
-- Decide PB7 by 26 February 2027. It settles whether an article may show a map of a real place.
+- Decide PB7 before 27-11 starts or by 26 February 2027, whichever comes first. It settles whether an article may show a map of a real place.
 
 ## 6. Missing gates for 27-16 (BL3)
 
@@ -163,8 +165,8 @@ The ten gates come from the [supervised workflow](../SUPERVISED_DEVELOPMENT_WORK
 | 1. Requirements, user flows, exclusions and criteria | Partial. The [Wiki specification](../WIKI_EDITORIAL_AND_CONTENT_GOVERNANCE_SPECIFICATION.md) has approved requirements, but no bounded scope. | 27-08, 27-11 |
 | 2. Architecture, interfaces and data models | Partial. The technology baseline is approved for planning only. | 27-06, 27-07, 27-10 |
 | 3. Source origin, licence and lawful use | Missing. No source has confirmed rights. | 27-05, 27-11, 27-15 |
-| 4. Security and privacy assessment | Missing | CMR-0087 starts it. The full review, 27-18, is planned for April. |
-| 5. Accessibility, usability and failure behaviour | Missing | 27-13 and 27-14 start it. The full test, 27-17, is planned for April. |
+| 4. Security and privacy assessment | Missing | CMR-0087 starts it. The full review, 27-18, comes after 27-16. |
+| 5. Accessibility, usability and failure behaviour | Missing | 27-13 and 27-14 start it. The full test, 27-17, comes after 27-16. |
 | 6. Test strategy | Missing | 27-09 for data checks. The rest has no task. |
 | 7. Resource, storage and cost estimates | Missing | **No suitable task** |
 | 8. Error handling, backup, migration and rollback | Missing | **No suitable task.** CMR-0067 covers operations, but for a release. Section 3 replaces it. |
@@ -175,13 +177,13 @@ The ten gates come from the [supervised workflow](../SUPERVISED_DEVELOPMENT_WORK
 
 **Risk P13, approved as RISK-013:** implementation in 27-16 starts before its gates are met, or waits because nobody planned the missing ones. Likelihood medium, impact high. Detection: the gate list has an empty row. Mitigation: check the gates in 27-12. Owner: CMR project owner. Trigger: a gate has no evidence or next action when 27-12 ends. These ratings are judgements.
 
-**Dates to settle:** the [roadmap](../ROADMAP.md) expects the Wiki internal alpha in February to March 2027. The [period index](milestones/2027-Apr-Sep.md) places the alpha review in April and the alpha gate in May, and 27-16 is in April. The monthly review on 29 January should note this. Changing either window needs an owner-reviewed roadmap update.
+**Order settled in DEC-017:** the [roadmap](../ROADMAP.md) and the [milestone index](milestones/2027-Apr-Sep.md) gave different months for the Wiki internal alpha. The months are removed, so there is one order: 27-16, 27-17 and 27-18, then the alpha in 27-19 and 27-20.
 
 ## 7. Applying DEC-013 to the specifications
 
 This is the task added in the [27-02 checkpoint](27-02-checkpoint-and-next-stage.md). Its label is **W17**. No specification has been changed.
 
-- **When:** 1 to 5 February 2027, before 27-07. By then the 27-04 gap list should be ready, and the 29 January review can decide PB10. It must end before 27-08.
+- **Place in the order:** after 27-05 and before 27-06 is finished. It needs the status words from 27-04, and 27-06 uses the groups in PB6. It must end before 27-07. Placing it after 27-05 does not delay the source rights work. PB10 should be answered before it starts. DEC-017 replaced the dates in DEC-016.
 - **Estimate:** 30–50 minutes for Claude Code and 30–60 minutes for the owner, before contingency. The basis is W6, which covered the same documents, plus time for edits. The work has not been tried, so this is a rough estimate.
 - **If PB10 is accepted:** add 15–25 minutes for Claude Code and 10–20 minutes for the owner. This is a guess.
 - **Output:** one pull request that states the six boundaries and adds no requirement. The owner reviews each change.
@@ -223,10 +225,10 @@ The owner accepted every recommendation on 1 January 2027 (DEC-016).
 
 | ID | Question | Accepted answer |
 |---|---|---|
-| Q1 | Replace the task text for 27-07, 27-12, 27-13 and 27-14 with the lists in section 3? | Yes, through one owner-reviewed roadmap update. IDs and windows stay. |
+| Q1 | Replace the task text for 27-07, 27-12, 27-13 and 27-14 with the lists in section 3? | Yes, through one owner-reviewed roadmap update. IDs stay. |
 | Q2 | Defer the 13 tasks in section 4? | Yes. Their work has no approval yet or has nothing to test. |
 | Q3 | Use the short governance form for 27-10 too? | Yes. DEC-009 covers only 27-02, 27-03 and 27-06. |
-| Q4 | Accept W17 for 1 to 5 February, with its estimate? | Yes |
+| Q4 | Accept W17 for 1 to 5 February, with its estimate? | Yes. DEC-017 later replaced the dates with a place in the order (section 7). |
 | Q5 | Add P13 to the risk register? | Yes |
 
 None of these answers approves a prototype, implementation, real data, provider contact, deployment or release.

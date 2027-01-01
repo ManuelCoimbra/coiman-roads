@@ -1,6 +1,6 @@
 # MVP and Release Acceptance Criteria
 
-**Status: Approved planning requirements.** Release dates, sequencing and cadence are maintained exclusively in [the strategic roadmap](ROADMAP.md). They are estimates, not commitments, and do not authorise a release.
+**Status: Approved planning requirements.** Release order, conditions and cadence are maintained exclusively in [the strategic roadmap](ROADMAP.md). They are plans, not commitments, and do not authorise a release.
 
 ## 1. Purpose
 
@@ -96,9 +96,9 @@ Navigation beta access must be limited to routes, modes and areas that pass the 
 
 The monthly beta planning rhythm, between-milestone updates and urgent-fix handling are defined exclusively in [the strategic roadmap](ROADMAP.md). This document owns release acceptance evidence, not release scheduling.
 
-## 9. Release timing
+## 9. Release order
 
-Use [the strategic roadmap](ROADMAP.md) as the sole source of release windows, target dates, sequencing and schedule estimates. Do not copy those dates into acceptance documents or infer a release commitment from a target window. Reassess timing through the roadmap's review process. All releases remain subject to the product-specific evidence in this document and explicit project-owner approval.
+Use [the strategic roadmap](ROADMAP.md) as the sole source of the order and conditions of releases. Releases have no predicted dates. Do not infer a release commitment from the order. Reassess the order through the roadmap's review process. All releases remain subject to the product-specific evidence in this document and explicit project-owner approval.
 
 ## 10. Release candidate and public launch
 
