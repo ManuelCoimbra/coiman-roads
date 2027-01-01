@@ -82,3 +82,15 @@ Note on DEC-002: on 1 January 2027, `main` had no required checks configured in 
 | March | 27-11, 27-13, 27-14, 27-15, then 27-12 |
 
 Note on DEC-006: this order authorises no prototype, implementation or data use. The March prototypes must meet their own gates, and 27-15 also needs separate approval for its data source.
+
+### DEC-007: First-quarter assumptions, dependencies and risks
+
+- **ID:** DEC-007
+- **Date:** 2027-01-01
+- **Decision:** Approve the 27-01 assumptions, dependency map and ten risks as written. Record the risks as RISK-001 to RISK-010. Hold the first monthly review on 29 January 2027. Prepare the missing project licence as a decision under CMR-0005.
+- **Reason:** Tasks CMR-0002 to CMR-0004 require an owner and a review date or trigger for each item, and the roadmap sets no date for the first monthly review.
+- **Approver:** CMR project owner
+- **Evidence:** [27-01 assumptions, dependencies and risks](27-01-assumptions-dependencies-risks.md) and the [risk register](risk-register.md)
+- **Status:** Approved
+
+Note on DEC-007: approving a risk does not approve its mitigation. No licence, branch protection or data use is approved here.

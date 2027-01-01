@@ -87,4 +87,4 @@ CMR-0001 requires a reviewed scope note that lists inclusions, exclusions and ap
 | Approval authority | Section 2, and the approver stated in sections 3 to 5 | Approved |
 | Owner review | This row | Completed on 1 January 2027 |
 
-Tasks CMR-0002 to CMR-0010 are not covered by this note and have not started. Approval of this note does not approve decisions S1 to S5.
+Tasks CMR-0002 to CMR-0010 are not covered by this note and had not started when it was approved. Approval of this note does not approve decisions S1 to S5.

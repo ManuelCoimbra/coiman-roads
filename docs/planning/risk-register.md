@@ -1,6 +1,6 @@
 # CMR Risk Register
 
-**Status:** Empty. No risk has been recorded yet.
+**Status:** Ten open risks, approved by the project owner on 1 January 2027. The first monthly review is on 29 January 2027.
 
 This register records project risks that the CMR project owner has reviewed. Its location, fields and review rhythm were approved as DEC-004 in the [decision log](decision-log.md).
 
@@ -31,5 +31,15 @@ This register records project risks that the CMR project owner has reviewed. Its
 
 | ID | Risk | Likelihood | Impact | Detection | Mitigation | Owner | Trigger | Review date | Status |
 |---|---|---|---|---|---|---|---|---|---|
+| RISK-001 | No source has confirmed rights in time, or a licence is misread. The import prototype stalls, or material is used without permission. | High | High | The registers still show unknown licences when 27-05 ends. | Start rights checks with the strongest candidates in January. Use synthetic data until one source is authorised. | CMR project owner | No candidate has confirmed rights by 26 February 2027, or a publisher changes its terms. | 2027-01-29 | Open |
+| RISK-002 | Owner review becomes the bottleneck, because one person approves everything. | High | Medium | Drafts wait for review at the monthly review. | Keep drafts short, group small approvals and lower the scope before quality. | CMR project owner | A draft needed by the next milestone waits for more than seven days. | 2027-01-29 | Open |
+| RISK-003 | Governance work uses up the quarter and the Wiki pilot is not ready. | Medium | High | The monthly review shows only planning documents. | Combine evidence for related tasks. Limit each task to the evidence it requires. | CMR project owner | 27-04 has not started by 29 January 2027. | 2027-01-29 | Open |
+| RISK-004 | A wrong or unread change reaches `main`. The branch is unprotected, and Claude Code may merge without a separate request each time. | Medium | Medium | A later check fails, or the owner finds unexpected content. | Apply every DEC-002 condition. Consider a required check on `main`. Revert the faulty merge. | CMR project owner | Any merge with a failed or missing check, or content the owner did not approve. | 2027-01-29 | Open |
+| RISK-005 | AI-drafted text is accepted as fact, or a document is read as an approval. | Medium | High | Owner review finds a claim without evidence. The documentation audit cannot detect this. | Link claims to evidence, label uncertainty and keep approvals in the decision log. | CMR project owner | Any unsupported claim found on `main`. | 2027-01-29 | Open |
+| RISK-006 | Someone reuses or contributes content on a wrong understanding. The repository description says open source, but no licence is published. | Medium | Medium | An outside issue, pull request, fork or reuse question appears. | The owner decides on a licence, or corrects the description. | CMR project owner | The first outside contribution or reuse request. | 2027-01-29 | Open |
+| RISK-007 | Personal or sensitive information is published in this public repository. | Medium | High | A scan before each push, or a report after publication. | Scan files and commit details before each push. Review the account privacy settings. | CMR project owner | Any such information found in a commit, file or pull request. | 2027-01-29 | Open |
+| RISK-008 | A prototype starts before its conditions are met. | Low | High | The pull request has no link to completed prototype conditions. | Record the completed conditions before any code is written. | CMR project owner | A request for prototype code before 27-11 is approved. | 2027-01-29 | Open |
+| RISK-009 | Claude Code becomes unavailable, or its limits are reached. | Medium | Low | A session stops or refuses work. | Keep tasks small and records in the repository, so that work can continue without it. | CMR project owner | Work stops for more than three days. | 2027-01-29 | Open |
+| RISK-010 | The laptop fails and unpublished work is lost. | Low | Medium | The laptop or its disk reports errors. | Publish approved work promptly. GitHub holds the only known second copy. | CMR project owner | Approved work stays unpublished for more than seven days. | 2027-01-29 | Open |
 
-An empty table means that no risk has been reviewed and recorded. It does not mean that the project has no risks.
+Likelihood and impact are judgements, not measurements. RISK-001 to RISK-010 come from proposals P1 to P10 in the [27-01 assumptions, dependencies and risks](27-01-assumptions-dependencies-risks.md). The table shows only risks that the owner has reviewed, so others may exist.
