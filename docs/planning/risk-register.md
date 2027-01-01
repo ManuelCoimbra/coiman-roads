@@ -1,6 +1,6 @@
 # CMR Risk Register
 
-**Status:** Twelve open risks, approved by the project owner on 1 January 2027. The first monthly review is on 29 January 2027.
+**Status:** Thirteen open risks, approved by the project owner on 1 January 2027. The first monthly review is on 29 January 2027.
 
 This register records project risks that the CMR project owner has reviewed. Its location, fields and review rhythm were approved as DEC-004 in the [decision log](decision-log.md).
 
@@ -43,5 +43,6 @@ This register records project risks that the CMR project owner has reviewed. Its
 | RISK-010 | The laptop fails and unpublished work is lost. | Low | Medium | The laptop or its disk reports errors. | Publish approved work promptly. GitHub holds the only known second copy. | CMR project owner | Approved work stays unpublished for more than seven days. | 2027-01-29 | Open |
 | RISK-011 | The prototype is treated as the start of the Wiki, or its made-up content as fact. Untested choices then become permanent. | Medium | Medium | A plan or change builds on the prototype folder without a decision. | Keep the experimental label. Take its findings through 27-04, 27-07 and 27-08. Scan its packages for known vulnerabilities before any further use. | CMR project owner | A request to extend the prototype or reuse its code | 2027-01-29 | Open |
 | RISK-012 | A boundary decision stays open, and later work assumes a different owner for the same content. The work is then done twice. | Medium | Medium | Two documents describe the same content differently. | Decide each boundary before the milestone that needs it. | CMR project owner | A milestone starts while a decision it needs is still open | 2027-01-29 | Open |
+| RISK-013 | Wiki implementation in 27-16 starts before its gates are met, or waits because nobody planned the missing ones. | Medium | High | The gate list has an empty row. | Check all ten gates in 27-12. | CMR project owner | A gate has no evidence or next action when 27-12 ends. | 2027-01-29 | Open |
 
-Likelihood and impact are judgements, not measurements. RISK-001 to RISK-010 come from proposals P1 to P10 in the [27-01 assumptions, dependencies and risks](27-01-assumptions-dependencies-risks.md). RISK-011 and RISK-012 come from proposals P11 and P12 in the [27-02 differences from 27-01](27-02-differences-from-27-01.md). The table shows only risks that the owner has reviewed, so others may exist.
+Likelihood and impact are judgements, not measurements. RISK-001 to RISK-010 come from proposals P1 to P10 in the [27-01 assumptions, dependencies and risks](27-01-assumptions-dependencies-risks.md). RISK-011 and RISK-012 come from proposals P11 and P12 in the [27-02 differences from 27-01](27-02-differences-from-27-01.md). RISK-013 comes from proposal P13 in the [27-03 first-quarter tasks](27-03-first-quarter-tasks.md). The table shows only risks that the owner has reviewed, so others may exist.
