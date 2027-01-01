@@ -17,6 +17,9 @@ Open only the canonical files required for the task. Do not load every specifica
 - [Detailed milestone register index](DETAILED_MILESTONE_REGISTER.md)
 - [MVP and release acceptance criteria](MVP_AND_RELEASE_ACCEPTANCE_CRITERIA.md)
 - [Planning folder guide](planning/README.md)
+- [Decision log](planning/decision-log.md). Project decisions approved by the project owner.
+- [Risk register](planning/risk-register.md). Owner-reviewed project risks, reviewed monthly.
+- [27-01 scope note](planning/27-01-scope-note.md). Decision boundary and approval authority for the project governance milestone.
 
 ## Architecture and data foundations
 - [Platform architecture and API contracts](PLATFORM_ARCHITECTURE_AND_API_CONTRACTS_SPECIFICATION.md)
