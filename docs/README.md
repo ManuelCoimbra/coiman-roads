@@ -26,6 +26,7 @@ Open only the canonical files required for the task. Do not load every specifica
 - [27-01 checkpoint and next stage](planning/27-01-checkpoint-and-next-stage.md). Closing checkpoint, blockers, deferred tasks and the approval to start 27-02.
 - [27-02 differences from 27-01](planning/27-02-differences-from-27-01.md). Approved changes in scope, assumptions, dependencies and risks.
 - [27-02 product boundaries](planning/27-02-product-boundaries.md). Approved table of product areas, shared foundations, owning documents and boundary decisions.
+- [27-02 checkpoint and next stage](planning/27-02-checkpoint-and-next-stage.md). Closing checkpoint, open items and the approval to start 27-03.
 - [Wiki reader prototype brief](planning/wiki-prototype-brief.md). Purpose, scope, pass criteria and conditions for the first local prototype.
 
 ## Architecture and data foundations

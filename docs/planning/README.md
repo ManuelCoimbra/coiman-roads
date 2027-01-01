@@ -11,6 +11,7 @@
 - [27-01 checkpoint and next stage](27-01-checkpoint-and-next-stage.md) records the closing checkpoint, blockers and the approval to start 27-02.
 - [27-02 differences from 27-01](27-02-differences-from-27-01.md) records the approved changes in scope, assumptions, dependencies and risks.
 - [27-02 product boundaries](27-02-product-boundaries.md) shows what belongs to each product area, with six boundaries decided and four open.
+- [27-02 checkpoint and next stage](27-02-checkpoint-and-next-stage.md) records the closing checkpoint, open items and the approval to start 27-03.
 - [Wiki reader prototype brief](wiki-prototype-brief.md) sets the scope and pass criteria approved as DEC-011 and extended by DEC-012.
 
 Load only the period relevant to the task:

@@ -184,3 +184,15 @@ Note on DEC-013: PB7 to PB10 are still open. No specification has been changed, 
 - **Status:** Approved
 
 Note on DEC-014: this does not close 27-02, which still needs W7. It changes no existing risk and no specification.
+
+### DEC-015: Close 27-02 and start 27-03
+
+- **ID:** DEC-015
+- **Date:** 2027-01-01
+- **Decision:** Close milestone 27-02 and start milestone 27-03, limited to work items W8, W9 and W10. Accept the checkpoint and the next actions for the open items. Plan the task of applying DEC-013 to the specifications in W8. Until they are updated, DEC-013 applies where they differ from it.
+- **Reason:** Every expected result of 27-02 exists, every open item has a next action and a review date, and none of them affects 27-03.
+- **Approver:** CMR project owner
+- **Evidence:** [27-02 checkpoint and next stage](27-02-checkpoint-and-next-stage.md)
+- **Status:** Approved
+
+Note on DEC-015: 27-03 is documentation only. PB7 to PB10 stay open. This decision approves no change to specifications, prototype, implementation, data use, provider contact or release.
