@@ -1,6 +1,6 @@
 # Data Standards and Research Rules
 
-**Status: Initial policy proposal.**
+**Status: Initial policy proposal.** The project owner has not yet decided on its approval. The [status words](#status-words) are decided (DEC-013 and DEC-019 in the [decision log](planning/decision-log.md)).
 
 ## Source traceability
 For each imported or manually added dataset, record where applicable: source name and publisher, original URL or identifier, licence and usage conditions, geographic coverage, publication or capture date, import date, transformations and known limitations.
@@ -33,14 +33,59 @@ Do not scrape or redistribute protected content without permission. User-submitt
 - Preserve conflicting source claims until resolved.
 - Record uncertainty rather than hiding it.
 
-## Verification statuses
-Use the statuses defined in the project concept. Status describes evidence quality, not visual completeness. A detailed reconstruction is not automatically verified.
+## Status words
 
-## Signage and visual reconstructions
-Distinguish:
-- **Documented** — supported by surviving photographs, official plans or direct evidence.
-- **Reconstructed** — recreated from technical documents, standards or incomplete records.
-- **Hypothetical** — plausible design created where direct documentation is unavailable.
+This document owns three separate lists for every CMR area. Each list answers one question, so a record can have a word from each. The Wiki keeps its own editorial steps. Live incidents keep their own words for now.
+
+### Evidence quality
+
+How well is this claim supported?
+
+- **Verified:** supported by an authoritative source or a reliable direct measurement, and checked by a person.
+- **Provisional:** supported by a source, but still needs confirmation.
+- **Unverified:** incomplete, inferred or poorly supported.
+- **Disputed:** credible sources disagree. Each position is shown with its source.
+- **Unknown:** there is not enough evidence to give an answer. No value is shown.
+
+These words describe evidence, not visual completeness. A detailed reconstruction is not automatically verified.
+
+### State in time
+
+Does it exist, and is it in use? Every state has a start date and, when it has ended, an end date.
+
+- **Operational:** it exists and is in use.
+- **Temporarily closed:** it exists and is expected to return to use.
+- **Closed:** it exists, but is permanently out of use.
+- **Removed:** it no longer exists.
+- **Not opened:** it has never been in use. The project status says more.
+- **Unknown:** the state at that date is not known.
+
+"Historical" is not a state, because any state can be in the past. The dates show that. These words fit infrastructure. Towns and administrative areas use dates only.
+
+### Project status
+
+How far did the project get?
+
+- **Proposed:** publicly proposed, with no evidence of approval.
+- **Under study:** being assessed, for example for feasibility, planning or environmental effects.
+- **Approved:** formally approved, but not started.
+- **Contracted:** a contract has been awarded, but work has not started.
+- **Under construction:** work has started.
+- **Completed:** work has finished, but it is not yet verified as open.
+- **Cancelled:** formally cancelled or abandoned, with evidence.
+- **Never built:** no construction took place, and no formal cancellation was found.
+- **Unknown:** the current status is not certain.
+
+"Delayed" and "modified" are dated events, not statuses. When completed work is verified as open, its state in time becomes "Operational".
+
+### Label for pictures, signs and reconstructed shapes
+
+How was this picture or shape made? This is a label, not a status.
+
+- **Documented:** shows what direct evidence supports, such as a surviving photograph or an official plan.
+- **Reconstructed:** recreated from technical documents, standards or incomplete records.
+- **Hypothetical:** a plausible design without evidence of the exact form.
+- **Illustration:** helps the reader, but is not evidence.
 
 Historical or hypothetical signage must not be presented as an officially installed sign.
 
@@ -75,7 +120,7 @@ Represent road rules and restrictions with jurisdiction, competent authority, ex
 
 For mobility datasets, assess coverage, feature and attribute completeness, positional accuracy, topology, freshness, source reliability, verification and licence status as separate quality dimensions. A single score must not conceal missing dimensions. Missing data is unknown, not confirmed absence. Automated validation creates review tasks and must not silently overwrite verified records.
 
-For projects and public works, preserve planned and actual dates, status history, source, responsible authority and documented changes. Distinguish proposed, approved, contracted, under construction, commissioned and operational states. Only verified operational assets may enter active routing.
+For projects and public works, preserve planned and actual dates, status history, source, responsible authority and documented changes. Use the [project status](#project-status) words, and keep them separate from the state in time. Only verified operational assets may enter active routing.
 ## Mobility credentials, permits and legal entitlements
 
 Represent external mobility accounts and permissions as separate linked entities. Do not collapse accounts, cards, payment methods, fare products, vehicle identifiers and legal permits into one generic credential record.

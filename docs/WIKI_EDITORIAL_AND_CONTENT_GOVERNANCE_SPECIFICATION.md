@@ -6,6 +6,12 @@
 
 Define how CMR Wiki content is researched, authored, reviewed, translated, published, corrected and maintained. Wiki content must remain evidence-led and linked to canonical entities without becoming an uncontrolled source of operational facts.
 
+### 1.1 Boundaries with other areas
+
+- **Articles about the past:** the Wiki owns every article, also about the past. [Those Old Times](THOSE_OLD_TIMES_SPECIFICATION.md) owns the dated map, timeline and events, and shows these articles.
+- **Unbuilt projects:** [What If?](WHAT_IF_SPECIFICATION.md) owns the one record of an unbuilt project until the work is verified as open. Wiki articles link to that record, and the editorial rules in this document also apply to it.
+- **Information that changes often:** in the pilot, the Wiki describes a service and links to the operator's official page. It shows no timetables, fares or alerts of its own.
+
 ## 2. Article model and templates
 
 Provide templates for roads, junctions, bridges, tunnels, railways, stations, stops, operators, routes, airports, aerodromes, ports, settlements, administrative areas, public services, projects and historical subjects. Templates should define required fields, optional sections, source expectations, map relationships and domain-specific review.
@@ -51,7 +57,9 @@ Use competent national naming authorities and language institutions where availa
 
 ## 4. Editorial lifecycle
 
-Support draft, submitted, in review, accepted, published, needs correction, disputed, archived and rejected states. Record author, reviewer, dates, reason for change and affected entities. Safety-critical, legal, access and operational claims require domain-appropriate review.
+Support draft, submitted, in review, accepted, published, needs correction, archived and rejected states. These are editorial steps, not evidence words. Record author, reviewer, dates, reason for change and affected entities. Safety-critical, legal, access and operational claims require domain-appropriate review.
+
+Claims use the evidence words in [Data Standards](DATA_STANDARDS.md#status-words). "Disputed" describes a single claim, not a whole article. An article shows it when one of its claims is disputed.
 
 ## 5. Revisions and disputes
 

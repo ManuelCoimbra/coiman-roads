@@ -20,6 +20,8 @@ Record official names and identifiers, operator, coordinates, entrances/platform
 
 Operator articles should cover service area, network, history, official passenger information, accessibility, fares where verified, data feeds and known limitations.
 
+In the pilot, the Wiki describes the service and links to the operator's official page. It shows no timetables, fares or alerts of its own. This limits what Wiki readers see. It does not remove the records above from the scope of this document.
+
 ## 5. Timetable and real-time information
 
 Keep four data types separate:

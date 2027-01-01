@@ -76,7 +76,7 @@ The project owner has stated that they are willing to write to providers when th
 
 ### 15.6 Approval and status vocabulary
 
-Use these statuses only for the provider-correspondence workflow. They do not replace the source-assessment states in section 5:
+Use these statuses only for the provider-correspondence workflow. They do not replace the readiness states in [section 5 of the source register](source-register-and-coverage.md#5-geographic-completeness-matrix):
 - research-needed
 - technical-test
 - draft-needed

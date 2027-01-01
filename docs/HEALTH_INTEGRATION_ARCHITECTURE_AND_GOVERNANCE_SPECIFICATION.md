@@ -10,7 +10,7 @@ Define a manufacturer-independent health integration capability for CMR, with pa
 
 The first motivating use case is continuous glucose monitoring for a driver using a compatible CGM and insulin pump. The same architecture may support other chronic conditions, mental health preferences, medication routines, wearables, care partners and passengers.
 
-This is a cross-product capability, not a sixth CMR product. Its canonical requirements live here and connect to Navigation, Journey Wellbeing, Entertainment and Audio, Notifications, Accessibility, Accounts and Security.
+This is a cross-product capability, not a separate CMR product. Its canonical requirements live here and connect to Navigation, Journey Wellbeing, Entertainment and Audio, Notifications, Accessibility, Accounts and Security.
 
 ## 2. Non-medical purpose and strict boundaries
 

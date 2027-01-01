@@ -5,13 +5,15 @@
 ## Purpose
 CMR What If? documents infrastructure that was proposed, cancelled, delayed, modified or never built.
 
+## One project record
+
+What If? owns the one record of an unbuilt project until the work is verified as open. Wiki articles link to this record, and the [Wiki editorial rules](WIKI_EDITORIAL_AND_CONTENT_GOVERNANCE_SPECIFICATION.md) also apply to it. When the work is verified as open, its state becomes "Operational" and the project record closes.
+
 ## Entry content
 Where available, include project name and original proposal, location and affected roads, responsible authority or promoter, announcement/planning/delay/cancellation timeline, original design and alternatives, current status, reasons for changes, sources, publication dates, licences, confidence and unresolved questions.
 
 ## Evidence classes
-- **Documented:** directly supported by official records, plans, historical maps, photographs or other reliable evidence.
-- **Reconstructed:** recreated from incomplete plans, standards or secondary evidence.
-- **Hypothetical:** plausible visualisation where evidence does not establish the exact design.
+In this document, "evidence class" means the label that says how a design, picture or shape was made: documented, reconstructed, hypothetical or illustration. [Data Standards](DATA_STANDARDS.md#label-for-pictures-signs-and-reconstructed-shapes) owns the meanings. Claims in a record use the evidence words in the same document.
 
 Label these classes clearly in articles, maps and visual material.
 
@@ -37,24 +39,20 @@ The map may display:
 
 ### Status and evidence presentation
 
-Every mapped project or feature must display its status and evidence class. Suggested project statuses include:
-- **Proposed:** publicly proposed, without evidence of formal approval.
-- **Under study:** subject to feasibility, planning or environmental assessment.
-- **Approved:** formally approved but not yet operational.
-- **Under construction:** construction has started.
+Every mapped project or feature must display its status and evidence class. Use the project status words in [Data Standards](DATA_STANDARDS.md#project-status).
+
+A delay or a change to the design is a dated event in the project history, not a status. A project can be under construction and delayed at the same time. Show these events together with the status:
 - **Delayed:** a documented delay affects the project.
 - **Modified:** the proposal or approved design has changed.
-- **Cancelled:** the project has been formally cancelled or abandoned, with evidence.
-- **Never built:** a historical proposal for which no construction took place.
 
-These statuses describe project history, not evidence quality. Evidence classes remain separate: documented, reconstructed or hypothetical. Do not infer a status from a news headline or an undated map.
+These statuses describe project history, not evidence quality. Evidence classes remain separate: documented, reconstructed, hypothetical or illustration. Do not infer a status from a news headline or an undated map.
 
-A project may move between statuses over time. Preserve its status history and the dates and sources supporting each change. If the current status is uncertain, mark it as uncertain rather than choosing a definitive status.
+A project may move between statuses over time. Preserve its status history and the dates and sources supporting each change. If the current status is uncertain, mark it as "Unknown" rather than choosing a definitive status.
 
 ### Map controls and exploration
 
 The dedicated map should support:
-- Filtering by status, project type, period, region and evidence class.
+- Filtering by status, delay or modification, project type, period, region and evidence class.
 - Showing or hiding individual project layers.
 - Selecting a project to open its What If? record.
 - Navigating from a project record to its location on the map.

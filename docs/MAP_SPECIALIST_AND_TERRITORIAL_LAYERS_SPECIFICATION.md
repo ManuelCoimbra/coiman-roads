@@ -6,11 +6,11 @@ This document owns specialist map layers for forecourts, aviation, territorial c
 
 Represent petrol stations as structured sites with a public-road connection and, where verified, an internal forecourt network. Do not model a station only as a point when detailed navigation is required.
 
-Map site boundary, public entrance/exit, internal driveways, one-way circulation, lanes, turning areas and vehicle restrictions. Where verified, map pump islands and individual dispenser positions, products and grades per dispenser, nozzle positions, vehicle approach direction and usable sides. Include shop, toilets, air/water, car wash, AdBlue, LPG, EV charging and other facilities. Map accessible paths, pedestrian crossings and restricted/service-only areas.
+Map site boundary, public entrance/exit, internal driveways, one-way circulation, lanes, turning areas and vehicle restrictions. Where verified, map the pump islands, dispensers and facilities. [Fuel station and pump data](FUEL_STATION_AND_PUMP_DATA_SPECIFICATION.md) owns their details and record fields. Map accessible paths, pedestrian crossings and restricted/service-only areas.
 
 Keep public-road routing separate from private forecourt circulation. A route may enter a forecourt only through a verified legal entrance and must follow its mapped internal circulation. Do not infer that a visible paved area is publicly accessible or that a pump is reachable from every direction.
 
-Station and pump records require source, licence, positional accuracy, verification date, operational validity, confidence and change history. Unknown pump positions, products, prices and availability must remain explicitly unknown. Do not infer individual pump assignments from aerial imagery alone. Incomplete survey coverage must not be presented as a complete forecourt map.
+Unknown pump positions, products, prices and availability must remain explicitly unknown. Incomplete survey coverage must not be presented as a complete forecourt map.
 
 ## Aviation facilities and airport landside mapping
 

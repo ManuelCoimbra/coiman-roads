@@ -10,7 +10,7 @@ CMR is a mobility, infrastructure and territorial information platform. It must 
 
 A place is more than a road network with a name. A municipality, neighbourhood, island, rural settlement, industrial area or coastal community has geography, buildings, public services, economic activity, natural systems, infrastructure dependencies and a changing history.
 
-This is a cross-cutting specification, not a sixth top-level product. It complements transport-specific requirements and connects CMR Wiki, Maps, Navigation, What If? and Those Old Times.
+This is a cross-cutting specification, not a separate top-level product. It complements transport-specific requirements and connects CMR Wiki, Maps, Navigation, What If? and Those Old Times.
 
 ### Intended audiences
 

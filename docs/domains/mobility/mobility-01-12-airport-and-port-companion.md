@@ -13,7 +13,7 @@ Support:
 - Connection planning between flights, ferries, trains, buses and local transport, with separate treatment of protected and self-transfer connections.
 - Optional reminders based on user-selected services and deadlines. Do not infer a booking from location or email access.
 
-Do not claim access to live gate, baggage, security-queue or passenger data unless an authorised source provides it. Distinguish published schedule, operational estimate and confirmed status. Do not guarantee minimum connection feasibility without the operator's rules and current conditions. Keep this as a Navigation capability, not a sixth top-level product.
+Do not claim access to live gate, baggage, security-queue or passenger data unless an authorised source provides it. Distinguish published schedule, operational estimate and confirmed status. Do not guarantee minimum connection feasibility without the operator's rules and current conditions. Keep this as a Navigation capability, not a separate top-level product.
 
 
 ## 13. Passenger Comfort Intelligence

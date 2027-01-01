@@ -20,6 +20,7 @@
 - [27-04 test area and sources](27-04-extent-and-sources.md) sets the approved test area, lists sources from existing audits and defers the map release.
 - [Source evaluation template](source-evaluation-template.md) is the 27-05 form for checking one source: publisher, licence, coverage, dates, quality and permitted use.
 - [27-05 source evaluations](27-05-source-evaluations.md) checks six sources with the template and records a rights decision for each.
+- [W17 specification changes](w17-specification-changes.md) lists each change made to the specifications to apply the approved boundaries and words.
 - [Wiki reader prototype brief](wiki-prototype-brief.md) sets the scope and pass criteria approved as DEC-011 and extended by DEC-012.
 
 Load only the index that contains the milestone. Years and months in milestone IDs and file names are labels only, not predictions.

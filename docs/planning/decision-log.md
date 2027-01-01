@@ -307,3 +307,31 @@ Note on DEC-021: a rights decision is a project decision, not legal advice. No s
 - **Status:** Approved
 
 Note on DEC-022: the rights cover only the intended use in the evaluations: facts for articles in the first Wiki work, and a possible import test in 27-15. For these five sources, missing rights no longer block 27-15 (BL1). It still needs the prototype conditions and approval for each exact download. RISK-001 stays in the register for the review on 29 January 2027. The tasks deferred in DEC-009 stay deferred. This decision approves no download, real data, provider contact, map, prototype, specification change, implementation or release, and does not start 27-06.
+
+### DEC-023: Clean-up of repeated text and start of W17
+
+- **ID:** DEC-023
+- **Date:** 2027-01-01
+- **Decision:** Accept PB10: clean up repeated and outdated text once, as part of W17. Start W17.
+- **Reason:** The clean-up removes text that could mislead. It changes wording and links, not requirements.
+- **Approver:** CMR project owner
+- **Evidence:** [27-02 product boundaries](27-02-product-boundaries.md), PB10, and [W17 specification changes](w17-specification-changes.md)
+- **Status:** Approved
+
+Note on DEC-023: the owner reviews the specification changes separately. PB7 to PB9 stay open. This decision approves no new requirement, implementation, real data, provider contact or release, and does not start 27-06.
+
+### DEC-024: W17 specification changes
+
+- **ID:** DEC-024
+- **Date:** 2027-01-01
+- **Decision:** Accept the W17 changes and the recommended answers to Q1 to Q4:
+  - **Q1:** Accept the changes for the boundaries, the status words and the clean-up.
+  - **Q2:** Accept the changes in the release criteria, the aviation coverage plan and the provider correspondence.
+  - **Q3:** Research and data sources is a shared foundation. This adds to PB6 in DEC-013.
+  - **Q4:** Leave the overlaps about fuel station choice and literary sources. Look again when that work starts.
+- **Reason:** The specifications now match the approved boundaries and use one set of status words.
+- **Approver:** CMR project owner
+- **Evidence:** [W17 specification changes](w17-specification-changes.md)
+- **Status:** Approved
+
+Note on DEC-024: W17 is done. The Data Foundation and Data Standards stay proposals. This decision approves no implementation, real data, provider contact or release, and does not start 27-06.

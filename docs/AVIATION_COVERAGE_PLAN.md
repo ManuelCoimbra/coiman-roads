@@ -102,7 +102,7 @@ Every facility record should include:
 - Certification, approval, registration and publication status as separate fields.
 - Permitted traffic categories and operating conditions exactly as published.
 - Public access status: public, restricted, private, military, emergency-only, by prior permission, closed or unknown.
-- Operational status and effective dates: operational, temporarily unavailable, under construction, closed, abandoned, proposed or unknown.
+- State in time and project status as separate fields, with effective dates, using the words in [Data Standards](DATA_STANDARDS.md#status-words).
 - Passenger, cargo, general-aviation, emergency and specialist service availability as separate attributes.
 - Source URL, source document and edition, publication date, effective date, retrieval date, verification date, licence and confidence.
 - Review history, change reason and superseded record links.

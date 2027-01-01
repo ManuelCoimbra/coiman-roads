@@ -9,17 +9,15 @@
 
 Represent petrol stations as detailed destinations with usable internal layouts. A station must not be treated as a single point when the driver needs a compatible fuel product and a specific pump area.
 
-For each station, record where verified: stable ID, operator/brand, address, entrance/exit geometry, opening hours, operational status, fuel products and grades such as petrol 95/98 and standard or additivated diesel, price per litre, effective time, source, retrieval time, confidence, payment methods, self-service/full-service status, restrictions, vehicle access limits and facilities such as toilets, shop, air/water, car wash, AdBlue, LPG and EV charging. Record live queues and availability only when an authorised, sufficiently fresh source supports them.
+[Fuel station and pump data](../../FUEL_STATION_AND_PUMP_DATA_SPECIFICATION.md) owns the station, product, price and pump records, and the rules for their sources. This section covers how Navigation uses them.
 
-Where reliable evidence exists, map individual pump islands and dispensers with stable IDs, available products and grades, nozzle positions, vehicle approach direction, usable sides, size constraints, internal one-way circulation, lanes, turning space, access/exit paths and verified out-of-service status. Do not infer individual pump layouts or nozzle assignments from aerial imagery alone. Mark incomplete internal layouts. Without verified pump-level data, recommend a station only and do not claim guidance to a specific pump.
+Without verified pump-level data, recommend a station only and do not claim guidance to a specific pump.
 
 Use the confirmed vehicle profile to filter compatible fuel products. If the required fuel specification is unknown, ask the driver to confirm it rather than guessing. Rank stations using compatibility, current price, estimated refuelling cost, route detour, expected arrival time, opening status, verified availability/queue, legal access, direction of travel and user preferences. Consider the correct side of divided roads and avoid impractical diversions.
 
 Estimate fuel quantity and total cost only when remaining fuel/range and consumption data support a useful estimate. Otherwise show the station and unit price without pretending to know the required quantity. Keep station prices, regional averages and stale prices distinct.
 
 When pump geometry is verified, guide from the public-road entrance to a compatible pump area and then to the exit. Respect internal one-way circulation, barriers, pedestrian areas and vehicle dimensions. Never route through a pump island, building or restricted forecourt. Do not promise a specific free pump without a reliable live source. If occupancy is unknown, state that it is unconfirmed.
-
-Fuel station and pump records require source, licence, geometry accuracy, verification date, operational validity, confidence and change history. Prefer official operator data, authorised feeds, licensed datasets and supervised field verification. Public visibility does not grant reuse rights.
 
 
 ## 11. Multilingual voice guidance and recorded voice packs

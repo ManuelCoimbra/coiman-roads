@@ -35,6 +35,7 @@ Open only the canonical files required for the task. Do not load every specifica
 - [27-04 test area and sources](planning/27-04-extent-and-sources.md). Approved test area, sources from existing audits and the map deferral.
 - [Source evaluation template](planning/source-evaluation-template.md). One form for checking a source and what CMR may do with it.
 - [27-05 source evaluations](planning/27-05-source-evaluations.md). Licences, limits and rights decisions for six sources.
+- [W17 specification changes](planning/w17-specification-changes.md). Each change made to apply the approved boundaries and words.
 - [Wiki reader prototype brief](planning/wiki-prototype-brief.md). Purpose, scope, pass criteria and conditions for the first local prototype.
 
 ## Architecture and data foundations
@@ -57,7 +58,8 @@ Open only the canonical files required for the task. Do not load every specifica
 - [Additional mobility services index](ADDITIONAL_MOBILITY_SERVICES_SPECIFICATION.md)
 - [Advanced mobility systems](ADVANCED_MOBILITY_SYSTEMS_SPECIFICATION.md)
 
-## Shared capabilities
+## Shared foundations
+- [Search, geocoding and discovery](SEARCH_GEOCODING_AND_DISCOVERY_SPECIFICATION.md)
 - [UX and design system](APPLICATION_UX_AND_DESIGN_SYSTEM_SPECIFICATION.md)
 - [Accessibility](ACCESSIBILITY_AND_INCLUSIVE_DESIGN_SPECIFICATION.md)
 - [Accounts and personalisation](ACCOUNTS_SYNC_AND_PERSONALISATION_SPECIFICATION.md)
@@ -65,6 +67,12 @@ Open only the canonical files required for the task. Do not load every specifica
 - [Offline and resilience](OFFLINE_AND_RESILIENCE_SPECIFICATION.md)
 - [Security and privacy](SECURITY_PRIVACY_AND_ACCOUNT_GOVERNANCE_SPECIFICATION.md)
 - [Internationalisation](INTERNATIONALISATION_AND_LOCALISATION_SPECIFICATION.md)
+
+## Shared subjects
+- [Places and public transport](PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md)
+- [Territorial context and essential services](TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md)
+
+## Later capabilities
 - [Journey wellbeing](JOURNEY_WELLBEING_EXPERIENCE_SPECIFICATION.md)
 - [Health and medical-device integration](HEALTH_AND_MEDICAL_DEVICE_INTEGRATION_SPECIFICATION.md)
 - [Entertainment and audio](ENTERTAINMENT_AND_AUDIO_EXPERIENCE_SPECIFICATION.md)
@@ -76,8 +84,6 @@ Open only the canonical files required for the task. Do not load every specifica
 - [Portugal territorial inventory index](PORTUGAL_TERRITORIAL_DATA_INVENTORY.md)
 - [Focused Portugal inventory files](data/README.md)
 - [Aviation coverage plan](AVIATION_COVERAGE_PLAN.md)
-- [Places and public transport](PLACES_AND_PUBLIC_TRANSPORT_SPECIFICATION.md)
-- [Territorial context and essential services](TERRITORIAL_CONTEXT_AND_ESSENTIAL_SERVICES_SPECIFICATION.md)
 
 ## Quality, operations and governance
 - [Documentation quality gates](development/DOCUMENTATION_QUALITY_GATES.md). Automated link, anchor, milestone-ID and context-budget checks.

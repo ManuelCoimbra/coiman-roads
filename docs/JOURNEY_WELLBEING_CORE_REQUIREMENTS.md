@@ -8,7 +8,7 @@ This file owns the core Journey Wellbeing requirements, design principles, comfo
 
 Journey Wellbeing improves the human experience of travelling by car and other supported modes. It brings together comfort, rest, entertainment, sensory accessibility, passenger needs, attention management and journey continuity.
 
-This is a cross-product capability, not a sixth CMR product or a separate application. It connects CMR Navigation, Journey Intelligence, Entertainment and Audio Experience, Passenger Comfort Intelligence, Accessibility, Accounts, Notifications and Roadside Services.
+This is a cross-product capability, not a separate CMR product or application. It connects CMR Navigation, Journey Intelligence, Entertainment and Audio Experience, Passenger Comfort Intelligence, Accessibility, Accounts, Notifications and Roadside Services.
 
 Health monitoring and medical-device connectivity have a separate canonical owner in `HEALTH_AND_MEDICAL_DEVICE_INTEGRATION_SPECIFICATION.md`. This specification must not duplicate medical data models, clinical safety requirements or device integration contracts.
 
