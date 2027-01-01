@@ -1,6 +1,6 @@
 # Milestone 27-02: Product Boundaries
 
-**Status:** Approved by the project owner on 1 January 2027. PB1 to PB6 are decided. See DEC-013 and DEC-014 in the [decision log](decision-log.md). PB10 was decided later (DEC-023). PB7 to PB9 are open.
+**Status:** Approved by the project owner on 1 January 2027. PB1 to PB6 are decided. See DEC-013 and DEC-014 in the [decision log](decision-log.md). PB10 was decided later (DEC-023). PB7 was decided in DEC-031. PB8 and PB9 are open.
 
 **Task:** CMR-0015 in the [27-02 task list](milestones/2027-H1-parents-01.md#parent-27-02). This is work item W6 in the [work breakdown](27-01-work-breakdown-and-capacity.md).
 
@@ -55,7 +55,7 @@ Some subjects serve several areas, but no document says whether they are foundat
 | PB4 | Which status words does CMR use? | One shared set, in three separate lists | 27-04, January | Decided |
 | PB5 | When are the two data documents approved? | After the gap list | 27-04, January | Decided |
 | PB6 | What counts as a shared foundation? | Three named groups | 27-06, January to February | Decided |
-| PB7 | Which maps need the Maps approval? | Every map of real places | 27-11, March | Open |
+| PB7 | Which maps need the Maps approval? | Every map of real places | 27-11, March | Decided |
 | PB8 | May Maps show historical or unbuilt things? | No, unless approved later | 27-32, September | Open |
 | PB9 | Does Those Old Times cover only roads? | No, all transport and its places | Before its first pilot | Open |
 | PB10 | May repeated and outdated text be cleaned up? | Yes, once, after the other answers | No deadline | Decided |
@@ -179,7 +179,7 @@ Some subjects serve several areas, but no document says whether they are foundat
 
 - **PB1 to PB6** are decided. The owner accepted every recommendation (DEC-013).
 - **PB10** is decided. The owner accepted the recommendation (DEC-023).
-- **PB7 to PB9** can stay open until the dates in the table. Recording "no decision yet" is enough for CMR-0015.
+- **PB8 and PB9** can stay open until the dates in the table. Recording "no decision yet" is enough for CMR-0015.
 
 Later answers are also recorded in the [decision log](decision-log.md). Changes to specifications follow as a separate task. No answer approves an implementation, real data, provider contact or a release.
 
@@ -189,4 +189,4 @@ The 11 [prototype findings](../../prototypes/wiki-reader/README.md#findings-for-
 
 | Task | Required evidence | State |
 |---|---|---|
-| CMR-0015 | A decision record with the selected option, or an explicit record that no decision was made | Approved. PB1 to PB6 are decided in DEC-013, and PB10 in DEC-023. No decision has been made on PB7 to PB9. |
+| CMR-0015 | A decision record with the selected option, or an explicit record that no decision was made | Approved. PB1 to PB6 are decided in DEC-013, PB10 in DEC-023 and PB7 in DEC-031. No decision has been made on PB8 and PB9. |

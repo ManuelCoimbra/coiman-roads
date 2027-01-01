@@ -35,7 +35,7 @@ Nobody has checked yet whether Oeiras has a good example of every type of articl
 | Things that cross the boundary | Included if any part is inside. The article may describe the whole road, line or bridge. |
 | Types of things | Roads, bridges and tunnels, railway lines, stations, towns, administrative areas, and things from the past |
 | Time | Present and past, always with dates |
-| Scale | None. The first work has no map of a real place, unless PB7 decides otherwise. |
+| Scale | None. The first work has no map of a real place, as PB7 confirmed (DEC-031). |
 | Number of articles | Set in 27-11 |
 
 **Excluded:** other municipalities, maps and shapes, routing, timetables, fares, live information, unbuilt projects, individual buildings and addresses, and any personal or health data.

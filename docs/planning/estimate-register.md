@@ -44,7 +44,7 @@ The Wiki reader prototype was not in this plan. Its [brief](wiki-prototype-brief
 
 ## 2. W17 and 27-06 to 27-15: new estimates
 
-**These are estimates by Claude Code, made on 1 January 2027 and approved as a baseline in DEC-016.** W17 and 27-06 to 27-09 are done, and their actual time was not recorded. Most figures add up W1 to W16 estimates for similar work, and those have not been checked against actual time either.
+**These are estimates by Claude Code, made on 1 January 2027 and approved as a baseline in DEC-016.** W17 and 27-06 to 27-10 are done, and their actual time was not recorded. Most figures add up W1 to W16 estimates for similar work, and those have not been checked against actual time either.
 
 | Work | Claude Code (min) | Owner (min) | Basis |
 |---|---|---|---|
@@ -55,19 +55,19 @@ The Wiki reader prototype was not in this plan. Its [brief](wiki-prototype-brief
 | 27-09 | 25–40 | 40–75 | W11 and W7 |
 | 27-10 | 20–30 | 30–55 | W15 and W7 |
 | **Total, W17 and 27-06 to 27-10** | **150–240** | **220–415** | |
-| 27-11 | 25–40 | 40–75 | W6 and W7 |
+| 27-11 | 60–100 | 110–215 | W6 and W7, plus seven real articles on paper (DEC-031). It was 25–40 and 40–75. |
 | 27-13 | 35–70 | 30–45 | The prototype brief and W7 |
 | 27-14 | 35–70 | 30–45 | The prototype brief and W7 |
 | 27-15 | Unknown | Unknown | No source is chosen (BL1) |
 | 27-12 | 30–45 | 50–90 | W6 and W16 |
-| **Total, 27-11 to 27-14** | **125–225** | **150–255** | |
+| **Total, 27-11 to 27-14** | **160–285** | **220–395** | |
 
 These figures assume the approved task lists and deferrals in the [first-quarter tasks](27-03-first-quarter-tasks.md). They leave out monthly reviews after the first one, which should each take about as long as W16. They also leave out PB10 and the document for the missing 27-16 gates.
 
 | Owner time | Estimate | With 50% contingency |
 |---|---|---|
 | W17 and 27-06 to 27-10 | 3.7–6.9 hours | 5.5–10.4 hours |
-| 27-11 to 27-14 | 2.5–4.3 hours | 3.8–6.4 hours |
+| 27-11 to 27-14 | 3.7–6.6 hours | 5.5–9.9 hours |
 
 These are amounts of work, not dates. The owner stated four hours a week only for January.
 
