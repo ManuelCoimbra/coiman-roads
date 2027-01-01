@@ -44,7 +44,7 @@ The Wiki reader prototype was not in this plan. Its [brief](wiki-prototype-brief
 
 ## 2. W17 and 27-06 to 27-15: new estimates
 
-**These are estimates by Claude Code, made on 1 January 2027 and approved as a baseline in DEC-016.** W17 and 27-06 to 27-10 are done, and their actual time was not recorded. Most figures add up W1 to W16 estimates for similar work, and those have not been checked against actual time either.
+**These are estimates by Claude Code, made on 1 January 2027 and approved as a baseline in DEC-016.** W17 and 27-06 to 27-11 are done, and their full actual time was not recorded. Most figures add up W1 to W16 estimates for similar work, and those have not been checked against actual time either.
 
 | Work | Claude Code (min) | Owner (min) | Basis |
 |---|---|---|---|
@@ -61,6 +61,10 @@ The Wiki reader prototype was not in this plan. Its [brief](wiki-prototype-brief
 | 27-15 | Unknown | Unknown | No source is chosen (BL1) |
 | 27-12 | 30–45 | 50–90 | W6 and W16 |
 | **Total, 27-11 to 27-14** | **160–285** | **220–395** | |
+
+**Measured in 27-11:** the owner needed 12 minutes to check 18 statements in two drafts. This is only a part of the owner's time for 27-11.
+
+**New, not in the totals:** the 13 new pilot articles and the check of the 20 pilot articles need 30–60 minutes for Claude Code and 77–135 minutes for the owner. The basis is the [pilot scope](27-11-pilot-scope.md), section 4 (DEC-035).
 
 These figures assume the approved task lists and deferrals in the [first-quarter tasks](27-03-first-quarter-tasks.md). They leave out monthly reviews after the first one, which should each take about as long as W16. They also leave out PB10 and the document for the missing 27-16 gates.
 
