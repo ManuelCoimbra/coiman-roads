@@ -6,7 +6,7 @@ Coiman Roads (CMR) uses one licence for code and another for documentation.
 
 | Part | Where | Licence | Full text |
 |---|---|---|---|
-| Code | `cmr_audit/`, `scripts/`, `tests/`, `config/` and `.github/` | Apache License 2.0 | [LICENSE](LICENSE) |
+| Code | `cmr_audit/`, `scripts/`, `tests/`, `config/`, `.github/` and `prototypes/` | Apache License 2.0 | [LICENSE](LICENSE) |
 | Documentation and research records | `docs/`, `data/research/` and the Markdown files in the root folder | Creative Commons Attribution 4.0 International (CC BY 4.0) | [LICENSE-CC-BY-4.0.txt](LICENSE-CC-BY-4.0.txt) |
 
 ## Giving credit
