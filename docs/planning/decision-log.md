@@ -415,3 +415,21 @@ Note on DEC-028: PB7 to PB9 stay open. 27-08 is documentation only. This decisio
 - **Status:** Approved
 
 Note on DEC-029: publication stays deferred. 27-09 defines checks only, and new check code needs the prototype conditions. This decision approves no real article, source use, publication, prototype or implementation.
+
+### DEC-030: Minimum quality checks
+
+- **ID:** DEC-030
+- **Date:** 2027-01-01
+- **Decision:** Accept the recommended answers to Q1 to Q6:
+  - **Q1:** Accept the 28 checks and their results as version 1.
+  - **Q2:** Check a fact again after 12 or 24 months, depending on its kind. Facts that have ended have no period.
+  - **Q3:** If one record in an imported file fails a "stop" check, import nothing from that file.
+  - **Q4:** Keep real article text and review records out of the public repository until 27-10 decides where they are stored.
+  - **Q5:** Use the good and bad examples as required tests for 27-13 and 27-15.
+  - **Q6:** Close milestone 27-09 and start 27-10.
+- **Reason:** The checks cover the approved rules that a computer can test. In a temporary test, they caught all 41 planted mistakes.
+- **Approver:** CMR project owner
+- **Evidence:** [Minimum quality checks](27-09-quality-checks.md) and [good and bad examples](27-09-good-and-bad-examples.md)
+- **Status:** Approved
+
+Note on DEC-030: the quality of real data is still unknown. The review periods are judgements, to be looked at again after the first real articles. This decision approves no check code, real data, import, prototype or publication.

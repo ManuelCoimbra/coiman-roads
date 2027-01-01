@@ -33,7 +33,7 @@ The order follows DEC-006. Every output needs the owner's review. "Match" compar
 | **27-07** Data slice | **No.** The list describes a release. | List in section 3 | A small data slice for the pilot, with made-up examples | 27-04, and the DEC-013 task in section 7 | Owner approves the slice. The data documents stay proposals (PB5). |
 | **27-08** Article families | Partial. Some tasks need an application. | CMR-0071 to CMR-0075 and CMR-0080 | Article families, links between articles, source display and review steps | 27-07, PB1 to PB3 applied | Owner approves the editorial rules. No implementation. |
 | **27-09** Automated checks | Partial. Some tasks need something to run. | CMR-0081 to CMR-0084, CMR-0087 and CMR-0090 | A list of minimum checks with pass rules, and made-up good and bad examples | 27-04, 27-07 | Specifying checks needs review only. Running new check code needs the prototype conditions. |
-| **27-10** Architecture decisions | Partial. General governance tasks. | CMR-0091 to CMR-0100, in short form (DEC-016) | Decision records with alternatives, open risks and validation tasks | 27-06 | Owner approves each record. This does not authorise implementation. |
+| **27-10** Architecture decisions | Partial. General governance tasks. | CMR-0091 to CMR-0100, in short form (DEC-016) | Decision records with alternatives, open risks and validation tasks. One of them covers where article text and review records are stored (DEC-030). | 27-06 | Owner approves each record. This does not authorise implementation. |
 | **27-11** Pilot scope | Partial. Some tasks build or test. | CMR-0101 to CMR-0104 and CMR-0110 | A list of pilot articles, with limits, sources and review effort. First, one real article of each type on paper, to test A11 (DEC-028). The licence of article text is decided before that (DEC-029). | 27-05, 27-07, 27-08, and PB7 decided | Owner approves the scope. Real data and publication need separate approval. |
 | **27-13** Wiki prototype | **No.** The list describes route calculation. | List in section 3 | A local prototype and its recorded results | 27-06, 27-11, and the conditions in section 5 | All eight prototype conditions |
 | **27-14** Search | **Mostly no.** The list describes articles. Search appears in one task only. | List in section 3 | A local search test with recorded results | 27-07, 27-11, and the conditions in section 5 | All eight prototype conditions |
@@ -167,7 +167,7 @@ The ten gates come from the [supervised workflow](../SUPERVISED_DEVELOPMENT_WORK
 | 3. Source origin, licence and lawful use | Missing. No source has confirmed rights. | 27-05, 27-11, 27-15 |
 | 4. Security and privacy assessment | Missing | CMR-0087 starts it. The full review, 27-18, comes after 27-16. |
 | 5. Accessibility, usability and failure behaviour | Missing | 27-13 and 27-14 start it. The full test, 27-17, comes after 27-16. |
-| 6. Test strategy | Missing | 27-09 for data checks. The rest has no task. |
+| 6. Test strategy | Partial. The data and article checks are defined (DEC-030). | The rest has no task. |
 | 7. Resource, storage and cost estimates | Missing | **No suitable task** |
 | 8. Error handling, backup, migration and rollback | Missing | **No suitable task.** CMR-0067 covers operations, but for a release. Section 3 replaces it. |
 | 9. Maintainer and support plan | Missing | **No suitable task**, for the same reason as gate 8 |
