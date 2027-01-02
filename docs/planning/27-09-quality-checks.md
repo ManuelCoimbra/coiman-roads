@@ -8,7 +8,7 @@
 
 **Prepared:** 1 January 2027 by Claude Code, from repository documents only.
 
-This document defines the smallest set of automatic checks for the first Wiki data and articles. The checks follow the [data slice](27-07-data-slice.md) (rules R1 to R26) and the [editorial rules](27-08-article-families.md) (E1 to E24). It defines checks. It adds no check code to the repository.
+This document defines the smallest set of automatic checks for the first Wiki data and articles. The checks follow the [data slice](27-07-data-slice.md) (rules R1 to R26) and the [editorial rules](../WIKI_EDITORIAL_AND_CONTENT_GOVERNANCE_SPECIFICATION.md#11-articles-of-the-first-wiki) (E1 to E24). It defines checks. It adds no check code to the repository.
 
 **A check can find a mistake, but it cannot prove that a fact is true.** Only a person can compare a claim with its source.
 
@@ -100,7 +100,7 @@ The form in K5 follows the proposal that 27-10 decides.
 | ID | Passes when | Rule | Result |
 |---|---|---|---|
 | K23 | The required parts are there, or say "Unknown" | E5, E6 | Stop |
-| K24 | Every factual statement uses a claim, and no claim is without a source | E8, E10 | Stop |
+| K24 | Every factual statement uses a claim, and no claim is without a source | E8, E10 | Stop. In an article that already needs correction, a notice for a claim that lost its source (DEC-038). |
 | K25 | The title is used once in its language, and every link works | E7, E19 | Stop |
 | K26 | The notice and the "Disputed" word match the claims | Finding F7 | Stop |
 | K27 | A picture has all its details, and an illustration is not evidence | E13, E14 | Stop |

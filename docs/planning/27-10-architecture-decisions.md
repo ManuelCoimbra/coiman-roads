@@ -18,7 +18,7 @@ The owner approved seven decision records. Each one is a short file of its own.
 | [ADR-0002](../architecture/adr-0002-version-storage.md) Versions | A full copy of each claim that changed | To be confirmed in 27-15 |
 | [ADR-0003](../architecture/adr-0003-first-wiki-parts.md) Parts of the Wiki | One web application, one backend and one database, on one computer | To be confirmed in 27-16 |
 | [ADR-0004](../architecture/adr-0004-database-and-postgis.md) Database | PostgreSQL 18 now. PostGIS when CMR first stores a shape. | To be confirmed in 27-15 |
-| [ADR-0005](../architecture/adr-0005-article-pages.md) Article pages | Built when an article is published, and readable without scripts | To be confirmed in 27-13 |
+| [ADR-0005](../architecture/adr-0005-article-pages.md) Article pages | Built when an article is published, and readable without scripts | Confirmed in 27-13 (DEC-039) |
 | [ADR-0006](../architecture/adr-0006-tools-and-versions.md) Tools | A fixed set, with rules for updates and licences | Accepted |
 | [ADR-0007](../architecture/adr-0007-article-storage.md) Article text | In the database, with two backups on a separate device. Never in the public repository. | To be confirmed in 27-15 |
 
@@ -92,7 +92,7 @@ Each test needs its own approval and the eight prototype conditions. If a test f
 |---|---|---|---|
 | PB7: which maps need the Maps approval | Decided (Q4): every map of a real place | None | Done |
 | BL1: 27-15 with real data | Unchanged | Approve the exact download before 27-15 | 29 January 2027 |
-| BL2: 27-13 and 27-14 prototypes | Partly better. The technology and the tests are named. | Approve the pilot scope in 27-11, then write the two briefs | 29 January 2027 |
+| BL2: 27-13 and 27-14 prototypes | Solved. Both prototypes are built, tested and closed (DEC-039). | None | Done |
 | BL3: 27-16 implementation | Better. Gate 2 has its data model and decisions, but not the interfaces or the tests. | Check all ten gates in 27-12 | 29 January 2027 |
 | BL4: legal, clinical and safety claims | Unchanged | Keep them out of first-quarter work | 29 January 2027 |
 | PB8 and PB9 | Open | Set a date for each at the monthly review | 29 January 2027 |

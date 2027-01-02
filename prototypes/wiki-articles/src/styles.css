@@ -1,0 +1,106 @@
+/* Colours and the heading font come from prototypes/wiki-reader/src/styles.css. */
+:root {
+  color-scheme: light;
+  --panel: #eef2f5;
+  --ink: #15202b;
+  --quiet: #4b5965;
+  --rule: #c6ced5;
+  --control: #71808c;
+  --link: #174ea6;
+  --warning-page: #fff0cf;
+  --warning-ink: #663c00;
+  --sign: Bahnschrift, "DIN Alternate", "Roboto Condensed", "Arial Narrow", sans-serif;
+  font: 1.0625rem/1.65 "Segoe UI", system-ui, sans-serif;
+  color: var(--ink);
+  background: #fff;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; overflow-wrap: break-word; }
+p, ul, ol, dl { margin: 0 0 0.9rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin-bottom: 0.3rem; }
+dd { margin: 0; }
+h1, h2, h3, .type { font-family: var(--sign); line-height: 1.15; }
+h1 { margin: 0 0 0.75rem; font-size: clamp(2rem, 1.4rem + 2.4vw, 3rem); font-weight: 600; }
+h2 { margin: 0 0 0.75rem; font-size: 1.55rem; font-weight: 600; }
+h3 { margin: 1.25rem 0 0.4rem; font-size: 1.2rem; }
+a { color: var(--link); text-underline-offset: 0.15em; }
+button { font: inherit; color: inherit; background: #fff; border: 1px solid var(--control); border-radius: 4px; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+main:focus { outline: none; }
+.hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: pre; } /* "pre" keeps the last space, so a screen reader says "Fonte 1" and not "Fonte1" */
+.skip { position: absolute; left: -999rem; padding: 0.5rem 1rem; background: #fff; }
+.skip:focus { left: 0.5rem; top: 0.5rem; }
+
+.experimental { margin: 0; padding: 0.4rem 1rem; background: var(--warning-page); color: var(--warning-ink); text-align: center; }
+header nav, main { max-width: 78rem; margin: 0 auto; padding-inline: clamp(1rem, 3vw, 2.5rem); }
+header ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; margin: 0; padding: 0.75rem 0; list-style: none; border-bottom: 1px solid var(--rule); }
+header li { margin: 0; }
+header a[aria-current] { color: var(--ink); font-weight: 600; }
+main { padding-block: 1.75rem 5rem; }
+main > * { max-width: 46rem; }
+
+article { display: grid; gap: 1.75rem 3rem; grid-template-columns: minmax(0, 1fr); max-width: none; }
+.type { margin: 0; color: var(--quiet); font-size: 1.1rem; }
+.notice { padding-left: 0.9rem; border-left: 4px solid var(--link); }
+.alert { padding: 0.6rem 0.9rem; background: var(--warning-page); color: var(--warning-ink); border-left: 4px solid var(--warning-ink); }
+.alert a { color: inherit; }
+.intro { font-size: 1.2rem; }
+.top, .body { max-width: 46rem; }
+.body section + section { margin-top: 2rem; }
+.body h2 { padding-bottom: 0.3rem; border-bottom: 1px solid var(--control); scroll-margin-top: 1rem; }
+.facts, .contents { align-self: start; }
+.facts { padding: 1rem; background: var(--panel); border-radius: 4px; }
+.facts dl, .facts dd { margin: 0; }
+.facts dl > div { padding: 0.45rem 0; border-top: 1px solid var(--rule); }
+.facts dt { color: var(--quiet); font-size: 0.95rem; }
+.facts dd { font-weight: 600; }
+.contents h2 { font-size: 1.2rem; }
+.contents ul { margin: 0; }
+@media (min-width: 62rem) {
+  article { grid-template: "top facts" auto "contents facts" auto "body facts" 1fr / minmax(0, 1fr) 20rem; }
+  .top { grid-area: top; }
+  .facts { grid-area: facts; }
+  .contents { grid-area: contents; }
+  .body { grid-area: body; }
+}
+
+.mark { font-weight: 400; font-size: 0.9rem; }
+.mark button { min-width: 1.6rem; min-height: 1.6rem; padding: 0 0.35rem; color: var(--link); line-height: 1.4; }
+.word { color: var(--quiet); }
+.word.strong { color: var(--warning-ink); font-weight: 600; }
+
+.points { padding: 0; list-style: none; }
+.points li { display: grid; grid-template-columns: 6rem minmax(0, 1fr) auto; gap: 0 1rem; margin: 0; padding: 0.4rem 0; border-bottom: 1px solid var(--rule); }
+.points .what { color: var(--quiet); }
+@media (max-width: 40rem) { .points li { grid-template-columns: minmax(0, 1fr); } }
+
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 0.45rem 0.75rem 0.45rem 0; overflow-wrap: anywhere; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }
+tbody th { font-weight: 400; }
+
+.sources li:focus { background: var(--warning-page); }
+.versions { padding-left: 0; list-style: none; }
+.versions > li { padding: 1rem 0; border-top: 1px solid var(--rule); }
+.pair > div { padding: 0.5rem 0.9rem; border-left: 4px solid var(--control); background: var(--panel); }
+.pair > div + div { margin-top: 0.5rem; border-left-color: var(--link); }
+.pair dt, .words dt { font-weight: 600; }
+.words > div { margin-bottom: 0.9rem; }
+
+form label { font-weight: 600; }
+#ajuda { margin-bottom: 0.5rem; color: var(--quiet); }
+.box { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+.box input { flex: 1 1 14rem; min-width: 0; padding: 0.5rem 0.75rem; font: inherit; color: inherit; background: #fff; border: 1px solid var(--control); border-radius: 4px; }
+.box button, .suggestions button { padding: 0.5rem 1rem; }
+.results { padding: 0; list-style: none; border-top: 1px solid var(--rule); }
+.results li { margin: 0; padding: 0.6rem 0; border-bottom: 1px solid var(--rule); }
+.more { color: var(--quiet); }
+
+/* A panel stays at the bottom of the screen, so the text above it remains visible. */
+[popover] {
+  inset: auto 0 0; width: min(46rem, 100%); max-height: 60vh; margin: 0 auto; padding: 1rem 1.25rem;
+  overflow: auto; color: var(--ink); background: #fff; border: 2px solid var(--ink); border-bottom: 0; border-radius: 6px 6px 0 0;
+}
+[popover]:focus { outline: none; }
+[popover] p, [popover] ul { margin-bottom: 0.5rem; }
+[popover] > button { padding: 0.35rem 1rem; }

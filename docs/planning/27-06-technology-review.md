@@ -36,7 +36,7 @@ Only the CMR project owner may approve. The separate approvals in the [27-01 sco
 | TD2 | Does the version history store changes or full versions? (DG19, F5) | Changes, or full versions | 27-07 compares both. | In Q2 | Old versions can be rebuilt exactly. Errors are easy to find. |
 | TD3 | What parts does the first Wiki have? | (a) Ready-made pages with no server. (b) One web application, one backend and one database. (c) Start with (a) and add (b) for editing. | (b), as in the baseline, if the first workflow includes editing and review. (a) is enough for reading only. | In 27-16, as its first step | It covers the workflow approved for 27-16 with the fewest parts. One person can run and repair it. |
 | TD4 | Is PostGIS needed from the start? | PostgreSQL with PostGIS now, or PostgreSQL first and PostGIS when CMR first stores shapes | PostgreSQL first. The Wiki must work without a map, and the slice proposed for 27-15 has no shapes. | In Q2 | Adding PostGIS later needs no change to existing records. |
-| TD5 | How are Wiki pages built? | In the reader's browser, on a server, or ahead of time | Pages that can be read before any script runs. The baseline names React and Vite, but not this. | In 27-13 | The text, sources and links are readable without scripts. Long articles open quickly. |
+| TD5 (answered: ahead of time, [ADR-0005](../architecture/adr-0005-article-pages.md)) | How are Wiki pages built? | In the reader's browser, on a server, or ahead of time | Pages that can be read before any script runs. The baseline names React and Vite, but not this. | In 27-13 | The text, sources and links are readable without scripts. Long articles open quickly. |
 | TD6 | Which tools and versions does CMR support? | Fix a set with update rules, or decide each time | Fix a small set: runtime, package manager, test tools and a check for known weaknesses. Start from the prototype's list. | None | Each tool has a supported version, an acceptable licence and a reason. |
 
 TD3, TD4 and TD5 depend on tests that come after 27-10. Their records should say "accepted, to be confirmed by test" and name what would change the choice. The expected outcome of 27-10 already includes unresolved risks and validation tasks.
@@ -45,7 +45,7 @@ TD3, TD4 and TD5 depend on tests that come after 27-10. Their records should say
 
 | ID | Question | Decide | Why it can wait |
 |---|---|---|---|
-| TD7 | Is the search built into PostgreSQL enough, or is a separate search engine needed? | After the search test in 27-14 | The pilot is small. A separate engine is one more part to run. |
+| TD7 | Is the search built into PostgreSQL enough, or is a separate search engine needed? | Answered after 27-14: the pilot needs no separate search engine (DEC-038) | The pilot is small. A separate engine is one more part to run. |
 | TD8 | How do editors and reviewers sign in? | Before anyone except the owner uses the Wiki, at the latest in the pilot plan (27-21) | The [accounts specification](../ACCOUNTS_SYNC_AND_PERSONALISATION_SPECIFICATION.md) asks for a separate approval. Until then the work is local. |
 | TD9 | Where does the Wiki run, and where are pictures and backups kept? | Before the pilot plan in 27-21 | No hosting or spending is approved. The home server is only a [conditional proposal](../development/HOME_NAS_REMOTE_ADMINISTRATION_AND_COMMUNITY_HOSTING_PLAN.md). |
 

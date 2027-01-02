@@ -1,0 +1,29 @@
+{
+  "name": "cmr-wiki-articles-prototype",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Experimental local prototype with made-up content. Not a product or a release.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && vite build --ssr src/site.tsx --outDir .build --logLevel warn && node scripts/build.mjs",
+    "measure": "node scripts/measure.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 4174 --strictPort",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@testing-library/react": "16.3.3",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "axe-core": "4.14.1",
+    "jsdom": "31.3.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
+  }
+}
