@@ -517,3 +517,81 @@ Update, 2027-01-01: the owner named a USB stick as the backup device of DEC-032 
 - **Status:** Approved
 
 Note on DEC-035: the 13 new drafts need a separate go-ahead. This decision approves no publication, download, map, import, provider contact, prototype or implementation.
+
+### DEC-036: Second Wiki prototype
+
+- **ID:** DEC-036
+- **Date:** 2027-01-01
+- **Decision:** Accept the brief for 27-13 and the recommended answers to Q1 to Q6:
+  - **Q1:** The purpose, scope and criteria D1 to D14 are accepted.
+  - **Q2:** The prototype uses made-up articles only.
+  - **Q3:** It has a new folder, `prototypes/wiki-articles/`, the same 11 packages as the first prototype, and the licence Apache-2.0.
+  - **Q4:** Claude Code may download these packages and run `npm audit`.
+  - **Q5:** The owner does the screen reader test with Narrator, with a short guide.
+  - **Q6:** Claude Code builds it, and it stays uncommitted until the owner has reviewed it.
+- **Reason:** The first prototype did not test pages built ahead of time, long articles, the approved checks or a screen reader.
+- **Approver:** CMR project owner
+- **Evidence:** [Prototype brief](27-13-prototype-brief.md). It records the eight prototype conditions.
+- **Status:** Approved
+
+Note on DEC-036: this decision approves no Wiki application, real data, other package, deployment, public access or release.
+
+Change to DEC-036, 2027-01-01: the owner uses NVDA instead of Narrator for the screen reader test (Q5). NVDA shows the spoken text on the screen, so the result can be checked in a recording. The five tasks and criterion D12 stay the same.
+
+### DEC-037: Wiki search test
+
+- **ID:** DEC-037
+- **Date:** 2027-01-01
+- **Decision:** Accept the brief for 27-14 and the recommended answers to Q1 to Q6:
+  - **Q1:** The purpose, scope and criteria H1 to H9 are accepted.
+  - **Q2:** The matching rules M1 to M7 and the order of results are accepted for this test.
+  - **Q3:** A typing mistake gives only a suggestion, and only when nothing is found (M8).
+  - **Q4:** Search covers names, codes, types and municipalities, and not the text of articles.
+  - **Q5:** It is built in the 27-13 prototype, `prototypes/wiki-articles/`, with the same packages.
+  - **Q6:** The code starts after the owner's screen reader test for 27-13.
+- **Reason:** The first prototype did not test similar names, things without an article or speed.
+- **Approver:** CMR project owner
+- **Evidence:** [Search brief](27-14-search-brief.md). It records the eight prototype conditions.
+- **Status:** Approved
+
+Note on DEC-037: this decision approves no Wiki application, real data, search engine, database, deployment, public access or release.
+
+Change to DEC-037, 2027-01-01: the code starts before the owner's screen reader test for 27-13 (Q6). The article pages do not change, so the later test still covers the pages that the owner reviewed. Milestone 27-13 stays open until that test is done.
+
+### DEC-038: Findings of the article and search tests
+
+- **ID:** DEC-038
+- **Date:** 2027-01-01
+- **Decision:** Accept the recommended answers to Q1 to Q10 on findings F12 to F21:
+  - **Q1 (F12):** In an article that already needs correction, a statement without a source gives a notice and does not stop the build.
+  - **Q2 (F13):** The history shows whether an "Unverified" statement never had a source (hidden) or lost it (shown).
+  - **Q3 (F14):** When a shared statement is corrected, every affected article gets a history entry. This is tested in 27-15.
+  - **Q4 (F15):** The day when each statement changed is also stored. This is tested again in 27-15.
+  - **Q5 (F16, F17):** Repeated source numbers in long lists stay. The source panel stays open after its link is followed.
+  - **Q6 (TD7):** The pilot needs no separate search engine.
+  - **Q7 (F18):** The search is remembered in its browser tab only, and not in the address. This is built and checked before 27-16.
+  - **Q8 (F19):** "E" before a number is part of a code, and is not ignored.
+  - **Q9 (F20):** Results with the same name, type and municipality also show the parish or the nearest place.
+  - **Q10 (F21):** There is no rule yet for short forms and Roman numbers. Real examples are collected in the pilot first.
+- **Reason:** The tests showed gaps and conflicts in the approved rules.
+- **Approver:** CMR project owner
+- **Evidence:** [Prototype results](../../prototypes/wiki-articles/README.md)
+- **Status:** Approved
+
+Note on DEC-038: milestones 27-13 and 27-14 stay open until the screen reader test is done. The specifications change only when 27-13 closes. This decision approves no publication, start of 27-15 or 27-16, real data, deployment or release.
+
+### DEC-039: Close 27-13 and 27-14
+
+- **ID:** DEC-039
+- **Date:** 2027-01-02
+- **Decision:** Accept the recommended answers to Q1 to Q4:
+  - **Q1:** The screen reader test of the articles (D12) passes.
+  - **Q2:** The search passes its keyboard and screen reader test (H5). The suggestion for a misspelt name was not heard, and 27-16 tests it.
+  - **Q3:** ADR-0005 is confirmed by the test.
+  - **Q4:** Milestones 27-13 and 27-14 are closed. The tested article rules move into the Wiki specification, with the changes from DEC-038.
+- **Reason:** All criteria of both briefs have a result, and the owner reviewed the pages and the search.
+- **Approver:** CMR project owner
+- **Evidence:** [Prototype results](../../prototypes/wiki-articles/README.md)
+- **Status:** Approved
+
+Note on DEC-039: this decision approves no publication, start of 27-15 or 27-16, real data, deployment or release. The owner sees the text of the specification before it is published.

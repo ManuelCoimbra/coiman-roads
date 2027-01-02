@@ -24,18 +24,18 @@ Open only the canonical files required for the task. Do not load every specifica
 - [27-01 licence options](planning/27-01-licence-options.md). Comparison and choice of licences. [LICENSING.md](../LICENSING.md) states the licences that apply.
 - [27-01 work breakdown and capacity](planning/27-01-work-breakdown-and-capacity.md). January work items and estimates.
 - [27-01 checkpoint and next stage](planning/27-01-checkpoint-and-next-stage.md). Closing checkpoint and approval to start 27-02.
-- [27-02 differences from 27-01](planning/27-02-differences-from-27-01.md). Changes in scope and risks.
-- [27-02 product boundaries](planning/27-02-product-boundaries.md). Product areas, owning documents and boundary decisions.
+- [27-02 differences from 27-01](planning/27-02-differences-from-27-01.md). Scope and risks.
+- [27-02 product boundaries](planning/27-02-product-boundaries.md). Product areas and boundary decisions.
 - [27-02 checkpoint and next stage](planning/27-02-checkpoint-and-next-stage.md). Closing checkpoint.
 - [27-03 first-quarter tasks](planning/27-03-first-quarter-tasks.md). Approved tasks, outputs and gates for 27-06 to 27-15.
 - [Monthly review template](planning/monthly-review-template.md). Blank review form.
-- [Estimate register](planning/estimate-register.md). Baseline time estimates.
+- [Estimate register](planning/estimate-register.md). Time estimates.
 - [27-03 checkpoint and next stage](planning/27-03-checkpoint-and-next-stage.md). Closing checkpoint.
 - [27-04 data gap list](planning/27-04-data-gap-list.md). Gaps in the shared data rules, and the status words.
-- [27-04 test area and sources](planning/27-04-extent-and-sources.md). Test area, known sources and the map deferral.
+- [27-04 test area and sources](planning/27-04-extent-and-sources.md). Test area and known sources.
 - [Source evaluation template](planning/source-evaluation-template.md). Form for checking a source.
 - [27-05 source evaluations](planning/27-05-source-evaluations.md). Rights decisions for six sources.
-- [W17 specification changes](planning/w17-specification-changes.md). Changes that apply the approved boundaries and words.
+- [W17 specification changes](planning/w17-specification-changes.md). Approved boundaries and words.
 - [27-06 technology review](planning/27-06-technology-review.md). Technology decisions to record or test.
 - [27-06 checkpoint and next stage](planning/27-06-checkpoint-and-next-stage.md). Closing checkpoint.
 - [27-07 first data slice](planning/27-07-data-slice.md). Data rules for the first Wiki, with [made-up examples](planning/27-07-made-up-examples.md).
@@ -43,7 +43,8 @@ Open only the canonical files required for the task. Do not load every specifica
 - [27-09 quality checks](planning/27-09-quality-checks.md). Minimum checks and review periods, with [test cases](planning/27-09-good-and-bad-examples.md).
 - [27-10 architecture decisions](planning/27-10-architecture-decisions.md). Seven decision records.
 - [27-11 articles and sources](planning/27-11-articles-and-sources.md). [Results](planning/27-11-eight-articles.md), [pilot](planning/27-11-pilot-scope.md).
-- [Wiki reader prototype brief](planning/wiki-prototype-brief.md). Scope and pass criteria of the first prototype.
+- [27-13 brief](planning/27-13-prototype-brief.md), [27-14 brief](planning/27-14-search-brief.md).
+- [Wiki reader prototype brief](planning/wiki-prototype-brief.md). The first prototype.
 
 ## Architecture and data foundations
 - [Platform architecture and API contracts](PLATFORM_ARCHITECTURE_AND_API_CONTRACTS_SPECIFICATION.md)

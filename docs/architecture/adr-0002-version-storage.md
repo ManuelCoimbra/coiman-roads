@@ -31,6 +31,7 @@ Every earlier version of an article can be shown, except for text removed under 
 ## Consequences
 
 - Each version lists the claim versions it uses.
+- The day of each change is stored too. 27-13 showed that the list alone cannot rebuild an old page exactly when articles share claims (DEC-038).
 - Comparing two versions means comparing two lists.
 - It uses more space than A. The amounts are small for text.
 

@@ -1,6 +1,6 @@
 # ADR-0005: How article pages are built
 
-**Status:** Accepted, to be confirmed by test
+**Status:** Accepted, and confirmed by test on 2 January 2027 (DEC-039)
 
 **Date:** 1 January 2027
 
@@ -41,6 +41,8 @@ Building again takes too long, or related pages are often forgotten. Then B is t
 ## Test
 
 27-13: turn scripts off and read an article, its sources and its links. Change one shared claim and check both pages.
+
+**Result:** passed. All article pages of the [second prototype](../../prototypes/wiki-articles/README.md) can be read without scripts, with their sources and links. One changed claim changed every page that shows it. 32 pages were built in less than half a second. The time for many pages is not measured.
 
 ## Approval
 

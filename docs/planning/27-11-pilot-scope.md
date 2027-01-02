@@ -58,7 +58,7 @@ These are the times that the owner wrote down. Two short drafts are a small samp
 **Not included**
 
 - The Túnel do Rossio. It was for the test only (DEC-032), so the pilot has no tunnel.
-- Everything that the [article families](27-08-article-families.md) leave out: maps of real places, pictures, timetables, fares, alerts, and things that were never built.
+- Everything that the [article families](../WIKI_EDITORIAL_AND_CONTENT_GOVERNANCE_SPECIFICATION.md#11-articles-of-the-first-wiki) leave out: maps of real places, pictures, timetables, fares, alerts, and things that were never built.
 - Places outside Oeiras. A road or line that crosses the boundary is included as a whole.
 
 ## 4. Effort
